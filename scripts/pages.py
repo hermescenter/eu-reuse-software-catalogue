@@ -22,7 +22,8 @@ def cta(t: dict, up: str = "") -> str:
     c = t["cta"]
     tg = (f'<a class="btn tg" href="{e(CONFIG["telegram_url"])}" rel="noopener me">✈ {e(c["telegram"])}</a>'
           if CONFIG.get("telegram_url") else "")
-    return (f'<section id="contribute" class="cta"><h2>{e(c["h"])}</h2><p>{e(c["p"])}</p><div class="btns">'
+    needs = f'<h3>{e(c["needs_h"])}</h3><ul class="needs">' + "".join(f"<li>{e(x)}</li>" for x in c["needs"]) + "</ul>"
+    return (f'<section id="contribute" class="cta"><h2>{e(c["h"])}</h2><p>{e(c["p"])}</p>{needs}<div class="btns">'
             f'<a class="btn pri" href="{REPO}" rel="noopener">{e(c["github"])}</a>'
             f'<a class="btn" href="{REPO}/blob/main/AGENTS.md" rel="noopener">{e(c["agents"])}</a>{tg}'
             f'<a class="btn" href="{up}en/changelog/" hreflang="en">{e(c["changelog"])}</a></div></section>')

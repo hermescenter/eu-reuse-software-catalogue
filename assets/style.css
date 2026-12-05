@@ -60,3 +60,5 @@ tbody tr:last-child>*{border-bottom:0}#mx td:nth-child(4){min-width:320px}#mx th
 a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 .rid{display:inline-block;min-width:34px;font-weight:700;font-size:12px;color:var(--acc)}
 .picker .btn{margin:0 6px 6px 0}.picker .langs{columns:3 180px;list-style:none;padding:0}
+
+.cta h3{margin:14px 0 4px;font-size:16px}.needs{margin:0;padding-left:20px;columns:2 280px}.needs li{margin:3px 0;break-inside:avoid}
