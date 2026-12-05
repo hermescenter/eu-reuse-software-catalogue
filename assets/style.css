@@ -43,3 +43,20 @@ tbody tr:last-child>*{border-bottom:0}#mx td:nth-child(4){min-width:320px}#mx th
 .picker{padding:60px 16px}.langs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
 .langs a{display:block;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:8px;text-decoration:none}
 @media print{.top,.tools,.banner,#creset,.foot{display:none}section{break-inside:auto}body{background:#fff;color:#000}}
+
+/* Call to action, country pages, changelog */
+.cta{margin:40px 0 24px;padding:22px 24px;border:1px solid var(--line);border-left:6px solid var(--acc2);border-radius:12px;background:var(--card)}
+.cta h2{margin-top:0}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid var(--acc);color:var(--acc);text-decoration:none;font-weight:600;line-height:1.3}
+.btn:hover{background:color-mix(in srgb,var(--acc) 12%,transparent)}.btn.pri{background:var(--acc);color:var(--bg)}.btn.pri:hover{opacity:.9}
+.btn.tg{border-color:#229ed9;color:#229ed9}
+.topnav{display:flex;gap:16px;font-size:14px;margin-left:auto}.topnav a{color:var(--mut);text-decoration:none}.topnav a:hover{color:var(--acc)}
+.crumbs{font-size:14px;color:var(--mut);margin:18px 0 0}.crumbs a{color:var(--mut)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px 18px;margin:18px 0}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.facts dt{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}.facts dd{margin:2px 0 0}
+.country section{margin:26px 0}.country h2{font-size:22px;margin-bottom:8px}
+.ins{font-size:14px}.ins td{vertical-align:top}.small{font-size:13px;color:var(--mut)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:32px 0 0;font-size:15px}
+a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
+.rid{display:inline-block;min-width:34px;font-weight:700;font-size:12px;color:var(--acc)}
+.picker .btn{margin:0 6px 6px 0}.picker .langs{columns:3 180px;list-style:none;padding:0}
