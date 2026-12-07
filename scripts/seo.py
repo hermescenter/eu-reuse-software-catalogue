@@ -121,12 +121,14 @@ def atom(entries: list[dict], modified: str) -> str:
             f'<link href="{BASE}/en/changelog/"/><author><name>Hermes Center</name></author>{items}</feed>')
 
 
-def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str, countries: list[dict], has_tg: bool) -> str:
+def llms_txt(en: dict, data: dict, langs: dict, avail: list[str], modified: str, countries: list[dict], has_tg: bool, analyses: list[dict] | None = None) -> str:
     """llms.txt (https://llmstxt.org): concise, link-rich Markdown entry point for language models."""
     s, h = en["site"], en["hero"]
     tr = "\n".join(f"- [{langs[c]}]({BASE}/{c}/) · [Markdown]({BASE}/{c}/index.md)" for c in avail if c != "en")
     cs = "\n".join(f"- [{c['name']}]({BASE}/en/country/{c['code'].lower()}/) · [Markdown]({BASE}/en/country/{c['code'].lower()}/index.md): "
                    f"{c['summary'][:160].rstrip()}{'…' if len(c['summary']) > 160 else ''}" for c in countries)
+    an = "\n".join(f"- [{x['title']}]({BASE}/{x['path']}) · [Markdown]({BASE}/{x['path']}index.md) ({x['lang']}, {x['date']}): {x['description']}" for x in (analyses or []))
+    an = f"\n## Analyses\n\n{an}\n" if an else ""
     return f"""# Open Source First
 
 > {s['description']}
@@ -150,6 +152,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 
 {cs}
 
+{an}
 ## Translations (24 EU languages; English is the reference text)
 
 {tr}

@@ -110,6 +110,9 @@ def country_page(c: dict, data: dict, en: dict, avail: list[str], modified: str,
     nav = (f'<nav class="pn" aria-label="Country navigation"><a href="../{prev_c["code"].lower()}/">← {e(prev_c["name"])}</a> '
            f'<a href="../../#matrix">All jurisdictions</a> <a href="../{next_c["code"].lower()}/">{e(next_c["name"])} →</a></nav>')
     issue = f'{REPO}/issues/new?title={re.sub(r"[^A-Za-z0-9]+", "+", f"[{code}] correction: ")}'
+    rel = analyses_for(code)
+    related = ("" if not rel else '<section id="related"><h2>Related analyses</h2><ul>' + "".join(
+        f'<li><a href="../../../{x["path"]}" hreflang="{x["lang"]}" lang="{x["lang"]}">{e(x["title"])}</a> <span class="small">({x["lang"]}, {x["date"]}; {e(x["status"])})</span></li>' for x in rel) + "</ul></section>")
     contrib = (f'<section id="improve"><h2>Improve this analysis</h2><p>Found an error or a newer text? '
                f'<a href="{issue}" rel="noopener">Open an issue</a> or <a href="{REPO}/edit/main/countries/{code}.json" rel="noopener">edit the data file</a>. '
                f'AI agents: follow <a href="{REPO}/blob/main/AGENTS.md" rel="noopener">AGENTS.md</a> and the '
@@ -119,7 +122,7 @@ def country_page(c: dict, data: dict, en: dict, avail: list[str], modified: str,
             f'<article class="country"><header><p class="kick">Legal analysis · {e(code)}</p><h1>{e(name)}: what must be assessed before buying software</h1>'
             f'<p class="lead">{e(c["summary"])}</p>{facts}{banner}</header>{matrix_row}{secs}{ins}'
             f'<section id="open-questions"><h2>Open research questions</h2><ul>{oq}</ul></section>'
-            f'<section id="sources"><h2>Sources</h2><ol class="refs">{src_items}</ol></section>{contrib}</article>{nav}')
+            f'<section id="sources"><h2>Sources</h2><ol class="refs">{src_items}</ol></section>{related}{contrib}</article>{nav}')
     leg = [{"@type": "Legislation", "@id": f"{url}#{x['id']}", "name": x["title"], "legislationIdentifier": x["citation"],
             "legislationType": x["type"], "url": x["url"], "inLanguage": x["official_language"],
             "legislationLegalForce": LEGAL_FORCE[x["status"]],
@@ -157,3 +160,35 @@ def changelog_page(entries: list[dict], en: dict, data: dict, avail: list[str], 
             + "".join(f'<section id="{x["id"]}"><h2>{e(x["title"])}</h2>{x["html"]}</section>' for x in entries))
     ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Changelog", url)], avail)
     return shell(title, desc, url, 2, body, en, avail, ld), title, desc
+
+
+def analyses_for(code: str) -> list[dict]:
+    """Standalone analyses (``analyses/analyses.json``) that relate to one jurisdiction."""
+    f = ROOT / "analyses" / "analyses.json"
+    return [a for a in json.loads(f.read_text("utf-8")) if a["country"] == code] if f.exists() else []
+
+
+def analysis_page(a: dict, avail: list[str], modified: str) -> tuple[str, str]:
+    """Patch a self-contained analysis HTML for publication: canonical/OG absolute URLs, JSON-LD, robots, site bar.
+
+    Returns (html, absolute url). The document body is left as authored.
+    """
+    src = (ROOT / "analyses" / a["slug"] / "index.html").read_text("utf-8")
+    url = f"{BASE}/{a['path']}"
+    img = f"{url}cover.jpg"
+    leg = [{"@type": "Legislation", "@id": f"{url}#{i}", "name": x["name"], "legislationIdentifier": x["id"], "url": x["url"],
+            "inLanguage": a["lang"], "legislationLegalForce": x["force"]} for i, x in enumerate(a.get("about", []))]
+    ld = graph(a["lang"], a["title"], a["description"], url, a["date"], "Article",
+               [("Open Source First", f"{BASE}/"), ("Italia", f"{BASE}/en/country/{a['country'].lower()}/"), (a["title"], url)], avail, extra=leg,
+               page_extra={"mentions": [{"@id": x["@id"]} for x in leg], "datePublished": a["date"], "articleSection": "Analysis",
+                           "image": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630}})
+    head = (f'<link rel="canonical" href="{url}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'
+            f'<link rel="alternate" type="text/markdown" href="index.md" title="Markdown">'
+            f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+    out = src.replace("</head>", head + "</head>", 1)
+    out = out.replace('content="01_CAD_476_Analisi_open_source.html"', f'content="{url}"').replace('content="cover.jpg"', f'content="{img}"')
+    bar = (f'<div style="background:#0f1f4d;color:#fff;font:14px system-ui,sans-serif;padding:8px 16px;display:flex;gap:16px;flex-wrap:wrap">'
+           f'<a style="color:#ffd34d" href="../../../">Open Source First</a><a style="color:#dbe4ff" href="../../../en/country/{a["country"].lower()}/">Italia: analisi giuridica (EN)</a>'
+           f'<a style="color:#dbe4ff" href="{REPO}" rel="noopener">Contribuisci su GitHub</a></div>')
+    out = out.replace("<body>", "<body>" + bar, 1)
+    return out, url
