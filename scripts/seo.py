@@ -142,6 +142,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 - [Full text for LLMs (Markdown)]({BASE}/llms-full.txt): matrix, EU framework, methodology, every country analysis and all sources in one file
 - [English reference edition]({BASE}/en/) · [Markdown]({BASE}/en/index.md)
 - [Changelog]({BASE}/en/changelog/) · [Atom feed]({BASE}/changelog.atom)
+- [Catalogues of reusable open-source software in EU public administrations]({BASE}/en/catalogues/) · [Markdown]({BASE}/en/catalogues/index.md) · [JSON]({BASE}/api/catalogues.json) · [CSV]({BASE}/api/catalogues.csv)
 
 ## Structured data (JSON)
 
