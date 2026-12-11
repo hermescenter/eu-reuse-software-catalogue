@@ -1,0 +1,203 @@
+[
+{
+"entity": "Ireland (national; OGCIO / Department of Public Expenditure)",
+"oss_urls": [
+"https://github.com/ogcio",
+"https://github.com/ogcio/govie-ds",
+"https://github.com/ogcio/govie-messagingie",
+"https://github.com/ogcio/wagtail-tinymce-table",
+"https://github.com/ogcio/wagtail-sitemap-seo"
+],
+"inhouse": [],
+"unknown": [
+"OGCIO is a division of the Department of Public Expenditure, not a separate publicly owned IT company.",
+"No separate national in-house IT company or association identified.",
+"Official OGCIO website: https://www.ogcio.gov.ie",
+"Department website: https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/",
+"Government Design System repository is MIT-licensed."
+]
+},
+{
+"entity": "Dublin",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established under an establishment order in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities. Not a company.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Dublin City Council.",
+"Official council website: https://www.dublincity.ie/",
+"No verified official Dublin City Council software repository identified.",
+"No verified LGMA open-source software publication repository identified.",
+"LGMA ownership is not applicable in the ordinary company-shareholder sense."
+]
+},
+{
+"entity": "Cork",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant city authority: Cork City Council. Cork County Council is a separate authority.",
+"Official city council website: https://www.corkcity.ie/",
+"Official county council website: https://www.corkcoco.ie/",
+"No verified official Cork City Council or Cork County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Limerick",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Limerick City and County Council.",
+"Official council website: https://www.limerick.ie/",
+"No verified official council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Galway",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant city authority: Galway City Council. Galway County Council is a separate authority.",
+"Official city council website: https://www.galwaycity.ie/",
+"Official county council website: https://www.galway.ie/",
+"No verified official Galway City Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Waterford",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Waterford City and County Council.",
+"Official council website: https://www.waterfordcouncil.ie/",
+"No verified official council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Drogheda",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Louth County Council. Drogheda is not a separate local authority.",
+"Official council website: https://www.louthcoco.ie/",
+"No verified official Louth County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Dundalk",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Louth County Council. Dundalk is not a separate local authority.",
+"Official council website: https://www.louthcoco.ie/",
+"No verified official Louth County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Swords",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Fingal County Council. Swords is not a separate local authority.",
+"Official council website: https://www.fingal.ie/",
+"No verified official Fingal County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Bray",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Wicklow County Council. Bray is not a separate local authority.",
+"Official council website: https://www.wicklow.ie/",
+"No verified official Wicklow County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+},
+{
+"entity": "Navan",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Local Government Management Agency (LGMA)",
+"legal_form": "Statutory state agency established in 2012; agency of the Department of Housing, Local Government and Heritage; primarily funded by local authorities.",
+"url": "https://www.lgma.ie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Relevant authority: Meath County Council. Navan is not a separate local authority.",
+"Official council website: https://www.meath.ie/",
+"No verified official Meath County Council software repository identified.",
+"No verified LGMA open-source software publication repository identified."
+]
+}
+]

@@ -1,0 +1,19 @@
+{
+ "model": "chatgpt",
+ "date": "2026-12-11",
+ "country": "MT",
+ "group": "cities",
+ "entities": [
+  "Birkirkara",
+  "Mosta",
+  "Qormi",
+  "Żabbar",
+  "San Pawl il-Baħar",
+  "Sliema",
+  "Naxxar",
+  "St Julian's",
+  "Valletta",
+  "Fgura"
+ ],
+ "raw": "[\n{\n\"entity\": \"Birkirkara\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Birkirkara Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://birkirkaralc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Mosta\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Mosta Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://mostalc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Qormi\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Qormi Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://qormilc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Żabbar\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Żabbar Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://zabbarlc.gov.mt/\"\n]\n},\n{\n\"entity\": \"San Pawl il-Baħar\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to San Pawl il-Baħar Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://sanpawlilbaharlc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Sliema\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Sliema Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://sliemalc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Naxxar\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Naxxar Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://naxxarlc.gov.mt/\"\n]\n},\n{\n\"entity\": \"St Julian's\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to San Ġiljan Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://sangiljanlc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Valletta\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Valletta Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://beltvallettalc.gov.mt/\"\n]\n},\n{\n\"entity\": \"Fgura\",\n\"oss_urls\": [],\n\"inhouse\": [],\n\"unknown\": [\n\"No verified public open-source software repository attributable to Fgura Local Council was identified.\",\n\"A dedicated publicly owned in-house IT company or association serving this council could not be verified.\",\n\"https://fguralc.gov.mt/\"\n]\n}\n]"
+}

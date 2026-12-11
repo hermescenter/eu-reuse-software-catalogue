@@ -1,0 +1,196 @@
+[
+{
+"entity": "Slovakia (national; MIRRI, Slovensko.Digital, DataCentrum)",
+"oss_urls": [
+"https://github.com/slovensko-digital"
+],
+"inhouse": [
+{
+"name": "Národná agentúra pre sieťové a elektronické služby (NASES)",
+"legal_form": "Príspevková organizácia",
+"url": "https://www.nases.gov.sk/",
+"oss_urls": []
+},
+{
+"name": "Slovensko IT, a. s. (v likvidácii)",
+"legal_form": "Akciová spoločnosť; formerly 100% state-owned",
+"url": "https://www.slovenskoit.sk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"MIRRI-specific software repositories and open-source licence status: unknown.",
+"DataCentrum-specific software repositories and open-source licence status: unknown.",
+"Slovensko.Digital is an independent non-governmental association, not a publicly owned in-house IT company.",
+"Current ownership and operational status of Slovensko IT require confirmation."
+]
+},
+
+[
+{
+"entity": "Bratislavský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Trnavský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Trenčiansky kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Nitriansky kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Žilinský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Banskobystrický kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Prešovský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Košický kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified regional-government-owned in-house IT company or open-source repository identified."
+]
+},
+{
+"entity": "Bratislava",
+"oss_urls": [
+"https://github.com/bratislava",
+"https://github.com/bratislava/bratislava.sk",
+"https://github.com/bratislava/mestskakniznica.sk",
+"https://github.com/bratislava/marianum.sk",
+"https://github.com/bratislava/konto.bratislava.sk"
+],
+"inhouse": [],
+"unknown": [
+"The city has a Department of Innovation and Technology responsible for its open-source projects.",
+"No dedicated publicly owned in-house IT company confirmed. The city's municipal companies are not assumed to be IT development companies."
+]
+},
+{
+"entity": "Košice",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Prešov",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Žilina",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Nitra",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Banská Bystrica",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Trnava",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "TT-IT, s.r.o.",
+"legal_form": "Spoločnosť s ručením obmedzeným; 100% owned by Mesto Trnava",
+"url": "https://www.tt-it.sk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified open-source repositories published by TT-IT identified."
+]
+},
+{
+"entity": "Martin",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Trenčín",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+},
+{
+"entity": "Poprad",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal software repository with an identifiable open-source licence.",
+"No verified municipal in-house IT company or association publishing open-source software."
+]
+}
+]

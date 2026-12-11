@@ -1,0 +1,279 @@
+[
+{
+"entity": "Denmark (national; Digitaliseringsstyrelsen)",
+"oss_urls": [
+"https://github.com/digst",
+"https://designsystem.dk/faellesskab/kontakt-support/"
+],
+"inhouse": [
+{
+"name": "Statens IT",
+"legal_form": "Government agency (styrelse), under the Ministry of Digital Government; not a separate publicly owned company",
+"url": "https://statens-it.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Statens IT's precise service relationship to Digitaliseringsstyrelsen and its publication of independently developed open-source software are unconfirmed."
+]
+},
+[
+{
+"entity": "Region Hovedstaden",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Center for IT og Medicoteknologi (CIMT)",
+"legal_form": "Internal administrative department of Region Hovedstaden; not a separate company",
+"url": "https://www.regionh.dk/jobstart/din-nye-arbejdsplads/sider/center-for-it-medicoteknologi.aspx",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified.",
+"No separate publicly owned IT company or association identified."
+]
+},
+{
+"entity": "Region Sjælland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Koncern Digitalisering",
+"legal_form": "Internal administrative department of Region Sjælland; not a separate company",
+"url": "https://www.regionsjaelland.dk/servicemenu/om-os/organisation/koncern-digitalisering/om-os",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified.",
+"No separate publicly owned IT company or association identified."
+]
+},
+{
+"entity": "Region Syddanmark",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Regional IT",
+"legal_form": "Internal administrative IT organisation of Region Syddanmark; not a separate company",
+"url": "https://regionsyddanmark.dk/om-region-syddanmark/organisation/omrader-og-stabe/afdelinger-og-omrader-i-den-centrale-administration/regional-it",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified.",
+"No separate publicly owned IT company or association identified."
+]
+},
+{
+"entity": "Region Midtjylland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Digitalisering og It",
+"legal_form": "Internal administrative department of Region Midtjylland; not a separate company",
+"url": "https://www.rm.dk/kontakt/digitalisering-og-it/om-os-og-kontakt/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified.",
+"No separate publicly owned IT company or association identified."
+]
+},
+{
+"entity": "Region Nordjylland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Digitalisering og IT",
+"legal_form": "Internal administrative IT department of Region Nordjylland; not a separate company",
+"url": "https://rn.dk/da/Om-Region-Nordjylland/Organisation-og-ledelse/Digitalisering-og-IT",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified.",
+"No separate publicly owned IT company or association identified."
+]
+},
+{
+"entity": "København",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening, which represents the municipalities",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Københavns Kommune's official municipal software repository not verified.",
+"KOMBIT is a shared municipal IT organisation, not a company directly owned by Københavns Kommune.",
+"No verified KOMBIT-owned open-source publication repository identified."
+]
+},
+{
+"entity": "Aarhus",
+"oss_urls": [
+"https://github.com/itk-dev"
+],
+"inhouse": [
+{
+"name": "ITK (Innovation og Teknologi), Aarhus Kommune",
+"legal_form": "Municipal internal organisational unit; not a separate company",
+"url": "https://itk.aarhus.dk/",
+"oss_urls": [
+"https://github.com/itk-dev"
+]
+},
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Odense",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Odense Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Aalborg",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Aalborg Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Esbjerg",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Esbjerg Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Randers",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Randers Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Kolding",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Kolding Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Horsens",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Horsens Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Vejle",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Vejle Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+},
+{
+"entity": "Roskilde",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KOMBIT A/S",
+"legal_form": "Non-financial aktieselskab (A/S); 100% owned by KL, Kommunernes Landsforening",
+"url": "https://kombit.dk/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Roskilde Kommune's official software repository not verified.",
+"Municipal internal IT department's separate software publication activity unknown.",
+"KOMBIT-owned open-source publication repository not verified."
+]
+}
+]

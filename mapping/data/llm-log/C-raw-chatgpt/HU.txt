@@ -1,0 +1,231 @@
+[
+{
+"entity": "Hungary (national; Digitális Kormányzati Ügynökség, KIFÜ, NISZ)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Digitális Kormányzati Ügynökség (DKÜ)",
+"legal_form": "Unknown",
+"url": "",
+"oss_urls": []
+},
+{
+"name": "Kormányzati Informatikai Fejlesztési Ügynökség (KIFÜ)",
+"legal_form": "Governmental budgetary organisation",
+"url": "https://kifu.gov.hu/",
+"oss_urls": []
+},
+{
+"name": "NISZ Nemzeti Infokommunikációs Szolgáltató Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://nisz.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication repository identified for DKÜ, KIFÜ or NISZ.",
+"Current ownership structure of DKÜ and NISZ requires verification.",
+"NISZ has had an open-source competence centre, but this does not establish publication of reusable software under open-source licences."
+]
+},
+{
+"entity": "Budapest főváros",
+"oss_urls": [
+"https://github.com/fphgov",
+"https://github.com/fphgov/test-booking",
+"https://github.com/fphgov/test-booking-frontend",
+"https://github.com/fphgov/residential-meeting",
+"https://github.com/fphgov/residential-meeting-frontend",
+"https://github.com/fphgov/residential-meeting-admin",
+"https://github.com/fphgov/residential-meeting-frontend-admin"
+],
+"inhouse": [
+{
+"name": "Budapest Közút Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://www.budapestkozut.hu/",
+"oss_urls": []
+},
+{
+"name": "BKK Budapesti Közlekedési Központ Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://bkk.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The official GitHub organisation is verified as controlled by Budapest Municipality.",
+"The identified companies provide municipal services, but their status as the municipality's general in-house IT provider is not established.",
+"Current ownership and IT service allocation require verification."
+]
+},
+{
+"entity": "Budapest",
+"oss_urls": [
+"https://github.com/fphgov",
+"https://github.com/fphgov/test-booking",
+"https://github.com/fphgov/test-booking-frontend",
+"https://github.com/fphgov/residential-meeting",
+"https://github.com/fphgov/residential-meeting-frontend",
+"https://github.com/fphgov/residential-meeting-admin",
+"https://github.com/fphgov/residential-meeting-frontend-admin"
+],
+"inhouse": [
+{
+"name": "Budapest Közút Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://www.budapestkozut.hu/",
+"oss_urls": []
+},
+{
+"name": "BKK Budapesti Közlekedési Központ Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://bkk.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Same municipal open-source publication presence as Budapest főváros; not an independently identified repository.",
+"No verified general municipal IT subsidiary identified."
+]
+},
+{
+"entity": "Debrecen",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "DV Info Informatikai Kft.",
+"legal_form": "Korlátolt felelősségű társaság (Kft.)",
+"url": "https://dvinfo.hu/",
+"oss_urls": []
+},
+{
+"name": "Debreceni Vagyonkezelő Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://www.dvrt.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"DV Info provides IT infrastructure and application services to the municipal holding and municipality.",
+"The municipality is the indirect owner through Debreceni Vagyonkezelő Zrt.; exact current ownership percentages require verification.",
+"No verified public open-source repository identified for the municipality or DV Info."
+]
+},
+{
+"entity": "Szeged",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "RITEK Informatikai Zrt.",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://www.ritek.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Szeged Municipality officially lists RITEK Zrt. as 100% municipally owned.",
+"RITEK provides IT services and open-source technology solutions to local governments.",
+"No verified RITEK-owned public software repository with identifiable open-source licences found.",
+"No verified municipal open-source publication repository identified."
+]
+},
+{
+"entity": "Miskolc",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Miskolc Holding Önkormányzati Vagyonkezelő Zrt. (Informatikai Központ)",
+"legal_form": "Zártkörűen működő részvénytársaság (Zrt.)",
+"url": "https://www.miskolcholding.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Miskolc Holding provides centralised IT infrastructure and application operation for the municipality, municipal companies and institutions.",
+"Miskolc Municipality is the owner of Miskolc Holding Zrt.",
+"No verified public open-source software repository identified for Miskolc or Miskolc Holding."
+]
+},
+{
+"entity": "Pécs",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software publication repository identified.",
+"A dedicated publicly owned in-house IT company and its legal form, ownership and official website could not be verified.",
+"Municipal IT service-provider identity unknown.",
+"No verified open-source publication repository identified for a municipal IT company."
+]
+},
+{
+"entity": "Győr",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software publication repository identified.",
+"A dedicated publicly owned in-house IT company and its legal form, ownership and official website could not be verified.",
+"Municipal IT service-provider identity unknown.",
+"No verified open-source publication repository identified for a municipal IT company."
+]
+},
+{
+"entity": "Nyíregyháza",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"The municipality has implemented the NyírOpen project for secondary use of municipal data assets.",
+"https://www.nyiron.hu/nyiregyhaza-hirek/nyitva-a-nyiropen-nyiregyhaza",
+"The existence of NyírOpen does not establish publication of its source code under an open-source licence.",
+"No verified dedicated publicly owned in-house IT company identified.",
+"No verified municipal open-source software repository identified."
+]
+},
+{
+"entity": "Kecskemét",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kecskeméti Városüzemeltetési Nonprofit Kft.",
+"legal_form": "Nonprofit korlátolt felelősségű társaság (Nonprofit Kft.)",
+"url": "",
+"oss_urls": []
+}
+],
+"unknown": [
+"The company is identified in municipal planning documentation as the developer of a municipal GIS system.",
+"Its role as the general in-house IT service provider and its current ownership structure are unverified.",
+"Official company website unknown.",
+"No verified public open-source repository identified for the municipality or company."
+]
+},
+{
+"entity": "Székesfehérvár",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Önkormányzati Informatikai Központ Nonprofit Kft. (OIK)",
+"legal_form": "Nonprofit korlátolt felelősségű társaság (Nonprofit Kft.)",
+"url": "https://oik.co.hu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Founded by Székesfehérvár Municipality in 2004 to provide IT services to the municipality, municipal institutions and companies.",
+"Official municipal documentation identifies the company as 100% municipally owned.",
+"No verified public open-source software repository identified for OIK or Székesfehérvár Municipality."
+]
+},
+{
+"entity": "Szombathely",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software publication repository identified.",
+"No dedicated publicly owned in-house IT company could be verified.",
+"Commercial IT companies located in Szombathely cannot be assumed to be municipal subsidiaries.",
+"Municipal IT service-provider identity and ownership unknown.",
+"No verified municipal IT company open-source repository identified."
+]
+}
+]

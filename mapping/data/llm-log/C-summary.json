@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-11",
+ "per_model": {
+  "chatgpt": {
+   "urls_ok": 202,
+   "urls_dead": 9,
+   "dead_rate": 0.043
+  }
+ },
+ "parse": {}
+}

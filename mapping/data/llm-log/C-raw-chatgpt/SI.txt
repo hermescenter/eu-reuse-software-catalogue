@@ -1,0 +1,117 @@
+[
+{
+"entity": "Slovenia (national; MDP, Ministrstvo za digitalno preobrazbo)",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official MDP software repository or national open-source software catalogue identified.",
+"No publicly owned in-house IT company specifically serving MDP verified."
+]
+},
+{
+"entity": "Ljubljana",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal software repository publishing reusable open-source software identified.",
+"The municipality has an internal IT section (Odsek za informatiko) within its municipal administration, rather than a verified separately incorporated municipal IT company.",
+"No separately incorporated publicly owned in-house IT company or associated open-source publication channel verified."
+]
+},
+
+
+
+{
+"entity": "Maribor",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"INFORMATIKA informacijske storitve in inženiring d.o.o. is based in Maribor but is not a municipal-owned IT company. Its shareholders are principally electricity distribution companies.",
+"INFORMATIKA d.o.o. website: https://www.informatika.si/",
+"No verified open-source publication repository for INFORMATIKA d.o.o. identified.",
+"No separately incorporated municipal in-house IT company verified."
+]
+},
+{
+"entity": "Celje",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned municipal in-house IT company or association specifically serving the municipality verified.",
+"INFORMATIKA d.o.o. has Elektro Celje d.d. as a shareholder, but this does not establish municipal ownership or an in-house IT relationship."
+]
+},
+{
+"entity": "Kranj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+},
+{
+"entity": "Koper",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+},
+{
+"entity": "Velenje",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company specifically serving the municipality verified.",
+"Komunalno podjetje Velenje d.o.o. has an IT department, but its existence does not establish that it is the municipality's in-house IT provider.",
+"https://www.kp-velenje.si/"
+]
+},
+{
+"entity": "Novo mesto",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+},
+{
+"entity": "Ptuj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+},
+{
+"entity": "Kamnik",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+},
+{
+"entity": "Nova Gorica",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source repository identified.",
+"No publicly owned in-house IT company or association specifically serving the municipality verified.",
+"Whether municipal IT development is performed internally or outsourced is unknown."
+]
+}
+]

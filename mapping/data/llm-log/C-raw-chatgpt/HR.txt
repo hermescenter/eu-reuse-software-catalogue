@@ -1,0 +1,196 @@
+[
+{
+"entity": "Croatia (national; Središnji državni ured za razvoj digitalnog društva, APIS IT, Fina)",
+"oss_urls": [
+"https://github.com/codeforcroatia/open-data/tree/master"
+],
+"inhouse": [
+{
+"name": "APIS IT d.o.o. (Agencija za podršku informacijskim sustavima i informacijskim tehnologijama)",
+"legal_form": "društvo s ograničenom odgovornošću (d.o.o.); wholly owned by the Republic of Croatia since 2024",
+"url": "https://www.apis-it.hr/",
+"oss_urls": []
+},
+{
+"name": "FINA (Financijska agencija)",
+"legal_form": "publicly owned financial agency; Republic of Croatia ownership",
+"url": "https://www.fina.hr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official software repository for the former Središnji državni ured za razvoj digitalnog društva as a separate body; its responsibilities were integrated into the Ministry of Justice, Public Administration and Digital Transformation in 2024.",
+"The identified Open Data Portal source repository is published under Code for Croatia; direct ownership or authorship by the government body is not established.",
+"Whether APIS IT or FINA publishes additional reusable software under open-source licences: unknown."
+]
+},
+
+
+{
+"entity": "Grad Zagreb",
+"oss_urls": [
+"https://github.com/GradZagreb",
+"https://github.com/GradZagreb/Privremena-regulacija---Waze"
+],
+"inhouse": [],
+"unknown": [
+"No separately identified city-owned in-house IT company. APIS IT historically had City of Zagreb ownership, but became wholly state-owned in 2024."
+]
+},
+{
+"entity": "Splitsko-dalmatinska",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified open-source publication repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Primorsko-goranska",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified open-source publication repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Osječko-baranjska",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Zavod za informatiku Osijek",
+"legal_form": "ustanova (public institution); founding and ownership rights exclusively held by Osječko-baranjska županija",
+"url": "https://www.zio.hr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified open-source publication repository identified.",
+"No verified open-source software publication by Zavod za informatiku Osijek."
+]
+},
+{
+"entity": "Istarska",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified open-source publication repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Zadarska",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified open-source publication repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Zagreb",
+"oss_urls": [
+"https://github.com/GradZagreb",
+"https://github.com/GradZagreb/Privremena-regulacija---Waze"
+],
+"inhouse": [],
+"unknown": [
+"This is the city of Zagreb, not a separate entity from Grad Zagreb.",
+"No separately identified city-owned in-house IT company."
+]
+},
+{
+"entity": "Split",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No dedicated publicly owned in-house IT company verified. Commercial IT suppliers are not evidence of public ownership."
+]
+},
+{
+"entity": "Rijeka",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Osijek",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Zavod za informatiku Osijek",
+"legal_form": "ustanova; owned and founded by Osječko-baranjska županija, not the City of Osijek",
+"url": "https://www.zio.hr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Zavod provides IT services to local-government bodies, but a specific formal in-house IT service relationship with the City of Osijek was not verified.",
+"No verified city-owned dedicated IT company."
+]
+},
+{
+"entity": "Zadar",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Velika Gorica",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No publicly owned dedicated in-house IT company verified.",
+"MIPS d.o.o. is associated with Croatian Post, not verified as a city-owned IT company."
+]
+},
+{
+"entity": "Slavonski Brod",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Pula",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"No publicly owned dedicated in-house IT company verified."
+]
+},
+{
+"entity": "Karlovac",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"The official city list of municipal companies does not identify a dedicated IT company.",
+"https://www.karlovac.hr/kontakti/gradske-tvrtke-i-ustanove/"
+]
+},
+{
+"entity": "Varaždin",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository identified.",
+"The official municipal company listings do not identify a dedicated in-house IT company.",
+"https://varazdin.hr/gradske-tvrtke/",
+"https://varazdin.hr/en/city-companies-and-institutions/"
+]
+}
+]

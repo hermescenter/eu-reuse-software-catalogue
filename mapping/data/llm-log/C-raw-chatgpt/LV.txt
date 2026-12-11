@@ -1,0 +1,120 @@
+[
+{
+"entity": "Latvia (national; VARAM, VDAA)",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official VARAM or VDAA software repository publishing reusable software under an open-source licence identified.",
+"VDAA (https://www.vdaa.gov.lv/) is a state agency, not a state-owned IT company.",
+"LVRTC (https://www.lvrtc.lv/) is a 100% state-owned AS (valsts akciju sabiedrība). Owner: Republic of Latvia; shareholder: Ministry of Transport. It provides national ICT infrastructure, trust services, telecommunications and cybersecurity. No evidence establishing it as VARAM or VDAA's dedicated in-house IT company.",
+"LVRTC open-source publication: no verified official source-code repository identified.",
+"VARAM official website: https://www.varam.gov.lv/",
+"VDAA official website: https://www.vdaa.gov.lv/",
+"LVRTC ownership and legal form: https://www.lvrtc.lv/en/about-us/",
+"EU Open Source Observatory Latvia report: https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-country-intelligence-report-latvia-2025.pdf"
+]
+},
+{
+"entity": "Rīga",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned IT company or association specifically serving Rīga identified.",
+"Rīgas digitālā aģentūra is a municipal administrative agency, not a municipal SIA.",
+"No verified official Rīga municipal software repository publishing reusable software under an open-source licence identified.",
+"No verified ownership relationship between Rīga municipality and a dedicated IT company identified."
+]
+},
+{
+"entity": "Daugavpils",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Liepāja",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Jelgava",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Jūrmala",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Ventspils",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"The municipality has documented extensive use of open-source software since 2009, including Debian, Ubuntu, CentOS, Asterisk, Samba, Zabbix and other projects. This establishes adoption, not publication of municipality-developed software.",
+"No verified municipal software repository publishing reusable software under an open-source licence identified.",
+"EU Open Source Observatory documentation: https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/latvian-ventspils-controls-co"
+]
+},
+{
+"entity": "Rēzekne",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Valmiera",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"The municipality has documented use of open-source solutions since 2014, including Proxmox VE for server virtualisation. This establishes adoption, not publication of municipality-developed software.",
+"No verified municipal software repository publishing reusable software under an open-source licence identified.",
+"Reference: https://www.proxmox.com/en/about/about-us/stories/story/valmiera-city-council"
+]
+},
+{
+"entity": "Jēkabpils",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+},
+{
+"entity": "Ogre",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified municipal-owned in-house IT company or association identified.",
+"No verified official municipal software repository publishing reusable software under an open-source licence identified.",
+"Municipal ICT provision and ownership of any dedicated IT service company remain unknown."
+]
+}
+]
