@@ -1,0 +1,694 @@
+[
+ {
+  "id": "fr-code-gouv",
+  "name": "code.gouv.fr (repositories)",
+  "owner": "DINUM / Etalab (Pôle Open Source et Communs Numériques)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://code.gouv.fr/sources/",
+  "access": [
+   "web",
+   "open-data dump: https://code.gouv.fr/data/repositories.json",
+   "organisations dump: https://code.gouv.fr/data/organizations/json/all.json",
+   "forge inventory YAML: https://github.com/codegouvfr/codegouvfr-data/blob/main/comptes-organismes-publics.yml"
+  ],
+  "lists": "Public repositories of French public bodies (State, operators, universities/research, local authorities) harvested from GitHub, GitLab instances and other forges",
+  "count": "17851",
+  "count_basis": "Length of repositories.json on 2026-12-12 (17,851 repos, 77 distinct forges, 4,865 organisation accounts in all.json); licence field present for 6,722 repos. Largest forges: github.com 5,911, gitlab.univ-nantes.fr 1,823, gitlab.univ-lille.fr 1,506; 352 repos from gitlab.adullact.net",
+  "metadata": "codegouvfr JSON (licence, language, organisation, forge); organisations carry pso_id (Annuaire service-public)",
+  "catalogue_licence": "Open data",
+  "policy": "Loi pour une République numérique (2016) art. 2 and 16; Circulaire PM n°6264/SG of 27 April 2021",
+  "status": "active",
+  "notes": "The forge-inventory YAML (source of code.gouv.fr/sources) states it is 'temporarily not maintained anymore by DINUM' (header comment, consulted 2026-12-12). Registered as source 'CodeGouvFr' in the EU OSS Catalogue.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://code.gouv.fr/fr/",
+   "https://code.gouv.fr/data/repositories.json",
+   "https://code.gouv.fr/data/organizations/json/all.json",
+   "https://raw.githubusercontent.com/codegouvfr/codegouvfr-data/main/comptes-organismes-publics.yml"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-sill",
+  "name": "SILL: Socle interministériel de logiciels libres",
+  "owner": "DINUM",
+  "level": "national",
+  "country": "FR",
+  "url": "https://code.gouv.fr/sill/",
+  "access": [
+   "web",
+   "JSON https://code.gouv.fr/sill/api/sill.json"
+  ],
+  "lists": "Free software recommended for State administrations, with referent agents and service providers",
+  "count": "672",
+  "count_basis": "Length of sill.json on 2026-12-12",
+  "metadata": "schema.org SoftwareApplication-like, Wikidata, Comptoir du Libre cross-references",
+  "catalogue_licence": "Open data (Etalab licence, to confirm)",
+  "policy": "Circulaire du Premier ministre du 27 avril 2021; interministerial free-software support markets",
+  "status": "active",
+  "notes": "Published yearly since 2013 (OSOR).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://code.gouv.fr/sill/api/sill.json",
+   "https://code.gouv.fr/fr/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-comptoir",
+  "name": "Comptoir du Libre",
+  "owner": "ADULLACT (association of local authorities and public bodies)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://comptoir-du-libre.org/fr/",
+  "access": [
+   "web",
+   "JSON API https://comptoir-du-libre.org/api/v1/softwares.json",
+   "open data on data.gouv.fr"
+  ],
+  "lists": "Business free software used by public services (mainly local authorities) with user declarations, reviews/testimonials and service providers; includes a thematic 'cartographie' of business free software (since 2020)",
+  "count": "816",
+  "count_basis": "816 entries in /api/v1/softwares.json on 2026-12-12; home page: '816 logiciels libres métiers, 206 témoignages, 1848 utilisateurs'",
+  "metadata": "Own schema; SILL cross-references",
+  "catalogue_licence": "per software (catalogue data published as open data)",
+  "policy": "ADULLACT mission; label 'Territoire Numérique Libre'",
+  "status": "active",
+  "notes": "Local level.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://comptoir-du-libre.org/fr/",
+   "https://comptoir-du-libre.org/api/v1/softwares.json",
+   "https://acteurspublics.fr/ressource/une-cartographie-des-logiciels-libres-metiers-pour-les-collectivites/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-adullact-forge",
+  "name": "Forge ADULLACT (gitlab.adullact.net)",
+  "owner": "ADULLACT",
+  "level": "national",
+  "country": "FR",
+  "url": "https://gitlab.adullact.net/explore",
+  "access": [
+   "git forge",
+   "GitLab API https://gitlab.adullact.net/api/v4/projects"
+  ],
+  "lists": "Source code of free software developed by or for local authorities and public bodies (ADULLACT projects and member groups)",
+  "count": "745",
+  "count_basis": "x-total header of /api/v4/projects?visibility=public on 2026-12-12; 111 public groups (x-total of /api/v4/groups)",
+  "metadata": "GitLab",
+  "catalogue_licence": "per project",
+  "policy": "ADULLACT mission (mutualisation of free software for public bodies)",
+  "status": "active",
+  "notes": "Web UI is behind an anti-bot challenge (Anubis); the API answered. 352 of its repos are harvested into code.gouv.fr.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://gitlab.adullact.net/api/v4/projects?per_page=1&visibility=public",
+   "https://gitlab.adullact.net/api/v4/groups?per_page=1",
+   "https://adullact.org/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-gouvtech",
+  "name": "Catalogue GouvTech (catalogue.numerique.gouv.fr)",
+  "owner": "DINUM (programme TECH.GOUV)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://catalogue.numerique.gouv.fr/",
+  "access": [
+   "web"
+  ],
+  "lists": "Referenced digital solutions (proprietary and open source) for State, local authorities and hospitals; suppliers apply for referencing",
+  "count": "n/v",
+  "count_basis": "Host did not resolve (DNS) on 2026-12-12; at launch (May 2021) >200 solutions, of which 15 presented as fully open source (April, via Banque des Territoires)",
+  "metadata": "Own schema",
+  "catalogue_licence": "n/v",
+  "policy": "Feuille de route TECH.GOUV (2019)",
+  "status": "unknown",
+  "notes": "Not a free-software catalogue: mixed proprietary/open. Current status unverified (domain unreachable on consulted date).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://www.banquedesterritoires.fr/catalogue-dapplications-gouvtech-peut-mieux-faire-sur-les-logiciels-libres"
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "fr-beta-gouv-startups",
+  "name": "beta.gouv.fr: services numériques (startups d'État / de territoires)",
+  "owner": "DINUM (beta.gouv.fr incubator network)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://beta.gouv.fr/startups/",
+  "access": [
+   "web",
+   "JSON API https://beta.gouv.fr/api/v2.6/startups.json"
+  ],
+  "lists": "Public digital services built by the beta.gouv.fr incubator network (State and territorial incubators), each with link and, where available, source repository",
+  "count": "678",
+  "count_basis": "Length of startups.json (v2.6) on 2026-12-12; 313 entries carry a 'repository' URL; by last phase: construction 98, acceleration 60, consolidation 29, investigation 24, opéré 22, transféré 103, abandoned 342",
+  "metadata": "JSON:API (name, pitch, phases, repository, incubator)",
+  "catalogue_licence": "n/v (code under open licences per project; GitHub org betagouv)",
+  "policy": "beta.gouv.fr manifesto (open source by default)",
+  "status": "active",
+  "notes": "Lists services, not only software; repository URLs point mainly to github.com/betagouv.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://beta.gouv.fr/startups/",
+   "https://beta.gouv.fr/api/v2.6/startups.json"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-anct-incubateur",
+  "name": "Incubateur des territoires: services numériques (ANCT)",
+  "owner": "ANCT (Agence nationale de la cohésion des territoires)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://anct.gouv.fr/programmes-dispositifs/incubateur-des-territoires",
+  "access": [
+   "web"
+  ],
+  "lists": "Open-source digital services co-built with local authorities, reusable by collectivités",
+  "count": "15",
+  "count_basis": "15 services listed in 'Découvrir l'ensemble de nos services' on 2026-12-12 (plus 2 support offers); page states services are 'créés en Open Source' with public code, roadmaps, APIs",
+  "metadata": "Web page",
+  "catalogue_licence": "Open source (per service)",
+  "policy": "ANCT mission; communs numériques approach",
+  "status": "active",
+  "notes": "GitHub org incubateur-territoires (41 public repos, 2026-12-12).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://anct.gouv.fr/programmes-dispositifs/incubateur-des-territoires",
+   "https://github.com/incubateur-territoires"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-suite-territoriale",
+  "name": "Suite territoriale (ANCT)",
+  "owner": "ANCT",
+  "level": "national",
+  "country": "FR",
+  "url": "https://suiteterritoriale.anct.gouv.fr/",
+  "access": [
+   "web"
+  ],
+  "lists": "Bundle of sovereign digital services (ProConnect, domains, mail, files, Rendez-vous Service Public, Annuaire des collectivités, Mes Adresses) for small communes (<3,500 inh.) and EPCI (<15,000 inh.), also via OPSN",
+  "count": "7",
+  "count_basis": "7 services on the site overview, 2026-12-12",
+  "metadata": "Web page",
+  "catalogue_licence": "n/v (site code under free licence; services largely built on La Suite numérique open-source components)",
+  "policy": "ANCT; State 'suite numérique' policy",
+  "status": "active",
+  "notes": "Service bundle, not a software catalogue; open-source status of each service not stated on the page.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://suiteterritoriale.anct.gouv.fr/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "fr-lasuite",
+  "name": "La Suite numérique",
+  "owner": "DINUM",
+  "level": "national",
+  "country": "FR",
+  "url": "https://lasuite.numerique.gouv.fr/",
+  "access": [
+   "web",
+   "git forge https://github.com/suitenumerique"
+  ],
+  "lists": "Free/open-source collaborative tools for State agents (Tchap, Visio, FranceTransfert, Messagerie, Fichiers, Docs, Grist)",
+  "count": "7",
+  "count_basis": "7 products on the home page, 2026-12-12; GitHub org suitenumerique: 44 public repos",
+  "metadata": "Web page; GitHub",
+  "catalogue_licence": "Open source (per repository)",
+  "policy": "DINUM sovereign workplace strategy",
+  "status": "active",
+  "notes": "Non-eligible organisations may self-host.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://lasuite.numerique.gouv.fr/",
+   "https://github.com/suitenumerique"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-code-gouv-communs",
+  "name": "code.gouv.fr: communs numériques",
+  "owner": "DINUM (Pôle Open Source et Communs Numériques)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://code.gouv.fr/fr/communs/",
+  "access": [
+   "web"
+  ],
+  "lists": "Digital commons used, contributed to or initiated by public bodies (OpenStreetMap, Wikimedia, uMap, Panoramax, transport.data.gouv.fr, adresse.data.gouv.fr…)",
+  "count": "15",
+  "count_basis": "15 distinct commons listed on 2026-12-12",
+  "metadata": "Web page",
+  "catalogue_licence": "n/v",
+  "policy": "DINUM open-source mission",
+  "status": "active",
+  "notes": "Small curated list.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://code.gouv.fr/fr/communs/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fr-declic-mutualisation",
+  "name": "Déclic: solutions mises en commun entre OPSN",
+  "owner": "Déclic (association of public digital-service operators, OPSN)",
+  "level": "national",
+  "country": "FR",
+  "url": "https://asso-declic.fr/mutualisation/",
+  "access": [
+   "web"
+  ],
+  "lists": "Solutions shared between member OPSN (syndicats mixtes, GIP, SPL…), with carrier OPSN and number of OPSN users",
+  "count": "12",
+  "count_basis": "12 solutions from 7 carrier OPSN on 2026-12-12 (e.g. Madis by Soluris used by 26 OPSN; ComClic, SignClic, Gaapse by Gironde Numérique; Stela, Sesile by SICTIAM; Collect-Data by Mégalis Bretagne)",
+  "metadata": "Web page",
+  "catalogue_licence": "n/v (page states no licences)",
+  "policy": "Déclic mutualisation mission; 80 member OPSN",
+  "status": "active",
+  "notes": "Not limited to open source; licences not stated. Member map: https://asso-declic.fr/reseau/ (80 OPSN).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://asso-declic.fr/",
+   "https://asso-declic.fr/mutualisation/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "fr-api-catalogue",
+  "name": "Catalogue des API publiques (api.gouv.fr → data.gouv.fr)",
+  "owner": "DINUM / data.gouv.fr",
+  "level": "national",
+  "country": "FR",
+  "url": "https://api.gouv.fr/rechercher-api",
+  "access": [
+   "web",
+   "redirect from https://api.gouv.fr/rechercher-api"
+  ],
+  "lists": "Public APIs (State, operators, local authorities)",
+  "count": "1634",
+  "count_basis": "'parmi les 1634 API sur data.gouv.fr' on the search page, 2026-12-12",
+  "metadata": "data.gouv.fr dataservices",
+  "catalogue_licence": "per API",
+  "policy": "Loi pour une République numérique",
+  "status": "active",
+  "notes": "API catalogue, not software; included for parity with the NL API register.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://api.gouv.fr/rechercher-api"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "nl-code-overheid",
+  "name": "code.overheid.nl",
+  "owner": "Dutch government (Ministry of the Interior, BZK)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://code.overheid.nl",
+  "access": [
+   "git forge",
+   "Forgejo API https://code.overheid.nl/api/v1/repos/search"
+  ],
+  "lists": "Government-wide code platform (soft launch April 2026) for central, regional and local bodies",
+  "count": "264",
+  "count_basis": "x-total-count of /api/v1/repos/search on 2026-12-12; ≥50 organisations (/api/v1/orgs page size 50)",
+  "metadata": "Forgejo repositories",
+  "catalogue_licence": "per repository",
+  "policy": "'Open, tenzij' open-source policy; Wet open overheid context",
+  "status": "active",
+  "notes": "",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://code.overheid.nl/api/v1/repos/search?limit=1",
+   "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/opensourcewerken/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nl-developer-overheid",
+  "name": "developer.overheid.nl",
+  "owner": "Developer Overheid (BZK / Logius / Geonovum team)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://developer.overheid.nl",
+  "access": [
+   "web"
+  ],
+  "lists": "Developer portal: knowledge base, API register, Open Source Register, schema register, communities (incl. Common Ground)",
+  "count": "n/v",
+  "count_basis": "Portal; see nl-oss-register and nl-api-register for counts",
+  "metadata": "publiccode.yml, OAS",
+  "catalogue_licence": "n/v",
+  "policy": "Digitalisation strategy; API Design Rules",
+  "status": "active",
+  "notes": "Registered as source 'Developer Overheid' (National, NL) in the EU OSS Catalogue.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://developer.overheid.nl/",
+   "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/source/developer_overheid"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nl-oss-register",
+  "name": "Open Source Register (oss.developer.overheid.nl)",
+  "owner": "Developer Overheid (Dutch government)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://oss.developer.overheid.nl/",
+  "access": [
+   "web",
+   "faceted search (organisation, publiccode.yml, software type, status)"
+  ],
+  "lists": "'Alle open source repositories van de Nederlandse overheid op één plek': repositories of all government levels, harvested from forges",
+  "count": "3114",
+  "count_basis": "'3114 repositories gevonden' with publiccode filter off and archived/mirrors hidden, 2026-12-12; plus 1,512 archived and 64 mirrors; 130 repositories have publiccode.yml. Top organisations: KNAW 562, Logius 309, VNG 245, BZK 212, Geonovum 191, TNO 183, RIVM 155, KB 125, KNMI 119, Amsterdam 115, CJIB 108, Kadaster 96, ICTU 81",
+  "metadata": "publiccode.yml (with completeness score), TOOI organisation identifiers",
+  "catalogue_licence": "per repository",
+  "policy": "'Open, tenzij'",
+  "status": "active (beta)",
+  "notes": "Feeds the EU OSS Catalogue (source 'Developer Overheid').",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://oss.developer.overheid.nl/",
+   "https://oss.developer.overheid.nl/repositories/pagina/1?publiccode=false"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nl-api-register",
+  "name": "API-register (apis.developer.overheid.nl)",
+  "owner": "Developer Overheid (Dutch government)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://apis.developer.overheid.nl/",
+  "access": [
+   "web"
+  ],
+  "lists": "Government APIs with OpenAPI specs and API Design Rules (ADR) scores",
+  "count": "335",
+  "count_basis": "Lifecycle facet on 2026-12-12: 320 active + 15 retired; 84 with ADR score 100",
+  "metadata": "OAS 3.x; ADR score",
+  "catalogue_licence": "per API",
+  "policy": "API Design Rules (Forum Standaardisatie 'pas toe of leg uit')",
+  "status": "active",
+  "notes": "APIs, not software.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://apis.developer.overheid.nl/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nl-gemma-softwarecatalogus",
+  "name": "GEMMA Softwarecatalogus",
+  "owner": "VNG (Vereniging van Nederlandse Gemeenten), funded via GGU; working group of municipalities",
+  "level": "national",
+  "country": "NL",
+  "url": "https://www.softwarecatalogus.nl/",
+  "access": [
+   "web (municipal login for landscape details)"
+  ],
+  "lists": "Software packages offered to and used by municipalities, mapped to GEMMA reference components and supported standards; supplier product plans",
+  "count": "n/v",
+  "count_basis": "Site returned HTTP 403 to automated clients on 2026-12-12; no total published on the VNG project page",
+  "metadata": "GEMMA reference components, standards",
+  "catalogue_licence": "n/v (supplier data public)",
+  "policy": "GEMMA architecture; GIBIT procurement conditions",
+  "status": "active",
+  "notes": "Not an open-source catalogue (mainly commercial packages). Its own code is published by VNG-Realisatie and listed in the OSS register.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://vng.nl/projecten/gemma-softwarecatalogus"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "nl-commonground-componentencatalogus",
+  "name": "Common Ground componentencatalogus",
+  "owner": "VNG Realisatie (Common Ground programme)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://componentencatalogus.commonground.nl/",
+  "access": [
+   "web"
+  ],
+  "lists": "Common Ground components (in development/available) per layer of the Common Ground model",
+  "count": "n/v",
+  "count_basis": "Host did not resolve (DNS) on 2026-12-12; still referenced by component READMEs (badge 'vng-componentencatalogus posted')",
+  "metadata": "publiccode.yml",
+  "catalogue_licence": "per component (mostly EUPL)",
+  "policy": "Common Ground; VNG position on open source (2020)",
+  "status": "unknown",
+  "notes": "Appears discontinued; Common Ground components now discoverable via the OSS register. Status unverified.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://raw.githubusercontent.com/ConductionNL/webresourcecatalogus/master/README.md"
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "nl-opencatalogi",
+  "name": "OpenCatalogi",
+  "owner": "Gemeente Rotterdam (initiator) with participating municipalities; built by Conduction; funded by BZK innovation budget",
+  "level": "local",
+  "country": "NL",
+  "url": "https://opencatalogi.nl/",
+  "access": [
+   "web",
+   "federated install per organisation (Nextcloud app, EUPL-1.2)"
+  ],
+  "lists": "Federated 'marketplace' of reusable, mostly open-source, government software components",
+  "count": "n/v",
+  "count_basis": "Front-end is client-side rendered; no count retrievable without browser",
+  "metadata": "publiccode.yml",
+  "catalogue_licence": "EUPL-1.2 (software)",
+  "policy": "Common Ground",
+  "status": "active",
+  "notes": "Started 2022 with Rotterdam; 7 municipalities joined and €105k BZK funding (Binnenlands Bestuur, 12 July 2024).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://opencatalogi.nl/",
+   "https://www.binnenlandsbestuur.nl/digitaal/informatiehuishouding/opencatalogi-moet-uren-zoeken-naar-opensource-software",
+   "https://github.com/ConductionNL/opencatalogi"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "nl-open-webconcept",
+  "name": "Open Webconcept: bouwblokken",
+  "owner": "Open Webconcept (municipal community)",
+  "level": "local",
+  "country": "NL",
+  "url": "https://openwebconcept.nl/bouwblokken",
+  "access": [
+   "web",
+   "git forge https://github.com/OpenWebconcept"
+  ],
+  "lists": "Open-source building blocks for municipal websites and services (OpenPDC, OpenPub, OpenPDD, MijnOmgeving, OpenWoo, LLM anonymisation…)",
+  "count": "n/v",
+  "count_basis": "Building blocks page not counted exactly (≥7 visible); GitHub org OpenWebconcept: 60 public repos (2026-12-12)",
+  "metadata": "Web page; GitHub",
+  "catalogue_licence": "per repository",
+  "policy": "Common Ground",
+  "status": "active",
+  "notes": "OpenWoo used by 40+ municipalities (page claim). Community since 2017.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://openwebconcept.nl/",
+   "https://openwebconcept.nl/bouwblokken",
+   "https://github.com/OpenWebconcept"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "nl-design-system",
+  "name": "NL Design System: componenten",
+  "owner": "NL Design System (BZK-funded community)",
+  "level": "national",
+  "country": "NL",
+  "url": "https://nldesignsystem.nl/componenten/",
+  "access": [
+   "web",
+   "git forge https://github.com/nl-design-system"
+  ],
+  "lists": "Reusable, accessible UI components for government websites",
+  "count": "≈110",
+  "count_basis": "~113 component pages linked from the components overview on 2026-12-12 (approximate); GitHub org nl-design-system: 50 public repos",
+  "metadata": "Web; npm packages",
+  "catalogue_licence": "EUPL-1.2 (per repository, to confirm)",
+  "policy": "Digitale toegankelijkheid; 'Open, tenzij'",
+  "status": "active",
+  "notes": "Component library rather than software catalogue.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://nldesignsystem.nl/componenten/",
+   "https://github.com/nl-design-system"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "be-vlaanderen",
+  "name": "Digitaal Vlaanderen (GitHub Informatievlaanderen)",
+  "owner": "Flemish Government (Digitaal Vlaanderen agency)",
+  "level": "regional",
+  "country": "BE",
+  "url": "https://github.com/Informatievlaanderen",
+  "access": [
+   "git forge"
+  ],
+  "lists": "Flemish public-sector open-source repositories (address/building registers, OSLO, VSDS…)",
+  "count": "336",
+  "count_basis": "public_repos from the GitHub API on 2026-12-12",
+  "metadata": "GitHub",
+  "catalogue_licence": "per repository",
+  "policy": "Flemish digital-government decrees",
+  "status": "active",
+  "notes": "Regional.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://github.com/Informatievlaanderen"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "be-belgif",
+  "name": "BelGIF / FPS BOSA",
+  "owner": "FPS BOSA (federal)",
+  "level": "national",
+  "country": "BE",
+  "url": "https://github.com/belgif",
+  "access": [
+   "git forge"
+  ],
+  "lists": "Belgian interoperability framework repositories",
+  "count": "41",
+  "count_basis": "public_repos from the GitHub API on 2026-12-12",
+  "metadata": "GitHub",
+  "catalogue_licence": "per repository",
+  "policy": "Belgian interoperability framework",
+  "status": "active",
+  "notes": "FPS BOSA DG Digital Transformation also publishes at https://github.com/Fedict (68 repos).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://github.com/belgif",
+   "https://github.com/Fedict"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "be-ict-reuse",
+  "name": "ICT ReUse (Software ReUse Catalogue)",
+  "owner": "Belgian social-security network (BCSS/KSZ with Smals, ONSS/RSZ, eHealth and partners)",
+  "level": "national",
+  "country": "BE",
+  "url": "https://www.ict-reuse.be/fr",
+  "access": [
+   "web",
+   "faceted search"
+  ],
+  "lists": "Reusable software components (mainly APIs, also systems, libraries and products) of Belgian public institutions, chiefly social security",
+  "count": "101",
+  "count_basis": "'101 résultats trouvés' on the search page, 2026-12-12 (about page: 'plus de 100 composants'); typology: Service & API 69, System 16, Product 9, Library 7; service owners: ONSS 64, Smals 24, BCSS 15, eHealth 6, BOSA 4, Digitaal Vlaanderen 1…",
+  "metadata": "Own schema (domain, typology, service owner)",
+  "catalogue_licence": "n/v (reuse between institutions; not necessarily open source)",
+  "policy": "Inter-institutional reuse; 'near 20 years of ReUse culture'",
+  "status": "active",
+  "notes": "Partners page also points to the eHealth and BCSS service catalogues.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://www.ict-reuse.be/fr/a-propos",
+   "https://www.ict-reuse.be/fr/recherche-resultats",
+   "https://www.ict-reuse.be/fr/partenaires"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "be-imio",
+  "name": "iMio: apps et services",
+  "owner": "iMio (intercommunale de mutualisation informatique et organisationnelle, Walloon local authorities)",
+  "level": "regional",
+  "country": "BE",
+  "url": "https://www.imio.be/apps-et-services/nos-apps",
+  "access": [
+   "web",
+   "git forge https://github.com/IMIO"
+  ],
+  "lists": "Open-source applications co-built for Walloon local authorities (iA·Délib, iA·Urban, iA·Smartweb, iA·Téléservices…)",
+  "count": "13",
+  "count_basis": "13 iA· applications on the apps page, 2026-12-12; GitHub org IMIO: 394 public repos",
+  "metadata": "Own listing; registered as source 'Open Code Belgium' (National, BE) in the EU OSS Catalogue",
+  "catalogue_licence": "Open source (GPL/Plone ecosystem per repository)",
+  "policy": "Local-authority shared services; >450 local authorities served (home page)",
+  "status": "active",
+  "notes": "Regional / local.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://www.imio.be/",
+   "https://www.imio.be/apps-et-services/nos-apps",
+   "https://github.com/IMIO",
+   "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/source/imio"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "be-digitaal-vlaanderen-oplossingen",
+  "name": "Digitaal Vlaanderen: onze oplossingen",
+  "owner": "Flemish Government (Digitaal Vlaanderen)",
+  "level": "regional",
+  "country": "BE",
+  "url": "https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen",
+  "access": [
+   "web"
+  ],
+  "lists": "Shared services, platforms and building blocks (Mijn Burgerprofiel, IPDC, MAGDA, address register, Lokaal Digitaal…) offered to Flemish and local governments",
+  "count": "46",
+  "count_basis": "46 entries counted on the page (services 11, loket platforms 6, IT basic functions 5, data platform 24), 2026-12-12",
+  "metadata": "Web page",
+  "catalogue_licence": "n/v",
+  "policy": "Flemish digital-government policy; Lokaal Digitaal programme",
+  "status": "active",
+  "notes": "Shared-service catalogue; open source not mentioned on the page (code for several items is on github.com/Informatievlaanderen).",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "be-paradigm-catalogue",
+  "name": "Paradigm: catalogue des services numériques",
+  "owner": "Paradigm (Brussels-Capital Region public-interest body, formerly CIRB/CIBG)",
+  "level": "regional",
+  "country": "BE",
+  "url": "https://be.brussels/fr/paradigm/catalogue-des-services-numeriques-de-paradigm",
+  "access": [
+   "web"
+  ],
+  "lists": "Digital services for Brussels regional administrations and institutions (IRISbox, Datastore, SinCrHo…); separate eCatalogue purchasing centre (>5,000 products) open to communes",
+  "count": "≈40",
+  "count_basis": "About 40 unique entries on the page, 2026-12-12",
+  "metadata": "Web page",
+  "catalogue_licence": "n/v",
+  "policy": "Paradigm is the regional competent authority for the Interoperable Europe Act (2025)",
+  "status": "active",
+  "notes": "Not an open-source catalogue; page does not mention open source.",
+  "consulted": "2026-12-12",
+  "evidence_urls": [
+   "https://be.brussels/fr/paradigm/catalogue-des-services-numeriques-de-paradigm",
+   "https://be.brussels/fr/propos-de-la-region/paradigm-autorite-regionale-competente-pour-linteroperable-europe-act-de-la-commission-europeenne"
+  ],
+  "confidence": "medium"
+ }
+]
