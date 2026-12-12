@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-12",
+ "candidates": 264,
+ "verified": 221,
+ "verified_new": 82,
+ "by_kind": {
+  "initiative": 104,
+  "catalogue": 86,
+  "inhouse": 21,
+  "association": 31,
+  "city": 22
+ },
+ "verified_by_kind": {
+  "initiative": 86,
+  "catalogue": 79,
+  "inhouse": 15,
+  "association": 26,
+  "city": 15
+ },
+ "by_country": {
+  "IT": 87,
+  "AT": 22,
+  "BE": 17,
+  "DE": 33,
+  "ES": 16,
+  "FR": 42,
+  "NL": 47
+ },
+ "verified_by_country": {
+  "IT": 71,
+  "AT": 20,
+  "BE": 16,
+  "DE": 29,
+  "ES": 13,
+  "FR": 33,
+  "NL": 39
+ },
+ "access_scope": {
+  "ok": 234,
+  "datacenter_blocked": 1,
+  "blocked_everywhere": 11,
+  "dead": 18
+ },
+ "multi_llm_agreement": 14,
+ "per_llm": {
+  "chatgpt": {
+   "proposed": 26,
+   "verified": 24,
+   "dead": 0,
+   "new_verified": 5,
+   "known": 20,
+   "unmatched_reachable": 1,
+   "blocked": 1,
+   "dead_rate": 0.0
+  },
+  "grok": {
+   "proposed": 101,
+   "verified": 87,
+   "dead": 3,
+   "new_verified": 30,
+   "known": 64,
+   "unmatched_reachable": 5,
+   "blocked": 6,
+   "dead_rate": 0.03
+  },
+  "gemini": {
+   "proposed": 124,
+   "verified": 110,
+   "dead": 4,
+   "new_verified": 40,
+   "known": 79,
+   "unmatched_reachable": 8,
+   "blocked": 2,
+   "dead_rate": 0.032
+  },
+  "qwen": {
+   "proposed": 27,
+   "verified": 14,
+   "dead": 11,
+   "new_verified": 12,
+   "known": 2,
+   "unmatched_reachable": 0,
+   "blocked": 2,
+   "dead_rate": 0.407
+  }
+ },
+ "files": [
+  "sweep-chatgpt-IT.json",
+  "sweep-gemini-AT.json",
+  "sweep-gemini-BE.json",
+  "sweep-gemini-DE.json",
+  "sweep-gemini-ES.json",
+  "sweep-gemini-FR.json",
+  "sweep-gemini-IT.json",
+  "sweep-gemini-NL.json",
+  "sweep-grok-BE.json",
+  "sweep-grok-DE.json",
+  "sweep-grok-ES.json",
+  "sweep-grok-FR.json",
+  "sweep-grok-IT.json",
+  "sweep-grok-NL.json",
+  "sweep-qwen-IT.json"
+ ]
+}
