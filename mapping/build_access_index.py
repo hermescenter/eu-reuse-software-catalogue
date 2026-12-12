@@ -55,6 +55,10 @@ for f in files:
         if r.get("count") == "n/v" and r.get("url"):
             add(r["url"], src, rid, name, cc, "entry count not verified (n/v)", "count entries")
 
+for f in glob.glob(str(ROOT / "mapping" / "*" / "unreadable.json")):
+    for u in json.loads(Path(f).read_text("utf-8")):
+        add(u["url"], Path(f).parent.name + "/unreadable.json", None, None, u.get("country"), u.get("reason", ""), u.get("wanted", "read source"))
+
 for f in sorted(glob.glob(str(D / "access-checks" / "*.json"))):
     for c in json.loads(Path(f).read_text("utf-8")):
         u = c["url"].rstrip(".")
