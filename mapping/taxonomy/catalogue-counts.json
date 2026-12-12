@@ -73,8 +73,8 @@
     "edu.library-heritage": 3,
     "ai.language": 2,
     "infra.network": 2,
-    "conf.telephony": 2,
     "erp.grants": 2,
+    "conf.telephony": 2,
     "web.design-system": 2,
     "dev.cicd-testing": 1
    },
@@ -91,83 +91,86 @@
   "opencode_softwareverzeichnis": {
    "source": "https://software.opencode.de/de/verzeichnis",
    "vocabulary": "publiccode.yml categories (read from each project's publiccode.yml)",
-   "note": "Entries enumerated from the 50 directory pages (395 of 450 listed); categories from publiccode.yml (GitLab API) or, when the API was throttled, from the tags on the directory detail page; 148 entries have categories.",
-   "n_entries": 148,
-   "unclassified": 1,
+   "note": "Entries enumerated from the 50 directory pages (395 of 450 listed); categories from publiccode.yml (GitLab API) or, when the API was throttled, from the tags on the directory detail page; 369 entries have categories.",
+   "n_entries": 369,
+   "unclassified": 6,
    "by_domain": {
-    "front": 58,
-    "collab": 46,
-    "data": 37,
-    "dev": 36,
-    "gis": 22,
-    "docs": 21,
-    "itsm": 17,
-    "sec": 16,
-    "office": 15,
-    "case": 11,
-    "erp": 11,
-    "conf": 11,
-    "web": 10,
-    "edu": 7,
-    "iam": 6,
-    "pay": 3,
+    "front": 142,
+    "data": 110,
+    "collab": 96,
+    "dev": 80,
+    "gis": 56,
+    "web": 36,
+    "sec": 31,
+    "docs": 29,
+    "office": 26,
+    "erp": 26,
+    "case": 25,
+    "itsm": 25,
+    "conf": 23,
+    "edu": 12,
+    "iam": 12,
+    "pay": 5,
+    "mail": 5,
+    "infra": 5,
+    "gov": 4,
+    "proc": 4,
     "lob": 3,
-    "gov": 2,
-    "mail": 2,
     "ai": 1,
-    "proc": 1,
-    "infra": 1
+    "trust": 1
    },
    "by_category": {
-    "data.analytics": 37,
-    "collab.workspace": 31,
-    "front.eforms": 26,
-    "dev.frameworks": 23,
-    "docs.dms": 21,
-    "front.portal": 19,
-    "collab.wiki": 16,
-    "itsm.servicedesk": 14,
-    "front.notifications": 12,
-    "web.cms": 10,
-    "collab.projects": 9,
-    "office.suite": 9,
-    "front.crm": 8,
-    "edu.lms": 7,
-    "collab.intranet": 7,
-    "erp.assets": 7,
-    "office.graphics": 6,
-    "sec.privacy-compliance": 6,
-    "conf.video": 6,
-    "dev.tools": 5,
-    "front.appointments": 4,
-    "case.bpm": 4,
-    "front.survey": 4,
-    "erp.hr": 4,
-    "conf.events-video": 4,
-    "erp.finance": 3,
+    "data.analytics": 110,
+    "front.eforms": 76,
+    "collab.workspace": 64,
+    "dev.frameworks": 51,
+    "front.notifications": 36,
+    "web.cms": 33,
+    "docs.dms": 29,
+    "front.portal": 28,
+    "collab.wiki": 27,
+    "itsm.servicedesk": 18,
+    "collab.projects": 16,
+    "erp.assets": 16,
+    "office.suite": 15,
+    "conf.events-video": 13,
+    "edu.lms": 12,
+    "office.graphics": 11,
+    "collab.intranet": 11,
+    "dev.tools": 11,
+    "front.appointments": 9,
+    "front.crm": 9,
+    "case.bpm": 9,
+    "erp.finance": 9,
+    "conf.video": 9,
+    "sec.privacy-compliance": 8,
+    "front.survey": 8,
+    "erp.hr": 5,
+    "mail.chat": 5,
+    "proc.eprocurement": 4,
+    "pay.einvoicing": 3,
+    "web.design-system": 3,
     "lob.local-tax": 3,
-    "pay.einvoicing": 2,
+    "infra.network": 3,
+    "web.outreach": 2,
+    "dev.cicd-testing": 2,
+    "itsm.backup": 2,
+    "pay.epayment": 2,
     "conf.telephony": 2,
-    "mail.chat": 2,
-    "web.outreach": 1,
+    "infra.cloud": 2,
     "web.analytics": 1,
-    "dev.cicd-testing": 1,
-    "itsm.backup": 1,
     "ai.language": 1,
-    "web.design-system": 1,
-    "pay.epayment": 1,
     "erp.grants": 1,
-    "proc.eprocurement": 1,
-    "infra.network": 1
+    "trust.esignature": 1
    },
    "domain_only": {
-    "dev": 8,
-    "case": 7,
-    "iam": 6,
-    "sec": 10,
-    "gis": 22,
-    "gov": 2,
-    "itsm": 2
+    "dev": 17,
+    "case": 16,
+    "iam": 12,
+    "sec": 23,
+    "gis": 56,
+    "gov": 4,
+    "itsm": 5
    }
   },
   "opencode_directory_filter": {
@@ -810,6 +813,9 @@
    "developers_italia_publishers": {
     "Provincia Autonoma di Trento": 1
    },
+   "opencode_groups": {
+    "sh": 1
+   },
    "sill_referent_organisations": {
     "MI": 1,
     "CNRS": 1,
@@ -838,6 +844,16 @@
     "Comune di Trento": 1,
     "Consiglio Nazionale delle Ricerche - CNR": 1,
     "Universita' degli Studi di Catania": 1
+   },
+   "opencode_groups": {
+    "govstack": 1,
+    "samarbeid": 1,
+    "disy": 1,
+    "deutschland-was-geht1": 1,
+    "regierung-von-oberbayern": 1,
+    "sh": 1,
+    "it-architekturrichtlinien": 1,
+    "landeshauptstadt-muenchen": 1
    },
    "sill_referent_organisations": {
     "ASP": 1,
@@ -881,6 +897,18 @@
     "Regione Lombardia": 1,
     "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1
    },
+   "opencode_groups": {
+    "stadtosnabrueck": 2,
+    "openculturas": 1,
+    "civora": 1,
+    "samarbeid": 1,
+    "kern-ux": 1,
+    "smart-city-arnsberg": 1,
+    "stadt-detmold": 1,
+    "regensburg_next": 1,
+    "uxma-gmbh-co-kg": 1,
+    "smarte.land.regionen": 1
+   },
    "sill_referent_organisations": {
     "DINUM": 1,
     "MI": 1
@@ -899,6 +927,19 @@
     "Universita' degli Studi di Palermo": 1,
     "Regione Piemonte": 1,
     "Comune di Milano": 1
+   },
+   "opencode_groups": {
+    "bmi": 3,
+    "wechange-eg": 2,
+    "smart-city-potsdam": 2,
+    "cern": 1,
+    "samarbeid": 1,
+    "kern-ux": 1,
+    "disy": 1,
+    "stadt-detmold": 1,
+    "regierung-von-oberbayern": 1,
+    "smart-city-arnsberg": 1,
+    "materna-se": 1
    },
    "sill_referent_organisations": {
     "MTE": 4,
@@ -932,6 +973,23 @@
     "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 1,
     "Comune di Montesilvano": 1,
     "Agent Engineering Studio": 1
+   },
+   "opencode_groups": {
+    "kosmos": 4,
+    "sh": 2,
+    "bmi": 2,
+    "fitko": 1,
+    "civora": 1,
+    "samarbeid": 1,
+    "openredact": 1,
+    "stadt-jena": 1,
+    "disy": 1,
+    "besser-bescheid-wissen-open": 1,
+    "stadt-detmold": 1,
+    "bmds": 1,
+    "zki.de": 1,
+    "sgemlichheim": 1,
+    "smart-city-arnsberg": 1
    },
    "sill_referent_organisations": {
     "DINUM": 2,
@@ -972,6 +1030,23 @@
     "Comune di Trento": 1,
     "Istituto Nazionale di Ricerca Metrologica - INRIM": 1
    },
+   "opencode_groups": {
+    "it.nrw": 6,
+    "fitko": 5,
+    "bwi": 5,
+    "sh": 3,
+    "ovgrlp": 3,
+    "opentalk": 2,
+    "stadt-detmold": 2,
+    "wechange-eg": 2,
+    "kosmos": 2,
+    "unbox-cologne": 2,
+    "openculturas": 1,
+    "civora": 1,
+    "samarbeid": 1,
+    "kern-ux": 1,
+    "disy": 1
+   },
    "sill_referent_organisations": {
     "MEN": 2,
     "MESR": 1,
@@ -1001,6 +1076,16 @@
     "Scuola Normale Superiore": 1,
     "Consiglio Nazionale delle Ricerche - CNR": 1
    },
+   "opencode_groups": {
+    "sh": 4,
+    "wechange-eg": 2,
+    "smarte.land.regionen": 2,
+    "stadt-kaiserslautern1": 1,
+    "smart-city-ulm": 1,
+    "cern": 1,
+    "fraunhofer-iese": 1,
+    "uxma-gmbh-co-kg": 1
+   },
    "sill_referent_organisations": {
     "MESR": 3,
     "MEN": 2,
@@ -1012,6 +1097,10 @@
    "developers_italia_publishers": {
     "Consorzio per il sistema informativo CSI-Piemonte": 1
    },
+   "opencode_groups": {
+    "disy": 1,
+    "gonicus": 1
+   },
    "sill_referent_organisations": {
     "MESR": 1,
     "DREAL Occitanie": 1
@@ -1021,6 +1110,12 @@
    "developers_italia_publishers": {
     "Regione Puglia": 3,
     "Regione Lombardia": 2
+   },
+   "opencode_groups": {
+    "it.nrw": 4,
+    "opentalk": 2,
+    "gonicus": 1,
+    "THM-Health": 1
    },
    "sill_referent_organisations": {
     "DINUM": 2,
@@ -1049,6 +1144,23 @@
     "Citta' Metropolitana di Venezia": 3,
     "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta": 3,
     "Ministero della Salute": 3
+   },
+   "opencode_groups": {
+    "smart-city-arnsberg": 6,
+    "uba-ki-lab": 6,
+    "smart-city-olpe": 6,
+    "sh": 5,
+    "fitko": 5,
+    "stadt-konstanz": 4,
+    "smart-city-potsdam": 4,
+    "kreis-viersen": 3,
+    "eifelkreis-verbindet": 3,
+    "bad-belzig": 3,
+    "stadt-lohmar": 3,
+    "stadt-kaiserslautern1": 3,
+    "opencode-analyzer": 3,
+    "xleitstelle": 2,
+    "smart-city-ulm": 2
    },
    "sill_referent_organisations": {
     "MESR": 4,
@@ -1147,6 +1259,9 @@
    "developers_italia_publishers": {
     "Consorzio Informatica e Territorio S.P.A.": 1
    },
+   "opencode_groups": {
+    "fitko": 1
+   },
    "sill_referent_organisations": {
     "MEN": 7,
     "DGFIP": 6,
@@ -1199,6 +1314,23 @@
     "Provincia di Pescara": 1,
     "Provincia Autonoma di Trento": 1
    },
+   "opencode_groups": {
+    "stadt-menden": 10,
+    "fitko": 7,
+    "stadt-bad-berleburg": 5,
+    "stadt-soest": 3,
+    "kern-ux": 2,
+    "sh": 2,
+    "urbo-community": 1,
+    "oci-community": 1,
+    "open-code": 1,
+    "civora": 1,
+    "f13": 1,
+    "bmi": 1,
+    "disy": 1,
+    "deutschland-was-geht1": 1,
+    "awv-ostthueringen": 1
+   },
    "sill_referent_organisations": {
     "DINUM": 8,
     "MEN": 3,
@@ -1226,6 +1358,9 @@
    }
   },
   "dev.tools": {
+   "opencode_groups": {
+    "ig-bvc": 11
+   },
    "sill_referent_organisations": {
     "DINUM": 8,
     "MEN": 7,
@@ -1289,6 +1424,23 @@
     "Comune di Firenze": 2,
     "Comune di Genova": 2
    },
+   "opencode_groups": {
+    "kosmos": 6,
+    "sh": 3,
+    "cern": 2,
+    "kompetenzteam-datenschutz-it-planungsrat": 1,
+    "samarbeid": 1,
+    "blk-ag-it-standards": 1,
+    "vivodepot": 1,
+    "informationgrid": 1,
+    "excelano": 1,
+    "bbk-kritisintelligence": 1,
+    "utilvo": 1,
+    "open-code": 1,
+    "deutschland-was-geht1": 1,
+    "bmds": 1,
+    "openadvo": 1
+   },
    "sill_referent_organisations": {
     "DGDDI": 1,
     "POLICE NATIONALE": 1,
@@ -1340,6 +1492,22 @@
     "Comune di Messina": 1,
     "Libero Consorzio Comunale di Agrigento": 1,
     "Liguria Digitale Spa": 1
+   },
+   "opencode_groups": {
+    "bmi": 2,
+    "deutschland-was-geht1": 2,
+    "sh": 1,
+    "bad-belzig": 1,
+    "civora": 1,
+    "samarbeid": 1,
+    "kern-ux": 1,
+    "openadvo": 1,
+    "regierung-von-oberbayern": 1,
+    "kosmos": 1,
+    "lgvhh": 1,
+    "smart-city-potsdam": 1,
+    "govstack": 1,
+    "ovgrlp": 1
    }
   },
   "domain:dev": {
@@ -1350,6 +1518,22 @@
     "Regione Marche": 1,
     "Comune di Firenze": 1,
     "Presidenza del Consiglio dei Ministri": 1
+   },
+   "opencode_groups": {
+    "opencode-analyzer": 3,
+    "govstack": 2,
+    "governikus": 2,
+    "civora": 1,
+    "blk-ag-it-standards": 1,
+    "zki.de": 1,
+    "kern-ux": 1,
+    "deutschland-was-geht1": 1,
+    "civitas-connect": 1,
+    "byte-bayerische-agentur-f-r-digitales-gmbh": 1,
+    "container-registry": 1,
+    "berlin-online": 1,
+    "smart-city-dos": 1,
+    "ig-bvc": 1
    }
   },
   "domain:edu": {
@@ -1376,6 +1560,23 @@
     "Regione Emilia-Romagna": 1,
     "Istituto Nazionale di Geofisica e Vulcanologia - INGV": 1,
     "Liguria Digitale Spa": 1
+   },
+   "opencode_groups": {
+    "smart-city-arnsberg": 6,
+    "connected-urban-twins": 5,
+    "kreis-viersen": 3,
+    "sh": 3,
+    "xleitstelle": 2,
+    "informationgrid": 2,
+    "unbox-cologne": 2,
+    "stadt-kaiserslautern1": 2,
+    "diplanung": 1,
+    "green-ecolution": 1,
+    "eifelkreis-verbindet": 1,
+    "sister-software": 1,
+    "disy": 1,
+    "dataport": 1,
+    "umweltnavi": 1
    },
    "sill_referent_organisations": {
     "AFB": 2,
@@ -1410,6 +1611,11 @@
    "developers_italia_publishers": {
     "Provincia di Pescara": 1,
     "Comune di Castagneto Carducci": 1
+   },
+   "opencode_groups": {
+    "landeshauptstadt-muenchen": 2,
+    "blk-ag-it-standards": 1,
+    "sh": 1
    }
   },
   "domain:iam": {
@@ -1418,6 +1624,17 @@
     "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
     "Regione Puglia": 1,
     "Provincia di Pescara": 1
+   },
+   "opencode_groups": {
+    "landeshauptstadt-muenchen": 2,
+    "bad-belzig": 1,
+    "ovgrlp": 1,
+    "civitas-connect": 1,
+    "zki.de": 1,
+    "teutonet": 1,
+    "sh": 1,
+    "govstack": 1,
+    "governikus": 1
    }
   },
   "domain:infra": {
@@ -1451,6 +1668,13 @@
     "Provincia Autonoma di Bolzano": 1,
     "Consorzio per il sistema informativo CSI-Piemonte": 1,
     "Comune di Montesilvano": 1
+   },
+   "opencode_groups": {
+    "sh": 2,
+    "bwi": 1,
+    "smart-city-olpe": 1,
+    "civitas-connect": 1,
+    "egovlab": 1
    },
    "offentligkod_user_organisations": {
     "Sundsvalls kommun": 7,
@@ -1522,6 +1746,22 @@
     "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
     "Comune di Montesilvano": 1
    },
+   "opencode_groups": {
+    "zki.de": 8,
+    "opencode-analyzer": 3,
+    "sh": 2,
+    "oci-community": 1,
+    "open-code": 1,
+    "openredact": 1,
+    "ig-bvc": 1,
+    "governikus": 1,
+    "stadtosnabrueck": 1,
+    "vernetzte-stadt-gelsenkirchen": 1,
+    "kopexa": 1,
+    "byte-bayerische-agentur-f-r-digitales-gmbh": 1,
+    "container-registry": 1,
+    "bmbf": 1
+   },
    "sill_referent_organisations": {
     "MEN": 2,
     "MC": 1,
@@ -1557,6 +1797,16 @@
     "Regione Lombardia": 1,
     "Scuola Normale Superiore": 1,
     "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 1
+   },
+   "opencode_groups": {
+    "sh": 3,
+    "open-code": 1,
+    "smart-city-ulm": 1,
+    "umweltnavi": 1,
+    "regensburg_next": 1,
+    "stadtosnabrueck": 1,
+    "digitalservicebund": 1,
+    "smarte.land.regionen": 1
    },
    "sill_referent_organisations": {
     "MESR": 5,
@@ -1626,6 +1876,20 @@
     "Estar Ente di Supporto Tecnico Amministrativo Regionale": 1,
     "Azienda USL di Reggio Emilia": 1
    },
+   "opencode_groups": {
+    "berlin": 3,
+    "awv-ostthueringen": 2,
+    "smart-city-ulm": 2,
+    "green-ecolution": 1,
+    "eifelkreis-verbindet": 1,
+    "disy": 1,
+    "civitas-connect": 1,
+    "lecos-gmbh": 1,
+    "open-playground-manager": 1,
+    "alte-hansestadt-lemgo": 1,
+    "DEUTSCHLAND.DIGITAL": 1,
+    "ovgrlp": 1
+   },
    "sill_referent_organisations": {
     "MESR": 1,
     "DGFIP": 1,
@@ -1650,6 +1914,14 @@
     "Universita' degli Studi di Catania": 1,
     "Regione Lombardia": 1
    },
+   "opencode_groups": {
+    "bmi": 1,
+    "sh": 1,
+    "disy": 1,
+    "thlv": 1,
+    "smarte.land.regionen": 1,
+    "landeshauptstadt-muenchen": 1
+   },
    "sill_referent_organisations": {
     "PREF": 1,
     "Instituts Nationaux Polytechniques (INP)": 1
@@ -1658,6 +1930,9 @@
   "erp.grants": {
    "developers_italia_publishers": {
     "Comune di Misterbianco": 1
+   },
+   "opencode_groups": {
+    "disy": 1
    }
   },
   "erp.hr": {
@@ -1676,6 +1951,12 @@
     "Comune di Genova": 1,
     "Presidenza del Consiglio dei Ministri": 1
    },
+   "opencode_groups": {
+    "samarbeid": 1,
+    "bmi": 1,
+    "disy": 1,
+    "landeshauptstadt-muenchen": 1
+   },
    "sill_referent_organisations": {
     "MESR": 1
    }
@@ -1690,6 +1971,16 @@
     "Comune di Genova": 1,
     "Consiglio Nazionale delle Ricerche - CNR": 1,
     "Agent Engineering Studio": 1
+   },
+   "opencode_groups": {
+    "smarte.land.regionen": 2,
+    "cern": 1,
+    "eifelkreis-verbindet": 1,
+    "smart-city-ulm": 1,
+    "awv-ostthueringen": 1,
+    "stadt-detmold": 1,
+    "stadtosnabrueck": 1,
+    "DEUTSCHLAND.DIGITAL": 1
    },
    "sill_referent_organisations": {
     "DINUM": 1,
@@ -1714,6 +2005,16 @@
     "Regione Campania": 1,
     "Comune di Genova": 1,
     "Protezione civile": 1
+   },
+   "opencode_groups": {
+    "sh": 1,
+    "samarbeid": 1,
+    "fitko": 1,
+    "disy": 1,
+    "smart-city-ulm": 1,
+    "gonicus": 1,
+    "awv-ostthueringen": 1,
+    "lgvhh": 1
    },
    "sill_referent_organisations": {
     "MESR": 1,
@@ -1742,6 +2043,23 @@
     "Azienda Zero": 2,
     "Universita' degli Studi di Messina": 2
    },
+   "opencode_groups": {
+    "smart-city-olpe": 16,
+    "smart-city-arnsberg": 6,
+    "bad-belzig": 4,
+    "fitko": 4,
+    "stadt-konstanz": 3,
+    "connected-urban-twins": 3,
+    "sh": 2,
+    "stadt-freiburg": 2,
+    "xleitstelle": 2,
+    "informationgrid": 2,
+    "uba-ki-lab": 2,
+    "stadt-wolfsburg": 2,
+    "civora": 1,
+    "samarbeid": 1,
+    "blk-ag-it-standards": 1
+   },
    "sill_referent_organisations": {
     "DINUM": 1,
     "Ministère de la Santé et de la Prévention": 1
@@ -1764,6 +2082,23 @@
     "Regione Piemonte": 1,
     "Ministero per i Beni e le Attività Culturali": 1,
     "Regione Marche": 1
+   },
+   "opencode_groups": {
+    "bwi": 5,
+    "sh": 3,
+    "fitko": 2,
+    "ovgrlp": 2,
+    "smarte.land.regionen": 2,
+    "afuest-amt-hohe-elbgeest": 1,
+    "samarbeid": 1,
+    "bmi": 1,
+    "open-code": 1,
+    "gonicus": 1,
+    "awv-ostthueringen": 1,
+    "wuerzburg": 1,
+    "fraunhofer-iese": 1,
+    "uxma-gmbh-co-kg": 1,
+    "regensburg_next": 1
    }
   },
   "front.portal": {
@@ -1783,6 +2118,23 @@
     "Agenzia per L'Italia Digitale": 1,
     "Comune di Bari": 1,
     "Comune di Torino": 1
+   },
+   "opencode_groups": {
+    "fitko": 6,
+    "bad-belzig": 1,
+    "openculturas": 1,
+    "vivodepot": 1,
+    "stadt-jena": 1,
+    "disy": 1,
+    "sh": 1,
+    "deutschland-was-geht1": 1,
+    "besser-bescheid-wissen-open": 1,
+    "awv-ostthueringen": 1,
+    "stadt-detmold": 1,
+    "civitas-connect": 1,
+    "regensburg_next": 1,
+    "wuerzburg": 1,
+    "zki.de": 1
    },
    "sill_referent_organisations": {
     "MEN": 1,
@@ -1816,6 +2168,16 @@
     "Regione Piemonte": 1,
     "CST SISTEMISUD": 1,
     "Regione Emilia-Romagna": 1
+   },
+   "opencode_groups": {
+    "kompetenzteam-datenschutz-it-planungsrat": 1,
+    "smart-city-arnsberg": 1,
+    "stadt-detmold": 1,
+    "zki.de": 1,
+    "wuerzburg": 1,
+    "uxma-gmbh-co-kg": 1,
+    "sh": 1,
+    "bpol-verb": 1
    },
    "sill_referent_organisations": {
     "MI": 1,
@@ -1898,6 +2260,10 @@
     "Consorzio per il sistema informativo CSI-Piemonte": 1,
     "Regione Lombardia": 1
    },
+   "opencode_groups": {
+    "sh": 1,
+    "container-registry": 1
+   },
    "sill_referent_organisations": {
     "DGDDI": 6,
     "MEN": 5,
@@ -1970,6 +2336,10 @@
    "developers_italia_publishers": {
     "Comune di Misterbianco": 1
    },
+   "opencode_groups": {
+    "bad-belzig": 1,
+    "smart-city-olpe": 1
+   },
    "sill_referent_organisations": {
     "Institut Laue Langevin (ILL)": 1,
     "ird": 1,
@@ -2022,6 +2392,9 @@
    }
   },
   "itsm.backup": {
+   "opencode_groups": {
+    "zki.de": 1
+   },
    "sill_referent_organisations": {
     "MESR": 2,
     "MEN": 1,
@@ -2097,6 +2470,19 @@
     "Scuola Normale Superiore": 1,
     "Provincia di Brescia": 1
    },
+   "opencode_groups": {
+    "fitko": 5,
+    "zki.de": 3,
+    "govstack": 1,
+    "afuest-amt-hohe-elbgeest": 1,
+    "bmi": 1,
+    "disy": 1,
+    "civitas-connect": 1,
+    "kopexa": 1,
+    "stadt-lohmar": 1,
+    "sgemlichheim": 1,
+    "bwi": 1
+   },
    "sill_referent_organisations": {
     "MI": 2,
     "Conseil d'état": 1,
@@ -2111,6 +2497,11 @@
     "Regione Basilicata": 1,
     "Comune di Genova": 1,
     "Comune di Montesilvano": 1
+   },
+   "opencode_groups": {
+    "disy": 1,
+    "sh": 1,
+    "besser-bescheid-wissen-open": 1
    }
   },
   "lob.public-space": {
@@ -2130,6 +2521,12 @@
     "Azienda USL di Bologna": 1,
     "Consorzio per il sistema informativo CSI-Piemonte": 1,
     "Comune di Genova": 1
+   },
+   "opencode_groups": {
+    "gonicus": 1,
+    "zki.de": 1,
+    "fraunhofer-iese": 1,
+    "sh": 1
    },
    "sill_referent_organisations": {
     "MESR": 2,
@@ -2199,6 +2596,18 @@
     "Regione Basilicata": 1,
     "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1
    },
+   "opencode_groups": {
+    "cern": 2,
+    "kern-ux": 1,
+    "disy": 1,
+    "utilvo": 1,
+    "civitas-connect": 1,
+    "smart-city-halle-saale": 1,
+    "thlv": 1,
+    "alte-hansestadt-lemgo": 1,
+    "bmi": 1,
+    "stadt-konstanz": 1
+   },
    "sill_referent_organisations": {
     "MI": 7,
     "CNRS": 6,
@@ -2245,6 +2654,12 @@
     "Regione Umbria": 1,
     "Comune di Castagneto Carducci": 1
    },
+   "opencode_groups": {
+    "it.nrw": 6,
+    "ovgrlp": 3,
+    "landeshauptstadt-muenchen": 2,
+    "wechange-eg": 2
+   },
    "sill_referent_organisations": {
     "MI": 5,
     "MEN": 3,
@@ -2288,6 +2703,9 @@
     "Regione Basilicata": 1,
     "Consiglio Nazionale delle Ricerche - CNR": 1,
     "Universita' degli Studi di Catania": 1
+   },
+   "opencode_groups": {
+    "sh": 2
    }
   },
   "pay.epayment": {
@@ -2303,6 +2721,10 @@
     "Regione Marche": 1,
     "Comune di Montesilvano": 1,
     "Provincia di Pescara": 1
+   },
+   "opencode_groups": {
+    "disy": 1,
+    "chameleon-system": 1
    }
   },
   "proc.eprocurement": {
@@ -2314,6 +2736,10 @@
     "Regione Piemonte": 1,
     "Agenzia per la Cybersicurezza Nazionale": 1,
     "Comune di Montesilvano": 1
+   },
+   "opencode_groups": {
+    "sh": 2,
+    "disy": 1
    },
    "offentligkod_user_organisations": {
     "LFV": 1
@@ -2343,6 +2769,15 @@
     "Comune di Montelupo Fiorentino": 1,
     "Regione Basilicata": 1,
     "Protocolli Creativi": 1
+   },
+   "opencode_groups": {
+    "kompetenzteam-datenschutz-it-planungsrat": 1,
+    "oci-community": 1,
+    "ig-bvc": 1,
+    "kopexa": 1,
+    "bmds": 1,
+    "byte-bayerische-agentur-f-r-digitales-gmbh": 1,
+    "it-architekturrichtlinien": 1
    },
    "sill_referent_organisations": {
     "MC": 1,
@@ -2398,6 +2833,9 @@
     "Presidenza del Consiglio dei Ministri": 1,
     "Universita' Ca' Foscari di Venezia": 1
    },
+   "opencode_groups": {
+    "zki.de": 1
+   },
    "sill_referent_organisations": {
     "ADEME": 1,
     "Département de la Vendée": 1,
@@ -2426,6 +2864,9 @@
     "Regione Emilia-Romagna": 3,
     "Regione Lombardia": 1,
     "Agenzia per L'Italia Digitale": 1
+   },
+   "opencode_groups": {
+    "openculturas": 1
    },
    "sill_referent_organisations": {
     "DINUM": 2,
@@ -2469,6 +2910,23 @@
     "Comune di Ferrara": 1,
     "Ministero della Transizione Ecologica": 1
    },
+   "opencode_groups": {
+    "smarte.land.regionen": 3,
+    "bad-belzig": 2,
+    "stadt-detmold": 2,
+    "sgemlichheim": 2,
+    "smart-city-ulm": 2,
+    "openculturas": 1,
+    "vivodepot": 1,
+    "fitko": 1,
+    "kern-ux": 1,
+    "bmi": 1,
+    "open-code": 1,
+    "openkfw": 1,
+    "chameleon-system": 1,
+    "stadt-menden": 1,
+    "open-government-community-builder": 1
+   },
    "sill_referent_organisations": {
     "DINUM": 2,
     "MTE": 2,
@@ -2508,6 +2966,10 @@
    "developers_italia_publishers": {
     "Scuola Normale Superiore": 1
    },
+   "opencode_groups": {
+    "kern-ux": 1,
+    "bwi": 1
+   },
    "sill_referent_organisations": {
     "DINUM": 1
    }
@@ -2520,6 +2982,9 @@
     "Agenzia per L'Italia Digitale": 1,
     "Consorzio per il sistema informativo CSI-Piemonte": 1,
     "Regione Piemonte": 1
+   },
+   "opencode_groups": {
+    "openculturas": 1
    },
    "sill_referent_organisations": {
     "DINUM": 2

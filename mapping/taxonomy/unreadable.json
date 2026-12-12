@@ -96,6 +96,14 @@
   "record": "mapping/taxonomy (taxonomy pass)"
  },
  {
+  "url": "https://gitlab.opencode.de/api/v4/groups?top_level_only=true",
+  "country": "DE",
+  "reason": "HTTP 429 (throttle_unauthenticated_api, ratelimit-observed above 2,000 in the window, shared egress); web UI pages return a bot-check page ('One moment, please')",
+  "wanted": "confirm which openCoDE top-level namespaces are organisation groups (offers.jsonl 'openCoDE group' entries are inferred from names)",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
   "url": "https://avoinkoodi.fi/",
   "country": "FI",
   "reason": "readable, but lists are by government level (valtionhallinto, kunnat, opetusala) without functional categories",

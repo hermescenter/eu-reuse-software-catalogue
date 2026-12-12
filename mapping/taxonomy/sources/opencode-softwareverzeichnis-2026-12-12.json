@@ -2,7 +2,7 @@
  "source_url": "https://software.opencode.de/de/verzeichnis",
  "gitlab_api": "https://gitlab.opencode.de/api/v4/projects/{id}",
  "fetched": "2026-12-12",
- "note": "openCoDE software directory: filter vocabulary (region: Bund/Land/Kommune; categories: categories-citizen-services=Bürgerdienste, categories-smart-city=Smart City Anwendungen, categories-service-consolidation=Dienstekonsolidierung). Counts with no filter 450; per category 4 / 22 / 2 (2026-12-12). Entries were enumerated from the 50 result pages (unique project ids found: 395) and their publiccode.yml read through the GitLab API.",
+ "note": "openCoDE software directory: filter vocabulary (region: Bund/Land/Kommune; categories: categories-citizen-services=Bürgerdienste, categories-smart-city=Smart City Anwendungen, categories-service-consolidation=Dienstekonsolidierung). Counts with no filter 450; per category 4 / 22 / 2 (2026-12-12). Entries were enumerated from the 50 result pages (unique project ids found: 395) and their publiccode.yml read through the GitLab API or, when the API was throttled (HTTP 429), their category tags read from the detail page. Repository paths are omitted for user-like (personal) namespaces.",
  "facets": {
   "region": [
    "Bund",
@@ -714,7 +714,7 @@
   },
   {
    "url": "https://software.opencode.de/de/livi-6775",
-   "path": "OC000011068002/livi-app",
+   "path": null,
    "name": "Livi",
    "publiccode_categories": [
     "digital-citizenship",
@@ -807,7 +807,7 @@
   },
   {
    "url": "https://software.opencode.de/de/atkprobe-15327",
-   "path": "OC000194272772/atkprobe1796431209",
+   "path": null,
    "name": "atkprobe",
    "publiccode_categories": [
     "collaboration"
@@ -856,7 +856,7 @@
   },
   {
    "url": "https://software.opencode.de/de/elektronische-clearingstelle-fur-osci-transport-107",
-   "path": "riedel/elektronische-clearingstelle",
+   "path": null,
    "name": "Elektronische Clearingstelle für OSCI-Transport",
    "publiccode_categories": [
     "communications"
@@ -985,7 +985,7 @@
   },
   {
    "url": "https://software.opencode.de/de/kodi-suite-mobile-11594",
-   "path": "kodi/suite-mobile",
+   "path": null,
    "name": "KODI Suite Mobile",
    "publiccode_categories": [
     "digital-citizenship"
@@ -1041,7 +1041,7 @@
   },
   {
    "url": "https://software.opencode.de/de/odf-kit-10450",
-   "path": "oc00013173229/odf-kit",
+   "path": null,
    "name": "odf-kit",
    "publiccode_categories": [
     "document-management",
@@ -1183,7 +1183,7 @@
   },
   {
    "url": "https://software.opencode.de/de/nebu-10560",
-   "path": "nebu/nebu-server",
+   "path": null,
    "name": "Nebu",
    "publiccode_categories": [
     "collaboration",
@@ -1235,7 +1235,7 @@
   },
   {
    "url": "https://software.opencode.de/de/geospatial-analyzer-4619",
-   "path": "OC000024389631/GeospatialAnalyzer",
+   "path": null,
    "name": "GeospatialAnalyzer",
    "publiccode_categories": [
     "geographic-information-systems",
@@ -1275,7 +1275,7 @@
   },
   {
    "url": "https://software.opencode.de/de/appgefahren-app-7182",
-   "path": "OC00001179881/digitaler-abfahrtsmonitor",
+   "path": null,
    "name": "Appgefahren App",
    "publiccode_categories": [
     "geographic-information-systems"
@@ -1419,7 +1419,7 @@
   },
   {
    "url": "https://software.opencode.de/de/qisutu-12530",
-   "path": "qisutu/qisutu",
+   "path": null,
    "name": "Qisutu",
    "publiccode_categories": [
     "help-desk",
@@ -1453,7 +1453,7 @@
   },
   {
    "url": "https://software.opencode.de/de/ha-py-app-8672",
-   "path": "OC000075481431/ha-py-app",
+   "path": null,
    "name": "Ha-Py App",
    "publiccode_categories": [
     "communications",
@@ -2106,7 +2106,7 @@
   },
   {
    "url": "https://software.opencode.de/de/vds-tools-8564",
-   "path": "OC000117583753/vdstools",
+   "path": null,
    "name": "VdsTools",
    "publiccode_categories": [
     "document-management",
@@ -2146,7 +2146,7 @@
   },
   {
    "url": "https://software.opencode.de/de/sv-hub-digitale-plattform-fur-schuler-innenvertretungsarbeit-9751",
-   "path": "oc000131359197/sv-hub",
+   "path": null,
    "name": "SV-Hub",
    "publiccode_categories": null,
    "categories_source": null,
@@ -2156,310 +2156,402 @@
   },
   {
    "url": "https://software.opencode.de/de/indico-11231",
-   "path": null,
+   "path": "cern/indico",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "event-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/chat-zu-wiki-badge-test-14102",
-   "path": null,
+   "path": "zki.de/ak-sec/test-goat-anwendungen/matrix/chat-zu-wiki-1",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "instant-messaging",
+    "it-security",
+    "knowledge-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/energiezwilling-bad-berleburg-14054",
-   "path": null,
+   "path": "stadt-bad-berleburg/energiezwilling",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pilos-4812",
-   "path": null,
+   "path": "THM-Health/PILOS",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "video-conferencing"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-zones-multifunktionale-flachennutzung-8403",
-   "path": null,
+   "path": "stadt-detmold/multifunktionale-flaechennutzung",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems",
+    "online-booking"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mitmachportal-wurzburg-10273",
-   "path": null,
+   "path": "wuerzburg/mitmachportal/mitmachportal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications",
+    "digital-citizenship",
+    "feedback-and-reviews-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/openbadges-werkzeug-13646",
-   "path": null,
+   "path": "zki.de/ak-sec/test-goat-anwendungen/openbadges-1",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-citizenship",
+    "e-signature",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/endress-hauser-netilion-13535",
-   "path": null,
+   "path": "smart-city-arnsberg/endress-hauser-netilion",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/umweltsensor-baukasten-sense-box-13533",
-   "path": null,
+   "path": "smart-city-arnsberg/umweltsensor-baukasten-sensebox",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/resi-form-13765",
-   "path": null,
+   "path": "resi.form/resi.form",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/erlebnis-stadt-internes-monitoring-13759",
-   "path": null,
+   "path": "smart-city-olpe/erlebnisstadt-monitoring",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bundes-messenger-helm-chart-560",
-   "path": null,
+   "path": "bwi/bundesmessenger/info",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/data-quality-in-wastewater-surveillance-13749",
-   "path": null,
+   "path": "uba-ki-lab/data_quality_in_wastewater_surveillance",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "predictive-analysis"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/open-form-11916",
-   "path": null,
+   "path": "openadvo/kiwo",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "document-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pvog-x-zu-fi-konverter-backend-5185",
-   "path": null,
+   "path": "fitko/fim/xzufi-konverter-backend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "digital-citizenship"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/unite-os-flutter-app-13252",
-   "path": null,
+   "path": "wechange-eg/uniteos-flutter-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "event-management",
+    "productivity-suite",
+    "project-collaboration"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/zammad-opencode-build-13620",
-   "path": null,
+   "path": "zki.de/ak-sec/test-goat-anwendungen/zammad-opencode-1",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "help-desk",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/zammad-upstream-chart-13619",
-   "path": null,
+   "path": "zki.de/ak-sec/test-goat-anwendungen/zammad-1",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "help-desk",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/strassennamen-8356",
-   "path": null,
+   "path": "lecos-gmbh/leipzigerstrassennamen",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization",
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/dorf-funk-4774",
-   "path": null,
+   "path": "fraunhofer-iese/digitale-doerfer/dorffunk",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "event-management",
+    "instant-messaging"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/tti-gateway-monitoring-13558",
-   "path": null,
+   "path": "smart-city-olpe/tti-gateway-monitoring",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "network-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smile-check-3702",
-   "path": null,
+   "path": "smart-city-olpe/moodbutton",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/co-2-ampel-2565",
-   "path": null,
+   "path": "smart-city-olpe/co2-ampeln",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/lumi-cross-5024",
-   "path": null,
+   "path": "smart-city-olpe/smart-pedestrian-crosswalk",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/nager-track-5023",
-   "path": null,
+   "path": "smart-city-olpe/pest-control",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/visi-track-3599",
-   "path": null,
+   "path": "smart-city-olpe/besucherzaehler",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/soil-sense-3600",
-   "path": null,
+   "path": "smart-city-olpe/bodenfeuchte",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/io-t-heatmap-13571",
-   "path": null,
+   "path": "smart-city-olpe/iot-heatmap",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/parkraumerfassung-stadt-olpe-3601",
-   "path": null,
+   "path": "smart-city-olpe/parken",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/lo-ra-wan-rauchmelder-monitoring-13563",
-   "path": null,
+   "path": "smart-city-olpe/rauchmelder",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mr-fill-5022",
-   "path": null,
+   "path": "smart-city-olpe/waste-container",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2476,50 +2568,65 @@
   },
   {
    "url": "https://software.opencode.de/de/baumkataster-visualisierung-grafana-3627",
-   "path": null,
+   "path": "smart-city-olpe/kastanienbaeume-kartenuebersicht",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenplattform-stadt-olpe-7168",
-   "path": null,
+   "path": "smart-city-olpe/datenplattform-stadt-olpe",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/x-road-schleswig-holstein-6888",
-   "path": null,
+   "path": "sh/zit/x-road-sh/x-road-sh",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-management",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/matching-portal-7681",
-   "path": null,
+   "path": "sh/digitalhub-sh/interne-projekte/matchingportal/matchingportal-frontend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "procurement"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pegelstande-bad-berleburg-13624",
-   "path": null,
+   "path": "stadt-bad-berleburg/hochwasserinformationssystem",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2536,20 +2643,28 @@
   },
   {
    "url": "https://software.opencode.de/de/five-sh-grobkonzept-13608",
-   "path": null,
+   "path": "sh/zit/five-sh",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "cloud-management",
+    "it-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/cib-seven-8387",
-   "path": null,
+   "path": "regierung-von-oberbayern/cibseven",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "business-process-management",
+    "task-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2566,20 +2681,27 @@
   },
   {
    "url": "https://software.opencode.de/de/stadtsaf-a-ri-4998",
-   "path": null,
+   "path": "smart-city-olpe/stadtsafari",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/lautrer-wissen-backend-10375",
-   "path": null,
+   "path": "stadt-kaiserslautern1/lautrerwissen/lautrerwissen-backend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2588,28 +2710,37 @@
    "url": "https://software.opencode.de/de/urban-stack-11497",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/verkehrssensorik-menden-12585",
-   "path": null,
+   "path": "stadt-menden/sensorik/verkehrssensorik-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pegelsensorik-menden-5999",
-   "path": null,
+   "path": "stadt-menden/sensorik/gewaessersensorik-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2628,18 +2759,25 @@
    "url": "https://software.opencode.de/de/formulardesigner-9727",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "collaboration",
+    "content-management",
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/matching-portal-7680",
-   "path": null,
+   "path": "sh/digitalhub-sh/interne-projekte/matchingportal/matchingportal-cms",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "procurement"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2648,48 +2786,61 @@
    "url": "https://software.opencode.de/de/formularagent-11540",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "business-process-management",
+    "collaboration",
+    "content-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kern-ux-for-word-press-12537",
-   "path": null,
+   "path": "sgemlichheim/kern-ux-theme-for-wordpress",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mikroklima-wetterstationen-bad-berleburg-10565",
-   "path": null,
+   "path": "stadt-bad-berleburg/mikroklima-wetterdaten",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/lo-ra-wan-netzabdeckung-bad-berleburg-13288",
-   "path": null,
+   "path": "stadt-bad-berleburg/lorawan-connection-heatmap",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/raumklima-bad-berleburg-12977",
-   "path": null,
+   "path": "stadt-bad-berleburg/raumklima",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2698,8 +2849,11 @@
    "url": "https://software.opencode.de/de/ig-bv-c-4549",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "compliance-management",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2708,8 +2862,12 @@
    "url": "https://software.opencode.de/de/invoice-inspector-9678",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "accounting",
+    "billing-and-invoicing",
+    "procurement"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2726,10 +2884,12 @@
   },
   {
    "url": "https://software.opencode.de/de/datentransfer-zum-arc-gis-open-data-portal-menden-13136",
-   "path": null,
+   "path": "stadt-menden/sensorik/daten-zum-arcgis-opendata-portal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2738,8 +2898,11 @@
    "url": "https://software.opencode.de/de/formularschema-9726",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2758,115 +2921,152 @@
    "url": "https://software.opencode.de/de/de-gv-6-i-pv-6-specification-7296",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/xmas-plugin-7779",
-   "path": null,
+   "path": "xleitstelle/xmas-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/dialog-und-beteiligungsportal-osnabruck-12789",
-   "path": null,
+   "path": "stadtosnabrueck/smart_city_consul",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-citizenship",
+    "online-community"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/tru-space-6819",
-   "path": null,
+   "path": "openkfw/truspace",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "content-management",
+    "web-collaboration"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/digitale-hochwassermelder-4348",
-   "path": null,
+   "path": "eifelkreis-verbindet/digitale-hochwassermelder",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/cologne-cultivators-frontend-webapp-10586",
-   "path": null,
+   "path": "unbox-cologne/colognecultivators/cologne-cultivators",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/open-melder-13094",
-   "path": null,
+   "path": "sgemlichheim/openmelder",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-citizenship",
+    "geographic-information-systems",
+    "service-desk"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/chameleon-system-13097",
-   "path": null,
+   "path": "chameleon-system/chameleon-system",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "content-management",
+    "e-commerce",
+    "website-builder"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-city-dashboard-menden-3477",
-   "path": null,
+   "path": "stadt-menden/dashboard-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/parksensorik-menden-12033",
-   "path": null,
+   "path": "stadt-menden/sensorik/parksensorik",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenbankimplementierung-baumkataster-menden-9338",
-   "path": null,
+   "path": "stadt-menden/datenplattform-stadt-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mein-wnd-app-9565",
-   "path": null,
+   "path": "mein-wnd/mein-wnd-app",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -2876,120 +3076,157 @@
   },
   {
    "url": "https://software.opencode.de/de/vc-solar-13139",
-   "path": null,
+   "path": "smart-city-arnsberg/vc-solar",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-city-webseite-menden-3574",
-   "path": null,
+   "path": "stadt-menden/vorschauwebseite-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management",
+    "website-builder"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenplattform-5-f-swf-stadt-menden-sauerland-4164",
-   "path": null,
+   "path": "stadt-menden/datenplattform-stadt-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/wettersensorik-menden-5994",
-   "path": null,
+   "path": "stadt-menden/wettersensorik-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/raumklimaampeln-menden-12045",
-   "path": null,
+   "path": "stadt-menden/sensorik/raumklimaampeln-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/daten-lanuk-hochwasserportal-nrw-6781",
-   "path": null,
+   "path": "stadt-menden/sensorik/daten-lanuk-hochwasserportal.nrw",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/daten-deutscher-wetterdienst-dwd-menden-6136",
-   "path": null,
+   "path": "stadt-menden/sensorik/daten-deutscher-wetterdienst-dwd-menden",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kern-ux-for-mk-docs-13146",
-   "path": null,
+   "path": "sgemlichheim/kern-ux-theme-for-mkdocs",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "knowledge-management",
+    "website-builder"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/urbo-817",
-   "path": null,
+   "path": "stadt-soest/city-app/soest-city-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/jup-9759",
-   "path": null,
+   "path": "uxma-gmbh-co-kg/jup/JUP",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "event-management",
+    "online-community",
+    "survey"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenplattform-5-f-swf-stadt-bad-berleburg-13021",
-   "path": null,
+   "path": "stadt-bad-berleburg/datenplattform-stadt-bad-berleburg",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/harbor-12951",
-   "path": null,
+   "path": "container-registry/harbor",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "cloud-management",
+    "it-development",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -2998,128 +3235,176 @@
    "url": "https://software.opencode.de/de/bareos-12871",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "backup",
+    "it-management",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pdu-monitoring-11340",
-   "path": null,
+   "path": "stadt-konstanz/pdu-monitoring",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/stragety-tool-knot-dots-11042",
-   "path": null,
+   "path": "smart-city-arnsberg/knot-dots",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "document-management",
+    "knowledge-management",
+    "project-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/f-17-next-gen-ai-dokumenten-manager-12604",
-   "path": null,
+   "path": "kosmos/f17",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "document-management",
+    "knowledge-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/open-yard-12330",
-   "path": null,
+   "path": "kosmos/openyard",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "document-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/hal-plan-open-code-10032",
-   "path": null,
+   "path": "smart-city-halle-saale/hal-plan/hal-plan",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "digital-asset-management",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mobilitat-in-zahlen-12630",
-   "path": null,
+   "path": "stadt-konstanz/mobilitaet-in-zahlen-grafana",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bu-map-core-3101",
-   "path": null,
+   "path": "bwi/bundesmessenger/admin-portal/bumap-core",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-service-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ocm-open-playground-manager-5276",
-   "path": null,
+   "path": "open-playground-manager/ocm-open-playground-manager",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "facility-management",
+    "geographic-information-systems",
+    "inventory-management",
+    "property-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-light-energie-und-klimadashboard-4546",
-   "path": null,
+   "path": "landeshauptstadt-hannover/smart.light-dashboard",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/save-eco-bot-loader-plugin-2310",
-   "path": null,
+   "path": "OpenBfS/rn1/bfs_saveecobot_loader",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/cologne-cultivators-backend-10585",
-   "path": null,
+   "path": "unbox-cologne/colognecultivators/cologne-cultivators-backend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/regensburger-ki-fuhrerschein-10064",
-   "path": null,
+   "path": "regensburg_next/regensburger-ki-fuehrerschein",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "gamification",
+    "learning-management-system"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3128,18 +3413,27 @@
    "url": "https://software.opencode.de/de/basti-11888",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "document-management",
+    "knowledge-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/data-hub-3396",
-   "path": null,
+   "path": "teutonet/data-hub",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization",
+    "geographic-information-systems",
+    "identity-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3148,98 +3442,133 @@
    "url": "https://software.opencode.de/de/ilias-2498",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "gamification",
+    "learning-management-system",
+    "network-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/open-government-community-builder-11244",
-   "path": null,
+   "path": "open-government-community-builder/OGCB/-/raw/main/OGCB_Handbuch.pdf?inline=false",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications",
+    "content-management",
+    "knowledge-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/interaktive-gartenkarte-10037",
-   "path": null,
+   "path": "wuerzburg/heimatforum/mitmachgarten",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/index-data-explorer-11490",
-   "path": null,
+   "path": "stadt-kaiserslautern1/indexdataexplorer",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/vhp-2-5-seas-street-events-availability-service-11446",
-   "path": null,
+   "path": "berlin/vhp-smart-space-hardenbergplatz/vhp-seas",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems",
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/vhp-2-5-app-vhp-flutter-2-11265",
-   "path": null,
+   "path": "berlin/vhp-smart-space-hardenbergplatz/vhp-flutter-2",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/vhp-2-5-web-frontend-vhp-2-react-11263",
-   "path": null,
+   "path": "berlin/vhp-smart-space-hardenbergplatz/vhp2react",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/eam-portal-bund-9575",
-   "path": null,
+   "path": "egovlab/eam-portal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-management",
+    "knowledge-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/udp-kundenportal-1595",
-   "path": null,
+   "path": "lgvhh/udp/kundenportal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "customer-service-and-support",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/nrw-desk-11210",
-   "path": null,
+   "path": "it.nrw/nrw.desk/nrw.desk",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications",
+    "office",
+    "video-conferencing"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3256,7 +3585,7 @@
   },
   {
    "url": "https://software.opencode.de/de/nachhaltigkeitscheck-8150",
-   "path": null,
+   "path": "thlv/tmuenf/kommunaler-nachhaltigkeits-check",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -3266,20 +3595,26 @@
   },
   {
    "url": "https://software.opencode.de/de/it-fachplanung-2546",
-   "path": null,
+   "path": "thlv/it-fachplanung",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-asset-management",
+    "financial-reporting"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mobil-live-5262",
-   "path": null,
+   "path": "kielregion-gmbh/udp1",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3296,127 +3631,165 @@
   },
   {
    "url": "https://software.opencode.de/de/smarte-einsatzkrafteortung-3248",
-   "path": null,
+   "path": "alte-hansestadt-lemgo/smarte-einsatzkraefteortung",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "digital-asset-management",
+    "fleet-management",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/vermarktungsplattform-fur-grundstucke-9786",
-   "path": null,
+   "path": "stadt-freiburg/datenraum-freiburg/vermarktungsplattform/vermarktungsplattform",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "data-visualization",
+    "document-management",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/firemon-blackout-10505",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/firemon112/firemon-blackout",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "event-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/firemon-keycloak-10507",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/firemon112/firemon-keycloak",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "identity-management",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/firemon-backend-10506",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/firemon112/firemon-backend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "event-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/firemon-connect-10504",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/firemon112/firemon-connect",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "instant-messaging"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenplattform-5-f-swf-arnsberg-10312",
-   "path": null,
+   "path": "smart-city-arnsberg/datenplattform-stadt-arnsberg",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/navi-4-all-10646",
-   "path": null,
+   "path": "stadt-kaiserslautern1/navi4all",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/waldmonitor-arnsberg-10285",
-   "path": null,
+   "path": "smart-city-arnsberg/waldmonitor-arnsberg",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/digital-twin-visualisation-4206",
-   "path": null,
+   "path": "stadtosnabrueck/smart_city_digital_twin_visualisation",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-city-demonstrators-8674",
-   "path": null,
+   "path": "stadtosnabrueck/smart_city_demonstrators",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-city-data-game-6990",
-   "path": null,
+   "path": "stadtosnabrueck/smart_city_data_game",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "gamification"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/hilfekompass-api-9937",
-   "path": null,
+   "path": "wuerzburg/hilfekompass/hilfekompass-api",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -3426,110 +3799,156 @@
   },
   {
    "url": "https://software.opencode.de/de/da-ve-3029",
-   "path": null,
+   "path": "landeshauptstadt-muenchen/dave",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "data-visualization",
+    "predictive-analysis"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-plan-ai-10162",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/ki-bauleitplaene/smartplanai-anwendung",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "data-analytics",
+    "geographic-information-systems",
+    "regulations-and-directives"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/lautrer-wissen-frontend-10381",
-   "path": null,
+   "path": "stadt-kaiserslautern1/lautrerwissen/lautrerwissen-frontend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/flurstuecksfinder-sh-7930",
-   "path": null,
+   "path": "sh/LVermGeo/qgis-plugin/flurstuecksfinder-sh",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems",
+    "survey"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/public-dashboards-7275",
-   "path": null,
+   "path": "stadt-konstanz/dashboards",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "blog",
+    "data-analytics",
+    "data-visualization",
+    "website-builder"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/datenhub-ulm-7817",
-   "path": null,
+   "path": "smart-city-ulm/datenhub/datenhub",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "data-collection",
+    "data-visualization",
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kausal-watch-8126",
-   "path": null,
+   "path": "smart-city-potsdam/klimamonitor-kausal/kausal-watch",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management",
+    "data-analytics",
+    "project-management",
+    "web-collaboration"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/consul-1022",
-   "path": null,
+   "path": "smarte.land.regionen/consul/consul",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "budgeting",
+    "collaboration",
+    "communications",
+    "digital-citizenship"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smart-village-app-8442",
-   "path": null,
+   "path": "stadtosnabrueck/os-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "appointment-scheduling",
+    "communications",
+    "online-community"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kausal-paths-8128",
-   "path": null,
+   "path": "smart-city-potsdam/klimamonitor-kausal/kausal-paths",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "predictive-analysis",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/eye-able-integration-7422",
-   "path": null,
+   "path": "smart-city-ulm/smart-city-beteiligungsplattform/eyeable-integration",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3538,78 +3957,106 @@
    "url": "https://software.opencode.de/de/dvz-images-8810",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "email-marketing",
+    "financial-reporting"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-kubernetes-cluster-konformitatstest-39",
-   "path": null,
+   "path": "ig-bvc/konformitaetstest",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ckanext-berlinauth-4070",
-   "path": null,
+   "path": "berlin-online/ckanext-berlinauth",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-development",
+    "knowledge-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/e-gesetzgebung-2246",
-   "path": null,
+   "path": "bmi/e-gesetzgebung/documentation",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-asset-management",
+    "knowledge-management",
+    "project-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/data-provider-3576",
-   "path": null,
+   "path": "opencode-analyzer/tool-service",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "it-development",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ogc-sensor-things-api-qs-tool-8344",
-   "path": null,
+   "path": "connected-urban-twins/ogc-sensorthings-api-qs-tool",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/open-smart-city-app-4747",
-   "path": null,
+   "path": "smart-city-dos/open-smart-city-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/frequenzdaten-4-all-5355",
-   "path": null,
+   "path": "connected-urban-twins/frequenzdaten-dashboard",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3626,30 +4073,42 @@
   },
   {
    "url": "https://software.opencode.de/de/kommunale-raume-6901",
-   "path": null,
+   "path": "DEUTSCHLAND.DIGITAL/l1/landraeume",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "content-management",
+    "online-booking",
+    "resource-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/badeampel-3098",
-   "path": null,
+   "path": "curry-solutions/landratsamt-roth/badeampel",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "collaboration",
+    "content-management",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bim-portal-hamburg-addons-9554",
-   "path": null,
+   "path": "bim-portal-hh/bim-portal-hh-addons",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3658,8 +4117,11 @@
    "url": "https://software.opencode.de/de/open-visavid-7492",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "video-conferencing"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3676,40 +4138,53 @@
   },
   {
    "url": "https://software.opencode.de/de/gov-data-6860",
-   "path": null,
+   "path": "fitko/govdata",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/gov-stack-specifications-5112",
-   "path": null,
+   "path": "govstack/govstack-specifications/bb-cloud-infrastructure-hosting",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "identity-management",
+    "it-development",
+    "knowledge-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-cosign-admissioncontroller-tests-97",
-   "path": null,
+   "path": "ig-bvc/ag-sig/cosign-admissioncontroller-tests",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/data-provider-918",
-   "path": null,
+   "path": "opencode-analyzer/data-provider",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "it-development",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3718,48 +4193,63 @@
    "url": "https://software.opencode.de/de/aurea-ar-modul-i-os-2905",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/tremonia-dxp-4565",
-   "path": null,
+   "path": "materna-se/tremonia-dxp",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "agile-project-management",
+    "blog",
+    "content-management",
+    "website-builder"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/learning-portal-backend-1577",
-   "path": null,
+   "path": "bwi/bundesmessenger/info",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "blog",
+    "knowledge-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/platform-engineering-618",
-   "path": null,
+   "path": "ig-bvc/platform-engineering/docs",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "it-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kausal-watch-action-plan-monitoring-ui-8127",
-   "path": null,
+   "path": "smart-city-potsdam/klimamonitor-kausal/kausal-watch-ui",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "project-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3776,20 +4266,27 @@
   },
   {
    "url": "https://software.opencode.de/de/radwegweiser-lokal-2092",
-   "path": null,
+   "path": "metropoleruhr/radwegweiser_lokal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/machbarkeitsstudie-integration-von-apache-superset-in-das-masterportal-9723",
-   "path": null,
+   "path": "lgvhh/udp/machbarkeitsstudie-integration-von-apache-superset-in-das-masterportal",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-intelligence",
+    "data-analytics",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3798,78 +4295,102 @@
    "url": "https://software.opencode.de/de/bund-id-keycloak-adapter-mhkbd-nrw-4737",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "identity-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/strahlenexposition-uba-5142",
-   "path": null,
+   "path": "uba-ki-lab/strahlenexposition",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bim-portal-hamburg-9552",
-   "path": null,
+   "path": "geowerkstatt-hamburg/bim-portal-hh",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-nextcloud-installation-63",
-   "path": null,
+   "path": "ig-bvc/demo-apps/nextcloud",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kuubu-3066",
-   "path": null,
+   "path": "smarte.land.regionen/l2/frontend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management",
+    "event-management",
+    "online-community"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kiwi-9766",
-   "path": null,
+   "path": "landeshauptstadt-muenchen/unicodeeingabekiwi2",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "office"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ubair-4152",
-   "path": null,
+   "path": "uba-ki-lab/ubair",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "predictive-analysis"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/deutschland-digital-plattform-2850",
-   "path": null,
+   "path": "smarte.land.regionen/plattform/slr-plattform",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "content-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3886,70 +4407,95 @@
   },
   {
    "url": "https://software.opencode.de/de/leezenflow-2169",
-   "path": null,
+   "path": "smart-city-muenster/leezenflow/leezenflow-code",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/egvp-enterprise-receiver-77",
-   "path": null,
+   "path": "ovgrlp/EGVP-Enterprise-Receiver",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications",
+    "office"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/data-narrator-masterportal-add-on-1106",
-   "path": null,
+   "path": "connected-urban-twins/cut-csl-data-narrator",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/digitaler-bewegungstrainer-2872",
-   "path": null,
+   "path": "smarte-region-myk10/digitaler-bewegungstrainer",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications",
+    "content-management",
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ki-qui-p-ki-ta-qualitatsmanagement-software-4938",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/kiquip",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-process-management",
+    "collaboration",
+    "content-management",
+    "document-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bayern-id-plugin-fur-keycloak-rh-sso-27",
-   "path": null,
+   "path": "landeshauptstadt-muenchen/bayernid-plugin",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "identity-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/governikus-id-panstar-sdk-3169",
-   "path": null,
+   "path": "governikus/id-panstar-sdk",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "application-development",
+    "communications",
+    "identity-management",
+    "it-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3958,8 +4504,10 @@
    "url": "https://software.opencode.de/de/aurea-ar-modul-android-2906",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -3976,120 +4524,162 @@
   },
   {
    "url": "https://software.opencode.de/de/daten-raum-freiburg-7880",
-   "path": null,
+   "path": "stadt-freiburg/datenraum-freiburg/smartcityplattform/smartcity-plattform-meta",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/frost-server-5002",
-   "path": null,
+   "path": "fraunhoferiosb/frost-server",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/digital-twin-plugins-for-vc-map-9531",
-   "path": null,
+   "path": "landkreis-hof/vc-map-plugins",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "digital-citizenship",
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ovgrlp-ressourcenplanung-80",
-   "path": null,
+   "path": "ovgrlp/ressourcenplanung",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "office",
+    "property-management",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-cicd-signed-commit-tests-45",
-   "path": null,
+   "path": "ig-bvc/ag-sig/cicd-signed-commit-tests",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/hidd-hub-7986",
-   "path": null,
+   "path": "regionhannover/hidd",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/comby-mitfahrbanke-3070",
-   "path": null,
+   "path": "smarte.land.regionen/l4/comby-frontend",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "online-booking"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/verb-vorerfassung-der-einreisebefragung-186",
-   "path": null,
+   "path": "bpol-verb/verb-app",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "survey"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/conword-integration-4991",
-   "path": null,
+   "path": "smart-city-ulm/smart-city-beteiligungsplattform/conword-integration",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/blue-spice-wiki-mit-chatbot-4078",
-   "path": null,
+   "path": "bmbf/teamdigital/hdp",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "blog",
+    "collaboration",
+    "content-management",
+    "document-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/it-architekturrichtlinien-auf-open-code-4104",
-   "path": null,
+   "path": "it-architekturrichtlinien/nationale-it-architekturrichtlinie/-/tree/main/dokument",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-process-management",
+    "collaboration",
+    "communications",
+    "compliance-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/konstanz-in-zahlen-7363",
-   "path": null,
+   "path": "stadt-konstanz/konstanz-in-zahlen",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4098,18 +4688,25 @@
    "url": "https://software.opencode.de/de/thermosensorik-heidenheim-2480",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "geographic-information-systems",
+    "workflow-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/elastic-siem-mip-connector-2854",
-   "path": null,
+   "path": "bmbf/ism/elastic-siem-mip-connector",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4118,48 +4715,64 @@
    "url": "https://software.opencode.de/de/geo-load-replay-3908",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems",
+    "test-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/klima-cube-wolfsburg-2427",
-   "path": null,
+   "path": "stadt-wolfsburg/klimacube-wolfsburg",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "geographic-information-systems"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/frost-server-docker-compose-datei-8119",
-   "path": null,
+   "path": "connected-urban-twins/cut-l-frost-docker",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/pod-manager-3588",
-   "path": null,
+   "path": "opencode-analyzer/pod-manager",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "it-development",
+    "it-security"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/dsgvo-konforme-bildverarbeitung-mit-ki-1197",
-   "path": null,
+   "path": "itdz-berlin/dsgvo-konforme-bildverarbeitung-mit-ki",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4168,8 +4781,13 @@
    "url": "https://software.opencode.de/de/sitzungsgeld-2-csv-4689",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "erp",
+    "financial-reporting"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4178,8 +4796,10 @@
    "url": "https://software.opencode.de/de/burgerdashboard-muhlhausen-thuringen-2473",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4188,8 +4808,10 @@
    "url": "https://software.opencode.de/de/open-source-4-impact-2910",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4198,15 +4820,18 @@
    "url": "https://software.opencode.de/de/rumba-970",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "office"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/fitko-diskussion-193",
-   "path": null,
+   "path": "fitko/discussion",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -4216,20 +4841,27 @@
   },
   {
    "url": "https://software.opencode.de/de/evaluation-bundesbot-2786",
-   "path": null,
+   "path": "uba-ki-lab/evaluation-bundesbot",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-intelligence",
+    "communications",
+    "data-analytics",
+    "data-collection"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-postgre-sql-installation-48",
-   "path": null,
+   "path": "ig-bvc/demo-apps/postgresql",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4238,85 +4870,115 @@
    "url": "https://software.opencode.de/de/ozg-m-2-m-testanwendung-fertigungsstrasse-1607",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "it-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bv-c-signature-po-c-46",
-   "path": null,
+   "path": "ig-bvc/ag-sig/signature-poc",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "ide"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/thingsboard-ce-klimadaten-mandanten-wasserkarte-9582",
-   "path": null,
+   "path": "bad-belzig/thingsboard-ce-klimadaten-mandanten-wasserkarte",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mrija-manager-10006",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/mrija-manager",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "booking-and-reservation",
+    "event-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ehrenamt-justiz-9560",
-   "path": null,
+   "path": "landeshauptstadt-muenchen/ehrenamt-justiz",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-process-management",
+    "employee-management",
+    "erp",
+    "regulations-and-directives"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/zy-6156",
-   "path": null,
+   "path": "unbox-cologne/zyai/zy",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "accessibility",
+    "artificial-intelligence",
+    "communication"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/kausal-paths-ui-8129",
-   "path": null,
+   "path": "smart-city-potsdam/klimamonitor-kausal/kausal-paths-ui",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "as",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/density-maps-9998",
-   "path": null,
+   "path": "uba-ki-lab/density-maps",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-visualization",
+    "other",
+    "predictive-analysis"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/ausweisapp-2-sdk-flutter-plugin-9706",
-   "path": null,
+   "path": "bayerisches-staatsministerium-f-r-digitales/bayernapp/ausweisapp2sdk-flutter-plugin",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -4326,50 +4988,68 @@
   },
   {
    "url": "https://software.opencode.de/de/cut-superset-wfs-dialect-6179",
-   "path": null,
+   "path": "connected-urban-twins/cut-superset-wfs-dialect",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "dashboard",
+    "data-analytics",
+    "geographic-information-systems",
+    "smart-city"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/bundes-messenger-matrix-rust-sdk-4009",
-   "path": null,
+   "path": "bwi/bundesmessenger/clients/bundesmessenger-matrix-rust-sdk",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/matrix-g-2-c-pilot-template-repository-for-new-software-projects-5849",
-   "path": null,
+   "path": "fitko/matrix-g2x/matrix-g2c-pilot-project-template",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "communications",
+    "digital-citizenship"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/platform-7361",
-   "path": null,
+   "path": "stadt-konstanz/platform",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/digitalisierung-sekundaerwaermenetz-data-8635",
-   "path": null,
+   "path": "digitalisierung-eines-sekundaerwaermenetzes/digitalisierung-sekundaerwaermenetz-data",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualization",
+    "energy"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4378,45 +5058,59 @@
    "url": "https://software.opencode.de/de/csw-2-dcat-4122",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-integration",
+    "metadata-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/compound-web-2628",
-   "path": null,
+   "path": "bwi/bundesmessenger/ui-components/compound-web",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "design-system",
+    "web-development"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/smarter-gemeinschaftskalender-7581",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/smarter-gemeinschaftskalender",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "community",
+    "organisationen",
+    "termine",
+    "veranstaltungen"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/gesundimflaeming-wp-theme-8392",
-   "path": null,
+   "path": "bad-belzig/gesundheitsplattform/gesundimflaeming-wp-theme",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "content-management",
+    "healthcare"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/masterportalapi-5135",
-   "path": null,
+   "path": "geowerkstatt-hamburg/masterportalapi",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -4426,10 +5120,15 @@
   },
   {
    "url": "https://software.opencode.de/de/gitlab-profile-7927",
-   "path": null,
+   "path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/kommunalenergie/gitlab-profile",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "other"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4446,7 +5145,7 @@
   },
   {
    "url": "https://software.opencode.de/de/nubus-8053",
-   "path": null,
+   "path": "bmi/opendesk/component-code/crossfunctional/univention/nubus",
    "name": null,
    "publiccode_categories": null,
    "categories_source": null,
@@ -4458,108 +5157,149 @@
    "url": "https://software.opencode.de/de/dcat-catalog-check-4123",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-quality-tools",
+    "metadata-validation"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/was-kehrt-smart-7306",
-   "path": null,
+   "path": "stadt-wolfsburg/was-kehrt-smart",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-intelligence",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/mobilitatsplattform-6381",
-   "path": null,
+   "path": "smart-city-bamberg/mobilitaetsplattform",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-collection",
+    "geospatial",
+    "transport"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/gamma-flow-4084",
-   "path": null,
+   "path": "uba-ki-lab/gamma_flow",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-analytics",
+    "denoising"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/edi-parse-5504",
-   "path": null,
+   "path": "govtech-deutschland/govtools/ediparse",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "api-middleware",
+    "data-analytics",
+    "edi-edifact-message-processing",
+    "electronic-data-interchange"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/elterngeldrechner-3175",
-   "path": null,
+   "path": "digitalservicebund/elterngeldrechner",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "digital-citizenship",
+    "educational-content"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/compound-design-tokens-2627",
-   "path": null,
+   "path": "bwi/bundesmessenger/ui-components/compound-design-tokens",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/documentation-4621",
-   "path": null,
+   "path": "wolfsburg-app/documentation",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "data-visualisation"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/landwohl-3067",
-   "path": null,
+   "path": "smarte.land.regionen/l2/landwohl",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "appointment-scheduling",
+    "content-management",
+    "educational-content",
+    "event-management"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/testfeld-smart-parking-wolfsburg-2125",
-   "path": null,
+   "path": "stadt-wolfsburg/testfeld-smart-parking-wolfsburg",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "business-intelligence",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
   },
   {
    "url": "https://software.opencode.de/de/compound-ios-4007",
-   "path": null,
+   "path": "bwi/bundesmessenger/ui-components/compound-ios",
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "collaboration",
+    "communications"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
@@ -4568,8 +5308,13 @@
    "url": "https://software.opencode.de/de/koli-bri-the-accessible-html-standard-438",
    "path": null,
    "name": null,
-   "publiccode_categories": null,
-   "categories_source": null,
+   "publiccode_categories": [
+    "accessibility",
+    "application-development",
+    "design-system",
+    "web-collaboration"
+   ],
+   "categories_source": "directory detail page tags",
    "softwareType": null,
    "maintenance": null,
    "has_publiccode": false
