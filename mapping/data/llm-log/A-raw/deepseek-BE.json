@@ -1,0 +1,458 @@
+{
+ "model": "deepseek",
+ "date": "2026-12-11",
+ "prompt": "You are helping map public-sector open-source publication in BE. For each entity below (25 items; level in brackets):\n1. Does this body publish software under an open-source licence for reuse (GitHub/GitLab/Codeberg/own forge/national catalogue)? Give official URLs of the organisation/forge account.\n2. Which publicly owned in-house IT company or association (local term: intercommunale / régie informatique / organisme d'intérêt public (OIP)) serves it? Name, legal form, owners, website.\n3. Does that company publish open source? URLs.\nFor [inhouse-candidate] items: confirm what the entity is (legal form, owners, website) and its open-source URLs.\nAfter the list, add up to 10 further publicly owned IT companies of BE (national, regional or big-city) that are not in my list, as extra items with level \"inhouse-extra\".\nRules: give only URLs you are confident exist; use \"unknown\" rather than guess; no e-mail addresses or personal data. Answer ONLY as a JSON array, one object per item: {\"entity\":\"\",\"level\":\"\",\"oss_urls\":[],\"inhouse\":[{\"name\":\"\",\"legal_form\":\"\",\"owners\":\"\",\"url\":\"\",\"oss_urls\":[]}],\"unknown\":[]}.\nEntities:\n- [national] Belgique fédérale (Etat fédéral, FPS BOSA)\n- [region] Vlaanderen (Flemish Region/Government)\n- [region] Wallonie (Région wallonne)\n- [region] Région de Bruxelles-Capitale\n- [region] Fédération Wallonie-Bruxelles\n- [region] Deutschsprachige Gemeinschaft\n- [city] Brussels\n- [city] Antwerpen\n- [city] Gent\n- [city] Charleroi\n- [city] Liège\n- [city] Brugge\n- [city] Namur\n- [city] Leuven\n- [city] Mons\n- [city] Aalst\n- [inhouse-candidate] Smals\n- [inhouse-candidate] Digitaal Vlaanderen\n- [inhouse-candidate] iMio\n- [inhouse-candidate] CIRB / Paradigm\n- [inhouse-candidate] ETNIC\n- [inhouse-candidate] Digipolis (Antwerpen)\n- [inhouse-candidate] Civadis\n- [inhouse-candidate] Cevi\n- [inhouse-candidate] Informatie Vlaanderen",
+ "answer": [
+  {
+   "entity": "Belgique fédérale (Etat fédéral, FPS BOSA)",
+   "level": "national",
+   "oss_urls": [
+    "https://github.com/Fedict/eid-mw"
+   ],
+   "inhouse": [
+    {
+     "name": "Smals",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Official FPS BOSA GitHub organization URL not confirmed in search results",
+    "Smals legal form, owners, and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Vlaanderen (Flemish Region/Government)",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/DigitaalVlaanderen"
+   ],
+   "inhouse": [
+    {
+     "name": "Digitaal Vlaanderen",
+     "legal_form": "unknown",
+     "owners": "Flemish Government",
+     "url": "unknown",
+     "oss_urls": [
+      "https://github.com/DigitaalVlaanderen"
+     ]
+    }
+   ],
+   "unknown": [
+    "Digitaal Vlaanderen legal form and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Wallonie (Région wallonne)",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "iMio",
+     "legal_form": "SCRL (intercommunale)",
+     "owners": "Walloon local authorities",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Walloon Region official OSS repository URL not confirmed",
+    "iMio official website URL and GitHub organization URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Région de Bruxelles-Capitale",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/urban-brussels"
+   ],
+   "inhouse": [
+    {
+     "name": "CIRB / Paradigm",
+     "legal_form": "unknown",
+     "owners": "Brussels-Capital Region",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "CIRB/Paradigm legal form, official website URL, and OSS repository URL not confirmed in search results",
+    "Whether urban.brussels GitHub account constitutes the region's primary OSS publication channel"
+   ]
+  },
+  {
+   "entity": "Fédération Wallonie-Bruxelles",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "ETNIC",
+     "legal_form": "unknown",
+     "owners": "Fédération Wallonie-Bruxelles",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Fédération Wallonie-Bruxelles official OSS repository URL not confirmed",
+    "ETNIC legal form, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Deutschsprachige Gemeinschaft",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "No OSS publication or in-house IT company identified for the German-speaking Community in search results"
+   ]
+  },
+  {
+   "entity": "Brussels",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "CIRB / Paradigm",
+     "legal_form": "unknown",
+     "owners": "Brussels-Capital Region",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "City of Brussels specific OSS repository URL not confirmed",
+    "CIRB/Paradigm legal form and OSS URL not confirmed"
+   ]
+  },
+  {
+   "entity": "Antwerpen",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Digipolis (Antwerpen)",
+     "legal_form": "unknown",
+     "owners": "City of Antwerp",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Antwerp city official OSS repository URL not confirmed (Antwerp UI mentioned but URL not provided in results)",
+    "Digipolis legal form, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Gent",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "No OSS publication or in-house IT company identified for Ghent in search results"
+   ]
+  },
+  {
+   "entity": "Charleroi",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "iMio",
+     "legal_form": "SCRL (intercommunale)",
+     "owners": "Walloon local authorities",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Charleroi specific OSS URL not confirmed",
+    "iMio OSS URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Liège",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "iMio",
+     "legal_form": "SCRL (intercommunale)",
+     "owners": "Walloon local authorities",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Liège specific OSS URL not confirmed",
+    "iMio OSS URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Brugge",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "No OSS publication or in-house IT company identified for Bruges in search results"
+   ]
+  },
+  {
+   "entity": "Namur",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "iMio",
+     "legal_form": "SCRL (intercommunale)",
+     "owners": "Walloon local authorities",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Namur specific OSS URL not confirmed",
+    "iMio OSS URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Leuven",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "No OSS publication or in-house IT company identified for Leuven in search results"
+   ]
+  },
+  {
+   "entity": "Mons",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "iMio",
+     "legal_form": "SCRL (intercommunale)",
+     "owners": "Walloon local authorities",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Mons specific OSS URL not confirmed",
+    "iMio OSS URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Aalst",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "No OSS publication or in-house IT company identified for Aalst in search results"
+   ]
+  },
+  {
+   "entity": "Smals",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Digitaal Vlaanderen",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/DigitaalVlaanderen"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Legal form and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "iMio",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Official website URL and GitHub organization URL not confirmed in search results (GitHub availability mentioned but URL not provided)"
+   ]
+  },
+  {
+   "entity": "CIRB / Paradigm",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "ETNIC",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Digipolis (Antwerpen)",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and OSS repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Civadis",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Entity not identified in search results; legal form, owners, website, and OSS URL unknown"
+   ]
+  },
+  {
+   "entity": "Cevi",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Entity not identified in search results; legal form, owners, website, and OSS URL unknown"
+   ]
+  },
+  {
+   "entity": "Informatie Vlaanderen",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "This appears to be a former/alternative name for Digitaal Vlaanderen; legal form, owners, and separate OSS URL not confirmed"
+   ]
+  },
+  {
+   "entity": "V-ICT-OR (Vlaamse Ict Organisatie)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and specific OSS repository URLs not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Agentschap Binnenlands Bestuur (ABB) Digiteam",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and specific OSS repository URLs not confirmed in search results (GitHub availability mentioned but URL not provided)"
+   ]
+  },
+  {
+   "entity": "Enabel",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and specific GitHub repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "INBO (Instituut voor Natuur- en Bosonderzoek)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and specific GitHub repository URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Bruxelles Environnement",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://gitlab.com/atelier-cartographique/carto-station"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Perspective.Brussels",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://gitlab.com/atelier-cartographique/carto-station"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "urban.brussels",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://github.com/urban-brussels"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, and official website URL not confirmed in search results"
+   ]
+  },
+  {
+   "entity": "Open Knowledge Belgium",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Legal form, owners, official website URL, and specific OSS repository URLs not confirmed in search results"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+json
+Copy
+Download
+[
+  {
+    "entity": "Republik Österreich (Bund)",
+    "level": "national",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "Bundesrechenzentrum GmbH (BRZ)",
+        "legal_form": "GmbH",
+        "owners": "Republik Österreich (Bund)",
+        "url": "https://www.brz.gv.at",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Zentrale Open-Source-Repository-Plattform des Bundes (z. B. eigenes GitLab/Codeberg) nicht identifiziert",
+      "Ob BRZ selbst öffentlich zugängliche Open-Source-Repositories betreibt, konnte nicht bestätigt werden"
+    ]
+  },
+  {
+    "entity": "Burgenland",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Kein landeseigener IT-Dienstleister mit öffentlich bestätigter Open-Source-Publikation identifiziert",
+      "Burgenland IT GmbH als möglicher Kandidat konnte mangels bestätigter Open-Source-Aktivitäten nicht verifiziert werden"
+    ]
+  },
+  {
+    "entity": "Kärnten",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine offizielle Open-Source-Repository-Präsenz des Landes Kärnten gefunden (AQUArinthia ist ein Drittanbieter-Projekt auf Basis von OGD-Daten, kein Landes-Repository)"
+    ]
+  },
+  {
+    "entity": "Niederösterreich",
+    "level": "region",
+    "oss_urls": [
+      "https://land-noe.at/lenie"
+    ],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "LENIE wird als Open Source auf GitHub bereitgestellt, der konkrete Repository-Link war in den Suchergebnissen nicht direkt abrufbar",
+      "Zuständiger landeseigener IT-Dienstleister nicht identifiziert"
+    ]
+  },
+  {
+    "entity": "Oberösterreich",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Kein offizielles Open-Source-Repository des Landes Oberösterreich identifiziert",
+      "Land Oberösterreich IT als inhouse-candidate erneut zu prüfen"
+    ]
+  },
+  {
+    "entity": "Salzburg",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation des Landes Salzburg identifiziert (plus-mobilitylab ist Universität Salzburg, nicht Landesverwaltung)"
+    ]
+  },
+  {
+    "entity": "Steiermark",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "GRAMM/GRAL ist ein TU-Graz-Projekt mit Beteiligung des Landes Steiermark, jedoch kein direktes Open-Source-Repository der Landesverwaltung"
+    ]
+  },
+  {
+    "entity": "Tirol",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "tiroldem ist ein Universität-Innsbruck-Projekt unter Verwendung von Land-Tirol-Daten, kein Landes-Repository"
+    ]
+  },
+  {
+    "entity": "Vorarlberg",
+    "level": "region",
+    "oss_urls": [
+      "https://github.com/bergwerkgis"
+    ],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "BergWerkGIS ist ein GitHub-Account mit Vorarlberg-bezogenen Open-Source-Projekten (VoGIS-Profil-Tool, VoGIS-Raumplanung), jedoch nicht eindeutig als offizieller Landes-Account bestätigt",
+      "Zuständiger IT-Dienstleister des Landes Vorarlberg nicht identifiziert"
+    ]
+  },
+  {
+    "entity": "Wien",
+    "level": "region",
+    "oss_urls": [
+      "https://oss.wien.gv.at"
+    ],
+    "inhouse": [
+      {
+        "name": "MA 01 – Wien Digital",
+        "legal_form": "Magistratsabteilung (Teil der Stadt Wien)",
+        "owners": "Stadt Wien",
+        "url": "https://digitales.wien.gv.at",
+        "oss_urls": [
+          "https://oss.wien.gv.at"
+        ]
+      }
+    ],
+    "unknown": [
+      "Konkrete GitHub-Organisation der Stadt Wien für eigene Softwareprojekte (über oss.wien.gv.at hinaus) nicht abschließend verifiziert"
+    ]
+  },
+  {
+    "entity": "Wien",
+    "level": "city",
+    "oss_urls": [
+      "https://oss.wien.gv.at"
+    ],
+    "inhouse": [
+      {
+        "name": "MA 01 – Wien Digital",
+        "legal_form": "Magistratsabteilung (Teil der Stadt Wien)",
+        "owners": "Stadt Wien",
+        "url": "https://digitales.wien.gv.at",
+        "oss_urls": [
+          "https://oss.wien.gv.at"
+        ]
+      }
+    ],
+    "unknown": [
+      "WoBahn ist eine Open-Source-App, die städtische Daten nutzt, jedoch nicht notwendigerweise von der Stadt selbst publiziert"
+    ]
+  },
+  {
+    "entity": "Graz",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "ITG Informationstechnik Graz GmbH",
+        "legal_form": "GmbH",
+        "owners": "Stadt Graz (Holding Graz)",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "ITG ist der zentrale IT-Dienstleister der Stadt Graz, eine Open-Source-Publikation konnte jedoch nicht bestätigt werden",
+      "Offizielle Website der ITG nicht in den Suchergebnissen verifiziert"
+    ]
+  },
+  {
+    "entity": "Linz",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Kein städtischer IT-Dienstleister mit Open-Source-Publikation identifiziert"
+    ]
+  },
+  {
+    "entity": "Salzburg",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Salzburg identifiziert"
+    ]
+  },
+  {
+    "entity": "Innsbruck",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Innsbruck identifiziert"
+    ]
+  },
+  {
+    "entity": "Klagenfurt",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Klagenfurt identifiziert"
+    ]
+  },
+  {
+    "entity": "Villach",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Villach identifiziert"
+    ]
+  },
+  {
+    "entity": "Wels",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Wels identifiziert"
+    ]
+  },
+  {
+    "entity": "St. Pölten",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt St. Pölten identifiziert"
+    ]
+  },
+  {
+    "entity": "Dornbirn",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Keine Open-Source-Publikation der Stadt Dornbirn identifiziert"
+    ]
+  },
+  {
+    "entity": "Bundesrechenzentrum (BRZ)",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "Bundesrechenzentrum GmbH (BRZ)",
+        "legal_form": "GmbH",
+        "owners": "Republik Österreich (Bund)",
+        "url": "https://www.brz.gv.at",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "BRZ ist der zentrale IT-Dienstleister des Bundes; eine öffentlich zugängliche Open-Source-Repository-Präsenz (GitHub/GitLab) konnte nicht bestätigt werden",
+      "BRZ nutzt Open-Source-Technologien (z. B. OpenShift, RedHat CoreOS) gemäß Parliamentary Answer, publiziert jedoch offenbar keine eigenen Softwareprojekte unter offener Lizenz"
+    ]
+  },
+  {
+    "entity": "Wien Digital / MA 01",
+    "level": "inhouse-candidate",
+    "oss_urls": [
+      "https://oss.wien.gv.at"
+    ],
+    "inhouse": [
+      {
+        "name": "MA 01 – Wien Digital",
+        "legal_form": "Magistratsabteilung (Teil der Stadt Wien)",
+        "owners": "Stadt Wien",
+        "url": "https://digitales.wien.gv.at",
+        "oss_urls": [
+          "https://oss.wien.gv.at"
+        ]
+      }
+    ],
+    "unknown": [
+      "MA 01 betreibt oss.wien.gv.at als Informationsplattform über eingesetzte OSS; ob eigene Software unter offener Lizenz publiziert wird, ist nicht eindeutig bestätigt"
+    ]
+  },
+  {
+    "entity": "Land Oberösterreich IT",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Ein landeseigener IT-Dienstleister namens 'Land Oberösterreich IT' konnte nicht verifiziert werden",
+      "Keine offizielle Open-Source-Publikation des Landes Oberösterreich identifiziert"
+    ]
+  },
+  {
+    "entity": "KDZ",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "KDZ – Zentrum für Verwaltungsforschung",
+        "legal_form": "Verein",
+        "owners": "unknown (Trägerverein, u. a. Österreichischer Städtebund und Bank Austria als Unterstützer)",
+        "url": "https://www.kdz.eu",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "KDZ verwendet und empfiehlt Open-Source-Software (z. B. MediaWiki, Datencockpit), publiziert jedoch nach verfügbaren Informationen keine eigene Software unter offener Lizenz",
+      "Genaue Eigentümerstruktur des Vereins nicht abschließend verifiziert"
+    ]
+  },
+  {
+    "entity": "Gemeindeinformatik",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "unknown",
+        "legal_form": "unknown",
+        "owners": "unknown",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Der Begriff 'Gemeindeinformatik' ist nicht eindeutig einer bestimmten Organisation zuzuordnen",
+      "Mögliche Kandidaten wie IT-Kommunal oder Gemeindecloud konnten nicht als Open-Source-Publisher bestätigt werden"
+    ]
+  },
+  {
+    "entity": "IT-Kommunal",
+    "level": "inhouse-extra",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "IT-Kommunal",
+        "legal_form": "unknown",
+        "owners": "unknown (kommunaler Sektor, Österreichischer Städtebund nahestehend)",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "IT-Kommunal betreibt die Gemeindecloud und baut den OpenDesk-Testbetrieb für den Städtebund auf, eine eigene Open-Source-Repository-Präsenz konnte jedoch nicht bestätigt werden",
+      "Rechtsform und Eigentümerstruktur nicht verifiziert"
+    ]
+  },
+  {
+    "entity": "LFRZ GmbH (Landesforschungs- und Rechenzentrum)",
+    "level": "inhouse-extra",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "LFRZ GmbH",
+        "legal_form": "GmbH",
+        "owners": "unknown (öffentlicher Sektor, Bundesländer)",
+        "url": "unknown",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "LFRZ betreibt WebGIS-Anwendungen für öffentliche Auftraggeber, eine Open-Source-Publikation konnte nicht bestätigt werden",
+      "Website und Eigentümerstruktur nicht in den Suchergebnissen verifiziert"
+    ]
+  }
+]

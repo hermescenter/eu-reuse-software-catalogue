@@ -1,0 +1,315 @@
+[
+{
+"entity": "Grand-Duché de Luxembourg (Etat)",
+"level": "national",
+"oss_urls": [
+"https://github.com/opendatalu",
+"https://github.com/accessibility-luxembourg"
+],
+"inhouse": [
+{
+"name": "Centre des technologies de l'information de l'État (CTIE)",
+"legal_form": "State administration established by law of 20 April 2009; not a separate commercial company.",
+"owners": "Grand Duchy of Luxembourg; under the authority of the minister responsible for digitalisation.",
+"url": "https://ctie.gouvernement.lu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No independently verified public CTIE open-source organisation account or public repository collection. The CTIE operates https://gitlab.ctie.etat.lu as a shared government GitLab service; its existence does not establish that CTIE itself publishes software under open-source licences.",
+"The opendatalu account is attributed to the Information and Press Service and the Administration du Cadastre et de la Topographie, rather than unambiguously to the entire State.",
+"The accessibility-luxembourg account is attributed to the Information and Press Service."
+]
+},
+{
+"entity": "Luxembourg-Ville",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Ville de Luxembourg – internal IT services",
+"legal_form": "Municipal administration; not a separate legal entity.",
+"owners": "Ville de Luxembourg.",
+"url": "https://www.vdl.lu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Luxembourg City is not listed among SIGI member municipalities in the published membership directory.",
+"No independently verified public open-source organisation account or municipal software repository identified.",
+"The precise name and legal structure of any separate municipal IT operating entity are unknown."
+]
+},
+{
+"entity": "Esch-sur-Alzette",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal, governed by the law of 23 February 2001 and its approved statutes.",
+"owners": "Member municipalities, including Esch-sur-Alzette; governed by delegates representing member municipalities.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified Esch-sur-Alzette municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Differdange",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Differdange.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Dudelange",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Dudelange.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Pétange",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Pétange.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Sanem",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Sanem.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Hesperange",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Hesperange.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Bettembourg",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Bettembourg.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Schifflange",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Schifflange.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "Kayl",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Syndicat intercommunal under Luxembourg communal syndicate legislation.",
+"owners": "Member municipalities, including Kayl.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"No independently verified municipal open-source publishing account identified."
+]
+},
+{
+"entity": "CTIE",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Centre des technologies de l'information de l'État (CTIE)",
+"legal_form": "Government administration established by the law of 20 April 2009; not a société commerciale or independent company.",
+"owners": "Grand Duchy of Luxembourg. Administratively attached to the ministry responsible for digitalisation.",
+"url": "https://ctie.gouvernement.lu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official GitLab service: https://gitlab.ctie.etat.lu",
+"The government GitLab service is confirmed in the national interoperability catalogue, but publicly accessible repositories carrying identifiable open-source licences have not been independently established.",
+"No verified CTIE-specific public GitHub organisation account identified."
+]
+},
+{
+"entity": "SIGI",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+],
+"inhouse": [
+{
+"name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+"legal_form": "Public-law intercommunal syndicate (syndicat intercommunal), established in 1982 and governed by the law of 23 February 2001 and its statutes.",
+"owners": "Participating Luxembourg municipalities. The syndicate is governed by a committee of municipal delegates. Its membership includes 99 municipalities according to its current presentation.",
+"url": "https://www.sigi.lu/",
+"oss_urls": [
+"https://github.com/orgs/Sigi-LU"
+]
+}
+],
+"unknown": [
+"The Luxembourg public-sector open-source organisation register explicitly attributes https://github.com/orgs/Sigi-LU to the Syndicat Intercommunal de Gestion Informatique.",
+"The existence of the organisation account is verified; the current licensing status and maintenance status of every individual repository should be checked separately.",
+"Official legal information: https://www.sigi.lu/aspects-legaux/",
+"Official membership and governance information: https://www.sigi.lu/presentation/organisation/"
+]
+},
+{
+"entity": "Syvicol",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat des Villes et Communes Luxembourgeoises (SYVICOL)",
+"legal_form": "Syndicat de communes governed by the law of 23 February 2001 and its approved statutes.",
+"owners": "Member municipalities of Luxembourg; its statutes identify the municipalities as members. It represents their common interests.",
+"url": "https://www.syvicol.lu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"SYVICOL is a municipal representative and advocacy organisation, not an in-house IT company or communal IT service provider.",
+"Its statutory responsibilities concern representation, consultation, coordination and defence of municipal interests rather than the provision of IT infrastructure or software development services.",
+"No independently verified public open-source software publishing account identified.",
+"Official statutes: https://www.syvicol.lu/fr/syvicol/statuts"
+]
+},
+{
+"entity": "Fondation RESTENA",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Fondation RESTENA",
+"legal_form": "Public-interest foundation (fondation), established by Grand-Ducal decree of 27 July 2000.",
+"owners": "Not a company with shareholders. Founded through the participation of Luxembourg public research and education institutions; its board includes representatives of public ministries and institutions, including CTIE, CGIE and the University of Luxembourg.",
+"url": "https://restena.lu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"National research and education network operator providing connectivity, hosting and security services to public institutions.",
+"Public governance is verified, but a dedicated official open-source software publishing organisation account has not been independently established.",
+"Official governance and foundation information: https://restena.lu/en/presentation"
+]
+},
+{
+"entity": "Centre de gestion informatique de l'éducation (CGIE)",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Centre de gestion informatique de l'éducation (CGIE)",
+"legal_form": "Government administration/resource centre established under Luxembourg legislation; not a separate commercial company.",
+"owners": "Grand Duchy of Luxembourg; administration of the Ministry of Education, Children and Youth.",
+"url": "https://portal.education.lu/cgie/",
+"oss_urls": []
+}
+],
+"unknown": [
+"CGIE develops and operates software and IT platforms for the national education system, but no independently verified public open-source organisation account was identified.",
+"Official organisational description: https://portal.education.lu/cgie/ABOUT-US",
+"CGIE's relationship with RESTENA is operational; RESTENA provides network and related services, not evidence of CGIE ownership."
+]
+}
+]

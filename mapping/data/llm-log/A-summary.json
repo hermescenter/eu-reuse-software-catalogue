@@ -1,0 +1,16 @@
+{
+ "deepseek": {
+  "other_urls_proposed": 13,
+  "forge_urls_proposed": 41,
+  "exists_but_not_owned_or_not_verified": 22,
+  "accepted": 13,
+  "not_existing": 6
+ },
+ "chatgpt": {
+  "forge_urls_proposed": 66,
+  "accepted": 48,
+  "other_urls_proposed": 25,
+  "exists_but_not_owned_or_not_verified": 14,
+  "not_existing": 4
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "model": "deepseek",
+ "date": "2026-12-11",
+ "prompt": "You are helping map public-sector open-source publication in NL. For each entity below (30 items; level in brackets):\n1. Does this body publish software under an open-source licence for reuse (GitHub/GitLab/Codeberg/own forge/national catalogue)? Give official URLs of the organisation/forge account.\n2. Which publicly owned in-house IT company or association (local term: gemeenschappelijke regeling / shared service center / publieke ICT-organisatie) serves it? Name, legal form, owners, website.\n3. Does that company publish open source? URLs.\nFor [inhouse-candidate] items: confirm what the entity is (legal form, owners, website) and its open-source URLs.\nAfter the list, add up to 10 further publicly owned IT companies of NL (national, regional or big-city) that are not in my list, as extra items with level \"inhouse-extra\".\nRules: give only URLs you are confident exist; use \"unknown\" rather than guess; no e-mail addresses or personal data. Answer ONLY as a JSON array, one object per item: {\"entity\":\"\",\"level\":\"\",\"oss_urls\":[],\"inhouse\":[{\"name\":\"\",\"legal_form\":\"\",\"owners\":\"\",\"url\":\"\",\"oss_urls\":[]}],\"unknown\":[]}.\nEntities:\n- [national] Rijksoverheid (Nederland)\n- [region] Drenthe\n- [region] Flevoland\n- [region] Fryslân\n- [region] Gelderland\n- [region] Groningen\n- [region] Limburg\n- [region] Noord-Brabant\n- [region] Noord-Holland\n- [region] Overijssel\n- [region] Utrecht\n- [region] Zeeland\n- [region] Zuid-Holland\n- [city] Amsterdam\n- [city] Rotterdam\n- [city] Den Haag\n- [city] Utrecht\n- [city] Eindhoven\n- [city] Groningen\n- [city] Tilburg\n- [city] Almere\n- [city] Breda\n- [city] Nijmegen\n- [inhouse-candidate] Dimpact\n- [inhouse-candidate] Logius\n- [inhouse-candidate] ICTU\n- [inhouse-candidate] VNG Realisatie\n- [inhouse-candidate] Roxit\n- [inhouse-candidate] SSC-ICT\n- [inhouse-candidate] Belastingdienst IT",
+ "answer": [
+  {
+   "entity": "Rijksoverheid (Nederland)",
+   "level": "national",
+   "oss_urls": [
+    "https://code.overheid.nl",
+    "https://github.com/MinBZK",
+    "https://github.com/ICTU"
+   ],
+   "inhouse": [
+    {
+     "name": "Logius",
+     "legal_form": "Dienst van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK)",
+     "owners": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+     "url": "https://www.logius.nl",
+     "oss_urls": [
+      "https://code.overheid.nl"
+     ]
+    },
+    {
+     "name": "SSC-ICT",
+     "legal_form": "Shared Service Center (rijksbrede ICT-dienstverlener)",
+     "owners": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+     "url": "https://www.ssc-ict.nl",
+     "oss_urls": [
+      "https://github.com/SSC-ICT-Innovatie"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Drenthe",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/Provincie-Drenthe"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Provincie Drenthe heeft geen bevestigde eigen open source publicaties op een officiële forge gevonden in de zoekresultaten."
+   ]
+  },
+  {
+   "entity": "Flevoland",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Flevoland gevonden."
+   ]
+  },
+  {
+   "entity": "Fryslân",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Fryslân gevonden."
+   ]
+  },
+  {
+   "entity": "Gelderland",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Gelderland gevonden."
+   ]
+  },
+  {
+   "entity": "Groningen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Groningen gevonden."
+   ]
+  },
+  {
+   "entity": "Limburg",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/jeannotdamoiseaux/GovChat-NL"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "De gevonden GitHub-repository voor GovChat-NL/LAICA lijkt een persoonlijke of projectmatige publicatie te zijn, niet een officieel provinciaal forge-account."
+   ]
+  },
+  {
+   "entity": "Noord-Brabant",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/Zenmo/Brabant-buurt-serious-game"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "De gevonden repository is ontwikkeld door Zenmo Simulations en TU/e in opdracht van de provincie, niet een eigen provinciale publicatie."
+   ]
+  },
+  {
+   "entity": "Noord-Holland",
+   "level": "region",
+   "oss_urls": [
+    "https://oss.developer.overheid.nl/repositories/d39f028d-9664-4d95-88f9-ec9b582953e5"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Slechts één repository gevonden via het OSS-register; geen bevestigd eigen forge-account."
+   ]
+  },
+  {
+   "entity": "Overijssel",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Overijssel gevonden."
+   ]
+  },
+  {
+   "entity": "Utrecht",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Utrecht gevonden."
+   ]
+  },
+  {
+   "entity": "Zeeland",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Provincie Zeeland gevonden."
+   ]
+  },
+  {
+   "entity": "Zuid-Holland",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/Provincie-Zuid-Holland"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Amsterdam",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/Amsterdam"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor Amsterdam in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Rotterdam",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/Rotterdam"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor Rotterdam in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Den Haag",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/GemeenteDenHaag"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor Den Haag in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Utrecht",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/GemeenteUtrecht"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor de gemeente Utrecht in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Eindhoven",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/GemeenteEindhoven"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor Eindhoven in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Groningen",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/GemeenteGroningen"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen specifieke publieke ICT-organisatie voor de gemeente Groningen in de zoekresultaten bevestigd."
+   ]
+  },
+  {
+   "entity": "Tilburg",
+   "level": "city",
+   "oss_urls": [
+    "https://gitlab.com/virtuele-gemeente-assistent/gem"
+   ],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Gemeente Tilburg publiceert op GitLab, maar een eigen forge-account is niet bevestigd."
+   ]
+  },
+  {
+   "entity": "Almere",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Gemeente Almere gevonden."
+   ]
+  },
+  {
+   "entity": "Breda",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Gemeente Breda gevonden."
+   ]
+  },
+  {
+   "entity": "Nijmegen",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen bevestigde officiële open source repository van Gemeente Nijmegen gevonden."
+   ]
+  },
+  {
+   "entity": "Dimpact",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://www.wimgemeenten.nl"
+   ],
+   "inhouse": [
+    {
+     "name": "Dimpact",
+     "legal_form": "Coöperatieve vereniging (zonder winstoogmerk)",
+     "owners": "40+ Nederlandse gemeenten (o.a. Deventer, Zwolle, Den Bosch, Enschede, Groningen, Haarlemmermeer, Rotterdam)",
+     "url": "https://www.dimpact.nl",
+     "oss_urls": [
+      "https://www.wimgemeenten.nl"
+     ]
+    }
+   ],
+   "unknown": [
+    "Dimpact is een vereniging van gemeenten, geen gemeenschappelijke regeling of shared service center. Open source publicatie betreft met name het WIM-project (Drupal)."
+   ]
+  },
+  {
+   "entity": "Logius",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://code.overheid.nl"
+   ],
+   "inhouse": [
+    {
+     "name": "Logius",
+     "legal_form": "Dienst van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK)",
+     "owners": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+     "url": "https://www.logius.nl",
+     "oss_urls": [
+      "https://code.overheid.nl"
+     ]
+    }
+   ],
+   "unknown": [
+    "Broncode van PLOOI is gepubliceerd op code.overheid.nl, maar een eigen breed open source programma is niet bevestigd."
+   ]
+  },
+  {
+   "entity": "ICTU",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/ICTU"
+   ],
+   "inhouse": [
+    {
+     "name": "ICTU",
+     "legal_form": "Stichting (publieke ICT-organisatie)",
+     "owners": "Ministeries en overheidsorganisaties (opdrachtgevers)",
+     "url": "https://www.ictu.nl",
+     "oss_urls": [
+      "https://github.com/ICTU"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "VNG Realisatie",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/vng-realisatie"
+   ],
+   "inhouse": [
+    {
+     "name": "VNG Realisatie",
+     "legal_form": "Onderdeel van Vereniging van Nederlandse Gemeenten (VNG)",
+     "owners": "Vereniging van Nederlandse Gemeenten",
+     "url": "https://www.vngrealisatie.nl",
+     "oss_urls": [
+      "https://github.com/vng-realisatie"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Roxit",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Roxit",
+     "legal_form": "Commerciële leverancier (onderdeel van Visma)",
+     "owners": "Visma",
+     "url": "https://www.roxit.nl",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Roxit is geen publiek eigendom; het is een commerciële softwareleverancier voor gemeenten."
+   ]
+  },
+  {
+   "entity": "SSC-ICT",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/SSC-ICT-Innovatie"
+   ],
+   "inhouse": [
+    {
+     "name": "SSC-ICT",
+     "legal_form": "Shared Service Center (rijksbrede ICT-dienstverlener)",
+     "owners": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+     "url": "https://www.ssc-ict.nl",
+     "oss_urls": [
+      "https://github.com/SSC-ICT-Innovatie"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Belastingdienst IT",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/belastingdienst"
+   ],
+   "inhouse": [
+    {
+     "name": "Belastingdienst",
+     "legal_form": "Onderdeel van het Ministerie van Financiën",
+     "owners": "Ministerie van Financiën",
+     "url": "https://www.belastingdienst.nl",
+     "oss_urls": [
+      "https://github.com/belastingdienst"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "RegIT",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "RegIT",
+     "legal_form": "Gemeenschappelijke regeling",
+     "owners": "Gemeenten Oldambt, Pekela, Veendam en Westerwolde",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen website of open source publicaties bevestigd."
+   ]
+  },
+  {
+   "entity": "SSC DeSom",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SSC DeSom",
+     "legal_form": "Gemeenschappelijke regeling (Shared Service Center)",
+     "owners": "Deelnemende gemeenten (o.a. Koggenland) en WerkSaam Westfriesland",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen website of open source publicaties bevestigd."
+   ]
+  },
+  {
+   "entity": "Syntrophos",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Syntrophos",
+     "legal_form": "Gemeenschappelijke regeling (Shared Service Center)",
+     "owners": "Gemeenten Nissewaard en Voorne aan Zee",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Geen website of open source publicaties bevestigd."
+   ]
+  }
+ ]
+}
