@@ -33,3 +33,7 @@ Cite only opened URLs; record negatives with the queries tried; no vendor endors
 
 ## 7. Re-running with other LLMs
 Use the prompts in `mapping/prompt-entity.md`; replace the model; append to `llm-log`; run `python3 mapping/summarise.py` to rebuild tables. Differences between models are published, not hidden.
+
+## 8. Resources we could not read (never drop them)
+Every URL that fails (HTTP 403/429/5xx, no response, JS-only rendering, login wall, "n/v" counts) is kept, not discarded. `mapping/build_access_index.py` collects them from all data files into `mapping/data/access-failures.jsonl` and `mapping/ACCESS-FAILURES.md`, with the records that depend on each URL, the reason, what we wanted from it, and every access attempt (`mapping/data/access-checks/`).
+Retry ladder: (1) datacenter, browser user-agent; (2) residential IP; (3) real browser (headless Chrome, datacenter and residential); (4) Internet Archive copy. Record `access_scope`: `ok`, `datacenter_blocked` (readable only from a residential IP: itself a finding about public-sector accessibility), `blocked_everywhere`. Pace: ≥5 s per host, read-only, no CAPTCHA solving, no login. Open items are handed to a later, slower verification pass.
