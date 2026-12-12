@@ -13,167 +13,173 @@ Total URLs: 356. Open: 158.
 | resolved | datacenter_blocked | 11 |
 | resolved | ok | 183 |
 
+What limits access (latest multi-route probe; routes: plain HTTP datacenter/residential, headless Chrome datacenter/residential, real Chrome, Internet Archive):
+
+| limit | URLs |
+|---|---|
+| not-probed | 162 |
+
 Open by country: BE 2, BG 7, CZ 1, DE 8, DK 6, EE 2, ES 9, EU 20, FI 4, FR 9, GR 3, HR 1, HU 3, INT 1, IT 12, LT 10, LV 2, MT 18, NL 10, None 4, PL 2, PT 6, RO 9, SE 1, SI 1, SK 7
 
 ## Open items
 
-| Country | Host | URL | Wanted | Records |
-|---|---|---|---|---|
-| BE | www.imio.be | https://www.imio.be | count entries | 1 |
-| BE | www.west-vlaanderen.be | https://www.west-vlaanderen.be | verify LLM-proposed inhouse | 1 |
-| BG | git.egov.bg | https://git.egov.bg/explore/projects | count/verify catalogue | 1 |
-| BG | git.egov.bg | https://git.egov.bg/ | count entries | 1 |
-| BG | git.egov.bg | https://git.egov.bg/api/v4/topics | topics of the Bulgarian state GitLab | 1 |
-| BG | midt.gov.bg | https://midt.gov.bg/ | verify facts in notes | 1 |
-| BG | www.bait.bg | https://www.bait.bg/ | confirm evidence for this record | 1 |
-| BG | www.basscom.org | https://www.basscom.org/ | confirm evidence for this record | 1 |
-| BG | www.minfin.bg | https://www.minfin.bg/bg/1124 | confirm evidence for this record; verify facts in notes | 1 |
-| CZ | nen.nipez.cz | https://nen.nipez.cz/ | verify facts in notes | 1 |
-| DE | digitalagentur-brandenburg.de | https://digitalagentur-brandenburg.de | verify facts in notes | 1 |
-| DE | frankfurt.de | https://frankfurt.de | verify facts in notes | 1 |
-| DE | gitlab.opencode.de | https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/raw/main/README.md | openDesk README | 1 |
-| DE | gitlab.opencode.de | https://gitlab.opencode.de/api/v4/projects | publiccode.yml (maintenance, isBasedOn, namespace) of every openCoDE directory entry | 1 |
-| DE | gitlab.opencode.de | https://gitlab.opencode.de/api/v4/groups?top_level_only=true | confirm which openCoDE top-level namespaces are organisation groups (offers.jsonl 'openCoDE group' entries are inferred from names) | 1 |
-| DE | www.bmi.bund.de | https://www.bmi.bund.de | verify LLM-proposed initiative | 1 |
-| DE | www.hamburg.de | https://www.hamburg.de/lgv | verify facts in notes | 1 |
-| DE | www.zendis.de | https://www.zendis.de/opendesk | ZenDiS product page for openDesk (component list, operating model) | 1 |
-| DK | digst.dk | https://digst.dk/ | verify facts in notes; confirm evidence for this record | 2 |
-| DK | statens-it.dk | https://statens-it.dk/media/e0ofnsco/sit-a-rsrapport-2020.pdf | confirm evidence for this record | 1 |
-| DK | www.dit.dk | https://www.dit.dk/ | verify facts in notes | 1 |
-| DK | www.ft.dk | https://www.ft.dk/udvalg/udvalgene/forkortelser-tidligere-udvalg/diu/arbejde | verify LLM-proposed initiative | 1 |
-| DK | www.miljoeportal.dk | https://www.miljoeportal.dk/om-danmarks-miljoeportal/ | confirm evidence for this record | 1 |
-| DK | www.ski.dk | https://www.ski.dk/ | verify facts in notes | 1 |
-| EE | www.rit.ee | https://www.rit.ee/ | verify facts in notes | 1 |
-| EE | www.tallinn.ee | https://www.tallinn.ee/en/klastrid/ict-cluster | verify LLM-proposed city | 1 |
-| ES | administracionelectronica.gob.es | https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-funcional | CTT 'área funcional' vocabulary and solutions per area | 1 |
-| ES | administracionelectronica.gob.es | https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-tecnica | CTT 'área técnica' vocabulary and solutions per area | 1 |
-| ES | decide.madrid.es | https://decide.madrid.es/ | verify LLM-proposed city | 1 |
-| ES | forja.rediris.es | https://forja.rediris.es | count entries | 1 |
-| ES | forxa.mancomun.org | https://forxa.mancomun.org/ | count entries | 1 |
-| ES | madrid.es | https://madrid.es/UnidadWeb/Contenidos/Publicaciones/Ayuntamiento/MemoriaIAM/MemoriaIAM2012.pdf | confirm evidence for this record | 1 |
-| ES | www.isdefe.es | https://www.isdefe.es/ | confirm evidence for this record | 1 |
-| ES | www.madrid.es | https://www.madrid.es | verify facts in notes | 1 |
-| ES | www.sandetel.es | https://www.sandetel.es/ | confirm evidence for this record | 1 |
-| EU | api.digitalpublicgoods.net | https://api.digitalpublicgoods.net/dpgs | documented DPG API endpoint | 1 |
-| EU | ccre-cemr.org | https://ccre-cemr.org/who-we-are | confirm evidence for this record | 1 |
-| EU | errin.eu | https://errin.eu/ | verify facts in notes | 1 |
-| EU | eurostack.eu | https://eurostack.eu/ | verify facts in notes | 1 |
-| EU | go-living-in.eu | https://go-living-in.eu/ | verify facts in notes | 1 |
-| EU | interoperable-europe.ec.europa.eu | https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network | verify facts in notes | 1 |
-| EU | joinup.ec.europa.eu | https://joinup.ec.europa.eu/svn/eia/taxonomy/EIRA_SKOS.rdf | official resolvable location of the EIRA SKOS vocabulary referenced by ADMS-AP | 1 |
-| EU | matrix.org | https://matrix.org/ | verify facts in notes | 1 |
-| EU | ngi.eu | https://ngi.eu/about/ | confirm evidence for this record | 1 |
-| EU | ngi.eu | https://ngi.eu/ | verify facts in notes | 1 |
-| EU | okfn.org | https://okfn.org/ | verify facts in notes | 1 |
-| EU | opensource.org | https://opensource.org/ | verify facts in notes | 1 |
-| EU | procuraplus.org | https://procuraplus.org/ | verify facts in notes | 1 |
-| EU | public-buyers-community.ec.europa.eu | https://public-buyers-community.ec.europa.eu/about/big-buyers-working-together | verify facts in notes | 1 |
-| EU | publiccode.eu | https://publiccode.eu/ | verify facts in notes | 1 |
-| EU | www.digitalpublicgoods.net | https://www.digitalpublicgoods.net/ | verify facts in notes | 1 |
-| EU | www.digitalsme.eu | https://www.digitalsme.eu/ | confirm evidence for this record; verify facts in notes | 1 |
-| EU | www.norden.org | https://www.norden.org/en/information/nordic-baltic-co-operation-digitalisation | verify facts in notes | 1 |
-| EU | www.oasis-open.org | https://www.oasis-open.org/ | verify facts in notes | 1 |
-| EU | www.sovereign.tech | https://www.sovereign.tech/ | verify facts in notes | 1 |
-| FI | avoinkoodi.fi | https://avoinkoodi.fi/ | a Finnish functional category vocabulary (none found) | 1 |
-| FI | julkaisut.valtioneuvosto.fi | https://julkaisut.valtioneuvosto.fi/bitstreams/694b33b3-98f0-4314-a352-c0e7138ffd0d/download | verify LLM-proposed initiative | 1 |
-| FI | kehittajille.suomi.fi | https://kehittajille.suomi.fi/ | verify facts in notes | 1 |
-| FI | www.hansel.fi | https://www.hansel.fi/ | verify facts in notes | 1 |
-| FR | atda.fr | https://atda.fr | verify facts in notes | 1 |
-| FR | www.adica.fr | https://www.adica.fr | verify facts in notes | 1 |
-| FR | www.economie.gouv.fr | https://www.economie.gouv.fr/dae/logiciels-libres-un-levier-strategique-pour-une-administration-numerique-souveraine-et-durable | verify LLM-proposed initiative | 1 |
-| FR | www.interieur.gouv.fr | https://www.interieur.gouv.fr | verify facts in notes | 1 |
-| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033205068/2026-11-29 | verify LLM-proposed initiative | 1 |
-| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033205535 | verify LLM-proposed initiative | 1 |
-| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/search/all?query=D323-2-2 | verify LLM-proposed initiative | 1 |
-| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746 | verify LLM-proposed initiative | 1 |
-| FR | www.lyon.fr | https://www.lyon.fr/actualite/action-municipale/la-ville-de-lyon-renforce-sa-souverainete-numerique | verify LLM-proposed city | 1 |
-| GR | mindigital.gr | https://mindigital.gr/ | verify facts in notes | 1 |
-| GR | www.ekt.gr | https://www.ekt.gr/el/faq/15960 | verify LLM-proposed catalogue | 1 |
-| GR | www.ekt.gr | https://www.ekt.gr/ | verify LLM-proposed inhouse | 1 |
-| HR | www.akd.hr | https://www.akd.hr/ | confirm evidence for this record | 1 |
-| HU | dku.hu | https://dku.hu/ | verify facts in notes | 1 |
-| HU | k-monitor.hu | https://k-monitor.hu/ | confirm evidence for this record; verify facts in notes | 1 |
-| HU | kef.gov.hu | http://kef.gov.hu/ | verify facts in notes | 1 |
-| INT | publiccode.directory | https://publiccode.directory | count entries | 1 |
-| IT | agora.regione.veneto.it | http://agora.regione.veneto.it/modules/soluzioni_agora/ | count entries | 1 |
-| IT | crcr.toscana.it | http://crcr.toscana.it/catalogo/list_free_products.php | count entries | 1 |
-| IT | gitlab.com | https://gitlab.com/Provincia-Autonoma-di-Trento | verify LLM-proposed catalogue | 1 |
-| IT | innovazione.regione.campania.it | http://innovazione.regione.campania.it/content/il-catalogo-dei-software-riuso | count entries | 1 |
-| IT | www.arit.it | http://www.arit.it/aree-tematiche/e-government/99-regione-abruzzo-riuso.html | count entries | 1 |
-| IT | www.cefriel.com | https://www.cefriel.com/ | verify LLM-proposed inhouse | 1 |
-| IT | www.celva.it | http://www.celva.it/datapagec.asp?id=316&l=1 | count entries | 1 |
-| IT | www.cisis.it | https://www.cisis.it/ | verify LLM-proposed association | 1 |
-| IT | www.cross.regione.fvg.it | http://www.cross.regione.fvg.it/index.php | count entries | 1 |
-| IT | www.formez.it | https://www.formez.it/ | verify facts in notes | 1 |
-| IT | www.oscat.rete.toscana.it | http://www.oscat.rete.toscana.it/ | count entries | 1 |
-| IT | www.regionedigitale.net | http://www.regionedigitale.net/community-network/approfondimenti/kit-riusolinnovazione-viaggia-in-una-valigetta/view | count entries | 1 |
-| LT | e-tar.lt | https://e-tar.lt/portal/lt/legalActPrint?actualEditionId=cVtHdKbQUs&documentId=b702252048e011efbdaea558de59136c | verify LLM-proposed initiative | 1 |
-| LT | infobalt.lt | https://infobalt.lt/ | verify facts in notes | 1 |
-| LT | kvtc.lrv.lt | https://kvtc.lrv.lt/ | confirm evidence for this record | 1 |
-| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/ | confirm evidence for this record | 1 |
-| LT | vssa.lrv.lt | https://vssa.lrv.lt/ | verify facts in notes; count entries | 3 |
-| LT | vssa.lrv.lt | https://vssa.lrv.lt/en/about-isdc/history-of-the-state-administration-of-information-society-development-in-lithuania/ | confirm evidence for this record | 1 |
-| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/veiklos-sritys/duomenu-atverimo-koordinavimas/atviru-duomenu-portalas/ | verify LLM-proposed inhouse | 1 |
-| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/veiklos-sritys/interneto-svetainiu-prieinamumas/interneto-svetainiu-atitikimo-prieinamumo-reikalavimams-vertinimo-irankiu-sarasas/ | verify LLM-proposed initiative | 1 |
-| LT | www.cpo.lt | https://www.cpo.lt/ | confirm evidence for this record; verify facts in notes | 1 |
-| LT | www.nksc.lt | https://www.nksc.lt/ | verify LLM-proposed inhouse | 1 |
-| LV | www.lps.lv | https://www.lps.lv/ | confirm evidence for this record; verify facts in notes | 1 |
-| LV | www.oecd.org | https://www.oecd.org/en/publications/social-economy-in-europe_12970cca-en/latvia_0b48e771-en.html | verify LLM-proposed association | 1 |
-| MT | contracts.gov.mt | https://contracts.gov.mt/ | confirm evidence for this record | 1 |
-| MT | divizjonitalgvernlokali.gov.mt | https://divizjonitalgvernlokali.gov.mt/en/the-department/monitoringsupport/ | verify LLM-proposed inhouse | 1 |
-| MT | economy.gov.mt | https://economy.gov.mt/digital-decade-roadmap/ | verify LLM-proposed initiative | 1 |
-| MT | mdia.gov.mt | https://mdia.gov.mt/ | confirm evidence for this record | 1 |
-| MT | mdia.gov.mt | https://mdia.gov.mt/news/govtech4all-malta-local-councils-ai-pilot/ | verify LLM-proposed initiative | 1 |
-| MT | mdia.gov.mt | https://mdia.gov.mt/services/local-communities-scheme/ | verify LLM-proposed initiative | 1 |
-| MT | mdia.gov.mt | https://mdia.gov.mt/services/ncvdp/ | verify LLM-proposed initiative | 1 |
-| MT | mdia.gov.mt | https://mdia.gov.mt/national-strategies/ | verify LLM-proposed initiative | 1 |
-| MT | mita.gov.mt | https://mita.gov.mt/ | confirm evidence for this record; verify facts in notes | 3 |
-| MT | mita.gov.mt | https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf | confirm evidence for this record | 2 |
-| MT | mita.gov.mt | https://mita.gov.mt/gmict-awareness-announcements/ | verify LLM-proposed initiative | 1 |
-| MT | mita.gov.mt | https://mita.gov.mt/the-european-blockchain-services-infrastructure-ebsi/ | verify LLM-proposed initiative | 1 |
-| MT | mita.gov.mt | https://mita.gov.mt/wp-content/uploads/2025/10/NationalInteroperabilityFramework_2-1.pdf | verify LLM-proposed initiative | 1 |
-| MT | msdi.data.gov.mt | https://msdi.data.gov.mt/geonetwork | verify LLM-proposed catalogue | 1 |
-| MT | nationalarchives.gov.mt | https://nationalarchives.gov.mt/en/ica-atom/ | verify LLM-proposed catalogue | 1 |
-| MT | opm.gov.mt | https://opm.gov.mt/en/public-bodies/data-governance-unit-dgu/ | verify LLM-proposed inhouse | 1 |
-| MT | portal.data.gov.mt | https://portal.data.gov.mt/ | verify LLM-proposed catalogue | 1 |
-| MT | portal.data.gov.mt | https://portal.data.gov.mt/pdf/Public-Administration-Data-Strategy-2023.pdf | verify LLM-proposed initiative | 1 |
-| NL | componentencatalogus.commonground.nl | https://componentencatalogus.commonground.nl/api/components | Common Ground components API (layer/category vocabulary) | 1 |
-| NL | vng.nl | https://vng.nl/ | verify facts in notes | 1 |
-| NL | vng.nl | https://vng.nl | verify facts in notes | 1 |
-| NL | vng.nl | https://vng.nl/projecten/signalen | verify LLM-proposed association | 1 |
-| NL | www.delta10.nl | https://www.delta10.nl/ | verify LLM-proposed inhouse | 1 |
-| NL | www.delta10.nl | https://www.delta10.nl/solutions/atlas | verify LLM-proposed initiative | 1 |
-| NL | www.delta10.nl | https://www.delta10.nl/solutions/open-formulieren | verify LLM-proposed initiative | 1 |
-| NL | www.kiss-klantcontact.nl | https://www.kiss-klantcontact.nl | verify facts in notes | 1 |
-| NL | www.nevi.nl | https://www.nevi.nl/ | confirm evidence for this record | 1 |
-| NL | www.softwarecatalogus.nl | https://www.softwarecatalogus.nl/ | confirm evidence for this record; count/verify catalogue; count entries; GEMMA Softwarecatalogus: products per referentiecomponent, suppliers and municipal users (counts per unified category; product->component crosswalk) | 3 |
-| None | insse.ro | https://insse.ro/cms/ | retry access | 0 |
-| None | portal.azores.gov.pt | https://portal.azores.gov.pt/ | retry access | 0 |
-| None | www.ekt.gr | https://www.ekt.gr/en | retry access | 0 |
-| None | www.gsis.gr | https://www.gsis.gr/ | retry access | 0 |
-| PL | cuwkatowice.bip.gov.pl | https://cuwkatowice.bip.gov.pl | verify LLM-proposed inhouse | 1 |
-| PL | mojepanstwo.pl | https://mojepanstwo.pl/ | verify facts in notes | 1 |
-| PT | dados.cm-lisboa.pt | https://dados.cm-lisboa.pt/ | verify LLM-proposed city | 1 |
-| PT | dados.cm-lisboa.pt | https://dados.cm-lisboa.pt/dataset/monitorizacao-de-parametros | verify LLM-proposed city | 1 |
-| PT | igfej.justica.gov.pt | https://igfej.justica.gov.pt/ | verify LLM-proposed inhouse | 1 |
-| PT | www.anafre.pt | https://www.anafre.pt/ | confirm evidence for this record; verify facts in notes | 1 |
-| PT | www.cm-lisboa.pt | https://www.cm-lisboa.pt/ | confirm evidence for this record | 1 |
-| PT | www.portodigital.pt | https://www.portodigital.pt/ | verify facts in notes | 1 |
-| RO | amr.ro | https://amr.ro/ | verify facts in notes | 1 |
-| RO | api.github.com | https://api.github.com/users/insse | confirm evidence for this record | 1 |
-| RO | ceata.org | https://ceata.org/ | verify facts in notes | 1 |
-| RO | insse.ro | https://insse.ro/ | verify facts in notes | 1 |
-| RO | onac.gov.ro | https://onac.gov.ro/ | confirm evidence for this record; verify facts in notes | 1 |
-| RO | sgg.gov.ro | https://sgg.gov.ro/1/wp-content/uploads/2024/09/ANEXA-1-13.pdf | verify LLM-proposed initiative | 1 |
-| RO | www.acor.ro | https://www.acor.ro/ | verify facts in notes | 1 |
-| RO | www.dnsc.ro | https://www.dnsc.ro/ | confirm evidence for this record | 1 |
-| RO | www.sts.ro | https://www.sts.ro/ | confirm evidence for this record | 1 |
-| SE | codeberg.org | https://codeberg.org/jordbruksverket | verify LLM-proposed catalogue | 1 |
-| SI | kiberpipa.org | https://kiberpipa.org/ | verify facts in notes | 1 |
-| SK | metais.slovensko.sk | https://metais.slovensko.sk/ | MetaIS register: information-system/project classification vocabulary | 1 |
-| SK | slovensko.digital | https://slovensko.digital/ | verify facts in notes | 1 |
-| SK | www.dcom.sk | https://www.dcom.sk/ | verify facts in notes | 1 |
-| SK | www.eks.sk | https://www.eks.sk/ | verify facts in notes | 1 |
-| SK | www.soit.sk | https://www.soit.sk/ | verify facts in notes | 1 |
-| SK | www.uniamiest.sk | https://www.uniamiest.sk/ | verify facts in notes | 1 |
-| SK | www.zmos.sk | https://www.zmos.sk/ | confirm evidence for this record; verify facts in notes | 1 |
+| Country | Host | URL | Limit | Wanted | Records |
+|---|---|---|---|---|---|
+| BE | www.imio.be | https://www.imio.be | not-probed | count entries | 1 |
+| BE | www.west-vlaanderen.be | https://www.west-vlaanderen.be | not-probed | verify LLM-proposed inhouse | 1 |
+| BG | git.egov.bg | https://git.egov.bg/explore/projects | not-probed | count/verify catalogue | 1 |
+| BG | git.egov.bg | https://git.egov.bg/ | not-probed | count entries | 1 |
+| BG | git.egov.bg | https://git.egov.bg/api/v4/topics | not-probed | topics of the Bulgarian state GitLab | 1 |
+| BG | midt.gov.bg | https://midt.gov.bg/ | not-probed | verify facts in notes | 1 |
+| BG | www.bait.bg | https://www.bait.bg/ | not-probed | confirm evidence for this record | 1 |
+| BG | www.basscom.org | https://www.basscom.org/ | not-probed | confirm evidence for this record | 1 |
+| BG | www.minfin.bg | https://www.minfin.bg/bg/1124 | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| CZ | nen.nipez.cz | https://nen.nipez.cz/ | not-probed | verify facts in notes | 1 |
+| DE | digitalagentur-brandenburg.de | https://digitalagentur-brandenburg.de | not-probed | verify facts in notes | 1 |
+| DE | frankfurt.de | https://frankfurt.de | not-probed | verify facts in notes | 1 |
+| DE | gitlab.opencode.de | https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/raw/main/README.md | not-probed | openDesk README | 1 |
+| DE | gitlab.opencode.de | https://gitlab.opencode.de/api/v4/projects | not-probed | publiccode.yml (maintenance, isBasedOn, namespace) of every openCoDE directory entry | 1 |
+| DE | gitlab.opencode.de | https://gitlab.opencode.de/api/v4/groups?top_level_only=true | not-probed | confirm which openCoDE top-level namespaces are organisation groups (offers.jsonl 'openCoDE group' entries are inferred from names) | 1 |
+| DE | www.bmi.bund.de | https://www.bmi.bund.de | not-probed | verify LLM-proposed initiative | 1 |
+| DE | www.hamburg.de | https://www.hamburg.de/lgv | not-probed | verify facts in notes | 1 |
+| DE | www.zendis.de | https://www.zendis.de/opendesk | not-probed | ZenDiS product page for openDesk (component list, operating model) | 1 |
+| DK | digst.dk | https://digst.dk/ | not-probed | verify facts in notes; confirm evidence for this record | 2 |
+| DK | statens-it.dk | https://statens-it.dk/media/e0ofnsco/sit-a-rsrapport-2020.pdf | not-probed | confirm evidence for this record | 1 |
+| DK | www.dit.dk | https://www.dit.dk/ | not-probed | verify facts in notes | 1 |
+| DK | www.ft.dk | https://www.ft.dk/udvalg/udvalgene/forkortelser-tidligere-udvalg/diu/arbejde | not-probed | verify LLM-proposed initiative | 1 |
+| DK | www.miljoeportal.dk | https://www.miljoeportal.dk/om-danmarks-miljoeportal/ | not-probed | confirm evidence for this record | 1 |
+| DK | www.ski.dk | https://www.ski.dk/ | not-probed | verify facts in notes | 1 |
+| EE | www.rit.ee | https://www.rit.ee/ | not-probed | verify facts in notes | 1 |
+| EE | www.tallinn.ee | https://www.tallinn.ee/en/klastrid/ict-cluster | not-probed | verify LLM-proposed city | 1 |
+| ES | administracionelectronica.gob.es | https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-funcional | not-probed | CTT 'área funcional' vocabulary and solutions per area | 1 |
+| ES | administracionelectronica.gob.es | https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-tecnica | not-probed | CTT 'área técnica' vocabulary and solutions per area | 1 |
+| ES | decide.madrid.es | https://decide.madrid.es/ | not-probed | verify LLM-proposed city | 1 |
+| ES | forja.rediris.es | https://forja.rediris.es | not-probed | count entries | 1 |
+| ES | forxa.mancomun.org | https://forxa.mancomun.org/ | not-probed | count entries | 1 |
+| ES | madrid.es | https://madrid.es/UnidadWeb/Contenidos/Publicaciones/Ayuntamiento/MemoriaIAM/MemoriaIAM2012.pdf | not-probed | confirm evidence for this record | 1 |
+| ES | www.isdefe.es | https://www.isdefe.es/ | not-probed | confirm evidence for this record | 1 |
+| ES | www.madrid.es | https://www.madrid.es | not-probed | verify facts in notes | 1 |
+| ES | www.sandetel.es | https://www.sandetel.es/ | not-probed | confirm evidence for this record | 1 |
+| EU | api.digitalpublicgoods.net | https://api.digitalpublicgoods.net/dpgs | not-probed | documented DPG API endpoint | 1 |
+| EU | ccre-cemr.org | https://ccre-cemr.org/who-we-are | not-probed | confirm evidence for this record | 1 |
+| EU | errin.eu | https://errin.eu/ | not-probed | verify facts in notes | 1 |
+| EU | eurostack.eu | https://eurostack.eu/ | not-probed | verify facts in notes | 1 |
+| EU | go-living-in.eu | https://go-living-in.eu/ | not-probed | verify facts in notes | 1 |
+| EU | interoperable-europe.ec.europa.eu | https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network | not-probed | verify facts in notes | 1 |
+| EU | joinup.ec.europa.eu | https://joinup.ec.europa.eu/svn/eia/taxonomy/EIRA_SKOS.rdf | not-probed | official resolvable location of the EIRA SKOS vocabulary referenced by ADMS-AP | 1 |
+| EU | matrix.org | https://matrix.org/ | not-probed | verify facts in notes | 1 |
+| EU | ngi.eu | https://ngi.eu/about/ | not-probed | confirm evidence for this record | 1 |
+| EU | ngi.eu | https://ngi.eu/ | not-probed | verify facts in notes | 1 |
+| EU | okfn.org | https://okfn.org/ | not-probed | verify facts in notes | 1 |
+| EU | opensource.org | https://opensource.org/ | not-probed | verify facts in notes | 1 |
+| EU | procuraplus.org | https://procuraplus.org/ | not-probed | verify facts in notes | 1 |
+| EU | public-buyers-community.ec.europa.eu | https://public-buyers-community.ec.europa.eu/about/big-buyers-working-together | not-probed | verify facts in notes | 1 |
+| EU | publiccode.eu | https://publiccode.eu/ | not-probed | verify facts in notes | 1 |
+| EU | www.digitalpublicgoods.net | https://www.digitalpublicgoods.net/ | not-probed | verify facts in notes | 1 |
+| EU | www.digitalsme.eu | https://www.digitalsme.eu/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| EU | www.norden.org | https://www.norden.org/en/information/nordic-baltic-co-operation-digitalisation | not-probed | verify facts in notes | 1 |
+| EU | www.oasis-open.org | https://www.oasis-open.org/ | not-probed | verify facts in notes | 1 |
+| EU | www.sovereign.tech | https://www.sovereign.tech/ | not-probed | verify facts in notes | 1 |
+| FI | avoinkoodi.fi | https://avoinkoodi.fi/ | not-probed | a Finnish functional category vocabulary (none found) | 1 |
+| FI | julkaisut.valtioneuvosto.fi | https://julkaisut.valtioneuvosto.fi/bitstreams/694b33b3-98f0-4314-a352-c0e7138ffd0d/download | not-probed | verify LLM-proposed initiative | 1 |
+| FI | kehittajille.suomi.fi | https://kehittajille.suomi.fi/ | not-probed | verify facts in notes | 1 |
+| FI | www.hansel.fi | https://www.hansel.fi/ | not-probed | verify facts in notes | 1 |
+| FR | atda.fr | https://atda.fr | not-probed | verify facts in notes | 1 |
+| FR | www.adica.fr | https://www.adica.fr | not-probed | verify facts in notes | 1 |
+| FR | www.economie.gouv.fr | https://www.economie.gouv.fr/dae/logiciels-libres-un-levier-strategique-pour-une-administration-numerique-souveraine-et-durable | not-probed | verify LLM-proposed initiative | 1 |
+| FR | www.interieur.gouv.fr | https://www.interieur.gouv.fr | not-probed | verify facts in notes | 1 |
+| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033205068/2026-11-29 | not-probed | verify LLM-proposed initiative | 1 |
+| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033205535 | not-probed | verify LLM-proposed initiative | 1 |
+| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/search/all?query=D323-2-2 | not-probed | verify LLM-proposed initiative | 1 |
+| FR | www.legifrance.gouv.fr | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746 | not-probed | verify LLM-proposed initiative | 1 |
+| FR | www.lyon.fr | https://www.lyon.fr/actualite/action-municipale/la-ville-de-lyon-renforce-sa-souverainete-numerique | not-probed | verify LLM-proposed city | 1 |
+| GR | mindigital.gr | https://mindigital.gr/ | not-probed | verify facts in notes | 1 |
+| GR | www.ekt.gr | https://www.ekt.gr/el/faq/15960 | not-probed | verify LLM-proposed catalogue | 1 |
+| GR | www.ekt.gr | https://www.ekt.gr/ | not-probed | verify LLM-proposed inhouse | 1 |
+| HR | www.akd.hr | https://www.akd.hr/ | not-probed | confirm evidence for this record | 1 |
+| HU | dku.hu | https://dku.hu/ | not-probed | verify facts in notes | 1 |
+| HU | k-monitor.hu | https://k-monitor.hu/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| HU | kef.gov.hu | http://kef.gov.hu/ | not-probed | verify facts in notes | 1 |
+| INT | publiccode.directory | https://publiccode.directory | not-probed | count entries | 1 |
+| IT | agora.regione.veneto.it | http://agora.regione.veneto.it/modules/soluzioni_agora/ | not-probed | count entries | 1 |
+| IT | crcr.toscana.it | http://crcr.toscana.it/catalogo/list_free_products.php | not-probed | count entries | 1 |
+| IT | gitlab.com | https://gitlab.com/Provincia-Autonoma-di-Trento | not-probed | verify LLM-proposed catalogue | 1 |
+| IT | innovazione.regione.campania.it | http://innovazione.regione.campania.it/content/il-catalogo-dei-software-riuso | not-probed | count entries | 1 |
+| IT | www.arit.it | http://www.arit.it/aree-tematiche/e-government/99-regione-abruzzo-riuso.html | not-probed | count entries | 1 |
+| IT | www.cefriel.com | https://www.cefriel.com/ | not-probed | verify LLM-proposed inhouse | 1 |
+| IT | www.celva.it | http://www.celva.it/datapagec.asp?id=316&l=1 | not-probed | count entries | 1 |
+| IT | www.cisis.it | https://www.cisis.it/ | not-probed | verify LLM-proposed association | 1 |
+| IT | www.cross.regione.fvg.it | http://www.cross.regione.fvg.it/index.php | not-probed | count entries | 1 |
+| IT | www.formez.it | https://www.formez.it/ | not-probed | verify facts in notes | 1 |
+| IT | www.oscat.rete.toscana.it | http://www.oscat.rete.toscana.it/ | not-probed | count entries | 1 |
+| IT | www.regionedigitale.net | http://www.regionedigitale.net/community-network/approfondimenti/kit-riusolinnovazione-viaggia-in-una-valigetta/view | not-probed | count entries | 1 |
+| LT | e-tar.lt | https://e-tar.lt/portal/lt/legalActPrint?actualEditionId=cVtHdKbQUs&documentId=b702252048e011efbdaea558de59136c | not-probed | verify LLM-proposed initiative | 1 |
+| LT | infobalt.lt | https://infobalt.lt/ | not-probed | verify facts in notes | 1 |
+| LT | kvtc.lrv.lt | https://kvtc.lrv.lt/ | not-probed | confirm evidence for this record | 1 |
+| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/ | not-probed | confirm evidence for this record | 1 |
+| LT | vssa.lrv.lt | https://vssa.lrv.lt/ | not-probed | verify facts in notes; count entries | 3 |
+| LT | vssa.lrv.lt | https://vssa.lrv.lt/en/about-isdc/history-of-the-state-administration-of-information-society-development-in-lithuania/ | not-probed | confirm evidence for this record | 1 |
+| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/veiklos-sritys/duomenu-atverimo-koordinavimas/atviru-duomenu-portalas/ | not-probed | verify LLM-proposed inhouse | 1 |
+| LT | vssa.lrv.lt | https://vssa.lrv.lt/lt/veiklos-sritys/interneto-svetainiu-prieinamumas/interneto-svetainiu-atitikimo-prieinamumo-reikalavimams-vertinimo-irankiu-sarasas/ | not-probed | verify LLM-proposed initiative | 1 |
+| LT | www.cpo.lt | https://www.cpo.lt/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| LT | www.nksc.lt | https://www.nksc.lt/ | not-probed | verify LLM-proposed inhouse | 1 |
+| LV | www.lps.lv | https://www.lps.lv/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| LV | www.oecd.org | https://www.oecd.org/en/publications/social-economy-in-europe_12970cca-en/latvia_0b48e771-en.html | not-probed | verify LLM-proposed association | 1 |
+| MT | contracts.gov.mt | https://contracts.gov.mt/ | not-probed | confirm evidence for this record | 1 |
+| MT | divizjonitalgvernlokali.gov.mt | https://divizjonitalgvernlokali.gov.mt/en/the-department/monitoringsupport/ | not-probed | verify LLM-proposed inhouse | 1 |
+| MT | economy.gov.mt | https://economy.gov.mt/digital-decade-roadmap/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mdia.gov.mt | https://mdia.gov.mt/ | not-probed | confirm evidence for this record | 1 |
+| MT | mdia.gov.mt | https://mdia.gov.mt/news/govtech4all-malta-local-councils-ai-pilot/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mdia.gov.mt | https://mdia.gov.mt/services/local-communities-scheme/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mdia.gov.mt | https://mdia.gov.mt/services/ncvdp/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mdia.gov.mt | https://mdia.gov.mt/national-strategies/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mita.gov.mt | https://mita.gov.mt/ | not-probed | confirm evidence for this record; verify facts in notes | 3 |
+| MT | mita.gov.mt | https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf | not-probed | confirm evidence for this record | 2 |
+| MT | mita.gov.mt | https://mita.gov.mt/gmict-awareness-announcements/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mita.gov.mt | https://mita.gov.mt/the-european-blockchain-services-infrastructure-ebsi/ | not-probed | verify LLM-proposed initiative | 1 |
+| MT | mita.gov.mt | https://mita.gov.mt/wp-content/uploads/2025/10/NationalInteroperabilityFramework_2-1.pdf | not-probed | verify LLM-proposed initiative | 1 |
+| MT | msdi.data.gov.mt | https://msdi.data.gov.mt/geonetwork | not-probed | verify LLM-proposed catalogue | 1 |
+| MT | nationalarchives.gov.mt | https://nationalarchives.gov.mt/en/ica-atom/ | not-probed | verify LLM-proposed catalogue | 1 |
+| MT | opm.gov.mt | https://opm.gov.mt/en/public-bodies/data-governance-unit-dgu/ | not-probed | verify LLM-proposed inhouse | 1 |
+| MT | portal.data.gov.mt | https://portal.data.gov.mt/ | not-probed | verify LLM-proposed catalogue | 1 |
+| MT | portal.data.gov.mt | https://portal.data.gov.mt/pdf/Public-Administration-Data-Strategy-2023.pdf | not-probed | verify LLM-proposed initiative | 1 |
+| NL | componentencatalogus.commonground.nl | https://componentencatalogus.commonground.nl/api/components | not-probed | Common Ground components API (layer/category vocabulary) | 1 |
+| NL | vng.nl | https://vng.nl/ | not-probed | verify facts in notes | 1 |
+| NL | vng.nl | https://vng.nl | not-probed | verify facts in notes | 1 |
+| NL | vng.nl | https://vng.nl/projecten/signalen | not-probed | verify LLM-proposed association | 1 |
+| NL | www.delta10.nl | https://www.delta10.nl/ | not-probed | verify LLM-proposed inhouse | 1 |
+| NL | www.delta10.nl | https://www.delta10.nl/solutions/atlas | not-probed | verify LLM-proposed initiative | 1 |
+| NL | www.delta10.nl | https://www.delta10.nl/solutions/open-formulieren | not-probed | verify LLM-proposed initiative | 1 |
+| NL | www.kiss-klantcontact.nl | https://www.kiss-klantcontact.nl | not-probed | verify facts in notes | 1 |
+| NL | www.nevi.nl | https://www.nevi.nl/ | not-probed | confirm evidence for this record | 1 |
+| NL | www.softwarecatalogus.nl | https://www.softwarecatalogus.nl/ | not-probed | confirm evidence for this record; count/verify catalogue; count entries; GEMMA Softwarecatalogus: products per referentiecomponent, suppliers and municipal users (counts per unified category; product->component crosswalk) | 3 |
+| None | insse.ro | https://insse.ro/cms/ | not-probed | retry access | 0 |
+| None | portal.azores.gov.pt | https://portal.azores.gov.pt/ | not-probed | retry access | 0 |
+| None | www.ekt.gr | https://www.ekt.gr/en | not-probed | retry access | 0 |
+| None | www.gsis.gr | https://www.gsis.gr/ | not-probed | retry access | 0 |
+| PL | cuwkatowice.bip.gov.pl | https://cuwkatowice.bip.gov.pl | not-probed | verify LLM-proposed inhouse | 1 |
+| PL | mojepanstwo.pl | https://mojepanstwo.pl/ | not-probed | verify facts in notes | 1 |
+| PT | dados.cm-lisboa.pt | https://dados.cm-lisboa.pt/ | not-probed | verify LLM-proposed city | 1 |
+| PT | dados.cm-lisboa.pt | https://dados.cm-lisboa.pt/dataset/monitorizacao-de-parametros | not-probed | verify LLM-proposed city | 1 |
+| PT | igfej.justica.gov.pt | https://igfej.justica.gov.pt/ | not-probed | verify LLM-proposed inhouse | 1 |
+| PT | www.anafre.pt | https://www.anafre.pt/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| PT | www.cm-lisboa.pt | https://www.cm-lisboa.pt/ | not-probed | confirm evidence for this record | 1 |
+| PT | www.portodigital.pt | https://www.portodigital.pt/ | not-probed | verify facts in notes | 1 |
+| RO | amr.ro | https://amr.ro/ | not-probed | verify facts in notes | 1 |
+| RO | api.github.com | https://api.github.com/users/insse | not-probed | confirm evidence for this record | 1 |
+| RO | ceata.org | https://ceata.org/ | not-probed | verify facts in notes | 1 |
+| RO | insse.ro | https://insse.ro/ | not-probed | verify facts in notes | 1 |
+| RO | onac.gov.ro | https://onac.gov.ro/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
+| RO | sgg.gov.ro | https://sgg.gov.ro/1/wp-content/uploads/2024/09/ANEXA-1-13.pdf | not-probed | verify LLM-proposed initiative | 1 |
+| RO | www.acor.ro | https://www.acor.ro/ | not-probed | verify facts in notes | 1 |
+| RO | www.dnsc.ro | https://www.dnsc.ro/ | not-probed | confirm evidence for this record | 1 |
+| RO | www.sts.ro | https://www.sts.ro/ | not-probed | confirm evidence for this record | 1 |
+| SE | codeberg.org | https://codeberg.org/jordbruksverket | not-probed | verify LLM-proposed catalogue | 1 |
+| SI | kiberpipa.org | https://kiberpipa.org/ | not-probed | verify facts in notes | 1 |
+| SK | metais.slovensko.sk | https://metais.slovensko.sk/ | not-probed | MetaIS register: information-system/project classification vocabulary | 1 |
+| SK | slovensko.digital | https://slovensko.digital/ | not-probed | verify facts in notes | 1 |
+| SK | www.dcom.sk | https://www.dcom.sk/ | not-probed | verify facts in notes | 1 |
+| SK | www.eks.sk | https://www.eks.sk/ | not-probed | verify facts in notes | 1 |
+| SK | www.soit.sk | https://www.soit.sk/ | not-probed | verify facts in notes | 1 |
+| SK | www.uniamiest.sk | https://www.uniamiest.sk/ | not-probed | verify facts in notes | 1 |
+| SK | www.zmos.sk | https://www.zmos.sk/ | not-probed | confirm evidence for this record; verify facts in notes | 1 |
