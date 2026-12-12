@@ -4,7 +4,7 @@ Status 2026-12-11. Rule (METHODOLOGY §4): each entity must be queried with at l
 
 | Group | Countries | Done | Missing |
 |---|---|---|---|
-| A | DE AT NL BE LU FR | ChatGPT, DeepSeek (partial: 8-9 of 12 files at last check) | Gemini, Mistral; group still being merged |
+| A | DE AT NL BE LU FR | ChatGPT, DeepSeek | Gemini, Mistral (unreachable) |
 | B | IT ES PT MT CY GR | ChatGPT | Gemini (unreachable), DeepSeek, Mistral, others |
 | C | SE DK FI EE LV LT IE PL CZ SK HU SI HR RO BG | ChatGPT + GitHub org search | Gemini (unreachable), DeepSeek, Mistral, others |
 
