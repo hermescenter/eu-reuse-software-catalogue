@@ -59,6 +59,14 @@ for f in glob.glob(str(ROOT / "mapping" / "*" / "unreadable.json")):
     for u in json.loads(Path(f).read_text("utf-8")):
         add(u["url"], Path(f).parent.name + "/unreadable.json", None, None, u.get("country"), u.get("reason", ""), u.get("wanted", "read source"))
 
+cand = D / "llm-sweep-candidates.jsonl"
+if cand.exists():
+    for l in cand.read_text("utf-8").splitlines():
+        c = json.loads(l) if l.strip() else None
+        if c and c.get("url") and c.get("access_scope") in ("blocked_everywhere", "datacenter_blocked"):
+            add(c["url"], "llm-sweep-candidates.jsonl", None, c.get("name"), c.get("country"), f"LLM-proposed ({', '.join(c.get('proposed_by', []))}); dc={c.get('http_dc')} res={c.get('http_res')}", "verify LLM-proposed " + str(c.get("kind")))
+            rows[c["url"].rstrip(".")]["checks"].append({"method": "sweep_verify", "access_scope": c["access_scope"], "http_dc": c.get("http_dc"), "http_res": c.get("http_res"), "checked": c.get("checked")})
+
 for f in sorted(glob.glob(str(D / "access-checks" / "*.json"))):
     for c in json.loads(Path(f).read_text("utf-8")):
         u = c["url"].rstrip(".")
