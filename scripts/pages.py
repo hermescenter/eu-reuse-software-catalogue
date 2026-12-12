@@ -46,7 +46,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up}en/"><span class="logo">OS<sup>1st</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/catalogues/">Catalogues</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a></nav>
+<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/catalogues/">Catalogues</a><a href="{up}en/mapping/">Mapping</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
@@ -229,4 +229,42 @@ def catalogues_page(cat: dict, en: dict, avail: list[str], modified: str) -> tup
                        "spatialCoverage": {"@type": "Place", "name": "European Union"},
                        "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/catalogues.json"},
                                         {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{BASE}/api/catalogues.csv"}]}])
+    return shell(title, desc, url, 2, body, en, avail, ld), title, desc, url
+
+
+def mapping_page(ents: list[dict], en: dict, avail: list[str], modified: str) -> tuple[str, str, str, str]:
+    """Render the regional/city/in-house open-source publication map from mapping/data/entities-*.jsonl."""
+    url = f"{BASE}/en/mapping/"
+    title = "Who publishes open source? Regions, cities and in-house IT companies in the EU | Open Source First"
+    by: dict[str, dict] = {}
+    for x in ents:
+        c = by.setdefault(x["country"], {"n": 0, "pub": 0, "cand": 0, "inh": 0, "inh_pub": 0})
+        c["n"] += 1
+        c["pub"] += x["oss_status"] == "publishes" and x["level"] != "inhouse"
+        c["cand"] += x["oss_status"] == "candidate"
+        if x["level"] == "inhouse":
+            c["inh"] += 1
+            c["inh_pub"] += x["oss_status"] == "publishes"
+    tot = {k: sum(v[k] for v in by.values()) for k in ("n", "pub", "cand", "inh", "inh_pub")}
+    desc = (f"{tot['n']} public bodies and in-house IT companies mapped across {len(by)} countries; {tot['pub']} administrations and {tot['inh_pub']} in-house companies "
+            "with verified open-source publication. Method reproducible with any LLM; unverified claims are not published as fact.")
+    tbl = table(["Country", "Entities", "Publish OSS (verified)", "Candidates", "In-house companies", "…publishing OSS"],
+                [[e(k), v["n"], v["pub"], v["cand"], v["inh"], v["inh_pub"]] for k, v in sorted(by.items())] +
+                [["<strong>Total</strong>", tot["n"], tot["pub"], tot["cand"], tot["inh"], tot["inh_pub"]]])
+    pubs = sorted((x for x in ents if x["oss_status"] == "publishes"), key=lambda x: (x["country"], x["level"], x["name"]))
+    def links(x):
+        return " ".join(f'<a href="{e(u)}" rel="noopener">{e(u.split("//")[-1])}</a>' for u in x.get("forge_urls", [])[:3])
+    rows = table(["Country", "Level", "Body", "Forge / catalogue"], [[e(x["country"]), e(x["level"]), e(x["name"]), links(x)] for x in pubs])
+    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Mapping</nav>'
+            '<h1>Who publishes open source for reuse?</h1><p class="lead">National governments, regions, the largest cities and publicly owned in-house IT companies in the EU, '
+            f'with evidence of open-source publication. Data: <a href="{BASE}/api/mapping.json">JSON</a> · <a href="{REPO}/blob/main/mapping/METHODOLOGY.md" rel="noopener">methodology</a> (repeatable with other LLMs). '
+            'Agent-compiled, pending human review. <em>No result</em> is a research gap, not proof of absence; LLM-proposed links count only after being opened and checked.</p>'
+            f'<h2>Summary by country</h2>{tbl}<h2>Verified publishers</h2>{rows}'
+            f'<h2>Limits</h2><p>Only ChatGPT (and DeepSeek in part) could be used so far; other LLMs are queued (<a href="{REPO}/blob/main/mapping/LLM-REVIEW-TODO.md" rel="noopener">task list</a>). '
+            'City lists for some countries are estimates and need checking against official statistics.</p>')
+    ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Mapping", url)], avail,
+               extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Open-source publication by EU public administrations and in-house IT companies",
+                       "description": desc, "url": url, "license": LICENSE, "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#org"},
+                       "publisher": {"@id": f"{BASE}/#org"}, "spatialCoverage": {"@type": "Place", "name": "European Union"},
+                       "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/mapping.json"}]}])
     return shell(title, desc, url, 2, body, en, avail, ld), title, desc, url

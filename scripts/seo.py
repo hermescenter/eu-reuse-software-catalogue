@@ -143,6 +143,7 @@ Publisher: Hermes Center for Transparency and Digital Human Rights. Research sna
 - [English reference edition]({BASE}/en/) · [Markdown]({BASE}/en/index.md)
 - [Changelog]({BASE}/en/changelog/) · [Atom feed]({BASE}/changelog.atom)
 - [Catalogues of reusable open-source software in EU public administrations]({BASE}/en/catalogues/) · [Markdown]({BASE}/en/catalogues/index.md) · [JSON]({BASE}/api/catalogues.json) · [CSV]({BASE}/api/catalogues.csv)
+- [Who publishes open source? Regions, cities and in-house IT companies]({BASE}/en/mapping/) · [Markdown]({BASE}/en/mapping/index.md) · [JSON]({BASE}/api/mapping.json)
 
 ## Structured data (JSON)
 
