@@ -1,0 +1,544 @@
+{
+ "source_url": "https://technologie.deutschland-stack.gov.de/data/full.json",
+ "page": "https://technologie.deutschland-stack.gov.de/",
+ "fetched": "2026-12-12",
+ "note": "Deutschland-Stack Tech-Stack Landkarte (CNCF landscape instrument): layers Zugang / Plattform / Betrieb / Infrastruktur with subcategories; items are standards and technologies, not functional applications.",
+ "layers": {
+  "Plattform/KI": [
+   {
+    "name": "Agent Network Protocol",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Agent-User Interaction Protocol (AG-UI)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Agent-to-Agent Protocol",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Angel-ML",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Axolotl",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Haystack",
+    "dstype": "Standard"
+   },
+   {
+    "name": "HuggingFace Transformers",
+    "dstype": "Standard"
+   },
+   {
+    "name": "LangGraph",
+    "dstype": "Standard"
+   },
+   {
+    "name": "MLflow",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Model Context Protocol (MCP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open Neural Network Exchange",
+    "dstype": "Standard"
+   },
+   {
+    "name": "PromptFlow",
+    "dstype": "Standard"
+   },
+   {
+    "name": "PyTorch",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Pyro",
+    "dstype": "Standard"
+   },
+   {
+    "name": "RAGFlow",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Robot Framework",
+    "dstype": "Standard"
+   },
+   {
+    "name": "TensorFlow",
+    "dstype": "Standard"
+   },
+   {
+    "name": "spaCy",
+    "dstype": "Standard"
+   }
+  ],
+  "Plattform/LowCode": [
+   {
+    "name": "Appsmith",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Budibase",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Joget",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Node-RED",
+    "dstype": "Standard"
+   },
+   {
+    "name": "n8n",
+    "dstype": "Standard"
+   }
+  ],
+  "Plattform/Daten": [
+   {
+    "name": "Comma-Separated Values (CSV)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Data Catalog Vocabulary (DCAT)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Extensible Markup Language (XML)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "JavaScript Object Notation (JSON)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Markdown (MD)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open Archives Initiative Protocol for Metadata Harvesting",
+    "dstype": "Standard"
+   },
+   {
+    "name": "PostgreSQL",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Resource Description Framework (RDF)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "YAML Ain't Markup Language",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Cassandra",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Chroma",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Comprehensive Knowledge Archive Network (CKAN)",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "CouchDB",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "HBase",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "MariaDB",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Milvus",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "MongoDB",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "MySQL Server",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "NQdrant",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Neo4J",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Piveau",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Scylla",
+    "dstype": "Technologie"
+   }
+  ],
+  "Plattform/Integration": [
+   {
+    "name": "GraphQL",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Kubernetes",
+    "dstype": "Standard"
+   },
+   {
+    "name": "OpenAPI",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Simple Object Access Protocol",
+    "dstype": "Standard"
+   },
+   {
+    "name": "general-purpose Remote Procedure Calls",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Contour",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Docker Swarm",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Emissary Ingress",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Envoy Proxy",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Istio",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Kong",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "NGINX",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Nomad",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "OpenShift Origin (OKD)",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Portainer",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Rancher",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Representational State Transfer",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Traefik",
+    "dstype": "Technologie"
+   }
+  ],
+  "Betrieb/Sicherheit": [
+   {
+    "name": "Advanced Encryption Standard",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Elliptic Curve Integrated Encryption Scheme",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Kerberos",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Module Lattice Based Key Encapsulation Mechanism",
+    "dstype": "Standard"
+   },
+   {
+    "name": "One-Time Password (OTP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open Authorization (OAuth)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open ID Connect (OIDC)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Rivest–Shamir–Adleman",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Secure Hash Algorithm",
+    "dstype": "Standard"
+   }
+  ],
+  "Betrieb/Entwicklung": [
+   {
+    "name": "Angular",
+    "dstype": "Standard"
+   },
+   {
+    "name": "CSS",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Flutter",
+    "dstype": "Standard"
+   },
+   {
+    "name": "JavaScript (ECMA Script)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "NextJS",
+    "dstype": "Standard"
+   },
+   {
+    "name": "React",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Selenium",
+    "dstype": "Standard"
+   },
+   {
+    "name": "C++",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Go",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Java",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "PHP",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Python",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "R",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Rust",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Swift",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "TypeScript",
+    "dstype": "Technologie"
+   }
+  ],
+  "Infrastruktur/Anschluss": [
+   {
+    "name": "Bluetooth",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Ethernet",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Mobilfunk",
+    "dstype": "Standard"
+   },
+   {
+    "name": "WiFi",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Glasfaser",
+    "dstype": "Technologie"
+   }
+  ],
+  "Infrastruktur/Verteilung": [
+   {
+    "name": "Border Gateway Protocol (BGP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Domain Name System (DNS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Dynamic Host Configuration Protocol (DHCP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Internal Gateway Protocols (IGP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Internet Protocol Security (IPSec)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Media Access Control (MAC)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Multiprotocol Label Switching (MPLS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open Internet Exchange Point (IXP OIX-1)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Open Shortest Path First (OSPF)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "SD-WAN Service Attributes and Service Framework (MEF)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Segment Routing (SR)",
+    "dstype": "Standard"
+   }
+  ],
+  "Infrastruktur/Transport": [
+   {
+    "name": "File Transfer Protocol über TLS (FTPS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Hypertext Transfer Protocol (HTTP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Internet Message Access Protocol Secure (IMAPS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Internet Protocol Version 6 (IPv6)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "JSON Web Tokens (JWT)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Messaging Layer Security (MLS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Quick UDP Internet Connections (QUIC)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Session Initiation Protocol (SIP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Simple Mail Transfer Protocol Secure (SMTPS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Transmission Control Protocol (TCP)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "Transport Layer Security (TLS)",
+    "dstype": "Standard"
+   },
+   {
+    "name": "User Datagram Protocol (UDP)",
+    "dstype": "Standard"
+   }
+  ],
+  "Zugang/Native Apps": [
+   {
+    "name": "Android",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "iOS",
+    "dstype": "Technologie"
+   }
+  ],
+  "Zugang/Browser": [
+   {
+    "name": "Blink",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Gecko",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "WebKit",
+    "dstype": "Technologie"
+   }
+  ],
+  "Betrieb/Inbetriebnahme": [
+   {
+    "name": "GitHub Actions",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "GitLab",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Jenkins",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "OpenKruise",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "Spinnaker",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "circleCI",
+    "dstype": "Technologie"
+   },
+   {
+    "name": "flux",
+    "dstype": "Technologie"
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "registry_api": "https://app.digitalpublicgoods.net/api/dpgs",
+ "dpi_collection": "https://github.com/DPGAlliance/dpg-standard/blob/main/collections/dpgs-for-dpi/README.md",
+ "fetched": "2026-12-12",
+ "note": "Digital Public Goods registry: 'categories' is the DPG type; functional classification only through SDGs (field 'sectors' empty for all records). The DPGs-for-DPI collection defines five DPI domains.",
+ "n_dpgs": 259,
+ "types": {
+  "Open Software": 204,
+  "Open Data": 32,
+  "Open Content": 21,
+  "Open AI Model": 3,
+  "Open AI System": 1
+ },
+ "sdgs": {
+  "SDG3": 91,
+  "SDG9": 80,
+  "SDG16": 63,
+  "SDG4": 54,
+  "SDG17": 50,
+  "SDG8": 44,
+  "SDG10": 44,
+  "SDG13": 36,
+  "SDG1": 35,
+  "SDG11": 32,
+  "SDG2": 32,
+  "SDG5": 25,
+  "SDG12": 23,
+  "SDG15": 22,
+  "SDG6": 20,
+  "SDG7": 8,
+  "SDG14": 7
+ },
+ "dpi_domains": [
+  "Digital Identity",
+  "Digital Payments",
+  "Data Exchange",
+  "Foundational Registries",
+  "Trust Infrastructure"
+ ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "url": "https://www.softwarecatalogus.nl/",
+  "country": "NL",
+  "reason": "HTTP 403 from datacenter IP (also /api/)",
+  "wanted": "GEMMA Softwarecatalogus: products per referentiecomponent, suppliers and municipal users (counts per unified category; product->component crosswalk)",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/",
+  "country": "NL",
+  "reason": "no response (connection failed, curl 000)",
+  "wanted": "Common Ground componentencatalogus: components per Common Ground layer and GEMMA referentiecomponent",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/api/components",
+  "country": "NL",
+  "reason": "no response (connection failed, curl 000)",
+  "wanted": "Common Ground components API (layer/category vocabulary)",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-funcional",
+  "country": "ES",
+  "reason": "solution list rendered client-side (only navigation in HTML)",
+  "wanted": "CTT 'área funcional' vocabulary and solutions per area",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-tecnica",
+  "country": "ES",
+  "reason": "solution list rendered client-side (only navigation in HTML)",
+  "wanted": "CTT 'área técnica' vocabulary and solutions per area",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://git.egov.bg/api/v4/topics",
+  "country": "BG",
+  "reason": "HTTP 403",
+  "wanted": "topics of the Bulgarian state GitLab",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://api.digitalpublicgoods.net/dpgs",
+  "country": "EU",
+  "reason": "no response (curl 000); the registry data were read from https://app.digitalpublicgoods.net/api/dpgs instead",
+  "wanted": "documented DPG API endpoint",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://metais.slovensko.sk/",
+  "country": "SK",
+  "reason": "JavaScript application shell only (1.2 KB HTML), no data without a browser",
+  "wanted": "MetaIS register: information-system/project classification vocabulary",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://joinup.ec.europa.eu/svn/eia/taxonomy/EIRA_SKOS.rdf",
+  "country": "EU",
+  "reason": "HTTP 301 (legacy Joinup SVN URL still referenced by ADMS-AP 2.01 dct:type); EIRA v7.0.0 SKOS read from https://github.com/CarTool-EC/EIRA instead",
+  "wanted": "official resolvable location of the EIRA SKOS vocabulary referenced by ADMS-AP",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://www.zendis.de/opendesk",
+  "country": "DE",
+  "reason": "HTTP 404",
+  "wanted": "ZenDiS product page for openDesk (component list, operating model)",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/raw/main/README.md",
+  "country": "DE",
+  "reason": "web raw URL returned an HTML page (bot check) instead of the file; README read through the GitLab API instead",
+  "wanted": "openDesk README",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://gitlab.opencode.de/api/v4/projects",
+  "country": "DE",
+  "reason": "HTTP 429 (unauthenticated API throttle, 60 requests per period) while reading publiccode.yml of openCoDE directory entries; categories of these entries were read from the directory detail pages instead",
+  "wanted": "publiccode.yml (maintenance, isBasedOn, namespace) of every openCoDE directory entry",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ },
+ {
+  "url": "https://avoinkoodi.fi/",
+  "country": "FI",
+  "reason": "readable, but lists are by government level (valtionhallinto, kunnat, opetusala) without functional categories",
+  "wanted": "a Finnish functional category vocabulary (none found)",
+  "checked": "2026-12-12",
+  "record": "mapping/taxonomy (taxonomy pass)"
+ }
+]

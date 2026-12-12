@@ -1,0 +1,15 @@
+{
+ "source_url": "https://lasuite.numerique.gouv.fr/",
+ "fetched": "2026-12-12",
+ "operator_statement": "LaSuite est opérée par la DINUM à partir de briques open-source",
+ "products": {
+  "Tchap": "messagerie instantanée sécurisée de l'État",
+  "Visio": "réunions en ligne (visioconférence)",
+  "FranceTransfert": "envoi de fichiers volumineux",
+  "Messagerie": "adresse mail pro",
+  "Fichiers": "centraliser et partager des fichiers",
+  "Docs": "éditeur de texte collaboratif",
+  "Grist": "tableur collaboratif / bases de données",
+  "Assistant IA": "IA intégrée (transcription, résumé, reformulation)"
+ }
+}

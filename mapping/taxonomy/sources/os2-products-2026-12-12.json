@@ -1,0 +1,223 @@
+{
+ "source_url": "https://www.os2.eu/os2-it-loesninger",
+ "fetched": "2026-12-12",
+ "note": "OS2 product portfolio (Aktive produkter, OS2-projekter, Vedligeholdes); excerpt = first characters of each product page (e-mail addresses removed). Card labels shown on the portfolio page for projects: os2adgang=Identitets- og adgangsstyring, os2ai=AI-platform, os2aiheatcontrol=Varmestyring, os2agora=Høringsportal, os2planco2=Beregningsværktøj, os2samtale=Kommunikationsplatform, os2skole=Alternativt digitalt set-up, os2fri=Samlet program for digital handlefrihed, os2template=Skabelonløsning på tværs af kontorpakker.",
+ "products": [
+  {
+   "product": "os2adgang",
+   "url": "https://www.os2.eu/os2adgang",
+   "title": "OS2adgang | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "OS2-projekt under udvikling Gå direkte til OS2adgang's GitHub Kontakt [email removed] for at tilkendegive din interesse eller stille spørgsmål."
+  },
+  {
+   "product": "os2agora",
+   "url": "https://www.os2.eu/os2agora",
+   "title": "OS2agora | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "OS2agora: Høringsportal til fællesoffentligt brug OS2agora, også kendt som Høringsportalen i Københavns Kommune, er en del af OS2's projektportefølje. Myndigheder kan tage del i arbejdet og blive en del af projektet allerede nu. Har du spørgsmål? Skriv til [email removed] og kom i kontakt med arbejdsgruppen bag. I 6. udgave af Magasin for Åbenhed og fællesoffentlig digitalisering præsenterer vi OS"
+  },
+  {
+   "product": "os2ai",
+   "url": "https://www.os2.eu/os2ai",
+   "title": "OS2ai | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "En åben og fælles AI-platform til [hele] den offentlige sektor Én fælles, open source-platform med fælles governance, delte omkostninger og fuld ejerskabskontrol. Denne side er til dig, der arbejder i en offentlig myndighed (primært kommuner og regioner), som allerede er tilsluttet OS2ai-fællesskabet eller er interesseret i at blive det. Du kan bl.a. læse om baggrunden og ambitionen for OS2ai, for"
+  },
+  {
+   "product": "os2aiheatcontrol",
+   "url": "https://www.os2.eu/os2aiheatcontrol",
+   "title": "OS2 styrker digitaliseringen i det offentlige Danmark",
+   "excerpt": "OS2aiheatcontrol - fremtidens varmestyring Hurtige genveje Se Infomateriale | Tilmeld maillisten | Tag mig til filarkivet Her på siden får du et hurtigt overblik over OS2AIHeatControl – fra fundraising og produktets værdi til konkret viden om varmestyring med AI og energibesparelser i praksis. ---- NYT-NYT-NYT! En række kommuner har tilsammen rejst 3.000.000 kroner til OS2aiHeatControl. Målet er n"
+  },
+  {
+   "product": "os2autoproces",
+   "url": "https://www.os2.eu/os2autoproces",
+   "title": "OS2autoproces | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "​Bliv hurtigere ved at samarbejde om idéer og deling af automatiseringsegnede processer Sæt system i jeres projektledelse af RPA og andre automatiseringer eller bliv inspireret og bidrag til andres. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Dig der arbejder med at automatisere manuelle arbejdsgange, som f.eks. refundering af"
+  },
+  {
+   "product": "os2borgerpc",
+   "url": "https://www.os2.eu/os2borgerpc",
+   "title": "OS2borgerPC | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Beskyt jeres borgere imod datatyveri, på offentligt tilgængelige computere Hvorfor? OS2borgerPC eliminerer risikoen for datatyveri, på de computere I stiller til rådighed på biblioteker, i borgerservice eller andre borgervendte rum. I de forkerte hænder kan en ikke sikret offentlig computer, danne grundlag for datatyveri. For hvem? Dig der arbejder på biblioteker eller i borgerserviceafdelinger, h"
+  },
+  {
+   "product": "os2compliance",
+   "url": "https://www.os2.eu/os2compliance",
+   "title": "OS2compliance | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Skab compliance med få klik og stort overblik OS2Compliance er et ISMS-system udviklet specielt til kommuner og offentlige myndigheder Brugervenlighed , overblik og så få klik, som muligt , er blandt de elementer, der har stået øverst på listen under udvikling af produktet. Udviklet for og med kommuner i Danmark. Nem opgave-oprettelse Du kan til hver en tid oprette opgaver i systemet, på tværs af "
+  },
+  {
+   "product": "os2cprbroker",
+   "url": "https://www.os2.eu/os2cprbroker",
+   "title": "OS2cprbroker | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Bliv og forbliv GDPR-compliant og se persondata i realtid CPR-datalager, der gør det hurtigere og billigere at tilgå CPR-data og som kan stå i stedet for jeres andre lokale kilder. Målgruppen Alle der arbejder med CPR-data Du får: Sporbarhed af data Få hjælp til at overholde GDPR i forhold til sporbarhed og sletbarhed af persondata. Data warehouses Levering af historiske personstamdata til eventue"
+  },
+  {
+   "product": "os2dagsorden",
+   "url": "https://www.os2.eu/os2dagsorden",
+   "title": "OS2dagsorden | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Få papirløse møder, uafhængigt af platforme og styresystemer Dagsordner og referater der skal skrives og printes. Spar tid, besvær og papir med OS2dagsorden. Målgruppen Alle der står for mødedagsordner og/eller referater. Du får: Mere tid Tid til andre opgaver ved at digitalisere processen fra dagsorden til referat. Sikkerhed Sikkerhed i håndteringen af følsomme persondata. Talepapir, noter og del"
+  },
+  {
+   "product": "os2display",
+   "url": "https://www.os2.eu/os2display",
+   "title": "OS2display | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Styrk jeres visuelle formidling af information til borgere og medarbejdere Hvorfor? OS2display gør det let og billigt for jer at producere, publicere og administrere indhold til infoskærme. Det være sig internt til medarbejdere eller eksternt til borgere i de offentlige rum. Systemet kan bruges på alle skærme og projektorer, med en netværksforbindelse. For hvem? For dig der administrer infoskærme "
+  },
+  {
+   "product": "os2faktor",
+   "url": "https://www.os2.eu/os2faktor",
+   "title": "OS2faktor | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Få ekstra sikkerhed i jeres login Få en samlet sikkerhedsløsning, der håndterer alle aspekterne omkring udstedelse, anvendelse og vedligehold af NSIS-compliant erhvervsidentiteter (i overensstemmelse med National Standard for Identiteters Sikringsniveauer). (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Alle medarbejdere og særli"
+  },
+  {
+   "product": "os2fleetoptimiser",
+   "url": "https://www.os2.eu/os2fleetoptimiser",
+   "title": "OS2fleetoptimiser",
+   "excerpt": "Velkommen til FleetOptimiser! Et fællesoffentligt produktfællesskab i OS2 FleetOptimiser er en klimateknologi, som understøtter optimering og omstilling af køretøjsflåden i offentlige myndigheder ved hjælp af kunstig intelligens og visualisering af data. Værktøjet er målrettet Fleet Managers, kørselskoordinatorer, datakonsulenter mfl., og kan bruges til at simulere på mange forskellige typer kørse"
+  },
+  {
+   "product": "os2flytjord",
+   "url": "https://www.os2.eu/os2flytjord",
+   "title": "OS2flytjord | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Gør arbejdsgangen med en jordflytning nemmest mulig for alle i en jordflytningssag Brug OS2flytjord til hele arbejdsgangen i et jordflytningsprojekt. Fra opstart, hvor du har brug for at undersøge reglerne, til at anmelde jordflytningen til kommunen og til at modtage en godkendelse. Du kan endda lave opslag i relevante databaser, f.eks. Danmarks Miljøportal. (Er du allerede anvender eller ønsker a"
+  },
+  {
+   "product": "os2forms",
+   "url": "https://www.os2.eu/os2forms",
+   "title": "OS2forms",
+   "excerpt": "Automatiserede selvbetjeningsløsninger, der kan tilpasses lokale forhold og indeholde flows Hvorfor? Selvbetjeningsløsninger gør borgere og medarbejdere mere selvhjulpne. Dertil sparer automatisering tid og styrker kvaliteten. OS2forms rummer uendelige anvendelsesmuligheder, og er et billigt og formbart alternativ til lignende produkter på markedet. For hvem? Dig der arbejder med offentlig selvbet"
+  },
+  {
+   "product": "os2fri",
+   "url": "https://www.os2.eu/os2fri",
+   "title": "OS2fri | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "OS2’s fælles program, der styrker digital handlefrihed gennem åbne og genbrugelige løsninger. Kort fortalt OS2fri samler tre konkrete initiativer under ét program: OS2skole , OS2borgerPC og OS2admPC . Programmet sætter retning og skaber fælles principper, så løsningerne kan udvikles og genbruges på tværs. Formål: Styrke digital handlefrihed i det offentlige gennem open source. Hvordan: Fælles prin"
+  },
+  {
+   "product": "os2indberetning",
+   "url": "https://www.os2.eu/os2indberetning",
+   "title": "OS2indberetning, nem indberetning af kørsel og ferie",
+   "excerpt": "Gør det nemmere at indberette ferie eller kørsel Indberet på kørsel og ferie farten igennem en webapplikation eller apps til iOS og Android. Løsningen gør processerne enklere og mindsker manuelt papirarbejde for medarbejdere og ledere. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Dig, der sidder med administration og dig, der h"
+  },
+  {
+   "product": "os2iot",
+   "url": "https://www.os2.eu/os2iot",
+   "title": "OS2iot | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Tag ejerskab over jeres IoT-data Hvorfor? Få mere værdi ud af jeres sensordata med IoT-netværksserveren OS2iot uden at bruge mere tid. Saml al sensordata uanset transmissionstype og standardisér det, så det kan sammenlignes og bruges til at løse jeres forretningsbehov. For hvem? Dig, der arbejder med Internet of Things (IoT), Smart City, datastrategi eller databaseret ledelse i din organisation. D"
+  },
+  {
+   "product": "os2kitos",
+   "url": "https://www.os2.eu/os2kitos",
+   "title": "OS2kitos | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Overblik over IT-systemporteføljen Se video: Hvad kan man i OS2 Kitos? Nyheder & blogs Få nyhedsbrevet Kommunernes IT-Overbliks System Analyser og dokumenter din kommunes it-portefølje med OS2 KITOS og få en mere strategisk, forretningsmæssig og arkitekturmæssig beslutningsproces. Allerede medlem? Brug filarkivet Målgruppen Dig der ønsker overblik over kommunens it-systemportefølje, kontrakter, sn"
+  },
+  {
+   "product": "os2kle",
+   "url": "https://www.os2.eu/os2kle",
+   "title": "OS2kle | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Få en maskinlæsbar version af KLE Spar tid og ressourcer uden manuel KLE-opmærkning af digitale dokumenter, sager, mails og data. Det beskytter personfølsomme oplysninger, når posten passerer igennem færrest hænder muligt. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Dig, der står for hovedpostkassen og ønsker at spare tid på p"
+  },
+  {
+   "product": "os2korrespondance",
+   "url": "https://www.os2.eu/os2korrespondance",
+   "title": "OS2korrespondance | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "- gør det muligt for kommuner at kommunikere sikkert og digitalt med læger og hospitaler via MedCom Samarbejde om børn og unge i psykisk mistrivsel Alle kommuner skal tilbyde et lettilgængeligt behandlingstilbud til børn og unge i psykisk mistrivsel. Her kan OS2korrespondance anvendes til sikker digital kommunikation med praktiserende læger og hospitaler. Det sikrer hurtig udveksling af relevante "
+  },
+  {
+   "product": "os2kravmotor",
+   "url": "https://www.os2.eu/os2kravmotor",
+   "title": "OS2kravmotor | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Brug kravkataloget til den tekniske dialog mellem leverandøren og kommune/region inden et it-indkøb Bliv bedre til at stille ikke-funktionelle krav i en kravspecifikation f.eks. krav til sikkerhed, integrationer, dokumentering eller infrastruktur. (Er du allerede anvender eller ønsker at blive det, kan du finde dokumenter i links i bunden af siden) Målgruppen Indkøbere, systemarkitekter, digitalis"
+  },
+  {
+   "product": "os2loop",
+   "url": "https://www.os2.eu/os2loop",
+   "title": "OS2loop | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Styrk videndelingen på tværs Find alle de relevante vejledninger og få svar på dine spørgsmål i værktøjet, hvor alle hjælper alle. Målgruppen Dig i fagområder, som ønsker at understøtte og vejlede til korrekte arbejdsprocesser. Du får: Vejledninger og spørgsmål i én Find de relevante vejledninger og få svar på dine spørgsmål i værktøjet OS2loop. Søgbare dokumenter Opret modulære og søgbare dokumen"
+  },
+  {
+   "product": "os2mo",
+   "url": "https://www.os2.eu/os2mo",
+   "title": "OS2mo | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Skab overblik med en autoritativ kilde for organisations-hierarki og medarbejdere Nyheder om OS2mo Tilmeld nyhedsbrev Gør organisationsforandringer og medarbejderoprettelser enkelt og stringent. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter længere nede på siden) Vil du se korte videoer om OS2mo? Her Målgruppen: Dig, der er leder eller arbejder med IdM og au"
+  },
+  {
+   "product": "os2nectar",
+   "url": "https://www.os2.eu/os2nectar",
+   "title": "OS2nectar | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Vedligeholdes OS2nectar er ikke længere under aktiv udvikling, men er stadig tilgængelig og kan bruges. I OS2-fællesskabet er dette kendetegnet ved, at der er få anvendere af løsningen, og fokus er på vedligeholdelse for dem, der har løsningen i drift. Der er ofte ingen formel organisering og ingen formel aftale om økonomi mellem anvenderne og OS2. Slip for tidskrævende arbejdsgange: Se alle relev"
+  },
+  {
+   "product": "os2opendatadk",
+   "url": "https://www.os2.eu/os2opendatadk",
+   "title": "OS2opendatadk | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "En open data platform med lav barriere for udstilling OS2opendatadk gør det let at tilgængeliggøre offentlige data for styrket samarbejde, genbrug af data og innovation. Besøg opendata.dk platformen Hvorfor OS2opendatadk OS2opendatadk er en open data-platform for nye typer af offentlige data og data, der ikke allerede udstilles på andre platforme. Jo tidligere data udstilles, jo hurtigere kan data"
+  },
+  {
+   "product": "os2planco2",
+   "url": "https://www.os2.eu/os2planco2",
+   "title": "OS2planCo2 | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "​Et CO2-beregningsværktøj for planlæggere PlanCO2 giver planlæggere et værktøj til at arbejde med scenarier for klimapåvirkningen i de tidlige faser af lokalplanlægningen Informerer planlæggere og politikere om lokalplaners klimapåvirkning Sammenligner klimapåvirkningen for forskellige scenarier for planlægningen Understøtter kommunernes klimamål konkret i lokalplanlægningen PlanCO2 gør arbejdet m"
+  },
+  {
+   "product": "os2rollekatalog",
+   "url": "https://www.os2.eu/os2rollekatalog",
+   "title": "OS2rollekatalog - brugerstyring og rolletildeling",
+   "excerpt": "Et system til at styre og godkende roller og rettigheder for medarbejdere og ledere på tværs af it-systemer i en kommune OS2rollekatalog er for jer, der gerne vil have en brugervenlig løsning til styring og godkendelse af roller og rettigheder. Løsningen sikrer at medarbejdere og ledere får de rigtige roller og rettigheder til kommunens it-systemer. Roller og rettigheder kan gives på enhed, indivi"
+  },
+  {
+   "product": "os2samtale",
+   "url": "https://www.os2.eu/os2samtale",
+   "title": "OS2samtale | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Er du en del af et projekt eller produkt, der bruger OS2samtale? Så kan du blive oprettet på platformen. Klik her og se hvordan. Få adgang til OS2samtale OS2's egen kommunikations-platform OS2samtale er en struktureret kommunikationsplatform, som understøtter samarbejde på tværs af OS2. Den gør vidensdeling let, overskuelig og fokuseret, så vi kan samarbejde smidigt og vidensbaseret i hele medlems"
+  },
+  {
+   "product": "os2skadesokonomi",
+   "url": "https://www.os2.eu/os2skadesokonomi",
+   "title": "OS2-SkadesØkonomi",
+   "excerpt": "Beregn ​ selv skaderne efter oversvømmelse - og brug det i klima- og kommuneplanen OS2-SkadesØkonomi giver kommunerne mulighed for selv at beregne skadesomkostningerne på 10 forskellige temaer, fx bygninger, trafik, landbrug, turisme, mm. Kommunens egne Klima- og GIS-eksperter får fuld kontrol, transparens og dokumentation for beregninger, som lægges til grund for investeringer i klimatilpasning. "
+  },
+  {
+   "product": "os2skole",
+   "url": "https://www.os2.eu/os2skole",
+   "title": "OS2skole | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Skolen skal eje sin digitale fremtid OS2skole giver kommuner og skoler kontrollen tilbage med en fællesejet digital skoleplatform. OS2skole skal beskytte børnenes data og styrke tilliden til skolens digitale miljø OS2skole gør det muligt at tilpasse skoleplatformen til de pædagogiske og didaktiske behov OS2skoles platform bruger kendte it-løsninger, der allerede anvendes i Europa OS2skole skal sik"
+  },
+  {
+   "product": "os2skoledata",
+   "url": "https://www.os2.eu/os2skoledata",
+   "title": "OS2skoledata | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Håndter livscyklus for brugerstamdata om skolens elever og lærere Styr stamdata som brugerkonti og gruppemedlemsskaber for ansatte og elever igennem en simpel brugergrænseflade. Målgruppen Dig der står for datasikkerhed og brugerstamdata på en skole. Du får: Data samlet ét sted Ét sted at opdatere data inkl. oprettelse, nedlukning og flytning af stamdata samt vedligehold af rettigheder. Styr på da"
+  },
+  {
+   "product": "os2sofd",
+   "url": "https://www.os2.eu/os2sofd",
+   "title": "OS2sofd - styr på autoritative data",
+   "excerpt": "Organisationens fundament for data og identiteter OS2sofd er en central løsning, der samler og styrer organisationens autoritative organisationsdata og håndterer processer omkring bruger- og adgangsstyring. Med en mange-mastere-én-sandhed model, fuld historik over alle ændringer og fleksible integrationer danner OS2sofd grundlaget for sikker, konsistent og automatiseret data- og identitetsstyring "
+  },
+  {
+   "product": "os2sync",
+   "url": "https://www.os2.eu/os2sync",
+   "title": "OS2sync | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Synkroniser lokale organisationsdata til KOMBITs Fælleskommunale Støttesystem Organisation Sæt hastigheden på synkroniseringen til Støttesystem Organisation op og minimere fejl ved manuelle indtastninger. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Dig, der arbejder på i it- og digitaliseringsafdelingen og pt. manuelt eller la"
+  },
+  {
+   "product": "os2template",
+   "url": "https://www.os2.eu/os2template",
+   "title": "os2template | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "PROJEKT · INTERESSEINDSAMLING OS2template – en fælles åben skabelonløsning på tværs af kontorpakker Flere kommuner undersøger i dag alternativer til Microsofts kontorpakke og arbejder med forskellige kombinationer af Microsoft 365, lokale løsninger og åbne kontorpakker. OS2 undersøger derfor interessen for at udvikle OS2template som en fælles open source-løsning til skabeloner og fraser. 31 kommun"
+  },
+  {
+   "product": "os2udoglaer",
+   "url": "https://www.os2.eu/os2udoglaer",
+   "title": "OS2udoglær | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Vis undervisnings- og læringsforløb for børn og unge til pædagoger og lærere Alle kan blive en ildsjæl og give børn og unge uforglemmelige oplevelser, når aktiviteter er synlige på samme platform. (Er du allerede anvender eller ønsker at blive det, kan du finde links til dokumenter i bunden af siden) Målgruppen Lærere og pædagoger der søger en inspirationsplatform til at planlægge aktiviteter uden"
+  },
+  {
+   "product": "os2valghalla",
+   "url": "https://www.os2.eu/os2valghalla",
+   "title": "OS2valghalla | OS2 – Offentligt digitaliseringsfællesskab",
+   "excerpt": "Gør valgafviklingen nemmere med et samlet system til at rekruttere og håndtere bemandingen Hvorfor? Få ét system til at rekruttere og håndtere tilforordnede, valgstyrere, medarbejdere og andre deltagere, der skal til for at afvikle et valg. På den måde bliver rekrutteringen nemt klaret, så du kan koncentrere dig om vigtigere opgaver i en travl proces. For hvem? OS2valghalla er et værktøj for de me"
+  }
+ ]
+}

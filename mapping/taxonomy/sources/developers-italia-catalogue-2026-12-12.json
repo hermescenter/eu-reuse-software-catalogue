@@ -1,0 +1,7085 @@
+{
+ "source_url": "https://api.developers.italia.it/v1/software",
+ "publishers_url": "https://api.developers.italia.it/v1/publishers",
+ "fetched": "2026-12-12",
+ "note": "Developers Italia catalogue (publiccode.yml harvested). Active software entries; publisher = organisation description from /v1/publishers (e-mail addresses removed).",
+ "n_software": 613,
+ "categories": {
+  "data-visualization": 122,
+  "data-collection": 112,
+  "document-management": 88,
+  "data-analytics": 86,
+  "content-management": 65,
+  "digital-citizenship": 59,
+  "application-development": 57,
+  "workflow-management": 53,
+  "geographic-information-systems": 49,
+  "business-process-management": 48,
+  "communications": 45,
+  "collaboration": 41,
+  "erp": 32,
+  "it-development": 29,
+  "office": 26,
+  "website-builder": 26,
+  "procurement": 23,
+  "event-management": 21,
+  "customer-service-and-support": 20,
+  "web-collaboration": 20,
+  "knowledge-management": 17,
+  "accounting": 15,
+  "e-signature": 14,
+  "digital-asset-management": 14,
+  "budgeting": 13,
+  "it-security": 13,
+  "payment-gateway": 12,
+  "compliance-management": 12,
+  "email-management": 11,
+  "crm": 11,
+  "identity-management": 11,
+  "financial-reporting": 10,
+  "warehouse-management": 9,
+  "design": 9,
+  "employee-management": 9,
+  "survey": 9,
+  "task-management": 8,
+  "it-management": 8,
+  "billing-and-invoicing": 8,
+  "business-intelligence": 8,
+  "hr": 8,
+  "help-desk": 8,
+  "instant-messaging": 8,
+  "fleet-management": 7,
+  "predictive-analysis": 7,
+  "contact-management": 7,
+  "it-service-management": 7,
+  "resource-management": 7,
+  "time-management": 6,
+  "email-marketing": 6,
+  "web-conferencing": 5,
+  "inventory-management": 5,
+  "service-desk": 5,
+  "productivity-suite": 5,
+  "mobile-payment": 5,
+  "e-commerce": 5,
+  "seo": 5,
+  "appointment-scheduling": 5,
+  "feedback-and-reviews-management": 5,
+  "cad": 5,
+  "online-booking": 5,
+  "learning-management-system": 4,
+  "taxes-management": 4,
+  "it-asset-management": 4,
+  "facility-management": 4,
+  "cloud-management": 4,
+  "project-management": 4,
+  "agile-project-management": 3,
+  "enterprise-project-management": 3,
+  "whistleblowing": 3,
+  "online-community": 3,
+  "integrated-library-system": 3,
+  "video-conferencing": 3,
+  "other": 3,
+  "educational-content": 2,
+  "translation": 2,
+  "network-management": 2,
+  "call-center-management": 2,
+  "grant-management": 2,
+  "sales-management": 2,
+  "blog": 2,
+  "graphic-design": 2,
+  "applicant-tracking": 2,
+  "visitor-management": 2,
+  "project-collaboration": 2,
+  "design-system": 2,
+  "regulations-and-directives": 2,
+  "video-editing": 1,
+  "time-tracking": 1,
+  "test-management": 1,
+  "social-media-management": 1,
+  "real-estate-management": 1,
+  "marketing": 1,
+  "gamification": 1,
+  "enterprise-social-networking": 1,
+  "public-services": 1,
+  "urban-issues": 1,
+  "it-infrastructure": 1,
+  "property-management": 1,
+  "library": 1
+ },
+ "softwareType": {
+  "standalone/web": 364,
+  "standalone/backend": 67,
+  "library": 56,
+  "addon": 48,
+  "standalone/other": 36,
+  "standalone/desktop": 21,
+  "standalone/mobile": 12,
+  "standalone/iot": 5,
+  "configurationFiles": 2,
+  "standalone": 1,
+  "service": 1
+ },
+ "maintenance_type": {
+  "internal": 304,
+  "contract": 178,
+  "community": 106,
+  "none": 25
+ },
+ "software": [
+  {
+   "name": "SIMEL2 e SIMEL2EVO",
+   "url": "https://riuso.comune.salerno.it/root/simel_2.git",
+   "categories": [
+    "workflow-management",
+    "task-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "contract",
+   "publisher": "Comune di Salerno"
+  },
+  {
+   "name": "FUSS",
+   "url": "https://gitlab.fuss.bz.it/fuss/fuss-metadata.git",
+   "categories": [
+    "it-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "community",
+   "publisher": "Provincia Autonoma di Bolzano"
+  },
+  {
+   "name": "DiDOC - Orchestratore di processi e atti amministrativi",
+   "url": "https://gitlab.consiglio.puglia.it/root/didoc4.git",
+   "categories": [
+    "document-management",
+    "business-process-management",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Consiglio Regionale della Puglia"
+  },
+  {
+   "name": "C4S ERP",
+   "url": "https://oros-git.regione.puglia.it/innovapuglia/c4s/C4S.git",
+   "categories": [
+    "accounting",
+    "billing-and-invoicing",
+    "budgeting",
+    "business-process-management",
+    "document-management",
+    "erp",
+    "procurement",
+    "warehouse-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Innovapuglia Spa"
+  },
+  {
+   "name": "GCompris",
+   "url": "https://invent.kde.org/education/gcompris.git",
+   "categories": [
+    "educational-content",
+    "learning-management-system"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Portale Corolla",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/bilancio/corolla.git",
+   "categories": [
+    "accounting",
+    "budgeting",
+    "financial-reporting"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Sportello Paesaggio e trasmissioni provvedimenti",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/sportello-paesaggio.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "data-visualization",
+    "digital-citizenship",
+    "workflow-management",
+    "web-conferencing",
+    "time-management",
+    "payment-gateway",
+    "email-management",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Sportello Unico delle Autorizzazioni Ambientali",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/sportello-ambiente.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "data-visualization",
+    "digital-citizenship",
+    "workflow-management",
+    "web-conferencing",
+    "time-management",
+    "payment-gateway",
+    "email-management",
+    "e-signature",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Spunta",
+   "url": "https://gitlab.com/madbob/spunta.git",
+   "categories": [
+    "compliance-management",
+    "fleet-management",
+    "inventory-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Semantic Turkey",
+   "url": "https://bitbucket.org/art-uniroma2/semantic-turkey.git",
+   "categories": [
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Universita' degli Studi di Roma 'Tor Vergata'"
+  },
+  {
+   "name": "SmartMonit",
+   "url": "https://gitlab.paadvice.com/opensource/smartmonit.git",
+   "categories": [
+    "application-development",
+    "billing-and-invoicing",
+    "budgeting",
+    "business-process-management",
+    "collaboration",
+    "digital-asset-management",
+    "workflow-management"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Conam Contenzioso Amministrativo",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/conam/contenzioso-amministrativo.git",
+   "categories": [
+    "content-management",
+    "document-management",
+    "email-management",
+    "task-management",
+    "workflow-management",
+    "e-signature"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "OpenAgenda Translate",
+   "url": "https://gitlab.com/opencontent/openagenda-translate.git",
+   "categories": [
+    "event-management",
+    "translation"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Pitre SOAP Proxy",
+   "url": "https://gitlab.com/opencity-labs/area-personale/pitre-soap-proxy.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "VocBench 3",
+   "url": "https://bitbucket.org/art-uniroma2/vocbench3.git",
+   "categories": [
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Universita' degli Studi di Roma 'Tor Vergata'"
+  },
+  {
+   "name": "Banca Dati Innovazione",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/bdi/banca-dati-innovazione.git",
+   "categories": [
+    "business-intelligence",
+    "data-collection",
+    "data-visualization",
+    "digital-asset-management",
+    "knowledge-management",
+    "warehouse-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Comune di Cagliari",
+   "url": "https://gitlab.com/comunedicagliari/componentiportale.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Cagliari"
+  },
+  {
+   "name": "WinNET",
+   "url": "https://bitbucket.org/Comune_Venezia/w7-documentation.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Venezia"
+  },
+  {
+   "name": "OpenCity Italia - La Stanza del Cittadino",
+   "url": "https://gitlab.com/opencity-labs/area-personale/core.git",
+   "categories": [
+    "communications",
+    "crm",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "A38",
+   "url": "https://github.com/Truelite/python-a38.git",
+   "categories": [
+    "billing-and-invoicing"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "DXC Industrialized AI Starter",
+   "url": "https://github.com/dxc-technology/DXC-Industrialized-AI-Starter.git",
+   "categories": [
+    "application-development",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "PEC Parser",
+   "url": "https://github.com/biagioT/java-pec-parser.git",
+   "categories": [
+    "communications",
+    "email-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "OpenWISP Controller",
+   "url": "https://github.com/openwisp/openwisp-controller.git",
+   "categories": [
+    "network-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Jaffree",
+   "url": "https://github.com/kokorin/Jaffree.git",
+   "categories": [
+    "video-editing"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "SPID React button",
+   "url": "https://github.com/dej611/spid-react-button.git",
+   "categories": [
+    "it-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Design Scuole Italia (WordPress)",
+   "url": "https://github.com/italia/design-scuole-wordpress-theme.git",
+   "categories": [
+    "it-development",
+    "design",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Signalen frontend",
+   "url": "https://github.com/Amsterdam/signals-frontend.git",
+   "categories": [
+    "workflow-management",
+    "task-management",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "GovPay",
+   "url": "https://github.com/link-it/govpay.git",
+   "categories": [
+    "payment-gateway",
+    "taxes-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "SmartPA - Document Classifier",
+   "url": "https://github.com/EliaPiccoli/HLT-Project.git",
+   "categories": [
+    "data-analytics",
+    "document-management",
+    "predictive-analysis"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "WikiToLearn",
+   "url": "https://github.com/WikiToLearn/WikiToLearn.git",
+   "categories": [
+    "data-collection",
+    "knowledge-management",
+    "learning-management-system"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Trasporti Lecce",
+   "url": "https://github.com/piersoft/trasportilecceeu.git",
+   "categories": [
+    "data-visualization",
+    "data-collection",
+    "fleet-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "vtenext",
+   "url": "https://github.com/VTECRM/vtenext.git",
+   "categories": [
+    "crm",
+    "agile-project-management",
+    "business-process-management",
+    "call-center-management",
+    "collaboration",
+    "compliance-management",
+    "contact-management",
+    "digital-citizenship",
+    "email-management",
+    "employee-management",
+    "enterprise-project-management",
+    "grant-management",
+    "it-asset-management",
+    "sales-management",
+    "service-desk",
+    "time-tracking",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Xades.NetCore",
+   "url": "https://github.com/pgiacomo69/Xades.NetCore.git",
+   "categories": [
+    "application-development",
+    "e-signature"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "TLSAssistant",
+   "url": "https://github.com/stfbk/tlsassistant.git",
+   "categories": [
+    "it-asset-management",
+    "it-security",
+    "compliance-management",
+    "it-service-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Fondazione Bruno Kessler ([email removed])"
+  },
+  {
+   "name": "RiscossioneConverter",
+   "url": "https://github.com/alessiolombardo/RiscossioneConverter.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "LibreOffice",
+   "url": "https://github.com/tdf/libreoffice-metadata.git",
+   "categories": [
+    "office",
+    "productivity-suite",
+    "budgeting",
+    "billing-and-invoicing",
+    "collaboration",
+    "document-management",
+    "financial-reporting"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "GlobaLeaks",
+   "url": "https://github.com/globaleaks/globaleaks-whistleblowing-software.git",
+   "categories": [
+    "whistleblowing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "DataPlotly",
+   "url": "https://github.com/ghtmtt/DataPlotly.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "QField",
+   "url": "https://github.com/opengisch/QField.git",
+   "categories": [
+    "collaboration",
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "facility-management",
+    "geographic-information-systems",
+    "survey"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "PDFsam Basic",
+   "url": "https://github.com/torakiki/pdfsam.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Idra",
+   "url": "https://github.com/OPSILab/Idra.git",
+   "categories": [
+    "data-visualization",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "GasPlanetService",
+   "url": "https://github.com/cmdrc/gasplanet.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Citta' Metropolitana di Reggio Calabria"
+  },
+  {
+   "name": "GeA",
+   "url": "https://github.com/Consiglio-Regionale-della-Lombardia/GEA.git",
+   "categories": [
+    "document-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Consiglio Regionale della Lombardia"
+  },
+  {
+   "name": "18app (app nativa)",
+   "url": "https://github.com/italia/18app.git",
+   "categories": [
+    "mobile-payment"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "contract",
+   "publisher": null
+  },
+  {
+   "name": "Comune di Ferrara",
+   "url": "https://github.com/ComuneDiFerrara/portale-istituzionale.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "digital-citizenship",
+    "event-management",
+    "blog",
+    "collaboration",
+    "communications",
+    "content-management",
+    "document-management",
+    "email-marketing",
+    "online-community",
+    "survey"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Ferrara"
+  },
+  {
+   "name": "Knowage Server",
+   "url": "https://github.com/KnowageLabs/Knowage-Server.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization",
+    "business-intelligence"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": null
+  },
+  {
+   "name": "WooCommerce 18app",
+   "url": "https://github.com/ilGhera/wc-18app.git",
+   "categories": [
+    "e-commerce"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "MyStandard ",
+   "url": "https://github.com/RegioneDelVeneto/mystandard.git",
+   "categories": [
+    "it-management",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione del Veneto"
+  },
+  {
+   "name": "Pdf-Mapper",
+   "url": "https://github.com/ComunediBiella/Pdf-Mapper.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Comune di Biella"
+  },
+  {
+   "name": "Portale delle valutazioni ambientali VAS-VIA-AIA",
+   "url": "https://github.com/MATTM-VA/PORTALE_VA.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Ministero della Transizione Ecologica"
+  },
+  {
+   "name": "ilGhera Carta Docente for WooCommerce",
+   "url": "https://github.com/ilGhera/wc-carta-docente.git",
+   "categories": [
+    "e-commerce"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Proma-Property Management",
+   "url": "https://github.com/UnioneMontanaCatriaNerone/PROMA.git",
+   "categories": [
+    "office",
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Unione Montana del Catria e Nerone"
+  },
+  {
+   "name": "DigiPro",
+   "url": "https://github.com/ComuneDiMessina/DiGiPro.git",
+   "categories": [
+    "office",
+    "workflow-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Messina"
+  },
+  {
+   "name": "parlaConIO",
+   "url": "https://github.com/ComuneDiRivoli/parlaConIO.git",
+   "categories": [
+    "communications"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Comune di Rivoli"
+  },
+  {
+   "name": "SICLA",
+   "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-SICLA.git",
+   "categories": [
+    "data-collection",
+    "data-analytics",
+    "data-visualization",
+    "collaboration",
+    "geographic-information-systems",
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Citta' Metropolitana di Venezia"
+  },
+  {
+   "name": "IO Messaging",
+   "url": "https://github.com/consorzioit/io_messaging.git",
+   "categories": [
+    "mobile-payment",
+    "test-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "community",
+   "publisher": "Consorzio Informatica e Territorio S.P.A."
+  },
+  {
+   "name": "ParteciPa",
+   "url": "https://github.com/dipartimentofunzionepubblica/partecipa.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "AVCP-Xml",
+   "url": "https://github.com/provinciadicremona/AVCP-Xml.git",
+   "categories": [
+    "accounting"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Cremona"
+  },
+  {
+   "name": "giua@school",
+   "url": "https://github.com/iisgiua/giuaschool.git",
+   "categories": [
+    "data-collection",
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Integra",
+   "url": "https://github.com/Libero-Consorzio-Comunale-di-Agrigento/Suite-Integra.git",
+   "categories": [
+    "hr",
+    "workflow-management",
+    "document-management",
+    "budgeting",
+    "accounting",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Libero Consorzio Comunale di Agrigento"
+  },
+  {
+   "name": "PP&C - Piattaforma di Programmazione e Controllo (N.V.B.L.A.)",
+   "url": "https://github.com/atsmilano/Controllo-di-gestione.git",
+   "categories": [
+    "budgeting",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agenzia di Tutela della Salute della Citta' Metropolitana di Milano"
+  },
+  {
+   "name": "Nuovo Sistema Emergenze Protezione Civile",
+   "url": "https://github.com/ComuneDiGenova/emergenze-pcge.git",
+   "categories": [
+    "survey",
+    "event-management",
+    "geographic-information-systems",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "GovWay",
+   "url": "https://github.com/link-it/govway.git",
+   "categories": [
+    "it-security",
+    "it-service-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "BATMAN",
+   "url": "https://github.com/DXC-Technology-Italy/batman.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "wp-pagopa-gateway-cineca",
+   "url": "https://github.com/ScuolaNormaleSuperiore/wp-pagopa-gateway-cineca.git",
+   "categories": [
+    "payment-gateway"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Scuola Normale Superiore"
+  },
+  {
+   "name": "MyExtranet",
+   "url": "https://github.com/RegioneDelVeneto/myextranet.git",
+   "categories": [
+    "it-management",
+    "collaboration"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione del Veneto"
+  },
+  {
+   "name": "Sistema Informativo Contabile",
+   "url": "https://github.com/RegioneBasilicata/SistemaInformativoContabile.git",
+   "categories": [
+    "accounting",
+    "billing-and-invoicing",
+    "budgeting",
+    "erp",
+    "financial-reporting",
+    "inventory-management",
+    "office",
+    "warehouse-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "OPAS (OPen Air System)",
+   "url": "https://github.com/ARPA-VdA/opas.git",
+   "categories": [
+    "inventory-management",
+    "data-collection",
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta"
+  },
+  {
+   "name": "Gestione Consiglieri (Ge.Co.)",
+   "url": "https://github.com/Consiglio-Regionale-della-Lombardia/GeCo.git",
+   "categories": [
+    "productivity-suite"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "contract",
+   "publisher": "Consiglio Regionale della Lombardia"
+  },
+  {
+   "name": "Protocollo e Documentale",
+   "url": "https://github.com/Liguria-Digitale/Protocollo-e-Documentale.git",
+   "categories": [
+    "document-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Liguria Digitale Spa "
+  },
+  {
+   "name": "Sistema Informatico di Consolidamento",
+   "url": "https://github.com/RegioneBasilicata/SistemaInformaticoConsolidamento.git",
+   "categories": [
+    "accounting",
+    "financial-reporting",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "SIGEO",
+   "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-SIGEO.git",
+   "categories": [
+    "data-collection",
+    "data-analytics",
+    "data-visualization",
+    "collaboration",
+    "geographic-information-systems",
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Citta' Metropolitana di Venezia"
+  },
+  {
+   "name": "Nivola",
+   "url": "https://github.com/Nivola/nivola.git",
+   "categories": [
+    "cloud-management",
+    "it-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "xmlschema",
+   "url": "https://github.com/sissaschool/xmlschema.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Scuola Internazionale Superiore di Studi Avanzati"
+  },
+  {
+   "name": "ISCRITTO",
+   "url": "https://github.com/comune-torino/iscritto.git",
+   "categories": [
+    "business-process-management",
+    "office",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Torino"
+  },
+  {
+   "name": "PAT",
+   "url": "https://github.com/AgID/pat.git",
+   "categories": [
+    "office",
+    "document-management",
+    "content-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "Software Registry",
+   "url": "https://github.com/DXC-Technology-Italy/softwareregistry.git",
+   "categories": [
+    "application-development",
+    "it-development",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Kit di riuso PayFlowPA",
+   "url": "https://github.com/comunedibari/payflowpa.git",
+   "categories": [
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "none",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "WGT-frontend",
+   "url": "https://github.com/ProvinciaAutonomaTrento/wgt-frontend.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "ADOC2_AVMTB",
+   "url": "https://github.com/comunedibari/ADOC2_AVMTB.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "IntermediaMarche",
+   "url": "https://github.com/regione-marche/Intermedia.git",
+   "categories": [
+    "it-development"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "WebSOR Lazio",
+   "url": "https://github.com/RegioneLazioPC/websor-riuso.git",
+   "categories": [
+    "event-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Lazio"
+  },
+  {
+   "name": "Sala Operativa VVF",
+   "url": "https://github.com/vvfosprojects/sovvf.git",
+   "categories": [
+    "fleet-management",
+    "data-collection",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Interni"
+  },
+  {
+   "name": "RerUserDates",
+   "url": "https://github.com/RegioneER/RerUserDates.git",
+   "categories": [
+    "seo",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Preference Center",
+   "url": "https://github.com/RegioneLombardia/LombardiaInforma.git",
+   "categories": [
+    "web-collaboration",
+    "email-management",
+    "communications",
+    "collaboration",
+    "contact-management",
+    "survey",
+    "service-desk",
+    "seo",
+    "social-media-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Lombardia"
+  },
+  {
+   "name": "PEM - Presentazione EMendamenti",
+   "url": "https://github.com/Consiglio-Regionale-della-Lombardia/PEM.git",
+   "categories": [
+    "business-process-management",
+    "document-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Consiglio Regionale della Lombardia"
+  },
+  {
+   "name": "SIAVr",
+   "url": "https://github.com/aziendazero/Siavr.git",
+   "categories": [
+    "data-visualization",
+    "data-collection",
+    "appointment-scheduling"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Azienda Zero"
+  },
+  {
+   "name": "AppDSS",
+   "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-APPDSS.git",
+   "categories": [
+    "data-collection",
+    "data-analytics",
+    "data-visualization",
+    "collaboration",
+    "geographic-information-systems",
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Citta' Metropolitana di Venezia"
+  },
+  {
+   "name": "Pubblicazione Bandi per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.bandi.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "ONESYS",
+   "url": "https://github.com/ASL2-Liguria/onesys.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Azienda Sanitaria Locale 2 di Savona"
+  },
+  {
+   "name": "elementpath",
+   "url": "https://github.com/sissaschool/elementpath.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Scuola Internazionale Superiore di Studi Avanzati"
+  },
+  {
+   "name": "WebMapp ",
+   "url": "https://github.com/CittaMetropolitanaVenezia/WebMappVenezia.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/iot",
+   "maintenance": "internal",
+   "publisher": "Citta' Metropolitana di Venezia"
+  },
+  {
+   "name": "Interactive Front-End (IFE)",
+   "url": "https://github.com/ComuneTrento/SPRINT-IFE.git",
+   "categories": [
+    "content-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "praticheUSR-cittadini",
+   "url": "https://github.com/regione-marche/praticheUSR-cittadini.git",
+   "categories": [
+    "business-process-management",
+    "crm",
+    "data-visualization",
+    "document-management",
+    "financial-reporting",
+    "help-desk",
+    "knowledge-management",
+    "real-estate-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Provvedimenti Amministrativi",
+   "url": "https://github.com/RegioneBasilicata/ProvvedimentiAmministrativi.git",
+   "categories": [
+    "document-management",
+    "e-signature",
+    "office",
+    "warehouse-management",
+    "web-collaboration",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "Estensione motore di ricerca per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.sitesearch.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "La Mia Città",
+   "url": "https://github.com/comunedibari/lamiacitta.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "geofleet",
+   "url": "https://github.com/vvfosprojects/vvfgeofleet.git",
+   "categories": [
+    "fleet-management",
+    "data-collection",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Interni"
+  },
+  {
+   "name": "Screening",
+   "url": "https://github.com/aziendazero/Screening.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "document-management",
+    "event-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Azienda Zero"
+  },
+  {
+   "name": "CSI Atlante",
+   "url": "https://github.com/SITA-RegionePiemonte/CSIAtlante.git",
+   "categories": [
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Lightning-rod",
+   "url": "https://github.com/MDSLab/s4t-lightning-rod.git",
+   "categories": [
+    "communications",
+    "data-collection",
+    "it-management",
+    "cloud-management",
+    "data-visualization",
+    "event-management"
+   ],
+   "softwareType": "standalone/iot",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Messina"
+  },
+  {
+   "name": "Authenticazione e Autorizzazione",
+   "url": "https://github.com/ComuneTrento/SPRINT-aac.git",
+   "categories": [
+    "it-security",
+    "resource-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "SIRTE",
+   "url": "https://github.com/regione-marche/SIRTE.git",
+   "categories": [
+    "workflow-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "DB-All.e",
+   "url": "https://github.com/ARPA-SIMC/dballe.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "Portlet di testo statico personalizzata per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.portlet.advanced_static.git",
+   "categories": [
+    "application-development",
+    "content-management",
+    "document-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Meetpad",
+   "url": "https://github.com/regione-marche/meetpad-public.git",
+   "categories": [
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "IoTronic",
+   "url": "https://github.com/MDSLab/s4t-iotronic-standalone.git",
+   "categories": [
+    "communications",
+    "data-collection",
+    "it-management",
+    "cloud-management",
+    "data-visualization",
+    "event-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Messina"
+  },
+  {
+   "name": "Strumenti di Semplificazione",
+   "url": "https://github.com/ComuneTrento/SPRINT-Strumenti-di-semplificazione.git",
+   "categories": [
+    "content-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "osapulie",
+   "url": "https://github.com/comunedibari/osapulie.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Sepa@Web",
+   "url": "https://github.com/Comune-Milano/sepaweb.git",
+   "categories": [
+    "erp",
+    "it-asset-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "CSI Atlante WI",
+   "url": "https://github.com/SITA-RegionePiemonte/CSIAtlanteWI.git",
+   "categories": [
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "CURMIT",
+   "url": "https://github.com/regione-marche/CURMIT.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Lavori Asse stradale",
+   "url": "https://github.com/ComuneBologna/MappaLavoriStradali.git",
+   "categories": [
+    "business-process-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bologna"
+  },
+  {
+   "name": "VerificaC19 (Android)",
+   "url": "https://github.com/ministero-salute/it-dgc-verificaC19-android.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "PiTre",
+   "url": "https://github.com/ProvinciaAutonomaTrento/PITre.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "API Integrazione U-GOV JP - WSACPersonaFisica (SOAP)",
+   "url": "https://github.com/INRIM/api-ugov-persona-fisica.git",
+   "categories": [
+    "it-development",
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Ricerca Metrologica - INRIM"
+  },
+  {
+   "name": "Geoworks-Mi Configuration settings",
+   "url": "https://github.com/Comune-Milano/geoworks-mi.git",
+   "categories": [
+    "business-process-management",
+    "geographic-information-systems"
+   ],
+   "softwareType": "configurationFiles",
+   "maintenance": "contract",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "Catalogo dei Servizi",
+   "url": "https://github.com/ComuneTrento/Catalogo-dei-servizi.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "Soluzione per consenso cookie per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.cookieconsent.git",
+   "categories": [
+    "application-development",
+    "compliance-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "INGV - FDSNWS Fetcher",
+   "url": "https://github.com/INGV/fdsnws-fetcher.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "UniSD",
+   "url": "https://github.com/uniurbit/UniSD.git",
+   "categories": [
+    "employee-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Urbino ''Carlo Bo''"
+  },
+  {
+   "name": "WSAppalti",
+   "url": "https://github.com/regione-marche/e-procurement-WSAppalti.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "VerificaC19 (iOS)",
+   "url": "https://github.com/ministero-salute/it-dgc-verificaC19-ios.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "pyWSArchiPRO",
+   "url": "https://github.com/UniversitaDellaCalabria/pyWSArchiPRO.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Yucca Smart Data Platform",
+   "url": "https://github.com/yucca-sdp/yucca-sdp.git",
+   "categories": [
+    "business-intelligence",
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "warehouse-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "BABEL",
+   "url": "https://github.com/Azienda-USL-di-Bologna/babel.git",
+   "categories": [
+    "document-management",
+    "workflow-management",
+    "business-process-management",
+    "e-signature",
+    "email-management",
+    "instant-messaging",
+    "collaboration",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Azienda USL di Bologna"
+  },
+  {
+   "name": "Inrim Forms Demo",
+   "url": "https://github.com/INRIM/inrim-forms-demo.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Ricerca Metrologica - INRIM"
+  },
+  {
+   "name": "Alexacert",
+   "url": "https://github.com/comune-torino/alexacert.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Comune di Torino"
+  },
+  {
+   "name": "Sistema Informativo Territoriale Città metropolitana di Bari (E-GOV 2 Servizi\ninterattivi)",
+   "url": "https://github.com/comunedibari/SIT.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "CPD",
+   "url": "https://github.com/ComuneTrento/CPD-Collaborative-Procedure-Design.git",
+   "categories": [
+    "business-process-management",
+    "graphic-design",
+    "knowledge-management",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "rer.news",
+   "url": "https://github.com/RegioneER/rer.news.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Modello Digitalizzazione",
+   "url": "https://github.com/Comune-Milano/ModelloDigitalizzazione.git",
+   "categories": [
+    "predictive-analysis"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "Procedura Elettronica Online",
+   "url": "https://github.com/UniversitaDellaCalabria/PEO.git",
+   "categories": [
+    "employee-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "cool-jconon",
+   "url": "https://github.com/consiglionazionaledellericerche/cool-jconon.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "WSBandiEsitiAvvisi",
+   "url": "https://github.com/regione-marche/e-procurement-WSBandiEsitiAvvisi.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Cruscotto geospaziale",
+   "url": "https://github.com/comunedibari/cruscotto_geospaziale.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Validator Devel",
+   "url": "https://github.com/ComuneTrento/Sportello-telematico-Validator-devel.git",
+   "categories": [
+    "content-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "none",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "Area Personale del Comune di Trento",
+   "url": "https://github.com/ComuneTrento/Area-personale.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "none",
+   "publisher": "Comune di Trento"
+  },
+  {
+   "name": "DCC-Utils",
+   "url": "https://github.com/ministero-salute/dcc-utils.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "WSDM",
+   "url": "https://github.com/regione-marche/e-procurement-WSDM.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "rer.newsletter",
+   "url": "https://github.com/RegioneER/rer.newsletter.git",
+   "categories": [
+    "application-development",
+    "communications",
+    "email-management",
+    "email-marketing"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "GeneWeb",
+   "url": "https://github.com/regione-marche/e-procurement-GeneWeb.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "BiCoreTemplate",
+   "url": "https://github.com/ComuneFI/BiCoreTemplate.git",
+   "categories": [
+    "application-development",
+    "it-development",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Firenze"
+  },
+  {
+   "name": "Digital Covid Certificate Android SDK",
+   "url": "https://github.com/ministero-salute/it-dgc-verificac19-sdk-android.git",
+   "categories": [
+    "office",
+    "hr"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "Notizia esterna per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.externalnews.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "django-ldap-academia-ou-manager",
+   "url": "https://github.com/UniversitaDellaCalabria/django-ldap-academia-ou-manager.git",
+   "categories": [
+    "accounting"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "INGV - HYP2000-WS",
+   "url": "https://github.com/INGV/hyp2000-ws.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Catalogo pubblicazioni per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.pubblicazioni.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "WSCompositore",
+   "url": "https://github.com/regione-marche/e-procurement-WSCompositore.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "DBScheduler",
+   "url": "https://github.com/regione-marche/e-procurement-DBScheduler.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Django Bootstrap Italia template",
+   "url": "https://github.com/UniversitaDellaCalabria/design-django-theme.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Appalti",
+   "url": "https://github.com/regione-marche/e-procurement-Appalti.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Divo",
+   "url": "https://github.com/ComuneFI/divo.git",
+   "categories": [
+    "workflow-management",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Firenze"
+  },
+  {
+   "name": "rer.chatbot.client",
+   "url": "https://github.com/RegioneER/rer.chatbot.client.git",
+   "categories": [
+    "application-development",
+    "communications",
+    "contact-management",
+    "customer-service-and-support",
+    "help-desk",
+    "instant-messaging"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Indicizzare con SOLR i contenuti del CMS Plone",
+   "url": "https://github.com/RegioneER/rer.solrpush.git",
+   "categories": [
+    "application-development",
+    "content-management",
+    "seo",
+    "data-collection"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "BANDEU",
+   "url": "https://github.com/regione-marche/e-procurement-BANDEU.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Web Analytics Italia - Portale",
+   "url": "https://github.com/AgID/wai-portal.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "seo",
+    "marketing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "VigilanzaComunicazioni",
+   "url": "https://github.com/regione-marche/e-procurement-VigilanzaComunicazioni.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "App Builder",
+   "url": "https://github.com/INRIM/service-app.git",
+   "categories": [
+    "it-development",
+    "application-development",
+    "collaboration",
+    "customer-service-and-support",
+    "help-desk",
+    "office",
+    "task-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Ricerca Metrologica - INRIM"
+  },
+  {
+   "name": "rer.newsletterdispatcher.flask",
+   "url": "https://github.com/RegioneER/rer.newsletterdispatcher.flask.git",
+   "categories": [
+    "application-development",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "uniAuth",
+   "url": "https://github.com/UniversitaDellaCalabria/uniAuth.git",
+   "categories": [
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "sigla",
+   "url": "https://github.com/consiglionazionaledellericerche/sigla-main.git",
+   "categories": [
+    "accounting",
+    "billing-and-invoicing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "WS2Vigilanza",
+   "url": "https://github.com/regione-marche/e-procurement-WS2Vigilanza.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "MiPiace",
+   "url": "https://github.com/vvfosprojects/miPiace.git",
+   "categories": [
+    "crm",
+    "feedback-and-reviews-management",
+    "survey"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Interni"
+  },
+  {
+   "name": "Deleghe",
+   "url": "https://github.com/regione-piemonte/deleghe.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "rer.newsletterplugin.flask",
+   "url": "https://github.com/RegioneER/rer.newsletterplugin.flask.git",
+   "categories": [
+    "application-development",
+    "content-management",
+    "communications"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "info-manager",
+   "url": "https://github.com/UniversitaDellaCalabria/info-manager.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "unicalDiscoveryService",
+   "url": "https://github.com/UniversitaDellaCalabria/unicalDiscoveryService.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "appalti-rest",
+   "url": "https://github.com/regione-marche/e-procurement-appalti-rest.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Med.Plan.",
+   "url": "https://github.com/isprambiente/medplan.git",
+   "categories": [
+    "employee-management",
+    "document-management",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "Sistema Informativo Tassa Auto Piemonte",
+   "url": "https://github.com/regione-piemonte/tassaauto.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Rer Intranet Subnetwork",
+   "url": "https://github.com/RegioneER/RerIntranetSubnetwork.git",
+   "categories": [
+    "seo",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "BAND",
+   "url": "https://github.com/regione-marche/e-procurement-BAND.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "DECSIRA",
+   "url": "https://github.com/regione-piemonte/decsira.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "INGV - QuakeML Validator",
+   "url": "https://github.com/INGV/qml-validator.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "GAIR - Geoportal of Adriatic-Ionian Region",
+   "url": "https://github.com/RegioneER/portodimare-gair.git",
+   "categories": [
+    "geographic-information-systems",
+    "content-management",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "INGV - ShakeMap4 Web Page",
+   "url": "https://github.com/INGV/shakemap4-web.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "sprint-flows",
+   "url": "https://github.com/consiglionazionaledellericerche/sprint-flows.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "SIGAS",
+   "url": "https://github.com/regione-piemonte/sigas.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Piattaforma Covid 19",
+   "url": "https://github.com/regione-piemonte/gescovid19.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "ATB - COVID-19",
+   "url": "https://github.com/vvfosprojects/atb.git",
+   "categories": [
+    "employee-management",
+    "hr",
+    "survey"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Interni"
+  },
+  {
+   "name": "INGV - Seismic Tools",
+   "url": "https://github.com/INGV/seismictools.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Pubblicazioni",
+   "url": "https://github.com/regione-marche/e-procurement-Pubblicazioni.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Shibboleth IdP Bootstrap Italia template",
+   "url": "https://github.com/UniversitaDellaCalabria/design-shibboleth-idp-theme.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Shibboleth IdP Unical template",
+   "url": "https://github.com/UniversitaDellaCalabria/design-unical-shibboleth-idp-theme.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "prog-servizi",
+   "url": "https://github.com/regione-marche/prog-servizi.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "MAppER (Mani App Emilia-Romagna)",
+   "url": "https://github.com/RegioneER/MAppER.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "INGV - QuakeML to Hypo71 PHS",
+   "url": "https://github.com/INGV/qml2hypo71phs.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Servizio Terminologico Integrato",
+   "url": "https://github.com/consiglionazionaledellericerche/STI.git",
+   "categories": [
+    "data-collection",
+    "data-visualization",
+    "knowledge-management",
+    "resource-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "INGV - QuakeML to NonLinLoc PHS",
+   "url": "https://github.com/INGV/qml2nllphs.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "telefoniamobile",
+   "url": "https://github.com/consiglionazionaledellericerche/telefonia-mobile.git",
+   "categories": [
+    "it-development",
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "FINDOM",
+   "url": "https://github.com/regione-piemonte/findom.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "parcoauto",
+   "url": "https://github.com/consiglionazionaledellericerche/parco-auto.git",
+   "categories": [
+    "it-development",
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "INGV - QuakeML to Extended Text Format",
+   "url": "https://github.com/INGV/qml2extendedtext.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Portale Rilevazioni",
+   "url": "https://github.com/regione-piemonte/portrilev.git",
+   "categories": [
+    "applicant-tracking",
+    "collaboration",
+    "communications",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Django-MDQ",
+   "url": "https://github.com/UniversitaDellaCalabria/Django-MDQ.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "django-freeradius-manager",
+   "url": "https://github.com/UniversitaDellaCalabria/django-freeradius-manager.git",
+   "categories": [
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "django-delivery",
+   "url": "https://github.com/UniversitaDellaCalabria/django-delivery.git",
+   "categories": [
+    "customer-service-and-support",
+    "resource-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Template Joomla RNDT",
+   "url": "https://github.com/AgID/rndt-joomla-template.git",
+   "categories": [
+    "cad",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "Geoviewer RNDT",
+   "url": "https://github.com/AgID/rndt-geoviewer.git",
+   "categories": [
+    "cad",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "uniCMS - Bootstrap Italia template",
+   "url": "https://github.com/UniversitaDellaCalabria/unicms-template-italia.git",
+   "categories": [
+    "content-management",
+    "website-builder",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "urlShortener",
+   "url": "https://github.com/UniversitaDellaCalabria/urlShortener.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "uniCMS - Unical template",
+   "url": "https://github.com/UniversitaDellaCalabria/unicms-template-unical.git",
+   "categories": [
+    "content-management",
+    "website-builder",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Catalogo metadati RNDT",
+   "url": "https://github.com/AgID/rndt-catalogue.git",
+   "categories": [
+    "cad",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "MACHI",
+   "url": "https://github.com/csipiemonte/machi.git",
+   "categories": [
+    "digital-citizenship",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "epas",
+   "url": "https://github.com/consiglionazionaledellericerche/epas.git",
+   "categories": [
+    "employee-management",
+    "time-management",
+    "workflow-management",
+    "business-process-management",
+    "hr"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "SIPEE",
+   "url": "https://github.com/regione-piemonte/sicee.git",
+   "categories": [
+    "business-process-management",
+    "document-management",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "pyWSTitulus",
+   "url": "https://github.com/UniversitaDellaCalabria/pyWSTitulus.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "uniCMS - Unical storage API handler",
+   "url": "https://github.com/UniversitaDellaCalabria/unicms-unical-storage-handler.git",
+   "categories": [
+    "content-management",
+    "website-builder",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "uniCMS - Editorial Board",
+   "url": "https://github.com/UniversitaDellaCalabria/unicms-editorial-board.git",
+   "categories": [
+    "content-management",
+    "website-builder",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "uniCMS",
+   "url": "https://github.com/UniversitaDellaCalabria/uniCMS.git",
+   "categories": [
+    "content-management",
+    "website-builder",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "Catasto Impianti Termici (CIT)",
+   "url": "https://github.com/regione-piemonte/sigit.git",
+   "categories": [
+    "business-process-management",
+    "document-management",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "VIDE",
+   "url": "https://github.com/csipiemonte/vide.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Satosa-Saml2Spid",
+   "url": "https://github.com/UniversitaDellaCalabria/Satosa-Saml2Spid.git",
+   "categories": [
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "RNDT metadata converter",
+   "url": "https://github.com/AgID/rndt-md-converter.git",
+   "categories": [
+    "cad",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "CarPoolingHub",
+   "url": "https://github.com/csipiemonte/carpool.git",
+   "categories": [
+    "fleet-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Portale Allerta Meteo",
+   "url": "https://github.com/ARPA-SIMC/portale-allerta-meteo.git",
+   "categories": [
+    "content-management",
+    "workflow-management",
+    "event-management",
+    "document-management",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "Tool per la Valutazione Comparativa nell'Acquisizione e Riuso di Software",
+   "url": "https://github.com/AgID/ccros-valcomp.git",
+   "categories": [
+    "compliance-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "SATOSA-oidcop",
+   "url": "https://github.com/UniversitaDellaCalabria/SATOSA-oidcop.git",
+   "categories": [
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "AGRICHIM",
+   "url": "https://github.com/regione-piemonte/agrichim.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "get5p",
+   "url": "https://github.com/Arpae-it/get5p.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "OPERE PUBBLICHE OPEN",
+   "url": "https://github.com/regione-piemonte/moti.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Notify",
+   "url": "https://github.com/csipiemonte/notify.git",
+   "categories": [
+    "digital-citizenship",
+    "feedback-and-reviews-management",
+    "instant-messaging",
+    "email-marketing"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "RNDT GeoDCAT-AP API",
+   "url": "https://github.com/AgID/rndt-geodcat-ap-api.git",
+   "categories": [
+    "cad",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "UnlockPA",
+   "url": "https://github.com/csipiemonte/unlockpa.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "CONAM",
+   "url": "https://github.com/regione-piemonte/conam.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "qrcode",
+   "url": "https://github.com/Arpae-it/qrcode.git",
+   "categories": [
+    "graphic-design"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "windrose",
+   "url": "https://github.com/Arpae-it/windrose.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "Rshortner",
+   "url": "https://github.com/Arpae-it/Rshortener.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "rpdf",
+   "url": "https://github.com/Arpae-it/rpdf.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "mappatore",
+   "url": "https://github.com/Arpae-it/mappatore.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "Taylor",
+   "url": "https://github.com/csipiemonte/Taylor.git",
+   "categories": [
+    "call-center-management",
+    "service-desk",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "erg5-eraclito",
+   "url": "https://github.com/Arpae-it/erg5-eraclito.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "Rmdbvis",
+   "url": "https://github.com/Arpae-it/Rmdbvis.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "PSLP",
+   "url": "https://github.com/regione-piemonte/pslp.git",
+   "categories": [
+    "appointment-scheduling",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "NDC Semantic backend",
+   "url": "https://github.com/teamdigitale/dati-semantic-backend.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "TAIF",
+   "url": "https://github.com/regione-piemonte/taif.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "groot",
+   "url": "https://github.com/Arpae-it/groot.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "mapmulti",
+   "url": "https://github.com/Arpae-it/mapmulti.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "NDC Semantic frontend",
+   "url": "https://github.com/teamdigitale/dati-semantic-frontend.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "griberg",
+   "url": "https://github.com/Arpae-it/griberg.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna"
+  },
+  {
+   "name": "BotSan Widget",
+   "url": "https://github.com/regione-piemonte/botsan.git",
+   "categories": [
+    "crm",
+    "customer-service-and-support",
+    "instant-messaging"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "UNICA contabilia",
+   "url": "https://github.com/unica-open/contabilia.git",
+   "categories": [
+    "budgeting",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Airstation",
+   "url": "https://github.com/regione-piemonte/airstation.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "GFU",
+   "url": "https://github.com/regione-piemonte/gfu.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "FE Servizi Salute Regione Piemonte e Backend API Servizi Salute",
+   "url": "https://github.com/regione-piemonte/apisan.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/iot",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "PRODIS",
+   "url": "https://github.com/regione-piemonte/prodis.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Configuratore Operatori",
+   "url": "https://github.com/regione-piemonte/lcce.git",
+   "categories": [
+    "employee-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Immagini in Rete del FSE",
+   "url": "https://github.com/regione-piemonte/imr-fse.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Aircentral",
+   "url": "https://github.com/regione-piemonte/aircentral.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Mèmora Backend",
+   "url": "https://github.com/regione-piemonte/CABE.git",
+   "categories": [
+    "content-management",
+    "data-collection",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Fonti del Fascicolo Sanitario Elettronico",
+   "url": "https://github.com/regione-piemonte/fonti-fse.git",
+   "categories": [
+    "data-visualization",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "IO",
+   "url": "https://github.com/pagopa/io-app.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "QGISAGRI",
+   "url": "https://github.com/regione-piemonte/qgisagri.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "FE Servizi Salute Regione Piemonte",
+   "url": "https://github.com/regione-piemonte/sansol.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/iot",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "IUFFI",
+   "url": "https://github.com/regione-piemonte/iuffi.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "community",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Airauth",
+   "url": "https://github.com/regione-piemonte/airauth.git",
+   "categories": [
+    "accounting",
+    "contact-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SOL Assistenza",
+   "url": "https://github.com/regione-piemonte/SOLAssistenzaSalute.git",
+   "categories": [
+    "crm",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Consensi",
+   "url": "https://github.com/regione-piemonte/conspref.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SCEREV",
+   "url": "https://github.com/regione-piemonte/scerev.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Unica Acquisti",
+   "url": "https://github.com/unica-open/unica-acquisti.git",
+   "categories": [
+    "budgeting",
+    "erp",
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Esenzione",
+   "url": "https://github.com/regione-piemonte/esenzione.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SENTINELSCRIPT",
+   "url": "https://github.com/regione-piemonte/sentinel.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "REBUS",
+   "url": "https://github.com/regione-piemonte/rebus.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Sportello Piani Esclusi da VAS",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/pev.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "data-visualization",
+    "digital-citizenship",
+    "workflow-management",
+    "web-conferencing",
+    "time-management",
+    "payment-gateway",
+    "email-management",
+    "e-signature",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "GIO - Gateway IO",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/gio/gio.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Design Italia Wordpress Theme",
+   "url": "https://github.com/italia/design-wordpress-theme.git",
+   "categories": [
+    "website-builder",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Agave CMS",
+   "url": "https://github.com/italia/agavecms.git",
+   "categories": [
+    "content-management",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "publiccode editor",
+   "url": "https://github.com/italia/publiccode-editor.git",
+   "categories": [
+    "it-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Template HTML per i siti e i servizi comunali",
+   "url": "https://github.com/italia/design-comuni-pagine-statiche.git",
+   "categories": [
+    "it-development",
+    "design"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "OpenAPI Checker",
+   "url": "https://github.com/italia/api-oas-checker.git",
+   "categories": [
+    "compliance-management",
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Form PA",
+   "url": "https://github.com/italia/form-pa.git",
+   "categories": [
+    "document-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Bootstrap Italia",
+   "url": "https://github.com/italia/bootstrap-italia.git",
+   "categories": [
+    "website-builder",
+    "integrated-library-system",
+    "it-development",
+    "design"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "immuni",
+   "url": "https://github.com/immuni-app/.github.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "NotifySan",
+   "url": "https://github.com/regione-piemonte/notifysan.git",
+   "categories": [
+    "digital-citizenship",
+    "feedback-and-reviews-management",
+    "instant-messaging",
+    "email-marketing"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "GitLab",
+   "url": "https://github.com/italia-software/gitlab.git",
+   "categories": [
+    "agile-project-management",
+    "collaboration",
+    "content-management",
+    "enterprise-project-management",
+    "it-development",
+    "it-security",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "GeoViewer",
+   "url": "https://github.com/Liguria-Digitale/Geoviewer-LD.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Liguria Digitale Spa "
+  },
+  {
+   "name": "MyPay",
+   "url": "https://github.com/RegioneDelVeneto/mypay.git",
+   "categories": [
+    "collaboration",
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione del Veneto"
+  },
+  {
+   "name": "FreePBX",
+   "url": "https://github.com/italia-software/FreePBX.git",
+   "categories": [
+    "communications"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "MyPivot",
+   "url": "https://github.com/RegioneDelVeneto/mypivot.git",
+   "categories": [
+    "it-management",
+    "collaboration"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione del Veneto"
+  },
+  {
+   "name": "NextCloud Server",
+   "url": "https://github.com/italia-software/NextCloud.git",
+   "categories": [
+    "digital-asset-management",
+    "document-management",
+    "web-collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "OpenProject",
+   "url": "https://github.com/italia-software/openproject.git",
+   "categories": [
+    "project-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "_"
+  },
+  {
+   "name": "Alfresco",
+   "url": "https://github.com/italia-software/alfresco.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "QGIS",
+   "url": "https://github.com/italia-software/QGIS.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "Leaflet",
+   "url": "https://github.com/italia-software/Leaflet.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "Audacity",
+   "url": "https://github.com/italia-software/Audacity.git",
+   "categories": [
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "Matomo",
+   "url": "https://github.com/italia-software/matomo.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "Plausible",
+   "url": "https://github.com/italia-software/plausible.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "_"
+  },
+  {
+   "name": "Green Pass Turnstile",
+   "url": "https://github.com/zorbaproject/greenpass-turnstile.git",
+   "categories": [
+    "identity-management",
+    "visitor-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Idempiere Italia",
+   "url": "https://github.com/ERP-OpenSource-Italia/erpos_idempiere.it.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "LodView",
+   "url": "https://github.com/teamdigitale/dati-semantic-lodview.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Gatefire",
+   "url": "https://github.com/regione-piemonte/gatefire.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Whistleblowing",
+   "url": "https://bitbucket.org/Comune_Venezia/whistleblowing.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Venezia"
+  },
+  {
+   "name": "Provvedimenti Amministrativi",
+   "url": "https://github.com/comunedimesagne/ProvvedimentiAmministrativi.git",
+   "categories": [
+    "document-management",
+    "e-signature",
+    "office",
+    "warehouse-management",
+    "web-collaboration",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Mesagne"
+  },
+  {
+   "name": "SATOSA-oidcop",
+   "url": "https://github.com/isprambiente/SATOSA-oidcop.git",
+   "categories": [
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "GlobaLeaks",
+   "url": "https://github.com/AgID/GlobaLeaks.git",
+   "categories": [
+    "data-collection",
+    "it-security",
+    "website-builder",
+    "whistleblowing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Agenzia per L'Italia Digitale"
+  },
+  {
+   "name": "LODE",
+   "url": "https://github.com/teamdigitale/dati-semantic-lode.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "WebVowl",
+   "url": "https://github.com/teamdigitale/dati-semantic-WebVOWL.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "PDND nteract",
+   "url": "https://github.com/pagopa/daf-nteract.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization",
+    "productivity-suite"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "Dispatcher Unificato per AppIO",
+   "url": "https://github.com/ComuneDiGenova/DispatcherUnificato.git",
+   "categories": [
+    "communications",
+    "digital-citizenship",
+    "instant-messaging",
+    "mobile-payment"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "ATTICO - Gestione Atti Amministrativi del Comune di Firenze",
+   "url": "https://github.com/ComuneFI/Attico.git",
+   "categories": [
+    "workflow-management",
+    "document-management",
+    "task-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Firenze"
+  },
+  {
+   "name": "ATTICO - Componente Atti Trasparenza del Comune di Firenze",
+   "url": "https://github.com/ComuneFI/AtticoTrasparenza.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Firenze"
+  },
+  {
+   "name": "EPOLL",
+   "url": "https://github.com/csipiemonte/epoll.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "none",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "CulturaInPuglia",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/ECT/culturainpuglia.git",
+   "categories": [
+    "content-management",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "SIGEA",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/ECT/sigea.git",
+   "categories": [
+    "event-management",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "Design Laboratori Italia",
+   "url": "https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme.git",
+   "categories": [
+    "website-builder",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Scuola Normale Superiore"
+  },
+  {
+   "name": "Gestione autorizzazioni",
+   "url": "https://github.com/comunedibari/gestione-autorizzazioni.git",
+   "categories": [
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Open Public Libraries. Sviluppare comunità competenti e inclusive nella strategia Europa 2020",
+   "url": "https://github.com/provincia-brescia/OPL.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Brescia"
+  },
+  {
+   "name": "Openoise Map - QGIS plugin",
+   "url": "https://github.com/Arpapiemonte/openoise-map.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente del Piemonte"
+  },
+  {
+   "name": "Docsuite PA",
+   "url": "https://github.com/AUSL-ReggioEmilia/DocSuitePA.git",
+   "categories": [
+    "document-management",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Azienda USL di Reggio Emilia"
+  },
+  {
+   "name": "IoVoto",
+   "url": "https://github.com/MAECIDGAI08/IoVoto.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Affari Esteri e della Cooperazione Internazionale"
+  },
+  {
+   "name": "UNI.co. Easy",
+   "url": "https://github.com/UniCt-Easy/Easy-Uni.Co..git",
+   "categories": [
+    "business-process-management",
+    "billing-and-invoicing",
+    "budgeting",
+    "business-intelligence",
+    "collaboration",
+    "erp",
+    "financial-reporting",
+    "project-management",
+    "time-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Universita' degli Studi di Catania"
+  },
+  {
+   "name": "LOGICAR",
+   "url": "https://github.com/ESTAR2021/LOGICAR.git",
+   "categories": [
+    "fleet-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Estar Ente di Supporto Tecnico Amministrativo Regionale"
+  },
+  {
+   "name": "Chiedi al bibliotecario",
+   "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/Chiedi-al-bibliotecario.git",
+   "categories": [
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Ministero per i Beni e le Attività Culturali"
+  },
+  {
+   "name": "Gateway Federa SPID",
+   "url": "https://github.com/comunedirimini/GatewayFederaSpid.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Rimini"
+  },
+  {
+   "name": "Google Action Comune di Merano",
+   "url": "https://github.com/comunedimerano/GoogleActionComuneDiMerano.git",
+   "categories": [
+    "service-desk",
+    "help-desk",
+    "knowledge-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Comune di Merano"
+  },
+  {
+   "name": "Dorsale Interoperabile - Clinical Data Repository (CDR), Enterprise Master\nPatient Index (MPI), OrderEntry (OE)",
+   "url": "https://github.com/AUSL-ReggioEmilia/DorsaleInteroperabilePA.git",
+   "categories": [
+    "warehouse-management",
+    "document-management",
+    "data-collection",
+    "data-visualization",
+    "data-analytics",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Azienda USL di Reggio Emilia"
+  },
+  {
+   "name": "Nuovo OPAC di polo SBN",
+   "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/Nuovo-Opac-di-Polo-SBN.git",
+   "categories": [
+    "data-visualization",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Ministero per i Beni e le Attività Culturali"
+  },
+  {
+   "name": "Matilde",
+   "url": "https://github.com/AUSL-ReggioEmilia/Matilde.git",
+   "categories": [
+    "data-collection",
+    "data-visualization",
+    "document-management",
+    "time-management"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Azienda USL di Reggio Emilia"
+  },
+  {
+   "name": "Istanze Digitali",
+   "url": "https://github.com/comunedirimini/IstanzeEDichiarazioni.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Rimini"
+  },
+  {
+   "name": "SBNWeb-Open",
+   "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/SBNWeb-Open.git",
+   "categories": [
+    "resource-management",
+    "collaboration",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Ministero per i Beni e le Attività Culturali"
+  },
+  {
+   "name": "DocWay - FCA",
+   "url": "https://github.com/agenziaentrateriscossione/docway-fca.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia delle Entrate - Riscossione"
+  },
+  {
+   "name": "Sistema di Gestione documentale DocWay comprensivo del Modulo FCS",
+   "url": "https://github.com/agenziaentrateriscossione/docway-fcs.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia delle Entrate - Riscossione"
+  },
+  {
+   "name": "Sistema di Gestione documentale DocWay comprensivo del modulo MSA",
+   "url": "https://github.com/agenziaentrateriscossione/docway-msa.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia delle Entrate - Riscossione"
+  },
+  {
+   "name": "DocWay",
+   "url": "https://github.com/agenziaentrateriscossione/DocWay4.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia delle Entrate - Riscossione"
+  },
+  {
+   "name": "COMONL",
+   "url": "https://github.com/regione-piemonte/comonl.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SUAP-SUE Regione Marche CWOL",
+   "url": "https://github.com/regione-marche/SUAP-SUE-Regione-Marche-CWOL.git",
+   "categories": [
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "FastReport",
+   "url": "https://github.com/FastReports/FastReport.git",
+   "categories": [
+    "application-development",
+    "business-intelligence",
+    "data-visualization",
+    "accounting",
+    "financial-reporting"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "GeoCity",
+   "url": "https://github.com/CSTSistemiSUD/GeoCity.git",
+   "categories": [
+    "digital-asset-management",
+    "facility-management",
+    "geographic-information-systems",
+    "inventory-management",
+    "it-asset-management",
+    "it-security",
+    "resource-management",
+    "survey",
+    "warehouse-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "CST SISTEMISUD "
+  },
+  {
+   "name": "Comunweb",
+   "url": "https://gitlab.com/comune-di-ala/comunweb.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Comune di Ala"
+  },
+  {
+   "name": "IRIS",
+   "url": "https://bitbucket.org/Comune_Venezia/iris.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Venezia"
+  },
+  {
+   "name": "OpenCity Italia - OpenSegnalazioni",
+   "url": "https://gitlab.com/opencity-labs/opensegnalazioni.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "digital-citizenship",
+    "feedback-and-reviews-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "OpenAgenda",
+   "url": "https://gitlab.com/comune-di-ala/openagenda.git",
+   "categories": [
+    "collaboration",
+    "communications",
+    "event-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Comune di Ala"
+  },
+  {
+   "name": "JAVA CMS Camera di Commercio",
+   "url": "https://github.com/CameraCommercioRomagna/JAVA-CMS-Camera-di-Commercio.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Camera di Commercio della Romagna Forli Cesena e Rimini"
+  },
+  {
+   "name": "Phenopix",
+   "url": "https://github.com/ARPA-VdA/phenopix.git",
+   "categories": [
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "none",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta"
+  },
+  {
+   "name": "Tiledesk",
+   "url": "https://github.com/Tiledesk/tiledesk.git",
+   "categories": [
+    "workflow-management",
+    "business-process-management",
+    "customer-service-and-support",
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Sistema documentale di gestione dell'Educazione Continua in Medicina (ECM)",
+   "url": "https://github.com/aziendazero/ecm.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Azienda Zero"
+  },
+  {
+   "name": "OPEN 2.0",
+   "url": "https://github.com/RegioneLombardia/Open20.git",
+   "categories": [
+    "accounting",
+    "blog",
+    "business-process-management",
+    "cloud-management",
+    "collaboration",
+    "communications",
+    "content-management",
+    "crm",
+    "customer-service-and-support",
+    "document-management",
+    "email-marketing",
+    "event-management",
+    "feedback-and-reviews-management",
+    "gamification",
+    "learning-management-system",
+    "online-community",
+    "project-collaboration",
+    "survey",
+    "video-conferencing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Lombardia"
+  },
+  {
+   "name": "SUE-SUAP",
+   "url": "https://github.com/comunedibari/sue_suap.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Sistema di Autorizzazione e Accreditamento delle Strutture Sanitarie, Socio-Sanitarie e Sociali",
+   "url": "https://github.com/aziendazero/area.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Azienda Zero"
+  },
+  {
+   "name": "Sistema di Gestione documentale DocWay compensivo del Modulo AUDIT",
+   "url": "https://github.com/agenziaentrateriscossione/auditConsole.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia delle Entrate - Riscossione"
+  },
+  {
+   "name": "VIMP",
+   "url": "https://github.com/ComuneDiGenova/vetrinaimprese.git",
+   "categories": [
+    "data-visualization",
+    "geographic-information-systems",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "OpeNoise Meter - Android and iOS app",
+   "url": "https://github.com/Arpapiemonte/openoise-meter.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization",
+    "geographic-information-systems"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente del Piemonte"
+  },
+  {
+   "name": "Partecipo",
+   "url": "https://github.com/isprambiente/Partecipo.git",
+   "categories": [
+    "event-management",
+    "online-booking"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "SEP",
+   "url": "https://github.com/comunedimesagne/SEP.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Mesagne"
+  },
+  {
+   "name": "UniContr",
+   "url": "https://github.com/uniurbit/UniContr.git",
+   "categories": [
+    "employee-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Urbino ''Carlo Bo''"
+  },
+  {
+   "name": "UniConv",
+   "url": "https://github.com/uniurbit/UniConv.git",
+   "categories": [
+    "employee-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Urbino ''Carlo Bo''"
+  },
+  {
+   "name": "pca",
+   "url": "https://github.com/vvfosprojects/pca.git",
+   "categories": [
+    "procurement",
+    "applicant-tracking"
+   ],
+   "softwareType": "standalone",
+   "maintenance": "internal",
+   "publisher": "Ministero degli Interni"
+  },
+  {
+   "name": "DAE RespondER",
+   "url": "https://github.com/Azienda-USL-di-Bologna/DAE-RespondER.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "contract",
+   "publisher": "Azienda USL di Bologna"
+  },
+  {
+   "name": "Domando",
+   "url": "https://github.com/isprambiente/Domando.git",
+   "categories": [
+    "content-management",
+    "help-desk",
+    "online-community",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "Sottositi per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.subsites.git",
+   "categories": [
+    "application-development",
+    "communications",
+    "contact-management",
+    "customer-service-and-support",
+    "help-desk",
+    "instant-messaging"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "LsRerAntiphishing",
+   "url": "https://github.com/RegioneER/LsRerAntiphishing.git",
+   "categories": [
+    "communications",
+    "survey",
+    "it-security"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Epico",
+   "url": "https://github.com/regione-piemonte/epico.git",
+   "categories": [
+    "data-collection",
+    "data-visualization",
+    "financial-reporting",
+    "help-desk"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Customer Satisfaction per CMS Plone",
+   "url": "https://github.com/RegioneER/rer.customersatisfaction.git",
+   "categories": [
+    "application-development",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "uniTicket",
+   "url": "https://github.com/UniversitaDellaCalabria/uniTicket.git",
+   "categories": [
+    "collaboration",
+    "customer-service-and-support",
+    "help-desk",
+    "office",
+    "task-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "UNIVERSITA' DELLA CALABRIA"
+  },
+  {
+   "name": "urlshrtapi",
+   "url": "https://github.com/csipiemonte/urlshrtapi.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "community",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "FIRMIP",
+   "url": "https://github.com/regione-piemonte/firmip.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Weboll",
+   "url": "https://github.com/Arpapiemonte/weboll.git",
+   "categories": [
+    "collaboration",
+    "content-management",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente del Piemonte"
+  },
+  {
+   "name": "NOVA",
+   "url": "https://github.com/ComuneDiGenova/NOVA.git",
+   "categories": [
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "SGVP Gestione e Verifica Pass",
+   "url": "https://github.com/comunedibari/sgvp.git",
+   "categories": [
+    "document-management",
+    "event-management",
+    "visitor-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Sistema Informativo Agricolo della Regione Basilicata (SIA-RB) - Modulo Utenti\n\nMotori Agricoli (UMA)",
+   "url": "https://github.com/RegioneBasilicata/SIA-RB-UMA.git",
+   "categories": [
+    "office",
+    "taxes-management",
+    "digital-asset-management",
+    "digital-citizenship",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "Gestionale Taxi",
+   "url": "https://github.com/ComuneBologna/gestionaleTaxi.git",
+   "categories": [
+    "business-process-management",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Bologna"
+  },
+  {
+   "name": "Verifica firme",
+   "url": "https://github.com/RegioneER/al.verificafirme.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "GISA Campania - Prevenzione e Sicurezza Lavoro",
+   "url": "https://github.com/regione-campania/Gisa_Prevenzione_e_Sicurezza_Lavoro.git",
+   "categories": [
+    "document-management",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Campania"
+  },
+  {
+   "name": "GISA Campania - Sicurezza alimentare e veterinaria",
+   "url": "https://github.com/regione-campania/Gisa_Sicurezza_alimentare_e_veterinaria.git",
+   "categories": [
+    "document-management",
+    "data-collection",
+    "data-visualization",
+    "data-analytics",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Campania"
+  },
+  {
+   "name": "GISA Campania - Ambiente",
+   "url": "https://github.com/regione-campania/Gisa_ambiente.git",
+   "categories": [
+    "document-management",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Campania"
+  },
+  {
+   "name": "Fabbisogno del Personale",
+   "url": "https://github.com/ComuneDiGenova/Fabbisogno_Personale.git",
+   "categories": [
+    "hr"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "Sistema Informativo Agricolo della Regione Basilicata (SIA-RB) - Modulo\nAssegnazione indennizzi per danni da calamità naturali",
+   "url": "https://github.com/RegioneBasilicata/SIA-RB-CALAMITA.git",
+   "categories": [
+    "office",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "Sistema Informativo Agricolo della Regione Basilicata (SIA-RB) -\nModuloAnagrafe Agricola",
+   "url": "https://github.com/RegioneBasilicata/SIA-RB-ANAGRAFE.git",
+   "categories": [
+    "office",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "inPA",
+   "url": "https://github.com/alex-sandri/inpa-ios.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/mobile",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "io-Comune - Il sito AgID per Comuni ed Enti Pubblici",
+   "url": "https://github.com/italia/design-comuni-plone-theme.git",
+   "categories": [
+    "content-management",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "MEO",
+   "url": "https://github.com/latraccia/meo.git",
+   "categories": [
+    "productivity-suite",
+    "accounting",
+    "appointment-scheduling"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": null
+  },
+  {
+   "name": "Contributo Locazioni 1.0",
+   "url": "https://github.com/studioamica/ContributoLocazioni1.0.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": null
+  },
+  {
+   "name": "Opencity Italia - Sito web comunale",
+   "url": "https://gitlab.com/opencity-labs/sito-istituzionale/cms.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "digital-citizenship",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Gzoom",
+   "url": "https://bitbucket.org/mapsgroupID/maps-gzoom.git",
+   "categories": [
+    "business-intelligence",
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Mindicity",
+   "url": "https://gitlab-di.mindicity.it/mindicity/core/ui/mindicity.core.ui.app.git",
+   "categories": [
+    "data-collection",
+    "data-analytics",
+    "data-visualization",
+    "business-intelligence"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": null
+  },
+  {
+   "name": "Decidim-privacy",
+   "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-privacy.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Decidim-spid-cie",
+   "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-spid-cie.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Decidim-proposal_moderation",
+   "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-proposal_moderation.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Decidim-pua",
+   "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-pua.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "MOOn",
+   "url": "https://github.com/csipiemonte/moon.git",
+   "categories": [
+    "digital-citizenship",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Gestionale Passi Carrabili",
+   "url": "https://github.com/comunedibari/gestionale-passi-carrabili.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Occupazione Suolo Pubblico",
+   "url": "https://github.com/comunedibari/occupazione-suolo-pubblico.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Airvalidfe",
+   "url": "https://github.com/regione-piemonte/airvalidfe.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Webapp operatori sanitari",
+   "url": "https://github.com/regione-piemonte/webappmed-fse.git",
+   "categories": [
+    "crm"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Consegna ricette in farmacia",
+   "url": "https://github.com/regione-piemonte/farab-fse.git",
+   "categories": [
+    "crm",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "TSDDR",
+   "url": "https://github.com/regione-piemonte/tsddr.git",
+   "categories": [
+    "business-process-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Catasto Impianti Termici (CIT)",
+   "url": "https://github.com/regione-piemonte/cit.git",
+   "categories": [
+    "business-process-management",
+    "document-management",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Città Facile",
+   "url": "https://github.com/csipiemonte/citfac.git",
+   "categories": [
+    "communications",
+    "crm",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "Parer - Verifica Firma Eidas",
+   "url": "https://github.com/RegioneER/parer-verifica-firma-eidas.git",
+   "categories": [
+    "application-development",
+    "e-signature"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Verifica Firma Crypto",
+   "url": "https://github.com/RegioneER/parer-verifica-firma-crypto.git",
+   "categories": [
+    "application-development",
+    "e-signature"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "mui-italia",
+   "url": "https://github.com/pagopa/mui-italia.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "Stilo",
+   "url": "https://github.com/regione-piemonte/stilo.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "IO Design System",
+   "url": "https://github.com/pagopa/io-app-design-system.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "INGV - apollo",
+   "url": "https://github.com/INGV/apollo.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Cosmo",
+   "url": "https://github.com/csipiemonte/cosmo.git",
+   "categories": [
+    "digital-citizenship",
+    "content-management",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "FE Servizi Salute Regione Piemonte e Backend API Servizi Salute",
+   "url": "https://github.com/regione-piemonte/apisansol.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/iot",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "buonodom",
+   "url": "https://github.com/regione-piemonte/buonodom.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SINAPSI",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/protezione-civile/sinapsi.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-collection",
+    "data-visualization",
+    "event-management",
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "SISA CAGLIARI",
+   "url": "https://gitlab.com/comunedicagliari/componenti_icare.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Cagliari"
+  },
+  {
+   "name": "Piemonte Pay",
+   "url": "https://github.com/regione-piemonte/piemontepay.git",
+   "categories": [
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Infrastruttura Dati Forestali",
+   "url": "https://github.com/regione-piemonte/idf.git",
+   "categories": [
+    "business-process-management",
+    "document-management",
+    "office"
+   ],
+   "softwareType": "configurationFiles",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "WeMi",
+   "url": "https://github.com/Comune-Milano/wemi.git",
+   "categories": [
+    "collaboration",
+    "e-commerce",
+    "mobile-payment"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "NotificatoreIO",
+   "url": "https://github.com/comunedibari/notificatoreIO.git",
+   "categories": [
+    "communications"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "none",
+   "publisher": "Comune di Bari"
+  },
+  {
+   "name": "Parer - Xformer Kettle Server",
+   "url": "https://github.com/RegioneER/parer-xformer-kettle-server.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Versamento Online",
+   "url": "https://github.com/RegioneER/parer-verso.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - SacerWS",
+   "url": "https://github.com/RegioneER/parer-sacerws.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Sacer",
+   "url": "https://github.com/RegioneER/parer-sacer.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - SIAM",
+   "url": "https://github.com/RegioneER/parer-sacer-iam.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - DPI",
+   "url": "https://github.com/RegioneER/parer-dpi.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "SISA CAGLIARI - modulo REIS Edizione 2024",
+   "url": "https://gitlab.com/comunedicagliari/componenti-icare-reis.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Comune di Cagliari"
+  },
+  {
+   "name": "BiCoreBundle",
+   "url": "https://github.com/comunefi/bicorebundle",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Comune di Firenze"
+  },
+  {
+   "name": "Sitemanager 3",
+   "url": "https://gitlab.com/comune-di-misterbianco/sitemanager-3.git",
+   "categories": [
+    "content-management",
+    "communications",
+    "agile-project-management",
+    "document-management",
+    "grant-management",
+    "network-management",
+    "digital-citizenship",
+    "web-collaboration",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Misterbianco"
+  },
+  {
+   "name": "sibar-documentale",
+   "url": "https://gitlab.com/regione-sardegna/sibar-documentale.git",
+   "categories": [
+    "document-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Sardegna"
+  },
+  {
+   "name": "Accert",
+   "url": "https://github.com/andrea1388/Accert.git",
+   "categories": [
+    "collaboration",
+    "document-management",
+    "office",
+    "project-collaboration",
+    "project-management",
+    "task-management",
+    "web-collaboration",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "weModI - estensione WSO2",
+   "url": "https://github.com/profesiait/weModI.git",
+   "categories": [
+    "it-security",
+    "identity-management",
+    "it-service-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Interfacer",
+   "url": "https://github.com/interfacerproject/interfacer-docs.git",
+   "categories": [
+    "digital-asset-management",
+    "data-visualization",
+    "identity-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "open-catalog-api",
+   "url": "https://github.com/italia/developers-italia-api.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Sistema Unico Servizio Civile Universale/ DOL (Domanda OnLine) ",
+   "url": "https://github.com/DGSCU/SistemaUnicoSCU.git",
+   "categories": [
+    "enterprise-social-networking"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "SILAP",
+   "url": "https://github.com/regione-piemonte/silap.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Parer - Ping",
+   "url": "https://github.com/RegioneER/parer-ping.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "PBANDI",
+   "url": "https://github.com/regione-piemonte/pbandi.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Parer - DIPS",
+   "url": "https://github.com/RegioneER/parer-sacerdips.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "GTFS2NeTEx-converter",
+   "url": "https://github.com/Liguria-Digitale/GTFS2NeTEx-converter.git",
+   "categories": [
+    "application-development",
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Liguria Digitale Spa "
+  },
+  {
+   "name": "INGV - hyp2000",
+   "url": "https://github.com/INGV/hyp2000.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "INGV - PyML",
+   "url": "https://github.com/INGV/pyml.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "SREG",
+   "url": "https://github.com/regione-piemonte/sreg.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Dizionari condivisi",
+   "url": "https://github.com/IZSLER-SI/dizionari_condivisi.git",
+   "categories": [
+    "data-collection",
+    "collaboration",
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini ([email removed])"
+  },
+  {
+   "name": "Prenotazione Campioni",
+   "url": "https://github.com/IZSLER-SI/prenotazione_campioni.git",
+   "categories": [
+    "online-booking",
+    "event-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini ([email removed])"
+  },
+  {
+   "name": "C.A.P.",
+   "url": "https://github.com/IZSLER-SI/CAP.git",
+   "categories": [
+    "predictive-analysis",
+    "data-analytics",
+    "workflow-management",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini ([email removed])"
+  },
+  {
+   "name": "buonores",
+   "url": "https://github.com/regione-piemonte/buonores.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Gestione accordi di Lavoro Agile",
+   "url": "https://github.com/PCM-DSS/lavoro-agile.git",
+   "categories": [
+    "hr"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "SIGEF",
+   "url": "https://github.com/regione-marche/sigef.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Micro-Id-Gym",
+   "url": "https://github.com/stfbk/mig.git",
+   "categories": [
+    "it-security",
+    "digital-citizenship"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Fondazione Bruno Kessler ([email removed])"
+  },
+  {
+   "name": "MPay",
+   "url": "https://github.com/regione-marche/mpay.git",
+   "categories": [
+    "business-process-management",
+    "digital-citizenship",
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "INGV - hypoellipse",
+   "url": "https://github.com/INGV/hypoellipse.git",
+   "categories": [
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "Opencity Italia - Sito web ASL",
+   "url": "https://gitlab.com/opencity-labs/sito-istituzionale/opencityitalia-asl.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "One Identity",
+   "url": "https://github.com/pagopa/oneidentity.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "Fascicolo del Cittadino",
+   "url": "https://github.com/ComuneDiGenova/FascicoloDelCittadino.git",
+   "categories": [
+    "customer-service-and-support",
+    "communications",
+    "data-visualization",
+    "digital-citizenship",
+    "e-signature",
+    "mobile-payment",
+    "online-booking",
+    "taxes-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Genova"
+  },
+  {
+   "name": "Firma con IO",
+   "url": "https://github.com/pagopa/io-sign.git",
+   "categories": [
+    "digital-citizenship",
+    "document-management",
+    "compliance-management",
+    "office"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "OpenDMS",
+   "url": "https://github.com/unipa/open-dms.git",
+   "categories": [
+    "business-process-management",
+    "collaboration",
+    "document-management",
+    "e-signature",
+    "task-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Palermo ([email removed])"
+  },
+  {
+   "name": "Whistleblowing",
+   "url": "https://github.com/Comune-Milano/Whistleblowing.git",
+   "categories": [
+    "whistleblowing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "Piattaforma per la gestione dei corsi e delle iniziative di orientamento universitario",
+   "url": "https://github.com/ScuolaNormaleSuperiore/portale-corsi-iniziative-orientamento.git",
+   "categories": [
+    "collaboration",
+    "design-system",
+    "educational-content",
+    "event-management",
+    "service-desk"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Scuola Normale Superiore"
+  },
+  {
+   "name": "psap2-ws",
+   "url": "https://github.com/ProtezioneCivile-FVG/psap2-ws.git",
+   "categories": [
+    "contact-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Protezione civile ([email removed])"
+  },
+  {
+   "name": "CliNE",
+   "url": "https://github.com/venetoarpa/arpav-cline-backend.git",
+   "categories": [
+    "data-visualization",
+    "geographic-information-systems",
+    "predictive-analysis",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto ([email removed])"
+  },
+  {
+   "name": "CliNE",
+   "url": "https://github.com/venetoarpa/arpav-cline-frontend.git",
+   "categories": [
+    "data-visualization",
+    "geographic-information-systems",
+    "predictive-analysis",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto ([email removed])"
+  },
+  {
+   "name": "ROL-RMS",
+   "url": "https://github.com/gbetorre/rischi.git",
+   "categories": [
+    "workflow-management",
+    "web-collaboration",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Verona ([email removed])"
+  },
+  {
+   "name": "VIGILSAN",
+   "url": "https://github.com/regione-piemonte/vigilsan.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SDK Flusso Consultori familiari - Engine Contatto",
+   "url": "https://github.com/ministero-salute/sdk-engine-sicofcontatto-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "SDK Flusso Consultori familiari - Engine Prestazione grande gruppo",
+   "url": "https://github.com/ministero-salute/sdk-engine-sicofprestgrup-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "SDK Flusso Consultori familiari - Engine Prestazione individuale/piccolo gruppo",
+   "url": "https://github.com/ministero-salute/sdk-engine-sicofprestind-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "SDK Flusso Assistenza Riabilitativa Territoriale - Engine Ore annuali professionisti",
+   "url": "https://github.com/ministero-salute/sdk-engine-siaroreprof-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "SDK Flusso Assistenza Riabilitativa Territoriale - Engine PIC & Valutazione Iniziale",
+   "url": "https://github.com/ministero-salute/sdk-engine-siarpicvalini-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "SDK Flusso Assistenza Riabilitativa Territoriale - Engine Attività Riabilitazione",
+   "url": "https://github.com/ministero-salute/sdk-engine-siarriab-java.git",
+   "categories": [
+    "workflow-management"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "PCS-MIT",
+   "url": "https://github.com/MIT-DG-Porti-Logistica-Intermodalita/PCS-Mit.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "DG per i porti, la logistica e l'intermodalità ([email removed])"
+  },
+  {
+   "name": "io-Sanità - il sito web per ASL e strutture sanitarie",
+   "url": "https://github.com/RedTurtle/io-sanita-theme.git",
+   "categories": [
+    "website-builder",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Parer - Versamento Fascicolo v3",
+   "url": "https://github.com/RegioneER/parer-versamento-fascicolo-v3.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Design ICT Site",
+   "url": "https://github.com/ScuolaNormaleSuperiore/design-ictsite-wp-theme.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": "Scuola Normale Superiore"
+  },
+  {
+   "name": "Parer - Ricerca unità documentarie",
+   "url": "https://github.com/RegioneER/parer-ricerca-unita-documentarie.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Sintesi Classi Errore Versamenti Falliti",
+   "url": "https://github.com/RegioneER/parer-sintesi-classi-errore-versamenti-falliti.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Migrazione blob/clob SACER verso object storage",
+   "url": "https://github.com/RegioneER/parer-migrate-sacer-to-os.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Programmazione Triennale ed Esecuzione Contratti ed Esecuzione Contratti",
+   "url": "https://github.com/regione-marche/e-procurement-Programmazione.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "DGUE",
+   "url": "https://github.com/regione-marche/e-procurement-DGUE.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "eForms",
+   "url": "https://github.com/regione-marche/e-procurement-EFORMS.git",
+   "categories": [
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "CRITER",
+   "url": "https://github.com/RegioneER/criter.git",
+   "categories": [
+    "web-collaboration",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "SACE",
+   "url": "https://github.com/RegioneER/sace.git",
+   "categories": [
+    "web-collaboration",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Piattaforma Digitale Nazione Dati - Interoperabilità",
+   "url": "https://github.com/pagopa/interop-be-monorepo.git",
+   "categories": [
+    "resource-management",
+    "application-development",
+    "business-intelligence",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "RISCA",
+   "url": "https://github.com/regione-piemonte/risca.git",
+   "categories": [
+    "business-process-management",
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "MONPNRR",
+   "url": "https://github.com/regione-piemonte/monpnrr.git",
+   "categories": [
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "PGMEAS",
+   "url": "https://github.com/regione-piemonte/pgmeas.git",
+   "categories": [
+    "procurement",
+    "enterprise-project-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "VIFO",
+   "url": "https://github.com/regione-piemonte/vifo.git",
+   "categories": [
+    "business-process-management",
+    "office",
+    "document-management",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "ScERPA",
+   "url": "https://github.com/RegioneER/ScERPA.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "MUDEOPEN",
+   "url": "https://github.com/regione-piemonte/mudeopen.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Servizio per la gestione di eventi e relative anagrafiche utenti",
+   "url": "https://github.com/RegioneLombardia/Eventi.git",
+   "categories": [
+    "collaboration",
+    "content-management",
+    "contact-management",
+    "communications",
+    "email-management",
+    "email-marketing",
+    "event-management",
+    "video-conferencing",
+    "web-collaboration",
+    "web-conferencing"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Lombardia"
+  },
+  {
+   "name": "ACN_Modulo_SBOM",
+   "url": "https://github.com/ACN-IT/modulo_SBOM.git",
+   "categories": [
+    "data-analytics",
+    "procurement"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "none",
+   "publisher": "Agenzia per la Cybersicurezza Nazionale"
+  },
+  {
+   "name": "SIAPI",
+   "url": "https://github.com/ARPALit/SIAPI.git",
+   "categories": [
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente Ligure"
+  },
+  {
+   "name": "Sito web Regioni e Province autonome - versione Provincia autonoma di Trento",
+   "url": "https://github.com/ProvinciaAutonomaTrento/Sito-web-Provincia-autonoma-di-Trento.git",
+   "categories": [
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "Strumento traduzione automatica per Opencity Italia",
+   "url": "https://github.com/ProvinciaAutonomaTrento/Traduzione-automatica-sito-web.git",
+   "categories": [
+    "content-management",
+    "translation"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "SEP",
+   "url": "https://github.com/CittametropolitanaRomaCapitale/SEP.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Citta' Metropolitana di Roma Capitale"
+  },
+  {
+   "name": "PANGEA",
+   "url": "https://github.com/regione-piemonte/pangea.git",
+   "categories": [
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SICAMPIONA",
+   "url": "https://github.com/ARPALit/SICAMPIONA.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente Ligure"
+  },
+  {
+   "name": "SIASS",
+   "url": "https://github.com/ARPALit/SIASS.git",
+   "categories": [
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente Ligure"
+  },
+  {
+   "name": "GEMIP",
+   "url": "https://github.com/regione-piemonte/gemip.git",
+   "categories": [
+    "business-process-management",
+    "workflow-management",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "SCRIVA",
+   "url": "https://github.com/regione-piemonte/scriva.git",
+   "categories": [
+    "business-process-management",
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "PSLP V2",
+   "url": "https://github.com/regione-piemonte/pslp-2.3.2.git",
+   "categories": [
+    "appointment-scheduling",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "GNSSCOMP",
+   "url": "https://github.com/regione-piemonte/retegnss.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "VBG (Virtual Business Gate)",
+   "url": "https://github.com/RegioneUmbria-RCB/VBG.git",
+   "categories": [
+    "office",
+    "document-management",
+    "workflow-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Umbria"
+  },
+  {
+   "name": "PDND PHP Client",
+   "url": "https://github.com/isprambiente/pdnd-php-client.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "PDND Ruby Client",
+   "url": "https://github.com/isprambiente/pdnd-ruby-client.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "PDND JS Client",
+   "url": "https://github.com/isprambiente/pdnd-js-client.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "PDND Python Client",
+   "url": "https://github.com/isprambiente/pdnd-python-client.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "SERSE",
+   "url": "https://github.com/regione-piemonte/serse.git",
+   "categories": [
+    "business-process-management",
+    "workflow-management",
+    "customer-service-and-support"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "Esame Insegnante Autoscuole",
+   "url": "https://github.com/ProvinciaDiBrescia/Esame-insegnante-autoscuole.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Brescia"
+  },
+  {
+   "name": "PDND Interoperability Infrastructure",
+   "url": "https://github.com/pagopa/interop-infra-public.git",
+   "categories": [
+    "application-development",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "Esame Accertamento requisiti NCC",
+   "url": "https://github.com/ProvinciaDiBrescia/Esame-NCC.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Brescia"
+  },
+  {
+   "name": "Sara",
+   "url": "https://github.com/aspsr/sara.git",
+   "categories": [
+    "customer-service-and-support",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Azienda Sanitaria Provinciale di Siracusa"
+  },
+  {
+   "name": "tracking-ps",
+   "url": "https://github.com/aspsr/tracking_ps.git",
+   "categories": [
+    "customer-service-and-support",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Azienda Sanitaria Provinciale di Siracusa"
+  },
+  {
+   "name": "OpenMSP",
+   "url": "https://github.com/lsantalu/OpenMSP.git",
+   "categories": [
+    "data-collection",
+    "identity-management",
+    "instant-messaging"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "icef-core",
+   "url": "https://github.com/ProvinciaAutonomaTrento/ICEF-Core.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "Parer - Versamento Fascicolo v3",
+   "url": "https://github.com/RegioneER/parer-consumer-jms-fascicolo-v3.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Tipi Dato Abilitati",
+   "url": "https://github.com/RegioneER/parer-tipidato-abilitati.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Parer - Organizzazioni Abilitate",
+   "url": "https://github.com/RegioneER/parer-organizzazioni-abilitate.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Semantic Schema Editor",
+   "url": "https://github.com/teamdigitale/dati-semantic-schema-editor.git",
+   "categories": [
+    "application-development",
+    "it-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Ge. Fo.- Gestionale Fondi",
+   "url": "https://github.com/Comune-Milano/gefo.git",
+   "categories": [
+    "project-management",
+    "resource-management",
+    "accounting"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Comune di Milano"
+  },
+  {
+   "name": "Parer - Cancellazione Logica UD",
+   "url": "https://github.com/RegioneER/parer-cancellazione-logica-ud.git",
+   "categories": [
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "GARI (Gestione Agricola Rurale Informatizzata della Regione Umbria)",
+   "url": "https://github.com/RegioneUmbria-RCB/GARI-Umbria.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Umbria"
+  },
+  {
+   "name": "SISO/SIGESS (Sistema Informativo Servizi Sociali)",
+   "url": "https://github.com/RegioneUmbria-RCB/SISO.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Umbria"
+  },
+  {
+   "name": "SISO BI-ARGO",
+   "url": "https://github.com/RegioneUmbria-RCB/SISO-BI-ARGO.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Umbria"
+  },
+  {
+   "name": "Template Wordpress “Design Umbria Prossima”",
+   "url": "https://github.com/RegioneUmbria-RCB/design-umbria-prossima-wordpress-theme.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Umbria"
+  },
+  {
+   "name": "MCP API OAS Checker",
+   "url": "https://github.com/italia/api-oas-checker-mcp.git",
+   "categories": [],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Schema.gov.it MCP Server",
+   "url": "https://github.com/italia/dati-semantic-mcp.git",
+   "categories": [],
+   "softwareType": "addon",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "WooCommerce Carte Cultura",
+   "url": "https://github.com/ilGhera/wc-carte-cultura.git",
+   "categories": [
+    "e-commerce"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Strumento per la Valutazione Comparativa nell'Acquisizione e Riuso di Software",
+   "url": "https://github.com/teamdigitale/devita-ccros-valcomp-software-pa.git",
+   "categories": [
+    "compliance-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Partecipo",
+   "url": "https://github.com/consiglionazionaledellericerche/Partecipo.git",
+   "categories": [
+    "event-management",
+    "online-booking"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "RM_DCIM",
+   "url": "https://github.com/regione-marche/DCIMRM.git",
+   "categories": [
+    "data-visualization",
+    "data-collection",
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "redmine password packer",
+   "url": "https://github.com/regione-marche/redmine-password-packer.git",
+   "categories": [],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Portale web Comune di Alessandria",
+   "url": "https://github.com/ComunediAlessandria/Sito.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Comune di Alessandria"
+  },
+  {
+   "name": "Matomo",
+   "url": "https://github.com/RegioneER/publiccode-matomo.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "io-Comune - Il sito AgID per Comuni ed Enti Pubblici",
+   "url": "https://github.com/RegioneER/design-comuni-plone-theme.git",
+   "categories": [
+    "content-management",
+    "website-builder"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "Design Angular Kit",
+   "url": "https://github.com/RegioneLombardia/design-angular-kit.git",
+   "categories": [
+    "website-builder"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Regione Lombardia"
+  },
+  {
+   "name": "Dove voto?",
+   "url": "https://github.com/ComuneDiMessina/dovevoto.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Messina"
+  },
+  {
+   "name": "parlaConIO2",
+   "url": "https://github.com/ComuneDiRivoli/parlaConIO2.git",
+   "categories": [
+    "communications"
+   ],
+   "softwareType": "standalone/desktop",
+   "maintenance": "internal",
+   "publisher": "Comune di Rivoli"
+  },
+  {
+   "name": "OPAS v2",
+   "url": "https://github.com/ARPA-VdA/OPAS.git",
+   "categories": [
+    "data-visualization",
+    "data-analytics",
+    "data-collection",
+    "inventory-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta"
+  },
+  {
+   "name": "GISA Campania - Prevenzione e Sicurezza Lavoro",
+   "url": "https://github.com/regione-campania/Gisa_Sicurezza_alimentare_e_veterinaria-nodo.fvg.git",
+   "categories": [
+    "document-management",
+    "data-collection",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Campania"
+  },
+  {
+   "name": "sdk-lib-gestoreanagrafiche-java",
+   "url": "https://github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "sdk-lib-connettoremds-java",
+   "url": "https://github.com/ministero-salute/sdk-lib-connettoremds-java.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "sdk-lib-gestoreesiti-java",
+   "url": "https://github.com/ministero-salute/sdk-lib-gestoreesiti-java.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "sdk-lib-downloader-anagrafiche-client",
+   "url": "https://github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "sdk-lib-componnets",
+   "url": "https://github.com/ministero-salute/sdk-lib-components.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "library",
+   "maintenance": "contract",
+   "publisher": "Ministero della Salute"
+  },
+  {
+   "name": "DSS",
+   "url": "https://github.com/teamdigitale/dss-validation-reports.git",
+   "categories": [
+    "e-signature"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Presidenza del Consiglio dei Ministri"
+  },
+  {
+   "name": "Telecare",
+   "url": "https://gitlab.com/comuneribera/telecare.git",
+   "categories": [
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Comune di Ribera ([email removed])"
+  },
+  {
+   "name": "Sito Web Comune di Marebbe",
+   "url": "https://github.com/Comune-di-Marebbe/pnrr141.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Marebbe ([email removed])"
+  },
+  {
+   "name": "Reftree",
+   "url": "https://github.com/UniGe/Reftree.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita Degli Studi di Genova ([email removed])"
+  },
+  {
+   "name": "Glifo",
+   "url": "https://github.com/prov-fc/glifo.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Forli' Cesena ([email removed])"
+  },
+  {
+   "name": "Sito Web Comune di Tesimo",
+   "url": "https://github.com/comuneditesimo/sitoweb.git",
+   "categories": [
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Comune di Tesimo ([email removed])"
+  },
+  {
+   "name": "ANNCSU-PostgreSQL-PDND-sync",
+   "url": "https://github.com/ComuneMontelupoFiorentino/ANNCSU-PostgreSQL-PDND-sync.git",
+   "categories": [],
+   "softwareType": "service",
+   "maintenance": "internal",
+   "publisher": "Comune di Montelupo Fiorentino"
+  },
+  {
+   "name": "Raccoglitore Software",
+   "url": "https://github.com/ProvinciaDiBrescia/Raccoglitore.git",
+   "categories": [
+    "it-service-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Brescia"
+  },
+  {
+   "name": "C4S ERP",
+   "url": "https://oros-git.regione.puglia.it/innovapuglia/c4s/c4s.git",
+   "categories": [
+    "accounting",
+    "billing-and-invoicing",
+    "budgeting",
+    "business-process-management",
+    "document-management",
+    "erp",
+    "procurement",
+    "warehouse-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Innovapuglia Spa"
+  },
+  {
+   "name": "SIGEA",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/ect/sigea.git",
+   "categories": [
+    "event-management",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "CulturaInPuglia",
+   "url": "https://oros-git.regione.puglia.it/regione-puglia/ect/culturainpuglia.git",
+   "categories": [
+    "content-management",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Regione Puglia"
+  },
+  {
+   "name": "GTE-Abruzzo",
+   "url": "https://github.com/Provincia-di-Pescara/GTE-Abruzzo.git",
+   "categories": [
+    "geographic-information-systems",
+    "public-services",
+    "urban-issues",
+    "it-infrastructure"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Pescara"
+  },
+  {
+   "name": "PNTE",
+   "url": "https://github.com/Provincia-di-Pescara/PNTE.git",
+   "categories": [
+    "geographic-information-systems",
+    "workflow-management",
+    "digital-citizenship",
+    "regulations-and-directives"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Pescara"
+  },
+  {
+   "name": "TagliandOnline",
+   "url": "https://github.com/castagnetocarducci/tagliandonline.git",
+   "categories": [
+    "regulations-and-directives",
+    "other",
+    "office"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": "Comune di Castagneto Carducci"
+  },
+  {
+   "name": "GovPay Interaction Layer",
+   "url": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer.git",
+   "categories": [
+    "payment-gateway"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "Valori Venali Aree Fabbricabili",
+   "url": "https://github.com/Comune-di-Montesilvano/valori-venali.git",
+   "categories": [
+    "financial-reporting",
+    "property-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "E-conomato",
+   "url": "https://github.com/Provincia-di-Pescara/E-conomato.git",
+   "categories": [
+    "budgeting",
+    "e-commerce",
+    "sales-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Pescara"
+  },
+  {
+   "name": "LodView",
+   "url": "https://github.com/isprambiente/dati-semantic-lodview.git",
+   "categories": [
+    "data-analytics",
+    "data-collection",
+    "digital-asset-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "contract",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "Piattaforma Unitaria",
+   "url": "https://github.com/pagopa/p4pa-doc.git",
+   "categories": [
+    "financial-reporting",
+    "workflow-management",
+    "digital-citizenship",
+    "document-management",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "PagoPA S.p.A. ([email removed])"
+  },
+  {
+   "name": "INGV - FDSNWS Event MCP Server",
+   "url": "https://github.com/INGV/mcp-fdsnws-event.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "PDND Java Client",
+   "url": "https://github.com/isprambiente/pdnd-java-client.git",
+   "categories": [
+    "application-development",
+    "it-development",
+    "library"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "pa-sso-proxy",
+   "url": "https://github.com/Provincia-di-Pescara/pa-sso-proxy.git",
+   "categories": [
+    "it-security",
+    "identity-management",
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Provincia di Pescara"
+  },
+  {
+   "name": "rer.linkmap",
+   "url": "https://github.com/RegioneER/rer.linkmap.git",
+   "categories": [
+    "application-development"
+   ],
+   "softwareType": "addon",
+   "maintenance": "contract",
+   "publisher": "Regione Emilia-Romagna"
+  },
+  {
+   "name": "ShowVoc",
+   "url": "https://bitbucket.org/art-uniroma2/showvoc.git",
+   "categories": [
+    "knowledge-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Universita' degli Studi di Roma 'Tor Vergata'"
+  },
+  {
+   "name": "ComunicaPA",
+   "url": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
+   "categories": [
+    "communications",
+    "digital-citizenship",
+    "taxes-management",
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "UtenzePA",
+   "url": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
+   "categories": [
+    "it-service-management",
+    "facility-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "Temporeale Frontend",
+   "url": "https://github.com/regione-marche/temporeale-frontend.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "Temporeale Backend",
+   "url": "https://github.com/regione-marche/temporeale-backend.git",
+   "categories": [],
+   "softwareType": "standalone/backend",
+   "maintenance": "contract",
+   "publisher": "Regione Marche"
+  },
+  {
+   "name": "ProntoPA",
+   "url": "https://github.com/Comune-di-Montesilvano/ProntoPA.git",
+   "categories": [
+    "facility-management",
+    "it-service-management",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "PDND QGIS Client",
+   "url": "https://github.com/isprambiente/pdnd-qgis-client.git",
+   "categories": [
+    "application-development",
+    "geographic-information-systems",
+    "data-collection",
+    "data-visualization",
+    "workflow-management",
+    "it-development",
+    "it-security",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Istituto Superiore per la Protezione e la Ricerca Ambientale"
+  },
+  {
+   "name": "Tool per la Valutazione Comparativa nell'Acquisizione e Riuso di Software",
+   "url": "https://github.com/ComuneMontelupoFiorentino/ccros-valcomp.git",
+   "categories": [
+    "compliance-management"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Comune di Montelupo Fiorentino"
+  },
+  {
+   "name": "INGV - FDSNWS Station MCP Server",
+   "url": "https://github.com/INGV/mcp-fdsnws-station.git",
+   "categories": [
+    "data-analytics"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia - INGV"
+  },
+  {
+   "name": "REEA (Registro Ex Esposti Amianto)",
+   "url": "https://github.com/regione-piemonte/reea.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "auxiliapiemonte",
+   "url": "https://github.com/regione-piemonte/auxiliapiemonte.git",
+   "categories": [
+    "productivity-suite",
+    "other",
+    "collaboration"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Piemonte"
+  },
+  {
+   "name": "CruscottoPA",
+   "url": "https://github.com/Comune-di-Montesilvano/CruscottoPA.git",
+   "categories": [
+    "knowledge-management",
+    "it-service-management",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "varco",
+   "url": "https://github.com/varco-sanita/varco.git",
+   "categories": [
+    "it-development",
+    "document-management",
+    "e-signature"
+   ],
+   "softwareType": "library",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Design Laravel Kit",
+   "url": "https://github.com/igorsmoleac/design-laravel-kit.git",
+   "categories": [
+    "design",
+    "design-system"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Template HTML per i siti scolastici",
+   "url": "https://github.com/italia/design-scuole-pagine-statiche.git",
+   "categories": [
+    "it-development",
+    "design"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Design Comuni Italia (Drupal)",
+   "url": "https://github.com/italia/design-comuni-drupal-theme.git",
+   "categories": [
+    "it-development",
+    "design",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Design Comuni Italia (WordPress)",
+   "url": "https://github.com/italia/design-comuni-wordpress-theme.git",
+   "categories": [
+    "it-development",
+    "design",
+    "content-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Design React Kit",
+   "url": "https://github.com/italia/design-react-kit.git",
+   "categories": [
+    "website-builder",
+    "integrated-library-system",
+    "it-development",
+    "design"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "Design Angular Kit",
+   "url": "https://github.com/italia/design-angular-kit.git",
+   "categories": [
+    "website-builder",
+    "integrated-library-system",
+    "it-development",
+    "design"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "GraphItalia",
+   "url": "https://github.com/italia/graph-italia.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "PA Webinar",
+   "url": "https://github.com/italia/pa-webinar.git",
+   "categories": [
+    "event-management",
+    "video-conferencing",
+    "web-conferencing",
+    "collaboration",
+    "communications"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "COL-GeCo",
+   "url": "https://github.com/gbetorre/convenzioni.git",
+   "categories": [
+    "workflow-management",
+    "web-collaboration",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Verona ([email removed])"
+  },
+  {
+   "name": "UNICA accrual",
+   "url": "https://github.com/unica-open/uaccrual.git",
+   "categories": [
+    "budgeting",
+    "erp"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consorzio per il sistema informativo CSI-Piemonte"
+  },
+  {
+   "name": "TOL-TR",
+   "url": "https://github.com/gbetorre/privacy.git",
+   "categories": [
+    "workflow-management",
+    "web-collaboration",
+    "business-process-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Universita' degli Studi di Verona ([email removed])"
+  },
+  {
+   "name": "PAIAA",
+   "url": "https://github.com/RegioneBasilicata/PAIAA.git",
+   "categories": [
+    "compliance-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Regione Basilicata"
+  },
+  {
+   "name": "melanoma-fibroblast-spheroids",
+   "url": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids.git",
+   "categories": [
+    "data-analytics"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "Spheroid Core-Shell Metrics",
+   "url": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "AIxPA - Piattaforma di Intelligenza Artificiale per la PA",
+   "url": "https://github.com/ProvinciaAutonomaTrento/AIxPA.git",
+   "categories": [
+    "application-development",
+    "data-analytics",
+    "predictive-analysis"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": "Provincia Autonoma di Trento"
+  },
+  {
+   "name": "HelpDeskURP",
+   "url": "https://github.com/ARPALit/HelpDeskURP.git",
+   "categories": [],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Agenzia Regionale per la Protezione dell'Ambiente Ligure"
+  },
+  {
+   "name": "AttiPA",
+   "url": "https://github.com/Comune-di-Montesilvano/AttiPA.git",
+   "categories": [
+    "document-management",
+    "accounting",
+    "procurement"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  },
+  {
+   "name": "EMMA",
+   "url": "https://github.com/5Tsrl/emma-backend.git",
+   "categories": [
+    "fleet-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "5T Srl"
+  },
+  {
+   "name": "Firma IO",
+   "url": "https://github.com/asit-unive/firma_io.git",
+   "categories": [
+    "e-signature"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "none",
+   "publisher": "Universita' Ca' Foscari di Venezia"
+  },
+  {
+   "name": "PINFOA",
+   "url": "https://github.com/IZSLER-SI/pinfoa.git",
+   "categories": [
+    "learning-management-system",
+    "event-management",
+    "workflow-management",
+    "data-collection"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini ([email removed])"
+  },
+  {
+   "name": "FAMI INTEGRA",
+   "url": "https://github.com/paki81/fami-integra.git",
+   "categories": [
+    "hr",
+    "data-collection",
+    "other"
+   ],
+   "softwareType": "standalone/other",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "IMAP Organizer",
+   "url": "https://github.com/DevForgeIT/imapOrganizer.git",
+   "categories": [
+    "email-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "community",
+   "publisher": null
+  },
+  {
+   "name": "xrmverse",
+   "url": "https://github.com/pwbit/xrmverse.git",
+   "categories": [
+    "application-development",
+    "crm",
+    "workflow-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Panzer-Core-Framework",
+   "url": "https://github.com/zero419-web/Panzer-Core-Framework.git",
+   "categories": [
+    "document-management",
+    "it-security",
+    "application-development"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Strumento KPI UNI/PdR 125:2022",
+   "url": "https://github.com/jobonaf/uni-pdr-125-kpi.git",
+   "categories": [
+    "hr",
+    "compliance-management",
+    "data-analytics"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "EuLLM",
+   "url": "https://github.com/eullm/eullm.git",
+   "categories": [
+    "knowledge-management",
+    "document-management",
+    "data-analytics",
+    "it-development"
+   ],
+   "softwareType": "standalone/backend",
+   "maintenance": "internal",
+   "publisher": null
+  },
+  {
+   "name": "Albo Pretorio Online",
+   "url": "https://github.com/pcrt/albo-pretorio-joomla.git",
+   "categories": [
+    "document-management",
+    "compliance-management",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Protocolli Creativi"
+  },
+  {
+   "name": "Italia Theme for Joomla",
+   "url": "https://github.com/pcrt/italia-theme-for-joomla.git",
+   "categories": [
+    "website-builder",
+    "content-management"
+   ],
+   "softwareType": "addon",
+   "maintenance": "internal",
+   "publisher": "Protocolli Creativi"
+  },
+  {
+   "name": "fwi-chain",
+   "url": "https://github.com/agent-engineering-studio/fwi-chain.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "effis-client",
+   "url": "https://github.com/agent-engineering-studio/effis-client.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "rainfall-thresholds",
+   "url": "https://github.com/agent-engineering-studio/rainfall-thresholds.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "copernicus-ems",
+   "url": "https://github.com/agent-engineering-studio/copernicus-ems.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "egms-client",
+   "url": "https://github.com/agent-engineering-studio/egms-client.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "ispra-idrogeo",
+   "url": "https://github.com/agent-engineering-studio/ispra-idrogeo.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "firms-client",
+   "url": "https://github.com/agent-engineering-studio/firms-client.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-analytics",
+    "data-collection"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "ingv-shakemap",
+   "url": "https://github.com/agent-engineering-studio/ingv-shakemap.git",
+   "categories": [
+    "data-analytics",
+    "data-visualization"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "dpc-radar",
+   "url": "https://github.com/agent-engineering-studio/dpc-radar.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "glofas-ewds",
+   "url": "https://github.com/agent-engineering-studio/glofas-ewds.git",
+   "categories": [
+    "geographic-information-systems",
+    "data-visualization",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "Spazio Comune",
+   "url": "https://github.com/agent-engineering-studio/spazio-comune.git",
+   "categories": [
+    "online-booking",
+    "appointment-scheduling",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "limen-core",
+   "url": "https://github.com/agent-engineering-studio/limen-core.git",
+   "categories": [
+    "data-analytics",
+    "geographic-information-systems"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "regional-raingauges",
+   "url": "https://github.com/agent-engineering-studio/regional-raingauges.git",
+   "categories": [
+    "data-collection",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "QuandoPassa",
+   "url": "https://github.com/agent-engineering-studio/quandopassa.git",
+   "categories": [
+    "geographic-information-systems",
+    "digital-citizenship"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "cell-terrain",
+   "url": "https://github.com/agent-engineering-studio/cell-terrain.git",
+   "categories": [
+    "data-analytics",
+    "geographic-information-systems"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "limen-ml",
+   "url": "https://github.com/agent-engineering-studio/limen-ml.git",
+   "categories": [
+    "data-analytics",
+    "predictive-analysis"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "limen-agents",
+   "url": "https://github.com/agent-engineering-studio/limen-agents.git",
+   "categories": [
+    "data-analytics",
+    "knowledge-management"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "icon2i",
+   "url": "https://github.com/agent-engineering-studio/icon2i.git",
+   "categories": [
+    "data-collection",
+    "data-analytics"
+   ],
+   "softwareType": "library",
+   "maintenance": "community",
+   "publisher": "Agent Engineering Studio"
+  },
+  {
+   "name": "GEMODO",
+   "url": "https://github.com/consiglionazionaledellericerche/gemodo.git",
+   "categories": [
+    "document-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Consiglio Nazionale delle Ricerche - CNR"
+  },
+  {
+   "name": "VarcoPA",
+   "url": "https://github.com/Comune-di-Montesilvano/VarcoPA.git",
+   "categories": [
+    "data-collection",
+    "it-security",
+    "it-management"
+   ],
+   "softwareType": "standalone/web",
+   "maintenance": "internal",
+   "publisher": "Comune di Montesilvano"
+  }
+ ]
+}

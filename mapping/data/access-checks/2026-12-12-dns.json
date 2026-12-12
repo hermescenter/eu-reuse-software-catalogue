@@ -1,0 +1,30 @@
+[
+ {
+  "url": "https://catalogue.numerique.gouv.fr/",
+  "method": "dns",
+  "access_scope": "dead",
+  "note": "no DNS record (NXDOMAIN/empty) 2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/",
+  "method": "dns",
+  "access_scope": "dead",
+  "note": "no DNS record 2026-12-12",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ctt.gob.es/",
+  "method": "dns",
+  "access_scope": "dead",
+  "note": "no DNS record; CTT lives at administracionelectronica.gob.es/ctt (ok)",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kifu.gov.hu/main-page/",
+  "method": "dns",
+  "access_scope": "dead",
+  "note": "no DNS record 2026-12-12 (KIF\u00dc may have moved domain)",
+  "checked": "2026-12-12"
+ }
+]

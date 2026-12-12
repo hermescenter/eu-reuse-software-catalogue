@@ -286,5 +286,149 @@
   "wayback": "http://web.archive.org/web/20250917104820/https://insse.ro/cms/",
   "wayback_ts": "20250917104820",
   "checked": "2026-12-12"
+ },
+ {
+  "url": "https://portal.azores.gov.pt/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   6085,
+   "Attention Required! | Cloudflare"
+  ],
+  "chrome_res": [
+   6060,
+   "Attention Required! | Cloudflare"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261015201417/https://portal.azores.gov.pt/",
+  "wayback_ts": "20261015201417",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ctt.gob.es/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": null,
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ekt.gr/en",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   44907,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261023073546/https://www.ekt.gr/en",
+  "wayback_ts": "20261023073546",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gsis.gr/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   290,
+   "Access Denied"
+  ],
+  "chrome_res": [
+   290,
+   "Access Denied"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261209223806/https://www.gsis.gr/",
+  "wayback_ts": "20261209223806",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   45799,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   44967,
+   "Just a moment..."
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20250429102913/https://www.legifrance.gouv.fr/jorf/id/jorftext000033202746/",
+  "wayback_ts": "20250429102913",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cm-lisboa.pt/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   44908,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20191229205201/http://www.cm-lisboa.pt/",
+  "wayback_ts": "20191229205201",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://api.github.com/users/insse",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   267,
+   ""
+  ],
+  "chrome_res": [
+   267,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": null,
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dnsc.ro/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   44875,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   44758,
+   "Just a moment..."
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20240715052600/https://dnsc.ro/",
+  "wayback_ts": "20240715052600",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sts.ro/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   239570,
+   "Serviciul de Telecomunica\u021bii Speciale \u2013 Serviciul de Telecomunica\u021bii Speciale es"
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "ok",
+  "wayback": "http://web.archive.org/web/20230114104850/https://www.sts.ro/",
+  "wayback_ts": "20230114104850",
+  "checked": "2026-12-12"
  }
 ]

@@ -1,0 +1,70 @@
+{
+ "source_url": "https://github.com/SEMICeu/ADMS-AP/tree/HEAD/releases/2.01",
+ "skos": "https://raw.githubusercontent.com/SEMICeu/ADMS-AP/HEAD/purl.org/ADMS_SKOS_v2.00.ttl",
+ "fetched": "2026-12-12",
+ "note": "ADMS-AP 2.01 has no functional software-category vocabulary: Asset type (dct:type) refers to the EIRA vocabulary, Asset theme (dcat:theme) to the EU Data Theme authority table; ADMS v2 SKOS schemes listed below.",
+ "dct_type_comment": "Type of the Asset, using a controlled vocabulary - EIRA vocabulary >> https://joinup.ec.europa.eu/svn/eia/taxonomy/EIRA_SKOS.rdf",
+ "dcat_theme_comment": "Theme or sector to which the Asset applies, using a controlled vocabulary - Dataset Theme Vocabulary >> http://publications.europa.eu/resource/authority/data-theme",
+ "adms_v2_schemes": {
+  "assettype": [
+   "Code List",
+   "Core Component",
+   "Domain Model",
+   "Information Exchange Package Description",
+   "Mapping",
+   "Name Authority List",
+   "Ontology",
+   "Schema",
+   "Service Description",
+   "Syntax Encoding Scheme",
+   "Taxonomy",
+   "Thesaurus"
+  ],
+  "interoperabilitylevel": [
+   "Legal",
+   "Organisational",
+   "Political",
+   "Semantic",
+   "Technical"
+  ],
+  "publishertype": [
+   "Academia/Scientific organisation",
+   "Company",
+   "Industry consortium",
+   "Local Authority",
+   "National authority",
+   "Non-Governmental Organisation",
+   "Non-Profit Organisation",
+   "Private Individual(s)",
+   "Regional authority",
+   "Standardisation body",
+   "Supra-national authority"
+  ],
+  "status": [
+   "Completed",
+   "Deprecated",
+   "Under development",
+   "Withdrawn"
+  ]
+ },
+ "eu_data_theme": {
+  "source_url": "http://publications.europa.eu/resource/authority/data-theme",
+  "version": "20241211-0",
+  "concepts": {
+   "AGRI": "Agriculture, fisheries, forestry and food",
+   "ECON": "Economy and finance",
+   "EDUC": "Education, culture and sport",
+   "ENER": "Energy",
+   "ENVI": "Environment",
+   "GOVE": "Government and public sector",
+   "HEAL": "Health",
+   "INTR": "International issues",
+   "JUST": "Justice, legal system and public safety",
+   "OP_DATPRO": "Provisional data",
+   "REGI": "Regions and cities",
+   "SOCI": "Population and society",
+   "TECH": "Science and technology",
+   "TRAN": "Transport"
+  }
+ }
+}

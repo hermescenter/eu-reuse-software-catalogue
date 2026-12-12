@@ -68,7 +68,7 @@ for f in sorted(glob.glob(str(D / "access-checks" / "*.json"))):
 for r in rows.values():
     last = r["checks"][-1] if r["checks"] else None
     r["access_scope"] = last["access_scope"] if last else "not_rechecked"
-    r["status"] = "resolved" if r["access_scope"] in ("ok", "datacenter_blocked") else "open"
+    r["status"] = "resolved" if r["access_scope"] in ("ok", "datacenter_blocked") else "dead-check-successor" if r["access_scope"] == "dead" else "open"
 
 out = sorted(rows.values(), key=lambda r: (r["status"] != "open", str(r["country"]), r["host"]))
 (D / "access-failures.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in out), "utf-8")

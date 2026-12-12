@@ -1,0 +1,2748 @@
+{
+ "generated": "2026-12-12",
+ "method": "Each catalogue entry is placed in unified categories through the crosswalk of the catalogue's own vocabulary (taxonomy.json -> crosswalk). An entry with several codes counts once per category and once per domain. 'domain_only' = entries whose code maps only to a domain (ambiguous code). EU OSS figures are facet hits (an entry with 3 categories is counted 3 times), not distinct entries.",
+ "catalogues": {
+  "developers_italia": {
+   "source": "https://api.developers.italia.it/v1/software",
+   "vocabulary": "publiccode.yml categories",
+   "n_entries": 613,
+   "unclassified": 15,
+   "by_domain": {
+    "front": 224,
+    "data": 167,
+    "erp": 95,
+    "docs": 88,
+    "case": 85,
+    "web": 85,
+    "collab": 77,
+    "dev": 72,
+    "office": 60,
+    "gis": 49,
+    "itsm": 29,
+    "pay": 29,
+    "conf": 26,
+    "sec": 24,
+    "proc": 23,
+    "mail": 18,
+    "trust": 14,
+    "iam": 11,
+    "edu": 8,
+    "infra": 6,
+    "gov": 5,
+    "lob": 4,
+    "ai": 2
+   },
+   "by_category": {
+    "data.analytics": 167,
+    "front.eforms": 112,
+    "docs.dms": 88,
+    "web.cms": 76,
+    "front.portal": 59,
+    "dev.frameworks": 57,
+    "collab.workspace": 56,
+    "erp.finance": 51,
+    "case.bpm": 48,
+    "front.notifications": 44,
+    "front.crm": 32,
+    "office.suite": 30,
+    "erp.assets": 29,
+    "office.graphics": 26,
+    "proc.eprocurement": 23,
+    "erp.hr": 22,
+    "pay.epayment": 21,
+    "conf.events-video": 21,
+    "itsm.servicedesk": 21,
+    "collab.wiki": 17,
+    "collab.projects": 16,
+    "trust.esignature": 14,
+    "sec.privacy-compliance": 12,
+    "front.survey": 12,
+    "mail.groupware": 11,
+    "front.appointments": 11,
+    "pay.einvoicing": 8,
+    "web.outreach": 8,
+    "mail.chat": 8,
+    "conf.video": 6,
+    "edu.lms": 5,
+    "web.analytics": 5,
+    "office.cad": 5,
+    "lob.local-tax": 4,
+    "collab.intranet": 4,
+    "infra.cloud": 4,
+    "gov.transparency": 3,
+    "edu.library-heritage": 3,
+    "ai.language": 2,
+    "infra.network": 2,
+    "conf.telephony": 2,
+    "erp.grants": 2,
+    "web.design-system": 2,
+    "dev.cicd-testing": 1
+   },
+   "domain_only": {
+    "case": 37,
+    "itsm": 8,
+    "dev": 14,
+    "sec": 12,
+    "gis": 49,
+    "iam": 11,
+    "gov": 2
+   }
+  },
+  "opencode_softwareverzeichnis": {
+   "source": "https://software.opencode.de/de/verzeichnis",
+   "vocabulary": "publiccode.yml categories (read from each project's publiccode.yml)",
+   "note": "Entries enumerated from the 50 directory pages (395 of 450 listed); categories from publiccode.yml (GitLab API) or, when the API was throttled, from the tags on the directory detail page; 148 entries have categories.",
+   "n_entries": 148,
+   "unclassified": 1,
+   "by_domain": {
+    "front": 58,
+    "collab": 46,
+    "data": 37,
+    "dev": 36,
+    "gis": 22,
+    "docs": 21,
+    "itsm": 17,
+    "sec": 16,
+    "office": 15,
+    "case": 11,
+    "erp": 11,
+    "conf": 11,
+    "web": 10,
+    "edu": 7,
+    "iam": 6,
+    "pay": 3,
+    "lob": 3,
+    "gov": 2,
+    "mail": 2,
+    "ai": 1,
+    "proc": 1,
+    "infra": 1
+   },
+   "by_category": {
+    "data.analytics": 37,
+    "collab.workspace": 31,
+    "front.eforms": 26,
+    "dev.frameworks": 23,
+    "docs.dms": 21,
+    "front.portal": 19,
+    "collab.wiki": 16,
+    "itsm.servicedesk": 14,
+    "front.notifications": 12,
+    "web.cms": 10,
+    "collab.projects": 9,
+    "office.suite": 9,
+    "front.crm": 8,
+    "edu.lms": 7,
+    "collab.intranet": 7,
+    "erp.assets": 7,
+    "office.graphics": 6,
+    "sec.privacy-compliance": 6,
+    "conf.video": 6,
+    "dev.tools": 5,
+    "front.appointments": 4,
+    "case.bpm": 4,
+    "front.survey": 4,
+    "erp.hr": 4,
+    "conf.events-video": 4,
+    "erp.finance": 3,
+    "lob.local-tax": 3,
+    "pay.einvoicing": 2,
+    "conf.telephony": 2,
+    "mail.chat": 2,
+    "web.outreach": 1,
+    "web.analytics": 1,
+    "dev.cicd-testing": 1,
+    "itsm.backup": 1,
+    "ai.language": 1,
+    "web.design-system": 1,
+    "pay.epayment": 1,
+    "erp.grants": 1,
+    "proc.eprocurement": 1,
+    "infra.network": 1
+   },
+   "domain_only": {
+    "dev": 8,
+    "case": 7,
+    "iam": 6,
+    "sec": 10,
+    "gis": 22,
+    "gov": 2,
+    "itsm": 2
+   }
+  },
+  "opencode_directory_filter": {
+   "source": "https://software.opencode.de/de/verzeichnis?categories=categories-<publiccode code>",
+   "vocabulary": "publiccode.yml categories (server-side filter, all 450 entries)",
+   "note": "Facet hits: number of results per publiccode.yml code; an entry with several codes counts several times.",
+   "per_code": {
+    "accounting": 4,
+    "agile-project-management": 8,
+    "applicant-tracking": 0,
+    "application-development": 62,
+    "appointment-scheduling": 6,
+    "backup": 3,
+    "billing-and-invoicing": 3,
+    "blog": 8,
+    "budgeting": 3,
+    "business-intelligence": 10,
+    "business-process-management": 10,
+    "cad": 0,
+    "call-center-management": 1,
+    "cloud-management": 3,
+    "collaboration": 66,
+    "communications": 42,
+    "compliance-management": 14,
+    "contact-management": 9,
+    "content-management": 38,
+    "crm": 2,
+    "customer-service-and-support": 7,
+    "data-analytics": 58,
+    "data-collection": 89,
+    "data-visualization": 93,
+    "design": 1,
+    "design-system": 3,
+    "digital-asset-management": 16,
+    "digital-citizenship": 34,
+    "document-management": 41,
+    "donor-management": 0,
+    "e-commerce": 2,
+    "e-signature": 2,
+    "educational-content": 3,
+    "email-management": 4,
+    "email-marketing": 1,
+    "employee-management": 2,
+    "enterprise-project-management": 2,
+    "enterprise-social-networking": 0,
+    "erp": 2,
+    "event-management": 15,
+    "facility-management": 5,
+    "feedback-and-reviews-management": 2,
+    "financial-reporting": 5,
+    "fleet-management": 7,
+    "fundraising": 2,
+    "gamification": 9,
+    "geographic-information-systems": 69,
+    "grant-management": 0,
+    "graphic-design": 1,
+    "help-desk": 5,
+    "hr": 1,
+    "ide": 14,
+    "identity-management": 18,
+    "instant-messaging": 11,
+    "integrated-library-system": 0,
+    "inventory-management": 5,
+    "it-asset-management": 6,
+    "it-development": 27,
+    "it-management": 10,
+    "it-security": 49,
+    "it-service-management": 14,
+    "knowledge-management": 37,
+    "learning-management-system": 4,
+    "marketing": 3,
+    "mind-mapping": 1,
+    "mobile-marketing": 0,
+    "mobile-payment": 0,
+    "network-management": 5,
+    "office": 16,
+    "online-booking": 6,
+    "online-community": 15,
+    "payment-gateway": 1,
+    "payroll": 1,
+    "predictive-analysis": 11,
+    "procurement": 4,
+    "productivity-suite": 5,
+    "project-collaboration": 13,
+    "project-management": 12,
+    "property-management": 3,
+    "real-estate-management": 4,
+    "regulations-and-directives": 2,
+    "remote-support": 0,
+    "resource-management": 16,
+    "sales-management": 1,
+    "seo": 3,
+    "service-desk": 2,
+    "social-media-management": 2,
+    "survey": 10,
+    "talent-management": 0,
+    "task-management": 9,
+    "taxes-management": 4,
+    "test-management": 4,
+    "time-management": 6,
+    "time-tracking": 4,
+    "translation": 3,
+    "video-conferencing": 13,
+    "video-editing": 0,
+    "visitor-management": 0,
+    "voip": 3,
+    "warehouse-management": 1,
+    "web-collaboration": 16,
+    "web-conferencing": 1,
+    "website-builder": 10,
+    "whistleblowing": 0,
+    "workflow-management": 28,
+    "other": 2
+   },
+   "facet_hits_by_domain": {
+    "front": 208,
+    "collab": 178,
+    "data": 172,
+    "dev": 107,
+    "erp": 71,
+    "gis": 69,
+    "web": 68,
+    "sec": 63,
+    "docs": 41,
+    "itsm": 40,
+    "office": 40,
+    "case": 38,
+    "conf": 33,
+    "iam": 18,
+    "edu": 16,
+    "mail": 15,
+    "infra": 8,
+    "pay": 6,
+    "proc": 4,
+    "lob": 4,
+    "ai": 3,
+    "trust": 2,
+    "gov": 2
+   },
+   "facet_hits_by_category": {
+    "data.analytics": 172,
+    "front.eforms": 89,
+    "collab.workspace": 82,
+    "dev.frameworks": 62,
+    "web.cms": 56,
+    "collab.projects": 44,
+    "front.notifications": 42,
+    "docs.dms": 41,
+    "erp.assets": 41,
+    "collab.wiki": 37,
+    "front.portal": 34,
+    "itsm.servicedesk": 27,
+    "office.suite": 21,
+    "front.crm": 19,
+    "office.graphics": 18,
+    "edu.lms": 16,
+    "conf.events-video": 15,
+    "collab.intranet": 15,
+    "erp.finance": 14,
+    "sec.privacy-compliance": 14,
+    "erp.hr": 14,
+    "dev.tools": 14,
+    "conf.video": 14,
+    "front.appointments": 12,
+    "front.survey": 12,
+    "mail.chat": 11,
+    "case.bpm": 10,
+    "web.outreach": 6,
+    "infra.network": 5,
+    "conf.telephony": 4,
+    "mail.groupware": 4,
+    "proc.eprocurement": 4,
+    "lob.local-tax": 4,
+    "dev.cicd-testing": 4,
+    "itsm.backup": 3,
+    "pay.einvoicing": 3,
+    "infra.cloud": 3,
+    "web.design-system": 3,
+    "pay.epayment": 3,
+    "web.analytics": 3,
+    "ai.language": 3,
+    "trust.esignature": 2,
+    "erp.grants": 2,
+    "office.diagram": 1
+   }
+  },
+  "opencatalogi_nl": {
+   "source": "https://api.opencatalogi.nl/api/components",
+   "vocabulary": "publiccode.yml categories",
+   "n_entries": 1611,
+   "unclassified": 1295,
+   "by_domain": {
+    "dev": 201,
+    "front": 56,
+    "collab": 51,
+    "web": 36,
+    "office": 24,
+    "data": 24,
+    "erp": 18,
+    "docs": 14,
+    "gis": 11,
+    "case": 10,
+    "itsm": 9,
+    "conf": 4,
+    "sec": 4,
+    "mail": 4,
+    "proc": 4,
+    "pay": 3,
+    "ai": 2,
+    "lob": 1,
+    "edu": 1,
+    "iam": 1
+   },
+   "by_category": {
+    "collab.workspace": 48,
+    "web.cms": 32,
+    "data.analytics": 24,
+    "dev.frameworks": 23,
+    "front.eforms": 23,
+    "office.suite": 19,
+    "front.notifications": 15,
+    "docs.dms": 14,
+    "collab.projects": 11,
+    "front.portal": 10,
+    "front.crm": 10,
+    "itsm.servicedesk": 9,
+    "erp.finance": 8,
+    "erp.hr": 7,
+    "case.bpm": 6,
+    "erp.assets": 4,
+    "web.analytics": 4,
+    "proc.eprocurement": 4,
+    "office.graphics": 3,
+    "pay.epayment": 3,
+    "mail.chat": 3,
+    "conf.events-video": 3,
+    "office.cad": 2,
+    "web.outreach": 2,
+    "front.appointments": 2,
+    "ai.language": 2,
+    "conf.telephony": 1,
+    "lob.local-tax": 1,
+    "sec.privacy-compliance": 1,
+    "mail.groupware": 1,
+    "front.survey": 1,
+    "edu.lms": 1,
+    "collab.intranet": 1
+   },
+   "domain_only": {
+    "dev": 178,
+    "gis": 11,
+    "sec": 3,
+    "case": 4,
+    "iam": 1
+   }
+  },
+  "eu_oss_catalogue": {
+   "source": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
+   "vocabulary": "publiccode.yml categories as harvested (facet hits)",
+   "n_entries": 1286,
+   "facet_hits_by_domain": {
+    "front": 585,
+    "collab": 442,
+    "data": 431,
+    "dev": 236,
+    "erp": 230,
+    "web": 211,
+    "case": 160,
+    "docs": 152,
+    "office": 136,
+    "sec": 117,
+    "gis": 113,
+    "itsm": 102,
+    "conf": 85,
+    "mail": 69,
+    "iam": 54,
+    "pay": 37,
+    "edu": 36,
+    "proc": 35,
+    "infra": 27,
+    "trust": 20,
+    "gov": 10,
+    "ai": 9,
+    "lob": 8,
+    "smart": 7,
+    "health": 1
+   },
+   "facet_hits_by_category": {
+    "data.analytics": 425,
+    "front.eforms": 217,
+    "collab.workspace": 210,
+    "web.cms": 171,
+    "docs.dms": 152,
+    "front.notifications": 129,
+    "dev.frameworks": 124,
+    "collab.projects": 122,
+    "front.portal": 103,
+    "erp.finance": 91,
+    "collab.wiki": 86,
+    "front.crm": 81,
+    "office.suite": 78,
+    "erp.assets": 75,
+    "itsm.servicedesk": 70,
+    "case.bpm": 62,
+    "erp.hr": 59,
+    "office.graphics": 49,
+    "sec.privacy-compliance": 46,
+    "conf.events-video": 39,
+    "conf.video": 39,
+    "mail.chat": 37,
+    "proc.eprocurement": 35,
+    "edu.lms": 31,
+    "mail.groupware": 31,
+    "front.survey": 29,
+    "front.appointments": 26,
+    "pay.epayment": 26,
+    "collab.intranet": 24,
+    "dev.tools": 21,
+    "trust.esignature": 20,
+    "web.design-system": 18,
+    "infra.cloud": 14,
+    "dev.cicd-testing": 14,
+    "infra.network": 13,
+    "web.outreach": 12,
+    "pay.einvoicing": 11,
+    "iam.sso": 10,
+    "web.analytics": 8,
+    "lob.local-tax": 8,
+    "office.cad": 7,
+    "conf.telephony": 7,
+    "ai.language": 6,
+    "erp.grants": 5,
+    "itsm.backup": 4,
+    "edu.library-heritage": 4,
+    "data.etl-quality": 3,
+    "web.accessibility": 2,
+    "ai.assistants": 2,
+    "office.diagram": 2,
+    "gov.transparency": 2,
+    "mail.scheduling": 1,
+    "data.exchange": 1,
+    "iam.eid-wallet": 1,
+    "itsm.monitoring": 1,
+    "itsm.remote": 1,
+    "smart.mobility": 1,
+    "gis.planning-3d": 1
+   },
+   "unmapped_facet_values": {
+    "angular": 1,
+    "as": 1,
+    "classification": 1,
+    "denoising": 1,
+    "laboratory software": 1,
+    "NFC": 1,
+    "other": 12,
+    "outlier detection": 1,
+    "react": 1,
+    "spectral analysis": 1,
+    "utility": 1,
+    "vue": 1
+   },
+   "by_source_catalogue": {
+    "BE - City of Ghent": 1,
+    "BE - Open Code Belgium": 8,
+    "CY - Dept. of IT Services": 1,
+    "DE - Open Code": 572,
+    "EU - Code Europa EU": 29,
+    "FI - Avoinkoodi.fi": 1,
+    "FR - Awesome CodeGouvFr": 14,
+    "IE - OGCIO Building Blocks": 2,
+    "IT - Developers Italia": 588,
+    "NL - Developer Overheid": 7,
+    "PT - ARTE": 1,
+    "SE - Offentligkod.se": 29,
+    "Other": 35
+   }
+  },
+  "sill": {
+   "source": "https://code.gouv.fr/sill/api/sill.json",
+   "vocabulary": "SILL categories + example-name crosswalk + keyword rules on name/description (editorial)",
+   "n_entries": 615,
+   "unclassified": 38,
+   "by_domain": {
+    "infra": 92,
+    "dev": 91,
+    "office": 82,
+    "itsm": 57,
+    "collab": 47,
+    "sec": 45,
+    "data": 41,
+    "web": 32,
+    "edu": 28,
+    "mail": 20,
+    "gis": 20,
+    "docs": 14,
+    "front": 11,
+    "conf": 11,
+    "iam": 11,
+    "ai": 10,
+    "lob": 9,
+    "case": 7,
+    "trust": 5,
+    "erp": 4,
+    "gov": 4,
+    "smart": 3
+   },
+   "by_category": {
+    "dev.tools": 35,
+    "office.graphics": 31,
+    "dev.frameworks": 25,
+    "dev.cicd-testing": 22,
+    "collab.projects": 19,
+    "infra.cloud": 19,
+    "itsm.monitoring": 18,
+    "infra.databases": 16,
+    "web.cms": 16,
+    "data.exchange": 15,
+    "office.utilities": 14,
+    "data.analytics": 14,
+    "sec.siem-vuln": 13,
+    "itsm.config-deploy": 12,
+    "office.suite": 12,
+    "collab.wiki": 12,
+    "edu.lms": 12,
+    "itsm.servicedesk": 11,
+    "infra.web-servers": 11,
+    "infra.server-os": 10,
+    "dev.forge": 10,
+    "mail.groupware": 10,
+    "sec.secrets": 10,
+    "collab.files": 10,
+    "infra.browsers": 9,
+    "data.etl-quality": 9,
+    "sec.privacy-compliance": 8,
+    "itsm.backup": 8,
+    "itsm.remote": 8,
+    "office.diagram": 7,
+    "iam.sso": 7,
+    "gis.server-webmap": 7,
+    "sec.network": 7,
+    "infra.desktop-os": 6,
+    "edu.library-heritage": 6,
+    "edu.research": 6,
+    "infra.network": 6,
+    "collab.intranet": 5,
+    "conf.video": 5,
+    "docs.mail-registry": 5,
+    "collab.workspace": 5,
+    "infra.endpoint": 5,
+    "case.bpm": 5,
+    "web.search": 4,
+    "web.accessibility": 4,
+    "infra.storage": 4,
+    "office.online": 4,
+    "conf.events-video": 4,
+    "iam.directory": 4,
+    "mail.chat": 4,
+    "front.crm": 4,
+    "web.analytics": 4,
+    "docs.archiving": 4,
+    "edu.school": 4,
+    "office.cad": 4,
+    "docs.output": 4,
+    "sec.antimalware": 3,
+    "mail.scheduling": 3,
+    "ai.language": 3,
+    "mail.client": 3,
+    "web.outreach": 3,
+    "data.opendata": 3,
+    "lob.public-space": 3,
+    "ai.assistants": 3,
+    "lob.permits": 3,
+    "gov.elections": 3,
+    "ai.document-ai": 2,
+    "front.survey": 2,
+    "gis.desktop": 2,
+    "erp.finance": 2,
+    "front.eforms": 2,
+    "conf.telephony": 2,
+    "trust.seal-timestamp-pki": 2,
+    "trust.esignature": 2,
+    "front.appointments": 2,
+    "ai.ml": 2,
+    "smart.iot": 2,
+    "docs.dms": 2,
+    "case.lowcode": 2,
+    "trust.edelivery": 1,
+    "lob.local-tax": 1,
+    "front.portal": 1,
+    "gov.participation": 1,
+    "erp.assets": 1,
+    "erp.hr": 1,
+    "web.design-system": 1,
+    "gis.registers": 1,
+    "data.registries": 1,
+    "smart.energy-climate": 1,
+    "lob.cemeteries": 1,
+    "lob.safety-justice": 1
+   },
+   "domain_only": {
+    "sec": 4,
+    "office": 12,
+    "infra": 9,
+    "mail": 1,
+    "gis": 10,
+    "edu": 1
+   }
+  },
+  "comptoir_du_libre": {
+   "source": "https://comptoir-du-libre.org/fr/cartographie/",
+   "vocabulary": "Comptoir cartographie (21 categories)",
+   "n_entries": 816,
+   "note": "Sum of software listed per cartography category (a software appears in several categories; tags are set by users).",
+   "by_cartography_category": {
+    "generique/bureautique": 213,
+    "generique/developpement": 151,
+    "generique/infrastructure": 259,
+    "generique/multimedia": 91,
+    "generique/web": 195,
+    "metiers/administration-generale-rh-finances": 234,
+    "metiers/culture-patrimoine": 130,
+    "metiers/famille-enfance-education-scolaire": 124,
+    "metiers/regalien-etat-civil-cimetiere-elections-securite-publique": 111,
+    "metiers/sante-social": 101,
+    "metiers/sport": 86,
+    "metiers/transport": 78,
+    "metiers/urbanisme-espace-public-environnement": 115,
+    "metiers/vie-economique": 88,
+    "outillage/civic-tech": 93,
+    "outillage/courrier": 50,
+    "outillage/ged-gestion-electronique-de-documents": 66,
+    "outillage/gru-gestion-de-la-relation-usager": 46,
+    "outillage/sae-archivage": 26,
+    "outillage/sig-systeme-d-information-geographique": 44,
+    "outillage/signature": 24
+   },
+   "by_domain": {
+    "edu": 340,
+    "office": 304,
+    "infra": 259,
+    "erp": 234,
+    "lob": 226,
+    "web": 195,
+    "dev": 151,
+    "docs": 142,
+    "health": 101,
+    "gov": 93,
+    "smart": 78,
+    "front": 46,
+    "gis": 44,
+    "trust": 24
+   },
+   "by_category": {
+    "edu.library-heritage": 130,
+    "edu.school": 124,
+    "health.social": 101,
+    "gov.participation": 93,
+    "office.graphics": 91,
+    "smart.mobility": 78,
+    "docs.dms": 66,
+    "docs.mail-registry": 50,
+    "front.portal": 46,
+    "docs.archiving": 26,
+    "trust.esignature": 24
+   }
+  },
+  "offentligkod": {
+   "source": "https://offentligkod.se/api/",
+   "vocabulary": "offentligkod keyword",
+   "n_entries": 166,
+   "unclassified": 16,
+   "by_domain": {
+    "data": 27,
+    "mail": 21,
+    "itsm": 16,
+    "dev": 14,
+    "infra": 13,
+    "sec": 12,
+    "ai": 12,
+    "front": 10,
+    "web": 9,
+    "docs": 7,
+    "gis": 4,
+    "collab": 2,
+    "smart": 1,
+    "edu": 1,
+    "proc": 1
+   },
+   "by_category": {
+    "data.exchange": 12,
+    "front.portal": 9,
+    "data.opendata": 7,
+    "web.cms": 7,
+    "dev.frameworks": 7,
+    "docs.archiving": 7,
+    "infra.network": 7,
+    "ai.assistants": 7,
+    "data.etl-quality": 6,
+    "dev.tools": 4,
+    "dev.forge": 3,
+    "infra.databases": 2,
+    "ai.ml": 2,
+    "data.analytics": 2,
+    "smart.iot": 1,
+    "web.analytics": 1,
+    "edu.lms": 1,
+    "front.crm": 1,
+    "web.search": 1,
+    "collab.projects": 1,
+    "collab.wiki": 1,
+    "proc.eprocurement": 1
+   },
+   "domain_only": {
+    "mail": 21,
+    "itsm": 16,
+    "infra": 4,
+    "sec": 12,
+    "gis": 4,
+    "ai": 3
+   }
+  }
+ },
+ "publishers_by_category": {
+  "ai.assistants": {
+   "sill_referent_organisations": {
+    "MI": 1,
+    "MEN": 1,
+    "DINUM": 1
+   },
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 7
+   }
+  },
+  "ai.document-ai": {
+   "sill_referent_organisations": {
+    "MC": 1
+   }
+  },
+  "ai.language": {
+   "developers_italia_publishers": {
+    "Provincia Autonoma di Trento": 1
+   },
+   "sill_referent_organisations": {
+    "MI": 1,
+    "CNRS": 1,
+    "MC": 1
+   }
+  },
+  "ai.ml": {
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 2
+   }
+  },
+  "case.bpm": {
+   "developers_italia_publishers": {
+    "Regione Piemonte": 19,
+    "Regione Marche": 4,
+    "Universita' degli Studi di Verona": 3,
+    "Innovapuglia Spa": 2,
+    "Comune di Bologna": 2,
+    "Consorzio per il sistema informativo CSI-Piemonte": 2,
+    "Consiglio Regionale della Puglia": 1,
+    "Agenzia di Tutela della Salute della Citta' Metropolitana di Milano": 1,
+    "Comune di Torino": 1,
+    "Consiglio Regionale della Lombardia": 1,
+    "Comune di Milano": 1,
+    "Azienda USL di Bologna": 1,
+    "Comune di Trento": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Universita' degli Studi di Catania": 1
+   },
+   "sill_referent_organisations": {
+    "ASP": 1,
+    "DGDDI": 1,
+    "MEN": 1,
+    "MI": 1,
+    "MI/DSR/DCA": 1,
+    "MESR": 1,
+    "MEF/SG/DSCI": 1
+   }
+  },
+  "case.lowcode": {
+   "sill_referent_organisations": {
+    "Eurométropole de Strasbourg": 1,
+    "ANCT": 1,
+    "MI": 1,
+    "DINUM/OPI": 1,
+    "DINUM": 1,
+    "Académie Reims": 1,
+    "collège LAMARTINE BISCHHEIM": 1,
+    "MOSELLE FIBRE": 1
+   }
+  },
+  "collab.files": {
+   "sill_referent_organisations": {
+    "MESR": 1,
+    "PREF": 1,
+    "CNRS": 1,
+    "MEN": 1,
+    "Eurométropole de Strasbourg": 1,
+    "MTE": 1,
+    "CREPS Bourgogne Franche-Comté": 1,
+    "MEN - DNE - ETNA - Équipe nationale Nuage": 1,
+    "DNE": 1,
+    "DINUM": 1
+   }
+  },
+  "collab.intranet": {
+   "developers_italia_publishers": {
+    "Comune di Ferrara": 1,
+    "Regione Lombardia": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 1,
+    "MI": 1
+   }
+  },
+  "collab.projects": {
+   "developers_italia_publishers": {
+    "Comune di Salerno": 1,
+    "Regione Puglia": 1,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 1,
+    "Comune di Firenze": 1,
+    "Universita' degli Studi di Catania": 1,
+    "Regione Lombardia": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Comune di Misterbianco": 1,
+    "Universita' degli Studi di Palermo": 1,
+    "Regione Piemonte": 1,
+    "Comune di Milano": 1
+   },
+   "sill_referent_organisations": {
+    "MTE": 4,
+    "DINUM": 3,
+    "MEN": 3,
+    "CNRS": 2,
+    "MEAE": 1,
+    "MEFR": 1,
+    "MESR": 1,
+    "Eurométropole de Strasbourg": 1,
+    "MI": 1,
+    "Ministère des armées": 1,
+    "Académie Reims": 1,
+    "commune de rivière-salée": 1,
+    "PREF": 1,
+    "DGFIP": 1
+   },
+   "offentligkod_user_organisations": {
+    "Motala kommun": 1
+   }
+  },
+  "collab.wiki": {
+   "developers_italia_publishers": {
+    "Universita' degli Studi di Roma 'Tor Vergata'": 3,
+    "Citta' Metropolitana di Venezia": 3,
+    "Regione Puglia": 1,
+    "Regione Marche": 1,
+    "Comune di Trento": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Comune di Merano": 1,
+    "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 1,
+    "Comune di Montesilvano": 1,
+    "Agent Engineering Studio": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "MI": 2,
+    "PREF": 2,
+    "MEAE": 1,
+    "CNAM": 1,
+    "MTE": 1,
+    "MD": 1,
+    "DGFIP": 1,
+    "Eurométropole de Strasbourg": 1,
+    "CNRS": 1,
+    "MEN": 1,
+    "Université Côte d'Azur": 1,
+    "Université Toulouse Capitole": 1,
+    "rectorat académie orléans tours": 1,
+    "CNFPT": 1
+   },
+   "offentligkod_user_organisations": {
+    "Motala kommun": 1
+   }
+  },
+  "collab.workspace": {
+   "developers_italia_publishers": {
+    "UNIVERSITA' DELLA CALABRIA": 6,
+    "Regione Puglia": 4,
+    "Regione del Veneto": 4,
+    "Citta' Metropolitana di Venezia": 3,
+    "Regione Lombardia": 3,
+    "Universita' degli Studi di Verona": 3,
+    "Regione Piemonte": 2,
+    "Regione Emilia-Romagna": 2,
+    "Consiglio Regionale della Puglia": 1,
+    "Comune di Ferrara": 1,
+    "Regione Basilicata": 1,
+    "Regione Marche": 1,
+    "Azienda USL di Bologna": 1,
+    "Comune di Trento": 1,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 1
+   },
+   "sill_referent_organisations": {
+    "MEN": 2,
+    "MESR": 1,
+    "PREF": 1,
+    "CNRS": 1,
+    "Eurométropole de Strasbourg": 1,
+    "MTE": 1,
+    "CREPS Bourgogne Franche-Comté": 1,
+    "MEN - DNE - ETNA - Équipe nationale Nuage": 1,
+    "DNE": 1
+   }
+  },
+  "conf.events-video": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 3,
+    "Universita' degli Studi di Messina": 2,
+    "Regione Lombardia": 2,
+    "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 2,
+    "Comune di Ferrara": 1,
+    "Comune di Genova": 1,
+    "Regione Lazio": 1,
+    "Azienda Zero": 1,
+    "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna": 1,
+    "Comune di Ala": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Comune di Bari": 1,
+    "Scuola Normale Superiore": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 3,
+    "MEN": 2,
+    "CNRS": 1,
+    "Lorraine": 1
+   }
+  },
+  "conf.telephony": {
+   "developers_italia_publishers": {
+    "Consorzio per il sistema informativo CSI-Piemonte": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 1,
+    "DREAL Occitanie": 1
+   }
+  },
+  "conf.video": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 3,
+    "Regione Lombardia": 2
+   },
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "CNRS": 1,
+    "Eurométropole de Strasbourg": 1,
+    "DGA-Ta": 1,
+    "MEN": 1,
+    "ASP": 1,
+    "Université Paris-Cité": 1
+   }
+  },
+  "data.analytics": {
+   "developers_italia_publishers": {
+    "Regione Emilia-Romagna": 20,
+    "Agent Engineering Studio": 16,
+    "Istituto Nazionale di Geofisica e Vulcanologia - INGV": 14,
+    "Regione Piemonte": 12,
+    "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna": 10,
+    "Regione Puglia": 6,
+    "Presidenza del Consiglio dei Ministri": 5,
+    "Agenzia delle Entrate - Riscossione": 5,
+    "Comune di Genova": 4,
+    "Azienda Zero": 4,
+    "Regione Marche": 4,
+    "Regione Campania": 4,
+    "Citta' Metropolitana di Venezia": 3,
+    "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta": 3,
+    "Ministero della Salute": 3
+   },
+   "sill_referent_organisations": {
+    "MESR": 4,
+    "DINUM": 2,
+    "SGCD 01": 1,
+    "MA": 1,
+    "CISR": 1,
+    "CNAM": 1,
+    "MI": 1,
+    "MINISTERE INTERIEUR/SG/DNUM/SDSI/BRR/BRR LE CHESNAY": 1,
+    "ATIH": 1,
+    "DGFIP": 1,
+    "Université Le Havre Normandie": 1,
+    "Université de technologie de Compiègne": 1
+   },
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 2
+   }
+  },
+  "data.etl-quality": {
+   "sill_referent_organisations": {
+    "MI": 2,
+    "Université de Pau et des Pays de l'Adour": 2,
+    "INSEE": 1,
+    "DINUM": 1,
+    "MEN": 1,
+    "MEF/SG/DSCI": 1
+   },
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 6
+   }
+  },
+  "data.exchange": {
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "MD": 1,
+    "MEN: Ministère de l'Éducation nationale": 1,
+    "ACADEMIE DE PARIS": 1,
+    "MEN": 1,
+    "MJ/DSJ/Cour de cassation": 1,
+    "INSEE": 1,
+    "MASAF : Ministère de l'Agriculture et de la Souveraineté Alimentaire et de la Forêt": 1,
+    "DINUM": 1,
+    "Département de la Vendée": 1,
+    "CNRS": 1,
+    "Académie de Limoges": 1,
+    "Université Claude Bernard Lyon 1": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sunet": 4,
+    "Försäkringskassan": 3,
+    "Pensionsmyndigheten": 2,
+    "Bolagsverket": 2,
+    "LFV": 1,
+    "Stockholms stadsbibliotek": 1,
+    "Gotland kommun": 1,
+    "Region Gotland": 1,
+    "Region Jönköping": 1,
+    "Storsthlm": 1,
+    "Region Uppsala": 1,
+    "Region Västra Götaland": 1,
+    "Arbetsförmedlingen": 1,
+    "Skatteverket": 1,
+    "Karlstad universitet": 1
+   }
+  },
+  "data.opendata": {
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "Fabrique de la donnée territoriale de l'IGN": 1
+   },
+   "offentligkod_user_organisations": {
+    "Digg": 2,
+    "Havs- och Vattenmyndigheten": 2,
+    "Statistikmyndigheten": 2,
+    "Open Knowledge Sverige": 1,
+    "Uppsala kommun": 1,
+    "Region Blekinge": 1,
+    "Region Västra Götaland": 1,
+    "Länsstyrelserna": 1,
+    "Naturvårdsverket": 1,
+    "Skatteverket": 1,
+    "Gävle kommun": 1,
+    "Helsingborgs kommun": 1,
+    "Huddinge kommun": 1,
+    "Ale kommun": 1,
+    "Askersunds kommun": 1
+   }
+  },
+  "data.registries": {
+   "sill_referent_organisations": {
+    "ANCT": 1
+   }
+  },
+  "dev.cicd-testing": {
+   "developers_italia_publishers": {
+    "Consorzio Informatica e Territorio S.P.A.": 1
+   },
+   "sill_referent_organisations": {
+    "MEN": 7,
+    "DGFIP": 6,
+    "MC": 2,
+    "DINUM": 2,
+    "MI": 1
+   }
+  },
+  "dev.forge": {
+   "sill_referent_organisations": {
+    "MEN": 3,
+    "Eurométropole de Strasbourg": 2,
+    "DINUM": 2,
+    "MS": 1,
+    "DG75-D280": 1,
+    "MC": 1,
+    "AP-HP": 1,
+    "MI": 1,
+    "ENSAN": 1,
+    "ASP": 1,
+    "Ministère des armées": 1
+   },
+   "offentligkod_user_organisations": {
+    "Network open source and data": 1,
+    "Motala kommun": 1,
+    "Sundsvalls kommun": 1,
+    "Svedala kommun": 1,
+    "Region Örebro": 1,
+    "Arbetsförmedlingen": 1,
+    "Försäkringskassan": 1,
+    "LFV": 1,
+    "Sveriges meteorologiska och hydrologiska institut": 1
+   }
+  },
+  "dev.frameworks": {
+   "developers_italia_publishers": {
+    "Regione Emilia-Romagna": 17,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 6,
+    "Ministero della Salute": 5,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 3,
+    "Regione Piemonte": 3,
+    "Comune di Firenze": 2,
+    "Consiglio Nazionale delle Ricerche - CNR": 2,
+    "Comune di Rimini": 2,
+    "PagoPA S.p.A.": 2,
+    "Citta' Metropolitana di Reggio Calabria": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Liguria Digitale Spa": 1,
+    "Presidenza del Consiglio dei Ministri": 1,
+    "Provincia di Pescara": 1,
+    "Provincia Autonoma di Trento": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 8,
+    "MEN": 3,
+    "MESR": 3,
+    "MS": 2,
+    "CNRS": 2,
+    "MI": 2,
+    "MEAE": 1,
+    "DGFIP": 1,
+    "MC": 1,
+    "ATIH": 1,
+    "ac-bordeaux.fr": 1,
+    "Collectivité territoriale de Martinique": 1,
+    "MJ": 1,
+    "MEN: Ministère de l'Éducation nationale": 1,
+    "ARS Occitanie": 1
+   },
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 5,
+    "Sundsvalls kommun": 4,
+    "Svedala kommun": 2,
+    "Statskontoret": 1,
+    "Motala kommun": 1,
+    "LFV": 1
+   }
+  },
+  "dev.tools": {
+   "sill_referent_organisations": {
+    "DINUM": 8,
+    "MEN": 7,
+    "MESR": 5,
+    "CNRS": 3,
+    "DGFIP": 2,
+    "Académie de Limoges": 2,
+    "Education Nationale": 2,
+    "CNAF": 1,
+    "MEAE": 1,
+    "MS": 1,
+    "MA": 1,
+    "SGCD 01": 1,
+    "MD": 1,
+    "ARS Auvergne-Rhône-Alpes": 1,
+    "CNAM": 1
+   },
+   "offentligkod_user_organisations": {
+    "Statskontorets datalabb": 4
+   }
+  },
+  "docs.archiving": {
+   "sill_referent_organisations": {
+    "MS": 1,
+    "MC": 1,
+    "Association NumaHOP": 1,
+    "Sciences Po": 1
+   },
+   "offentligkod_user_organisations": {
+    "Kungliga Biblioteket": 3,
+    "Försäkringskassan": 2,
+    "LFV": 2,
+    "Sveriges geologiska undersökning": 2,
+    "Sundsvalls kommun": 1,
+    "Svedala kommun": 1,
+    "Region Örebro": 1,
+    "Riksarkivet": 1,
+    "Sydarkivera": 1,
+    "Svenska kyrkan": 1,
+    "Gotland kommun": 1,
+    "Region Gotland": 1,
+    "Sjöfartsverket": 1,
+    "Tullverket": 1
+   }
+  },
+  "docs.dms": {
+   "developers_italia_publishers": {
+    "Regione Piemonte": 11,
+    "Agenzia delle Entrate - Riscossione": 5,
+    "Comune di Bari": 4,
+    "Regione Campania": 4,
+    "Azienda Zero": 3,
+    "Consiglio Nazionale delle Ricerche - CNR": 3,
+    "Azienda USL di Reggio Emilia": 3,
+    "Innovapuglia Spa": 2,
+    "Consiglio Regionale della Lombardia": 2,
+    "Regione Marche": 2,
+    "Provincia Autonoma di Trento": 2,
+    "UNIVERSITA' DELLA CALABRIA": 2,
+    "Comune di Mesagne": 2,
+    "Comune di Firenze": 2,
+    "Comune di Genova": 2
+   },
+   "sill_referent_organisations": {
+    "DGDDI": 1,
+    "POLICE NATIONALE": 1,
+    "SGAMI SUD OUEST": 1
+   }
+  },
+  "docs.mail-registry": {
+   "sill_referent_organisations": {
+    "Prefecture 06": 1,
+    "DINUM": 1,
+    "CNRS": 1,
+    "SGAMI SUD OUEST": 1
+   }
+  },
+  "docs.output": {
+   "sill_referent_organisations": {
+    "CentraleSupélec": 2,
+    "ANCT": 1,
+    "MS": 1,
+    "CNRS": 1,
+    "DINUM": 1,
+    "Académie de Créteil": 1,
+    "Académie de Limoges": 1,
+    "Education Nationale": 1,
+    "ESI59 LILLE": 1
+   }
+  },
+  "domain:ai": {
+   "offentligkod_user_organisations": {
+    "Riksarkivet": 1,
+    "Sundsvalls kommun": 1,
+    "Skatteverket": 1
+   }
+  },
+  "domain:case": {
+   "developers_italia_publishers": {
+    "Ministero della Salute": 6,
+    "Regione Puglia": 4,
+    "Universita' degli Studi di Verona": 3,
+    "Innovapuglia Spa": 2,
+    "Consiglio Regionale della Lombardia": 2,
+    "Regione Marche": 2,
+    "Comune di Firenze": 2,
+    "Comune di Bari": 2,
+    "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 2,
+    "Regione Emilia-Romagna": 2,
+    "Regione Piemonte": 2,
+    "Comune di Salerno": 1,
+    "Comune di Messina": 1,
+    "Libero Consorzio Comunale di Agrigento": 1,
+    "Liguria Digitale Spa": 1
+   }
+  },
+  "domain:dev": {
+   "developers_italia_publishers": {
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 6,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 3,
+    "Consiglio Nazionale delle Ricerche - CNR": 2,
+    "Regione Marche": 1,
+    "Comune di Firenze": 1,
+    "Presidenza del Consiglio dei Ministri": 1
+   }
+  },
+  "domain:edu": {
+   "sill_referent_organisations": {
+    "MEN": 1,
+    "MESR": 1,
+    "Université de Franche-Comté": 1
+   }
+  },
+  "domain:gis": {
+   "developers_italia_publishers": {
+    "Agent Engineering Studio": 10,
+    "Regione Piemonte": 6,
+    "Agenzia per L'Italia Digitale": 5,
+    "Citta' Metropolitana di Venezia": 4,
+    "Comune di Bari": 3,
+    "Comune di Genova": 2,
+    "Agenzia Regionale per la Protezione dell'Ambiente del Piemonte": 2,
+    "Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto": 2,
+    "Provincia di Pescara": 2,
+    "Comune di Biella": 1,
+    "Provincia Autonoma di Trento": 1,
+    "Comune di Milano": 1,
+    "Regione Emilia-Romagna": 1,
+    "Istituto Nazionale di Geofisica e Vulcanologia - INGV": 1,
+    "Liguria Digitale Spa": 1
+   },
+   "sill_referent_organisations": {
+    "AFB": 2,
+    "MI": 2,
+    "MC": 1,
+    "MS": 1,
+    "Commune de Vandœuvre-lès-Nancy": 1,
+    "DDTM34": 1,
+    "ARS": 1,
+    "IGN": 1,
+    "CNRS": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sundsvalls kommun": 3,
+    "Sveriges meteorologiska och hydrologiska institut": 3,
+    "LFV": 1,
+    "Gotland kommun": 1,
+    "Region Gotland": 1,
+    "Avesta kommun": 1,
+    "Botkyrka kommun": 1,
+    "Borås stad": 1,
+    "Enköpings kommun": 1,
+    "Göteborgs kommun": 1,
+    "Hallstahammars kommun": 1,
+    "Haninge kommun": 1,
+    "Huddinge kommun": 1,
+    "Hudiksvalls kommun": 1,
+    "Halmstad kommun": 1
+   }
+  },
+  "domain:gov": {
+   "developers_italia_publishers": {
+    "Provincia di Pescara": 1,
+    "Comune di Castagneto Carducci": 1
+   }
+  },
+  "domain:iam": {
+   "developers_italia_publishers": {
+    "UNIVERSITA' DELLA CALABRIA": 4,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Regione Puglia": 1,
+    "Provincia di Pescara": 1
+   }
+  },
+  "domain:infra": {
+   "sill_referent_organisations": {
+    "MEN": 3,
+    "DGFIP": 1,
+    "DINUM": 1,
+    "CNAM": 1,
+    "Université de Rennes": 1,
+    "MD": 1,
+    "MI": 1,
+    "Eurométropole de Strasbourg": 1,
+    "ASP": 1
+   },
+   "offentligkod_user_organisations": {
+    "LFV": 4,
+    "Sveriges meteorologiska och hydrologiska institut": 4,
+    "Arbetsförmedlingen": 3,
+    "Sundsvalls kommun": 3,
+    "Försäkringskassan": 3,
+    "Svedala kommun": 2,
+    "Region Örebro": 2,
+    "Motala kommun": 1,
+    "Statskontorets datalabb": 1
+   }
+  },
+  "domain:itsm": {
+   "developers_italia_publishers": {
+    "Regione del Veneto": 3,
+    "Universita' degli Studi di Messina": 2,
+    "Provincia Autonoma di Bolzano": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Comune di Montesilvano": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sundsvalls kommun": 7,
+    "Region Örebro": 6,
+    "Försäkringskassan": 6,
+    "LFV": 6,
+    "Stockholms stadsbibliotek": 4,
+    "Sunet": 4,
+    "Sveriges meteorologiska och hydrologiska institut": 3,
+    "Arbetsförmedlingen": 2,
+    "Motala kommun": 1,
+    "Svedala kommun": 1,
+    "Statskontorets datalabb": 1,
+    "Pensionsmyndigheten": 1,
+    "Skatteverket": 1,
+    "Skolverket": 1
+   }
+  },
+  "domain:mail": {
+   "sill_referent_organisations": {
+    "CentraleSupélec": 3,
+    "MTE": 2,
+    "MESR": 1,
+    "CNAM": 1,
+    "INSERM": 1,
+    "MI": 1,
+    "Institut Laue Langevin (ILL)": 1
+   },
+   "offentligkod_user_organisations": {
+    "Försäkringskassan": 9,
+    "Boverket": 4,
+    "Arbetsförmedlingen": 4,
+    "Sveriges meteorologiska och hydrologiska institut": 4,
+    "Svedala kommun": 3,
+    "LFV": 3,
+    "Storstockholms brandförsvar": 3,
+    "Lantmäteriet": 2,
+    "Kemikalieinspektionen": 2,
+    "Universitetskanslersämbetet": 2,
+    "Gotland kommun": 2,
+    "Sveriges Television": 2,
+    "Elsäkerhetsverket": 2,
+    "Havs- och Vattenmyndigheten": 2,
+    "Trafikverket": 2
+   }
+  },
+  "domain:office": {
+   "sill_referent_organisations": {
+    "Développement durable": 2,
+    "MESR": 2,
+    "DINUM": 2,
+    "CNRS": 2,
+    "MEN": 2,
+    "MI": 1,
+    "MTE": 1,
+    "DGFIP": 1,
+    "SI3": 1,
+    "PREF": 1
+   }
+  },
+  "domain:sec": {
+   "developers_italia_publishers": {
+    "Fondazione Bruno Kessler": 2,
+    "Comune di Trento": 1,
+    "Agenzia per L'Italia Digitale": 1,
+    "CST SISTEMISUD": 1,
+    "Regione Emilia-Romagna": 1,
+    "Provincia di Pescara": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Comune di Montesilvano": 1
+   },
+   "sill_referent_organisations": {
+    "MEN": 2,
+    "MC": 1,
+    "MEAE": 1,
+    "MTE": 1,
+    "BRGM": 1,
+    "DINUM": 1,
+    "MS": 1,
+    "MESR": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sunet": 8,
+    "Arbetsförmedlingen": 2,
+    "LFV": 2,
+    "Rikspolisstyrelsen": 1,
+    "Skatteverket": 1,
+    "Försäkringskassan": 1,
+    "Adda": 1
+   }
+  },
+  "edu.library-heritage": {
+   "sill_referent_organisations": {
+    "CNRS": 2,
+    "MESR": 1,
+    "Mairie d'Orléans": 1,
+    "Université de Pau et des Pays de l'Adour": 1,
+    "Association NumaHOP": 1,
+    "Sciences Po": 1
+   }
+  },
+  "edu.lms": {
+   "developers_italia_publishers": {
+    "Regione Lombardia": 1,
+    "Scuola Normale Superiore": 1,
+    "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 5,
+    "MEN": 5,
+    "SIU Unisciel - Université de Lille": 3,
+    "SG/DRH/D/FORCQ/CMVRH/CMA": 2,
+    "Université Rennes": 2,
+    "Université Jean Monnet de Saint-Étienne": 2,
+    "IUT GMP Amiens": 2,
+    "Centre ministeriel d'appui aux formations à distance": 2,
+    "Rectorat  de Nantes": 1,
+    "MEFR": 1,
+    "CNRS": 1,
+    "MI": 1,
+    "université lumière lyon 2": 1,
+    "CREPS Bourgogne Franche-Comté": 1,
+    "Nantes Université": 1
+   },
+   "offentligkod_user_organisations": {
+    "Simrishamn kommun": 1,
+    "Sundsvalls kommun": 1,
+    "Södertälje kommun vuxenutbildning": 1,
+    "Försvarsmakten": 1,
+    "Tullverket": 1,
+    "Linnéuniversitetet": 1
+   }
+  },
+  "edu.research": {
+   "sill_referent_organisations": {
+    "ENS de Lyon": 2,
+    "CNRS": 2,
+    "Préfecture 69": 1,
+    "DRAAF": 1,
+    "CentraleSupélec": 1,
+    "Cerema": 1,
+    "Sciences Po": 1,
+    "INRAE": 1,
+    "DINUM": 1,
+    "MESR": 1,
+    "MI": 1,
+    "Miint": 1
+   }
+  },
+  "edu.school": {
+   "sill_referent_organisations": {
+    "MEN": 2,
+    "MISC": 1,
+    "MI": 1,
+    "académie de Nouvelle-Calédonie": 1
+   }
+  },
+  "erp.assets": {
+   "developers_italia_publishers": {
+    "Comune di Montesilvano": 3,
+    "Innovapuglia Spa": 2,
+    "Regione Basilicata": 2,
+    "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta": 2,
+    "Ministero degli Interni": 2,
+    "Regione Puglia": 1,
+    "Regione Marche": 1,
+    "Comune di Trento": 1,
+    "Regione Piemonte": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Comune di Mesagne": 1,
+    "Estar Ente di Supporto Tecnico Amministrativo Regionale": 1,
+    "Azienda USL di Reggio Emilia": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 1,
+    "DGFIP": 1,
+    "SI3": 1
+   }
+  },
+  "erp.finance": {
+   "developers_italia_publishers": {
+    "Regione Piemonte": 24,
+    "Consorzio per il sistema informativo CSI-Piemonte": 3,
+    "Innovapuglia Spa": 2,
+    "Regione Basilicata": 2,
+    "Comune di Milano": 2,
+    "Comune di Montesilvano": 2,
+    "Regione Puglia": 1,
+    "Provincia di Cremona": 1,
+    "Libero Consorzio Comunale di Agrigento": 1,
+    "Agenzia di Tutela della Salute della Citta' Metropolitana di Milano": 1,
+    "Regione Marche": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Universita' degli Studi di Catania": 1,
+    "Regione Lombardia": 1
+   },
+   "sill_referent_organisations": {
+    "PREF": 1,
+    "Instituts Nationaux Polytechniques (INP)": 1
+   }
+  },
+  "erp.grants": {
+   "developers_italia_publishers": {
+    "Comune di Misterbianco": 1
+   }
+  },
+  "erp.hr": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 3,
+    "Universita' degli Studi di Urbino ''Carlo Bo''": 3,
+    "Ministero degli Interni": 2,
+    "Regione Piemonte": 2,
+    "Libero Consorzio Comunale di Agrigento": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Ministero della Salute": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Universita' degli Studi di Catania": 1,
+    "Azienda USL di Reggio Emilia": 1,
+    "Comune di Genova": 1,
+    "Presidenza del Consiglio dei Ministri": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 1
+   }
+  },
+  "front.appointments": {
+   "developers_italia_publishers": {
+    "Regione Piemonte": 2,
+    "Azienda Zero": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Comune di Bari": 1,
+    "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna Bruno Ubertini": 1,
+    "Comune di Genova": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Agent Engineering Studio": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 1,
+    "Université Jean Moulin Lyon 3": 1,
+    "Sorbonne Université": 1
+   }
+  },
+  "front.crm": {
+   "developers_italia_publishers": {
+    "Regione Piemonte": 7,
+    "Regione Lombardia": 3,
+    "Regione Emilia-Romagna": 2,
+    "UNIVERSITA' DELLA CALABRIA": 2,
+    "Consorzio per il sistema informativo CSI-Piemonte": 2,
+    "Azienda Sanitaria Provinciale di Siracusa": 2,
+    "Comune di Torino": 1,
+    "Regione Marche": 1,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 1,
+    "Ministero degli Interni": 1,
+    "Ministero per i Beni e le Attività Culturali": 1,
+    "Azienda USL di Reggio Emilia": 1,
+    "Regione Campania": 1,
+    "Comune di Genova": 1,
+    "Protezione civile": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 1,
+    "MI": 1,
+    "MOSELLE FIBRE": 1
+   },
+   "offentligkod_user_organisations": {
+    "Arbetsförmedlingen": 1
+   }
+  },
+  "front.eforms": {
+   "developers_italia_publishers": {
+    "Regione Emilia-Romagna": 22,
+    "Istituto Nazionale di Geofisica e Vulcanologia - INGV": 11,
+    "Regione Piemonte": 7,
+    "Regione Puglia": 5,
+    "Presidenza del Consiglio dei Ministri": 5,
+    "Agent Engineering Studio": 5,
+    "Regione Campania": 4,
+    "Citta' Metropolitana di Venezia": 3,
+    "Agenzia Regionale per la Protezione dell'Ambiente del Piemonte": 3,
+    "Regione Basilicata": 3,
+    "Agenzia Regionale per la Protezione dell'Ambiente della Valle D'Aosta": 2,
+    "Scuola Internazionale Superiore di Studi Avanzati": 2,
+    "Ministero degli Interni": 2,
+    "Azienda Zero": 2,
+    "Universita' degli Studi di Messina": 2
+   },
+   "sill_referent_organisations": {
+    "DINUM": 1,
+    "Ministère de la Santé et de la Prévention": 1
+   }
+  },
+  "front.notifications": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 6,
+    "Regione Emilia-Romagna": 6,
+    "Regione Lombardia": 3,
+    "Comune di Rivoli": 2,
+    "Universita' degli Studi di Messina": 2,
+    "Comune di Genova": 2,
+    "Comune di Ala": 2,
+    "Azienda Sanitaria Provinciale di Siracusa": 2,
+    "Comune di Cagliari": 1,
+    "Comune di Ferrara": 1,
+    "Comune di Trento": 1,
+    "Comune di Firenze": 1,
+    "Regione Piemonte": 1,
+    "Ministero per i Beni e le Attività Culturali": 1,
+    "Regione Marche": 1
+   }
+  },
+  "front.portal": {
+   "developers_italia_publishers": {
+    "Consorzio per il sistema informativo CSI-Piemonte": 7,
+    "Presidenza del Consiglio dei Ministri": 5,
+    "PagoPA S.p.A.": 5,
+    "Comune di Trento": 4,
+    "Regione Puglia": 3,
+    "Comune di Cagliari": 3,
+    "Regione Piemonte": 3,
+    "Comune di Bologna": 2,
+    "Comune di Venezia": 2,
+    "Comune di Genova": 2,
+    "Agent Engineering Studio": 2,
+    "Comune di Ferrara": 1,
+    "Agenzia per L'Italia Digitale": 1,
+    "Comune di Bari": 1,
+    "Comune di Torino": 1
+   },
+   "sill_referent_organisations": {
+    "MEN": 1,
+    "Toulouse Métropole": 1
+   },
+   "offentligkod_user_organisations": {
+    "Göteborgs kommun": 5,
+    "Sunet": 2,
+    "Umeå kommun": 1,
+    "Botkyrka kommun": 1,
+    "Helsingborgs kommun": 1,
+    "Stockholm kommun": 1,
+    "Finspång kommun": 1,
+    "Mjölby kommun": 1,
+    "Norrköping kommun": 1,
+    "Sundsvalls kommun": 1,
+    "Svedala kommun": 1,
+    "Söderköping kommun": 1,
+    "Vadstena kommun": 1,
+    "Valdermarsvik kommun": 1,
+    "Västervik kommun": 1
+   }
+  },
+  "front.survey": {
+   "developers_italia_publishers": {
+    "Regione Lombardia": 2,
+    "Ministero degli Interni": 2,
+    "Comune di Ferrara": 1,
+    "Comune di Genova": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Regione Piemonte": 1,
+    "CST SISTEMISUD": 1,
+    "Regione Emilia-Romagna": 1
+   },
+   "sill_referent_organisations": {
+    "MI": 1,
+    "MESR": 1,
+    "DGDDI": 1,
+    "CNRS": 1,
+    "MEAE": 1
+   }
+  },
+  "gis.desktop": {
+   "sill_referent_organisations": {
+    "MC": 1,
+    "MI": 1,
+    "DNPJ": 1,
+    "CNRS": 1,
+    "Commune de Vandœuvre-lès-Nancy": 1
+   }
+  },
+  "gis.registers": {
+   "sill_referent_organisations": {
+    "ANCT": 1
+   }
+  },
+  "gis.server-webmap": {
+   "sill_referent_organisations": {
+    "MTE": 2,
+    "DGFIP": 1,
+    "DINUM": 1,
+    "Fabrique de la donnée territoriale de l'IGN": 1,
+    "DDTM34": 1,
+    "Région bretagne": 1
+   }
+  },
+  "gov.transparency": {
+   "developers_italia_publishers": {
+    "Agenzia per L'Italia Digitale": 1,
+    "Comune di Milano": 1
+   }
+  },
+  "iam.directory": {
+   "sill_referent_organisations": {
+    "CentraleSupélec": 1,
+    "MEN": 1,
+    "MJ/DSJ/Cour de cassation": 1,
+    "MESR": 1,
+    "Obervatoire de Paris": 1,
+    "INRAE": 1
+   }
+  },
+  "iam.sso": {
+   "sill_referent_organisations": {
+    "Université Paris 1 Panthéon-Sorbonne": 2,
+    "MS": 1,
+    "MI": 1,
+    "ANFSI : Agence du numérique des forces de sécurité intérieure ": 1,
+    "Université de Rouen Normandie": 1,
+    "Université de Lorraine": 1,
+    "CNRS": 1,
+    "Université Grenoble Alpes": 1,
+    "Université de Bordeaux": 1
+   }
+  },
+  "infra.browsers": {
+   "sill_referent_organisations": {
+    "CNRS": 3,
+    "MEAE": 1,
+    "Saint-Nazaire Agglomération (Carene)": 1,
+    "DSDEN 56": 1,
+    "Université de Rennes": 1,
+    "ac-bordeaux.fr": 1,
+    "MC": 1,
+    "MD": 1,
+    "MJ": 1,
+    "SGAMI SUD OUEST": 1
+   }
+  },
+  "infra.cloud": {
+   "developers_italia_publishers": {
+    "Universita' degli Studi di Messina": 2,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Regione Lombardia": 1
+   },
+   "sill_referent_organisations": {
+    "DGDDI": 6,
+    "MEN": 5,
+    "MESR": 4,
+    "CNRS": 3,
+    "DINUM": 3,
+    "Eurométropole de Strasbourg": 2,
+    "MS": 2,
+    "CISR": 2,
+    "AP-HP": 1,
+    "MJ/DSJ/Cour de cassation": 1,
+    "IMT Atlantique": 1,
+    "MD": 1,
+    "Institut Laue Langevin (ILL)": 1,
+    "Ministère des armées": 1,
+    "INSEE": 1
+   }
+  },
+  "infra.databases": {
+   "sill_referent_organisations": {
+    "MD": 3,
+    "MESR": 2,
+    "CNRS": 2,
+    "MS": 2,
+    "Département de la Vendée": 2,
+    "Institut Laue Langevin (ILL)": 1,
+    "CentraleSupélec": 1,
+    "MEN": 1,
+    "IGN": 1,
+    "vetagro sup": 1,
+    "INSEE": 1,
+    "Conseil Départemental du Val d'Oise": 1,
+    "MI": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sundsvalls kommun": 2,
+    "Svedala kommun": 1,
+    "Region Västra Götaland": 1,
+    "Brottsförebyggande rådet": 1,
+    "Domstolsverket": 1,
+    "Statskontorets datalabb": 1,
+    "Försäkringskassan": 1,
+    "Jordbruksverket": 1,
+    "LFV": 1,
+    "Migrationsverket": 1,
+    "Riksantikvarieämbetet": 1,
+    "Sveriges meteorologiska och hydrologiska institut": 1,
+    "Karolinska Institutet": 1
+   }
+  },
+  "infra.desktop-os": {
+   "sill_referent_organisations": {
+    "MEN": 2,
+    "CNRS": 2,
+    "Laboratoire national de métrologie et d'essais": 1,
+    "MINARM": 1
+   }
+  },
+  "infra.endpoint": {
+   "sill_referent_organisations": {
+    "CNAM": 1,
+    "MEN": 1,
+    "PREF": 1,
+    "CNRS": 1,
+    "Commune de Vandœuvre-lès-Nancy": 1,
+    "Académie de Nantes": 1
+   }
+  },
+  "infra.network": {
+   "developers_italia_publishers": {
+    "Comune di Misterbianco": 1
+   },
+   "sill_referent_organisations": {
+    "Institut Laue Langevin (ILL)": 1,
+    "ird": 1,
+    "Académie de Nantes": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sunet": 5,
+    "Statskontorets datalabb": 1,
+    "Svedala kommun": 1
+   }
+  },
+  "infra.server-os": {
+   "sill_referent_organisations": {
+    "CNRS": 3,
+    "Académie de Nantes": 3,
+    "MEAE": 1,
+    "MESR": 1,
+    "MJ/DSJ/Cour de cassation": 1,
+    "DGDDI": 1,
+    "CNAM": 1,
+    "Académie de Limoges": 1,
+    "Académie de Bordeaux": 1,
+    "academie de Lyon": 1,
+    "MEN": 1,
+    "CentraleSupélec": 1
+   }
+  },
+  "infra.storage": {
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "Institut Laue Langevin (ILL)": 1,
+    "DGDDI": 1,
+    "CEA": 1
+   }
+  },
+  "infra.web-servers": {
+   "sill_referent_organisations": {
+    "MEN": 3,
+    "DINUM": 1,
+    "CNRS": 1,
+    "CNAM": 1,
+    "DGFIP": 1,
+    "MS": 1,
+    "MESR": 1,
+    "DGDDI": 1,
+    "DR67-SNSSI": 1,
+    "MD": 1,
+    "MI": 1,
+    "MINISTERE INTERIEUR/PP/DSPAP/PT/RF/BCO": 1
+   }
+  },
+  "itsm.backup": {
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "MEN": 1,
+    "MTE": 1,
+    "DINUM": 1,
+    "MD": 1,
+    "ministère de l'intérieur": 1,
+    "Académie de Nantes": 1
+   }
+  },
+  "itsm.config-deploy": {
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "CNAM": 2,
+    "MEN": 2,
+    "Eurométropole de Strasbourg": 1,
+    "MJ/DSJ/Cour de cassation": 1,
+    "AP-HP": 1,
+    "DIPN95": 1,
+    "DGE": 1,
+    "Ministère des armées": 1,
+    "CNAF": 1,
+    "MD": 1,
+    "PREF": 1,
+    "CNRS": 1,
+    "Commune de Vandœuvre-lès-Nancy": 1,
+    "Université de Guyane": 1
+   }
+  },
+  "itsm.monitoring": {
+   "sill_referent_organisations": {
+    "MI": 3,
+    "MD": 2,
+    "MS": 2,
+    "MA": 2,
+    "CISR": 2,
+    "Institut Laue Langevin (ILL)": 2,
+    "INSERM": 1,
+    "CNRS": 1,
+    "DGDDI": 1,
+    "MESR": 1,
+    "CNAM": 1,
+    "Crous de Limoges": 1,
+    "MEN": 1,
+    "DINUM": 1,
+    "MTE": 1
+   }
+  },
+  "itsm.remote": {
+   "sill_referent_organisations": {
+    "MI": 4,
+    "CNRS": 1,
+    "DGAC": 1,
+    "académie de Nouvelle-Calédonie": 1,
+    "Académie de Nantes": 1
+   }
+  },
+  "itsm.servicedesk": {
+   "developers_italia_publishers": {
+    "Comune di Montesilvano": 3,
+    "Regione Emilia-Romagna": 2,
+    "Fondazione Bruno Kessler": 1,
+    "Regione Lombardia": 1,
+    "Regione Marche": 1,
+    "Comune di Milano": 1,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Comune di Merano": 1,
+    "CST SISTEMISUD": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1,
+    "Regione Piemonte": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Scuola Normale Superiore": 1,
+    "Provincia di Brescia": 1
+   },
+   "sill_referent_organisations": {
+    "MI": 2,
+    "Conseil d'état": 1,
+    "MESR": 1,
+    "Université Clermont Auvergne": 1,
+    "Institut Laue Langevin (ILL)": 1,
+    "Centre Hospitalier de SAINT-LAURENT-DU-PONT": 1
+   }
+  },
+  "lob.local-tax": {
+   "developers_italia_publishers": {
+    "Regione Basilicata": 1,
+    "Comune di Genova": 1,
+    "Comune di Montesilvano": 1
+   }
+  },
+  "lob.public-space": {
+   "sill_referent_organisations": {
+    "AFB": 2
+   }
+  },
+  "lob.safety-justice": {
+   "sill_referent_organisations": {
+    "MINISTERE INTERIEUR/PP/DSPAP/": 1
+   }
+  },
+  "mail.chat": {
+   "developers_italia_publishers": {
+    "Regione Emilia-Romagna": 2,
+    "Regione Piemonte": 2,
+    "Azienda USL di Bologna": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Comune di Genova": 1
+   },
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "MTE": 1,
+    "CNRS": 1
+   }
+  },
+  "mail.client": {
+   "sill_referent_organisations": {
+    "CNRS": 2,
+    "DINUM": 1,
+    "MEN": 1,
+    "MTE": 1
+   }
+  },
+  "mail.groupware": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 4,
+    "Regione Lombardia": 2,
+    "Azienda USL di Bologna": 1,
+    "Regione Emilia-Romagna": 1
+   },
+   "sill_referent_organisations": {
+    "CentraleSupélec": 3,
+    "MTE": 2,
+    "MESR": 1,
+    "CNAM": 1,
+    "DINUM": 1,
+    "MI": 1,
+    "Institut Laue Langevin (ILL)": 1,
+    "MD": 1,
+    "Obervatoire de Paris": 1
+   }
+  },
+  "mail.scheduling": {
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "MI": 1,
+    "Communauté d'Agglomération de La Rochelle": 1
+   }
+  },
+  "office.cad": {
+   "developers_italia_publishers": {
+    "Agenzia per L'Italia Digitale": 5
+   },
+   "sill_referent_organisations": {
+    "MESR": 2,
+    "CNRS": 2,
+    "MEN": 1
+   }
+  },
+  "office.diagram": {
+   "sill_referent_organisations": {
+    "MTE": 1,
+    "DGFIP": 1,
+    "DINUM": 1,
+    "MI": 1
+   }
+  },
+  "office.graphics": {
+   "developers_italia_publishers": {
+    "Presidenza del Consiglio dei Ministri": 5,
+    "Regione Puglia": 1,
+    "Comune di Trento": 1,
+    "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna": 1,
+    "CST SISTEMISUD": 1,
+    "Regione Basilicata": 1,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 1
+   },
+   "sill_referent_organisations": {
+    "MI": 7,
+    "CNRS": 6,
+    "MEN": 4,
+    "MTE": 3,
+    "Eurométropole de Strasbourg": 2,
+    "DZPN SUD": 1,
+    "MESR": 1,
+    "DINUM": 1,
+    "UMR 7357 : Laboratoire ICube": 1,
+    "Réseau Canopé": 1,
+    "Université de Lille": 1,
+    "école supérieure d'art et design Le Havre Rouen": 1,
+    "MINARM": 1
+   }
+  },
+  "office.online": {
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "PREF": 1,
+    "Eurométropole de Strasbourg": 1,
+    "ANCT": 1,
+    "MI": 1,
+    "DINUM/OPI": 1,
+    "Académie Reims": 1,
+    "collège LAMARTINE BISCHHEIM": 1
+   }
+  },
+  "office.suite": {
+   "developers_italia_publishers": {
+    "Regione Basilicata": 6,
+    "Regione Piemonte": 6,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 2,
+    "PagoPA S.p.A.": 2,
+    "Unione Montana del Catria e Nerone": 1,
+    "Comune di Messina": 1,
+    "Consiglio Regionale della Lombardia": 1,
+    "Comune di Torino": 1,
+    "Agenzia per L'Italia Digitale": 1,
+    "Ministero della Salute": 1,
+    "Istituto Nazionale di Ricerca Metrologica - INRIM": 1,
+    "Comune di Mesagne": 1,
+    "UNIVERSITA' DELLA CALABRIA": 1,
+    "Regione Umbria": 1,
+    "Comune di Castagneto Carducci": 1
+   },
+   "sill_referent_organisations": {
+    "MI": 5,
+    "MEN": 3,
+    "MESR": 3,
+    "CNRS": 2,
+    "MTE": 2,
+    "Université Le Havre Normandie": 1,
+    "DDPP du Bas-Rhin": 1,
+    "ac-bordeaux.fr": 1,
+    "MASAF : Ministère de l'Agriculture et de la Souveraineté Alimentaire": 1,
+    "m2A": 1,
+    "PREF": 1,
+    "Développement durable": 1,
+    "MD": 1,
+    "Eurométropole de Strasbourg": 1,
+    "MC": 1
+   }
+  },
+  "office.utilities": {
+   "sill_referent_organisations": {
+    "CNRS": 5,
+    "MEN": 3,
+    "MI": 3,
+    "MEFR": 1,
+    "MD": 1,
+    "ARCOM": 1,
+    "Conseil Départemental du Val d'Oise": 1,
+    "Pôle Emploi": 1,
+    "France Travail": 1,
+    "MISC": 1,
+    "administration centrale": 1,
+    "Ville de Paris": 1,
+    "Académie de Nancy-Metz": 1,
+    "Académie de La Réunion": 1,
+    "Beta.gouv": 1
+   }
+  },
+  "pay.einvoicing": {
+   "developers_italia_publishers": {
+    "Innovapuglia Spa": 2,
+    "Regione Basilicata": 1,
+    "Consiglio Nazionale delle Ricerche - CNR": 1,
+    "Universita' degli Studi di Catania": 1
+   }
+  },
+  "pay.epayment": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 3,
+    "Regione Piemonte": 3,
+    "Comune di Genova": 2,
+    "Consorzio Informatica e Territorio S.P.A.": 1,
+    "Scuola Normale Superiore": 1,
+    "Comune di Bari": 1,
+    "Regione del Veneto": 1,
+    "Comune di Milano": 1,
+    "Regione Marche": 1,
+    "Comune di Montesilvano": 1,
+    "Provincia di Pescara": 1
+   }
+  },
+  "proc.eprocurement": {
+   "developers_italia_publishers": {
+    "Regione Marche": 16,
+    "Innovapuglia Spa": 2,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Ministero degli Interni": 1,
+    "Regione Piemonte": 1,
+    "Agenzia per la Cybersicurezza Nazionale": 1,
+    "Comune di Montesilvano": 1
+   },
+   "offentligkod_user_organisations": {
+    "LFV": 1
+   }
+  },
+  "sec.antimalware": {
+   "sill_referent_organisations": {
+    "MEAE": 1,
+    "MTE": 1,
+    "MD": 1,
+    "Institut Laue Langevin (ILL)": 1
+   }
+  },
+  "sec.network": {
+   "sill_referent_organisations": {
+    "Institut Laue Langevin (ILL)": 1,
+    "Académie de Nantes": 1
+   }
+  },
+  "sec.privacy-compliance": {
+   "developers_italia_publishers": {
+    "Fondazione Bruno Kessler": 1,
+    "Regione Emilia-Romagna": 1,
+    "Agenzia per L'Italia Digitale": 1,
+    "PagoPA S.p.A.": 1,
+    "Presidenza del Consiglio dei Ministri": 1,
+    "Comune di Montelupo Fiorentino": 1,
+    "Regione Basilicata": 1,
+    "Protocolli Creativi": 1
+   },
+   "sill_referent_organisations": {
+    "MC": 1,
+    "MEN": 1,
+    "PREF": 1,
+    "DGAC": 1
+   }
+  },
+  "sec.secrets": {
+   "sill_referent_organisations": {
+    "CNRS": 2,
+    "MEFR": 1,
+    "MEN": 1,
+    "MESR": 1,
+    "DINUM": 1,
+    "dgfip": 1,
+    "ANCT": 1
+   }
+  },
+  "sec.siem-vuln": {
+   "sill_referent_organisations": {
+    "Académie de Nantes": 4,
+    "MJ/DSJ/Cour de cassation": 2,
+    "MJ": 2,
+    "DINUM": 1,
+    "MEAE": 1,
+    "BRGM": 1,
+    "DGDDI": 1
+   }
+  },
+  "smart.energy-climate": {
+   "sill_referent_organisations": {
+    "ACADEMIE DE PARIS": 1
+   }
+  },
+  "smart.iot": {
+   "sill_referent_organisations": {
+    "INRAE": 1
+   },
+   "offentligkod_user_organisations": {
+    "Sundsvalls kommun": 1
+   }
+  },
+  "trust.esignature": {
+   "developers_italia_publishers": {
+    "Regione Puglia": 3,
+    "Regione Emilia-Romagna": 2,
+    "Regione Basilicata": 1,
+    "Azienda USL di Bologna": 1,
+    "Comune di Mesagne": 1,
+    "Comune di Genova": 1,
+    "Universita' degli Studi di Palermo": 1,
+    "Presidenza del Consiglio dei Ministri": 1,
+    "Universita' Ca' Foscari di Venezia": 1
+   },
+   "sill_referent_organisations": {
+    "ADEME": 1,
+    "Département de la Vendée": 1,
+    "Université Le Havre Normandie": 1,
+    "MESR": 1,
+    "Université de Rouen": 1,
+    "Université Rennes 2": 1
+   }
+  },
+  "trust.seal-timestamp-pki": {
+   "sill_referent_organisations": {
+    "Académie de Nantes": 1
+   }
+  },
+  "web.accessibility": {
+   "sill_referent_organisations": {
+    "MI": 1,
+    "MC": 1,
+    "Pôle Emploi": 1,
+    "France Travail": 1,
+    "DINUM": 1
+   }
+  },
+  "web.analytics": {
+   "developers_italia_publishers": {
+    "Regione Emilia-Romagna": 3,
+    "Regione Lombardia": 1,
+    "Agenzia per L'Italia Digitale": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "MS": 2,
+    "MD": 1,
+    "MEN": 1
+   },
+   "offentligkod_user_organisations": {
+    "Botkyrka kommun": 1,
+    "Sundsvalls kommun": 1,
+    "Arbetsmiljöverket": 1,
+    "Digg": 1,
+    "Försäkringskassan": 1,
+    "Folkhälsomyndigheten": 1,
+    "Kungliga Biblioteket": 1,
+    "Läkemedelsverket": 1,
+    "Konsumentverket": 1,
+    "MSB": 1,
+    "Naturvårdsverket": 1,
+    "Pensionsmyndigheten": 1,
+    "Sveriges geologiska undersökning": 1,
+    "Skatteverket": 1,
+    "Statens kulturråd": 1
+   }
+  },
+  "web.cms": {
+   "developers_italia_publishers": {
+    "UNIVERSITA' DELLA CALABRIA": 12,
+    "Regione Emilia-Romagna": 11,
+    "Regione Puglia": 5,
+    "Comune di Trento": 4,
+    "Agenzia Regionale per la Prevenzione, l'Ambiente e l'Energia dell'Emilia Romagna": 3,
+    "Regione Lombardia": 3,
+    "Agenzia per L'Italia Digitale": 2,
+    "Regione Piemonte": 2,
+    "Scuola Normale Superiore": 2,
+    "Istituto Superiore per la Protezione e la Ricerca Ambientale": 2,
+    "Provincia Autonoma di Trento": 2,
+    "Protocolli Creativi": 2,
+    "Comune di Cagliari": 1,
+    "Comune di Ferrara": 1,
+    "Ministero della Transizione Ecologica": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 2,
+    "MTE": 2,
+    "DGFIP": 1,
+    "DGDDI": 1,
+    "MEAE": 1,
+    "CNAM": 1,
+    "MESR": 1,
+    "Universcience": 1,
+    "Académie de La Réunion": 1,
+    "CNRS": 1,
+    "CGDD/SDSED/BUN": 1,
+    "Education Nationale": 1,
+    "MD": 1,
+    "noesya": 1,
+    "Commune de Vandœuvre-lès-Nancy": 1
+   },
+   "offentligkod_user_organisations": {
+    "Alingsås kommun": 2,
+    "Eslövs kommun": 2,
+    "Helsingborgs kommun": 2,
+    "Digg": 2,
+    "Region Västra Götaland": 1,
+    "Havs- och Vattenmyndigheten": 1,
+    "Sveriges meteorologiska och hydrologiska institut": 1,
+    "Svenska kraftnät": 1,
+    "Lunds universitet": 1,
+    "Kungliga Biblioteket": 1,
+    "Verksamt": 1,
+    "Göteborgs universitet": 1,
+    "Jordbruksverket": 1,
+    "Hörby kommun": 1,
+    "Räddningstjänsten Skånenordväst": 1
+   }
+  },
+  "web.design-system": {
+   "developers_italia_publishers": {
+    "Scuola Normale Superiore": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 1
+   }
+  },
+  "web.outreach": {
+   "developers_italia_publishers": {
+    "Regione Lombardia": 3,
+    "Comune di Ferrara": 1,
+    "Regione Emilia-Romagna": 1,
+    "Agenzia per L'Italia Digitale": 1,
+    "Consorzio per il sistema informativo CSI-Piemonte": 1,
+    "Regione Piemonte": 1
+   },
+   "sill_referent_organisations": {
+    "DINUM": 2
+   }
+  },
+  "web.search": {
+   "sill_referent_organisations": {
+    "MC": 3,
+    "INSEE": 2,
+    "MS": 1,
+    "DGDDI": 1,
+    "POLICE NATIONALE": 1
+   },
+   "offentligkod_user_organisations": {
+    "Stockholms stadsbibliotek": 1
+   }
+  }
+ },
+ "publishers_note": "Organisation level only. Developers Italia = publisher organisations of catalogue entries; openCoDE = top-level GitLab group of the project; SILL = organisations with at least one declared referent (counts of software, persons not recorded); offentligkod = 'Används av' organisations.",
+ "sill_similar_noise": {
+  "note": "Proprietary products listed in SILL similarExternalSoftwares of an example whose own category is unrelated to the example's category (dropped as substitutes; data-quality signal).",
+  "n": 90,
+  "examples": [
+   [
+    "Ceph",
+    "DataCore",
+    "infra.databases"
+   ],
+   [
+    "Ceph",
+    "Dell EMC Isilon",
+    "infra.databases"
+   ],
+   [
+    "Ceph",
+    "Dell EMC Unity",
+    "infra.databases"
+   ],
+   [
+    "Ceph",
+    "NetApp",
+    "infra.databases"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Airtable",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Esri ArcGIS",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Google Sheets",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "IBM Db2",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Microsoft Access",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Microsoft Excel",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Microsoft Office",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Microsoft PowerPoint",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Microsoft Word",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Oracle Database",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "SAS",
+    "infra.network"
+   ],
+   [
+    "Constellation (logiciel)",
+    "Stata",
+    "infra.network"
+   ],
+   [
+    "Corteza",
+    "HubSpot",
+    "case.lowcode"
+   ],
+   [
+    "Corteza",
+    "Salesforce",
+    "case.lowcode"
+   ],
+   [
+    "Corteza",
+    "Zendesk",
+    "case.lowcode"
+   ],
+   [
+    "DBeaver",
+    "JetBrains DataGrip",
+    "infra.databases"
+   ],
+   [
+    "Datarchipel",
+    "Opendatasoft",
+    "mail.scheduling"
+   ],
+   [
+    "Delta Chat",
+    "Facebook Messenger",
+    "mail.client"
+   ],
+   [
+    "Delta Chat",
+    "Threema",
+    "mail.client"
+   ],
+   [
+    "Delta Chat",
+    "Viber",
+    "mail.client"
+   ],
+   [
+    "Delta Chat",
+    "WhatsApp",
+    "mail.client"
+   ],
+   [
+    "Docs",
+    "Notion",
+    "office.online"
+   ],
+   [
+    "ESUP-OTP",
+    "Twilio",
+    "iam.sso"
+   ],
+   [
+    "Elasticsearch",
+    "Splunk",
+    "web.search"
+   ],
+   [
+    "GNU Emacs",
+    "Adobe Dreamweaver",
+    "dev.tools"
+   ],
+   [
+    "GNU Emacs",
+    "Microsoft WordPad",
+    "dev.tools"
+   ],
+   [
+    "Galène",
+    "Dropbox",
+    "conf.video"
+   ],
+   [
+    "GitLanding",
+    "Squarespace",
+    "dev.forge"
+   ],
+   [
+    "GitLanding",
+    "Webflow",
+    "dev.forge"
+   ],
+   [
+    "Grist",
+    "Google Sheets",
+    "case.lowcode"
+   ],
+   [
+    "Grist",
+    "Microsoft Excel",
+    "case.lowcode"
+   ],
+   [
+    "Groff",
+    "Microsoft Excel",
+    "dev.tools"
+   ],
+   [
+    "Groff",
+    "Microsoft Office",
+    "dev.tools"
+   ],
+   [
+    "Groff",
+    "Microsoft PowerPoint",
+    "dev.tools"
+   ],
+   [
+    "Groff",
+    "Microsoft Word",
+    "dev.tools"
+   ],
+   [
+    "HeidiSQL",
+    "JetBrains DataGrip",
+    "infra.databases"
+   ]
+  ]
+ }
+}
