@@ -1,0 +1,290 @@
+[
+ {
+  "url": "https://git.egov.bg/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   152,
+   "403 Forbidden"
+  ],
+  "chrome_res": [
+   152,
+   "403 Forbidden"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20250528053258/http://git.egov.bg/",
+  "wayback_ts": "20250528053258",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://digst.dk/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261204092306/https://digst.dk/",
+  "wayback_ts": "20261204092306",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://statens-it.dk/media/e0ofnsco/sit-a-rsrapport-2020.pdf",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20260414055508/https://statens-it.dk/media/e0ofnsco/sit-a-rsrapport-2020.pdf",
+  "wayback_ts": "20260414055508",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.miljoeportal.dk/om-danmarks-miljoeportal/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   44872,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   45632,
+   "Just a moment..."
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20260317113314/https://www.miljoeportal.dk/om-danmarks-miljoeportal/",
+  "wayback_ts": "20260317113314",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://madrid.es/UnidadWeb/Contenidos/Publicaciones/Ayuntamiento/MemoriaIAM/MemoriaIAM2012.pdf",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   361,
+   "Access Denied"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": null,
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.isdefe.es/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   5601,
+   "Attention Required! | Cloudflare"
+  ],
+  "chrome_res": [
+   5576,
+   "Attention Required! | Cloudflare"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261206024817/https://www.isdefe.es/",
+  "wayback_ts": "20261206024817",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sandetel.es/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   53,
+   ""
+  ],
+  "chrome_res": [
+   53,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20130612204200/http://www.sandetel.es/",
+  "wayback_ts": "20130612204200",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://catalogue.numerique.gouv.fr/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20240222174854/https://catalogue.numerique.gouv.fr/",
+  "wayback_ts": "20240222174854",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mindigital.gr/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   292,
+   "Access Denied"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261119081502/https://www.mindigital.gr/",
+  "wayback_ts": "20261119081502",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.akd.hr/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261024121227/https://www.akd.hr/",
+  "wayback_ts": "20261024121227",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kifu.gov.hu/main-page/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20260127065706/https://kifu.gov.hu/main-page/",
+  "wayback_ts": "20260127065706",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kvtc.lrv.lt/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   45485,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   45523,
+   "Just a moment..."
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20230602193836/https://kvtc.lrv.lt/",
+  "wayback_ts": "20230602193836",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/en/about-isdc/history-of-the-state-administration-of-information-society-development-in-lithuania/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   45894,
+   "Just a moment..."
+  ],
+  "chrome_res": [
+   45909,
+   "Just a moment..."
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20250623180124/https://vssa.lrv.lt/en/about-isdc/history-of-the-state-administration-of-information-society-development-in-lithuania/",
+  "wayback_ts": "20250623180124",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   5574,
+   "Attention Required! | Cloudflare"
+  ],
+  "chrome_res": [
+   5573,
+   "Attention Required! | Cloudflare"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20261113174924/https://mita.gov.mt/",
+  "wayback_ts": "20261113174924",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   4263,
+   "Attention Required! | Cloudflare"
+  ],
+  "chrome_res": [
+   4262,
+   "Attention Required! | Cloudflare"
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": null,
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   0,
+   ""
+  ],
+  "chrome_res": [
+   0,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20240719114740/https://componentencatalogus.commonground.nl/",
+  "wayback_ts": "20240719114740",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.softwarecatalogus.nl/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   108,
+   ""
+  ],
+  "chrome_res": [
+   108,
+   ""
+  ],
+  "access_scope": "blocked_everywhere",
+  "wayback": "http://web.archive.org/web/20260718091415/https://www.softwarecatalogus.nl/",
+  "wayback_ts": "20260718091415",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://insse.ro/cms/",
+  "method": "headless-chrome",
+  "chrome_dc": [
+   169035,
+   "Bun venit la Institutul Na\u021bional de Statistic\u0103 | Institutul Na\u021bional de Statisti"
+  ],
+  "chrome_res": [
+   169007,
+   "Bun venit la Institutul Na\u021bional de Statistic\u0103 | Institutul Na\u021bional de Statisti"
+  ],
+  "access_scope": "ok",
+  "wayback": "http://web.archive.org/web/20250917104820/https://insse.ro/cms/",
+  "wayback_ts": "20250917104820",
+  "checked": "2026-12-12"
+ }
+]

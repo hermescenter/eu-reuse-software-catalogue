@@ -1,0 +1,1346 @@
+[
+ {
+  "url": "https://www.bbg.gv.at/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.data.gv.at/anwendungen/?opensource=true",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dvt.at/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.elga.gv.at",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gemdatnoe.at",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.itg-graz.at/ueber-uns/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.itsv.at",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.kdz.eu/",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.vtg.at",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ehealth.fgov.be/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ict-reuse.be",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.igretec.com/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.imio.be",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.smals.be/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://dev.egov.bg/PDev/index.jsf",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gis-sofia.bg/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://git.egov.bg/explore/projects",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://dits.dmrid.gov.cy/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dmrid.gov.cy/",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://otevrenamesta.cz/projects",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.spolek-bison.cz/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.techlib.cz",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://digitalagentur-brandenburg.de",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://frankfurt.de",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/digital-twin-wuppertal-live",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/smart-city-dos",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/unbox-cologne",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/wolfsburg-app",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/govtech-deutschland",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://govdigital.de/marktplatz-fuer-efa-leistungen-wird-produkt-des-it-planungsrats/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://govdigital.de/opendesk-von-zendis-ueber-govdigital-flaechendeckend-als-saas-beziehbar/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://hannit.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://marktplatz.govdigital.de/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opencode.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opensource.muenchen.de/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://technologie.deutschland-stack.gov.de/data/full.json",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://wobcom.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.arbeitsagentur.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.bme.de/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.deutsche-verwaltungscloud.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dstgb.de/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.hamburg.de/lgv",
+  "datacenter": "404",
+  "residential": "404",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.itzbund.de",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.kdg.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.landkreis-st-wendel.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ldbv.bayern.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.livingdata.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.owl-it.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.regioit.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.saarland.de/lvgl/DE/home/home_node.html",
+  "datacenter": "403",
+  "residential": "200",
+  "access_scope": "datacenter_blocked",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.technologiestiftung-berlin.de",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.vitako.de/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.xoev.de/",
+  "datacenter": "403",
+  "residential": "200",
+  "access_scope": "datacenter_blocked",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.os2.eu/medlemmer",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.os2.eu/os2-it-loesninger",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://funktsioonivaramu.eesti.ee/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.riigipilv.ee/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://administracionelectronica.gob.es/ctt",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ast.aragon.es",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cemi.malaga.eu",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://forja.rediris.es",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://forxa.mancomun.org/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/TRAGSATEC",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/gencat",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/sentilo",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://hispalinux.es/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://novagob.org/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://sede.gva.es/es/detall-departament?id_dept=27094",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.acm.cat/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.aoc.cat/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.esle.eu/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.euskadi.eus/gobierno-vasco/tekgunea/inicio/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.euskadi.eus",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.fmc.cat/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.fundaciobit.org",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.juntadeandalucia.es/organismos/ada.html",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.madrid.es",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://afs.one",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/interoperable_solutions",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor",
+  "datacenter": "200",
+  "residential": "000",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://avoinkoodi.fi",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.espoo.fi/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://asso-declic.fr",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://atda.fr",
+  "datacenter": "503",
+  "residential": "503",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cnig.gouv.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://docs.forge.apps.education.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/orgs/GIP-RECIA/repositories",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.adica.fr",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.aitf.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.banquedesterritoires.fr/lecosysteme-du-logiciel-libre-public-en-voie-de-structuration",
+  "datacenter": "200",
+  "residential": "403",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.caih-sante.org/qui-sommes-nous",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cdg46.fr",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.fnccr.asso.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.interieur.gouv.fr",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.numerique.gouv.fr/dinum/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.numihfrance.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.resah.fr/qui-sommes-nous",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.rgd.fr",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sidec-jura.com",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ugap.fr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/gchq",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://eaadhsy.gr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ellak.gr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.gunet.gr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gradzagreb.github.io/potpore-otvoreni-podaci/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mpudt.gov.hr/centar-dijeljenih-usluga-cdu-drzavni-oblak-koji-pokrece-digitalnu-hrvatsku/30983",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.mirovinsko.hr/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.zakon.hr/z/736/Zakon-o-dr%C5%BEavnoj-informacijskoj-infrastrukturi",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.asp-kozpont.hu/onkormanyzati_asp.php",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dmu.gov.hu",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gov.ie/en/office-of-government-procurement/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.hse.ie/",
+  "datacenter": "403",
+  "residential": "200",
+  "access_scope": "datacenter_blocked",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ogcio.gov.ie/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ogp.gov.ie/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://publiccode.directory",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://agora.regione.veneto.it/modules/soluzioni_agora/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://anfov.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cinquet.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://crcr.toscana.it/catalogo/list_free_products.php",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://developers.italia.it/it/community",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://innovazione.regione.campania.it/content/il-catalogo-dei-software-riuso",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://provinceditalia.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.agid.gov.it//sites/default/files/repository_files/linee_guida/circolare_agid_63-2013_linee_guida_art_68_del_cad_ver_13_b.pdf",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.arit.it/aree-tematiche/e-government/99-regione-abruzzo-riuso.html",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.celva.it/datapagec.asp?id=316&l=1",
+  "datacenter": "000",
+  "residential": "404",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.comunitrentini.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.cross.regione.fvg.it/index.php",
+  "datacenter": "503",
+  "residential": "503",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.formez.it/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.invallee.it/",
+  "datacenter": "000",
+  "residential": "200",
+  "access_scope": "datacenter_blocked",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.molisedati.it/",
+  "datacenter": "500",
+  "residential": "200",
+  "access_scope": "datacenter_blocked",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.oscat.rete.toscana.it/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.regionedigitale.net/community-network/approfondimenti/kit-riusolinnovazione-viaggia-in-una-valigetta/view",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.regioni.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.riuso-pa.piemonte.it/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://data.gov.lt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/orgs/Sigi-LU",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://post.lu",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.circl.lu",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.nc3.lu",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/LUMII-AILab",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://lvportals.lv/dienaskartiba/382097-eiropas-komisija-atzinigi-noverte-latvijas-sasniegumus-atverta-pirmkoda-izmantosana-publiskaja-sektora-2025",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.vdaa.gov.lv/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opencode.md",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://contracts.gov.mt/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://commonground.nl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://developer.overheid.nl",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/orgs/Amsterdam/repositories",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opencatalogi.nl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opengem.nl/producten/open-formulieren/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://openwebconcept.nl/bouwblokken",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vng.nl/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vng.nl",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cio-platform.nl/nl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.forumstandaardisatie.nl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ictu.nl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.kiss-klantcontact.nl",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.nevi.nl/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://exatel.pl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/GeoportalPL",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://stat.gov.pl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cyfronet.pl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gov.pl/web/uw-lodzki/projekt-e-urzad-wojewodzki",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gov.pl/web/ia/kluczowe-publiczne-systemy-it",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.pwpw.pl/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://github.com/amagovpt",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.anafre.pt/",
+  "datacenter": "403",
+  "residential": "403",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.arte.gov.pt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ceger.gov.pt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.digital.gov.pt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.espap.gov.pt/",
+  "datacenter": "302",
+  "residential": "302",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.fccn.pt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.portodigital.pt/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.tmlmobilidade.pt/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://api.github.com/users/sts-ro",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://api.github.com/users/CodeForRomania",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cnas.ro/siui/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cncir.ro/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://code4.ro/ro",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://insse.ro/",
+  "datacenter": "000",
+  "residential": "000",
+  "access_scope": "blocked_everywhere",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.adr.gov.ro/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.anaf.ro/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.pmb.ro/hotarari",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.com/open-data-knowledge-sharing/wiki/-/wikis/Katalog-%C3%B6ver-%C3%B6ppen-programvara-inom-offentlig-sektor",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://nosad.se",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://offentligkod.se/api/",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.statenssc.se",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sunet.se",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://metais.slovensko.sk",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://static.slov-lex.sk/static/SK/ZZ/2020/78/20260515.html",
+  "datacenter": "200",
+  "residential": "200",
+  "access_scope": "ok",
+  "checked": "2026-12-12"
+ }
+]
