@@ -90,6 +90,8 @@ def diagnose(R):
 
 def main():
     label = sys.argv[1] if len(sys.argv) > 1 else "r1"
+    if label == "auto":
+        label = datetime.datetime.now().strftime("r%H%M")
     rows = [json.loads(l) for l in open(D / "access-failures.jsonl", encoding="utf-8") if l.strip()]
     rows = [r for r in rows if r["status"] != "resolved"]
     out_p = D / "access-checks" / f"{datetime.date.today()}-probe-{label}.json"

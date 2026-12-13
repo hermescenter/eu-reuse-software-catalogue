@@ -74,6 +74,7 @@ for cc in EU27 + ["EU"]:
 
 for c in sorted({x.get("id") for x in cats if x.get("id")}):
     T(f"S-harvest-{c}", "S", None, f"Harvest all entries of catalogue `{c}` into mapping/software/listings-{c}-<date>.jsonl", "needed to detect duplicates, mirrors, variants and differences", 2, [f"mapping/software/listings-{c}-<date>.jsonl"])
+T("P-taxonomy-paths", "S", None, "Parametrise taxonomy scripts (remove working-dir paths) so taxonomy-build/offers run from pipeline/run.py", "pipeline reproducibility", 1, ["mapping/taxonomy/scripts/*.py", "pipeline/stages.json"])
 T("S-match", "S", None, "Match listings across catalogues into canonical software records, type relations and differences", "see mapping/SOFTWARE-IDENTITY.md", 1, ["mapping/software/software.jsonl", "mapping/software/relations.jsonl", "mapping/software/diffs.jsonl"])
 
 hosts = collections.defaultdict(list)

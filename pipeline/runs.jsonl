@@ -1,0 +1,5 @@
+{"stage": "legal-validate", "start": "2026-12-13T07:22:04Z", "seconds": 0.1, "exit": 0, "commit": "67b9524"}
+{"stage": "i18n-validate", "start": "2026-12-13T07:22:04Z", "seconds": 0.2, "exit": 0, "commit": "67b9524"}
+{"stage": "access-index", "start": "2026-12-13T07:22:04Z", "seconds": 0.4, "exit": 0, "commit": "67b9524"}
+{"stage": "queue", "start": "2026-12-13T07:22:05Z", "seconds": 0.2, "exit": 0, "commit": "67b9524"}
+{"stage": "site", "start": "2026-12-13T07:22:24Z", "seconds": 19.8, "exit": 0, "commit": "67b9524"}

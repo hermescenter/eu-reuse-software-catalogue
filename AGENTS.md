@@ -42,11 +42,14 @@ The project maps, for every EU state, region and large city: the legal rules (tr
 - Work queue: `research/queue/QUEUE.md` and `tasks.jsonl`; claim a task with a file in `research/queue/claims/` (see `research/queue/README.md`).
 - Method and verification ladder: `mapping/METHODOLOGY.md`. Unreadable sources: `mapping/ACCESS-FAILURES.md`.
 
+Quick start for any agent: `AGENT-QUICKSTART.md` (one prompt). Technical pipeline and stage contract: `pipeline/PIPELINE.md`, `pipeline/stages.json`, runner `pipeline/run.py`.
+
 Extra rules for research agents:
 7. **Verify, then record.** LLM answers are leads; a fact enters the data only with a URL you opened (or an API response) and the date. Log raw LLM answers in `mapping/data/llm-log/`.
 8. **Never drop a failure.** Unreadable URLs, `n/v` counts and `none-found` results are recorded with what you tried.
 9. **Organisation level only.** No personal names, e-mail addresses or phone numbers in any file.
 10. **Be polite to public servers.** Read-only, ≥5 s between requests to the same host, no CAPTCHA solving, no logins.
+12. **Improve the method, not only the data.** If you find a better way to do a task (a new source, a script, a check, a prompt), add it as a pipeline stage or track rule and update this file in the same pull request. This file is meant to grow with every contributor's agent.
 11. **Neutrality.** Do not add private companies to public files; use the `vendor-basket` issue label (track V).
 
 ## Tasks you can pick up

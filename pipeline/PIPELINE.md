@@ -1,0 +1,50 @@
+# Technical methodology: the data pipeline
+
+The project is a pipeline of small, independent stages. Each stage reads named inputs and writes named outputs (files in this repo), so anyone can (a) re-run everything from scratch, (b) re-run one stage, (c) replace or add a stage with their own script or AI agent. The machine-readable list is `pipeline/stages.json`; the runner is `pipeline/run.py`.
+
+```
+           ┌─ legal (countries/*.json) ─────────────────────────────┐
+sources ──►├─ catalogues ─► software-harvest ─► software-match ─► repo-health ─┐
+           ├─ entities / associations (research agents, track E/A) ──┤          ├─► access-index ─► queue ─► site (/software /stakeholders /health)
+           ├─ taxonomy (vocabularies) ─► offers ─────────────────────┤          │
+           └─ llm-sweep ─► llm-verify ───────────────────────────────┘          │
+                         access-probe (multi-route retries) ─────────────────────┘
+```
+
+## Run it
+
+```bash
+python3 pipeline/run.py --list        # stages, tracks, network needs
+python3 pipeline/run.py               # offline: validate, rebuild indexes, queue, site
+python3 pipeline/run.py --all         # + harvests and checks that need the network (slow; polite pacing built in)
+python3 pipeline/run.py --only software-match access-index queue site
+python3 -m http.server -d _site 8000  # look at the result
+```
+Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, commit); the health dashboard reads it.
+
+## Stage contract (rules for every stage, human or agent written)
+
+1. **Declared I/O.** A stage writes only the outputs listed in `stages.json`. New data goes to new dated files (`*-<yyyy-mm-dd>.jsonl`) or fully regenerated outputs; never hand-edit generated files.
+2. **Idempotent and resumable.** Re-running gives the same result for the same inputs; long harvests checkpoint and resume.
+3. **Provenance on every record.** `source url`, `retrieved/checked` date, `method`, `confidence`; LLM output only as a lead (`proposed_by`), verified in code before it counts.
+4. **Failures are data.** Anything unreadable goes to `unreadable.json` / access checks; the access index and the queue pick it up automatically.
+5. **Polite network use.** ≥5 s per host, honour `Retry-After` and rate-limit headers, read-only, no CAPTCHA solving, no login.
+6. **No personal data** in public outputs (organisation level only); private data lives outside the repo.
+7. **Document as you go.** If you add or change a stage: update `stages.json`, this file, the track spec in `research/tracks/`, and `AGENTS.md` if agents must work differently. A pull request that changes behaviour without updating the methodology is incomplete.
+
+## Status of stages (2026-12-13)
+
+| Stage | Re-runnable today | Note |
+|---|---|---|
+| legal-validate, i18n-validate, access-index, queue, site | yes | offline |
+| catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
+| software-harvest, software-match | being finalised | `mapping/software/` |
+| taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |
+| llm-sweep | manual | needs a browser session with LLM web UIs; see `mapping/llm-sweep/README.md` |
+| entity/association research | agent tasks | not a script: research agents follow `research/tracks/*.md`; one-off scripts used so far are in `mapping/data/*.py` for transparency |
+
+## Add your own agent or stage
+
+1. Pick a task in `research/queue/QUEUE.md` (or propose a new stage in an issue).
+2. Write your script/agent so it obeys the stage contract; add it to `stages.json`.
+3. Run `python3 pipeline/run.py` and open a PR with the outputs, the stage entry and the documentation updates (rule 7).
