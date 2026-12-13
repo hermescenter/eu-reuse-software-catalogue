@@ -360,20 +360,20 @@
   "software_direct_sill": 18
  },
  "repo_health": {
-  "checked": 31021,
+  "checked": 33650,
   "result_dc": {
-   "ok": 28502,
-   "auth-required": 1365,
+   "ok": 31069,
+   "auth-required": 1399,
    "dns-fail": 467,
-   "not-found": 236,
-   "empty-repo": 166,
+   "not-found": 237,
+   "empty-repo": 188,
    "http-error-429": 117,
    "error": 61,
    "http-error-403": 35,
    "timeout": 35,
+   "http-error-503": 11,
    "not-git": 10,
    "http-error-502": 6,
-   "http-error-503": 6,
    "tls-fail": 5,
    "conn-refused": 5,
    "http-error-307": 3,
@@ -381,17 +381,17 @@
    "http-error-500": 1
   },
   "scope": {
-   "ok": 28668,
+   "ok": 31257,
    "auth-required": 1086,
    "gone": 653,
-   "blocked_everywhere": 575,
+   "blocked_everywhere": 615,
    "datacenter_blocked": 35,
    "unknown": 4
   },
   "result_res": {
    "auth-required": 1117,
    "dns-fail": 465,
-   "conn-refused": 280,
+   "conn-refused": 314,
    "not-found": 192,
    "tls-fail": 85,
    "error": 67,
@@ -399,13 +399,13 @@
    "ok": 35,
    "http-error-403": 33,
    "not-git": 12,
+   "timeout": 7,
    "proxy-error": 4,
    "http-error-307": 3,
    "http-error-502": 2,
    "http-error-503": 2,
    "http-error-402": 1,
-   "http-error-500": 1,
-   "timeout": 1
+   "http-error-500": 1
   },
   "archived": 1568,
   "licence_detected": 8922,
@@ -416,24 +416,24 @@
   "blocked_hosts": {
    "github.com": 212,
    "gitlab.unistra.fr": 85,
+   "gitlab.univ-nantes.fr": 64,
    "gitlab.in2p3.fr": 42,
-   "gitlab.univ-nantes.fr": 32,
-   "gitlab.univ-lille.fr": 23,
+   "gitlab.univ-lille.fr": 25,
    "gitlab.maisondelasimulation.fr": 14,
    "gitlab.com": 10,
    "gitlab-fil.univ-lille.fr": 9,
    "forgemia.inra.fr": 8,
    "gitlab.emi.u-bordeaux.fr": 7,
+   "gitlab.opencode.de": 7,
+   "code.europa.eu": 7,
    "gitlab-forge.din.developpement-durable.gouv.fr": 6,
    "src.koda.cnrs.fr": 6,
    "adullact.net": 5,
-   "code.europa.eu": 5,
    "gitlab.mbb.univ-montp2.fr": 4,
    "gitlab.mbb.cnrs.fr": 4,
    "git.savannah.gnu.org": 4,
    "forge.grandlyon.com": 3,
-   "forge.naos-cluster.tech": 3,
-   "gitlab.esrf.fr": 3
+   "forge.naos-cluster.tech": 3
   }
  }
 }
