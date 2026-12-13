@@ -360,13 +360,13 @@
   "software_direct_sill": 18
  },
  "repo_health": {
-  "checked": 33650,
+  "checked": 34608,
   "result_dc": {
-   "ok": 31069,
-   "auth-required": 1399,
+   "ok": 31979,
+   "auth-required": 1414,
    "dns-fail": 467,
-   "not-found": 237,
-   "empty-repo": 188,
+   "not-found": 238,
+   "empty-repo": 220,
    "http-error-429": 117,
    "error": 61,
    "http-error-403": 35,
@@ -381,17 +381,17 @@
    "http-error-500": 1
   },
   "scope": {
-   "ok": 31257,
+   "ok": 32199,
    "auth-required": 1086,
    "gone": 653,
-   "blocked_everywhere": 615,
+   "blocked_everywhere": 630,
    "datacenter_blocked": 35,
-   "unknown": 4
+   "unknown": 5
   },
   "result_res": {
    "auth-required": 1117,
    "dns-fail": 465,
-   "conn-refused": 314,
+   "conn-refused": 329,
    "not-found": 192,
    "tls-fail": 85,
    "error": 67,
@@ -400,7 +400,6 @@
    "http-error-403": 33,
    "not-git": 12,
    "timeout": 7,
-   "proxy-error": 4,
    "http-error-307": 3,
    "http-error-502": 2,
    "http-error-503": 2,
@@ -419,12 +418,12 @@
    "gitlab.univ-nantes.fr": 64,
    "gitlab.in2p3.fr": 42,
    "gitlab.univ-lille.fr": 25,
+   "gitlab.opencode.de": 22,
    "gitlab.maisondelasimulation.fr": 14,
    "gitlab.com": 10,
    "gitlab-fil.univ-lille.fr": 9,
    "forgemia.inra.fr": 8,
    "gitlab.emi.u-bordeaux.fr": 7,
-   "gitlab.opencode.de": 7,
    "code.europa.eu": 7,
    "gitlab-forge.din.developpement-durable.gouv.fr": 6,
    "src.koda.cnrs.fr": 6,

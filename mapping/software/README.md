@@ -174,15 +174,15 @@ Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later`
 
 ## Repository health
 
-`repo_health.py`: 33,650 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
+`repo_health.py`: 34,608 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
 
 | Result (datacenter) | Repos |
 |---|---:|
-| ok | 31,069 |
-| auth-required | 1,399 |
+| ok | 31,979 |
+| auth-required | 1,414 |
 | dns-fail | 467 |
-| not-found | 237 |
-| empty-repo | 188 |
+| not-found | 238 |
+| empty-repo | 220 |
 | http-error-429 | 117 |
 | error | 61 |
 | http-error-403 | 35 |
@@ -196,8 +196,8 @@ Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later`
 | http-error-402 | 1 |
 | http-error-500 | 1 |
 
-Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): ok 31,257, auth-required 1,086, gone 653, blocked_everywhere 615, datacenter_blocked 35, unknown 4. Residential retries: auth-required 1,117, dns-fail 465, conn-refused 314, not-found 192, tls-fail 85, error 67, http-error-429 53, ok 35, http-error-403 33, not-git 12, timeout 7, proxy-error 4, http-error-307 3, http-error-502 2, http-error-503 2, http-error-402 1, http-error-500 1. Archived (forge flag): 1,568. Licence detected by forge API: 8,922.
-Hosts readable only from a residential IP (`datacenter_blocked`): gitlab.unistra.fr (32), gitlab.univ-nantes.fr (3). Blocked everywhere: github.com (212), gitlab.unistra.fr (85), gitlab.univ-nantes.fr (64), gitlab.in2p3.fr (42), gitlab.univ-lille.fr (25), gitlab.maisondelasimulation.fr (14), gitlab.com (10), gitlab-fil.univ-lille.fr (9), forgemia.inra.fr (8), gitlab.emi.u-bordeaux.fr (7), gitlab.opencode.de (7), code.europa.eu (7), gitlab-forge.din.developpement-durable.gouv.fr (6), src.koda.cnrs.fr (6), adullact.net (5), gitlab.mbb.univ-montp2.fr (4), gitlab.mbb.cnrs.fr (4), git.savannah.gnu.org (4), forge.grandlyon.com (3), forge.naos-cluster.tech (3).
+Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): ok 32,199, auth-required 1,086, gone 653, blocked_everywhere 630, datacenter_blocked 35, unknown 5. Residential retries: auth-required 1,117, dns-fail 465, conn-refused 329, not-found 192, tls-fail 85, error 67, http-error-429 53, ok 35, http-error-403 33, not-git 12, timeout 7, http-error-307 3, http-error-502 2, http-error-503 2, http-error-402 1, http-error-500 1. Archived (forge flag): 1,568. Licence detected by forge API: 8,922.
+Hosts readable only from a residential IP (`datacenter_blocked`): gitlab.unistra.fr (32), gitlab.univ-nantes.fr (3). Blocked everywhere: github.com (212), gitlab.unistra.fr (85), gitlab.univ-nantes.fr (64), gitlab.in2p3.fr (42), gitlab.univ-lille.fr (25), gitlab.opencode.de (22), gitlab.maisondelasimulation.fr (14), gitlab.com (10), gitlab-fil.univ-lille.fr (9), forgemia.inra.fr (8), gitlab.emi.u-bordeaux.fr (7), code.europa.eu (7), gitlab-forge.din.developpement-durable.gouv.fr (6), src.koda.cnrs.fr (6), adullact.net (5), gitlab.mbb.univ-montp2.fr (4), gitlab.mbb.cnrs.fr (4), git.savannah.gnu.org (4), forge.grandlyon.com (3), forge.naos-cluster.tech (3).
 
 ## Substitutes (proprietary products)
 
