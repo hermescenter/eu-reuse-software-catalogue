@@ -15,7 +15,7 @@ Matching (never on name alone):
 """
 import collections, datetime, glob, hashlib, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "harvest"))
-from common import SW, REPO, DATE, norm_repo, norm_name, licence_set, licence_compatible_eq, tax, load_json
+from common import SW, REPO, DATE, looks_like_repo, norm_repo, norm_name, licence_set, licence_compatible_eq, tax, load_json
 
 CAT_COUNTRY = {}
 for f in [os.path.join(REPO, "catalogues/catalogues.json")] + glob.glob(os.path.join(REPO, "mapping/data/deep-catalogues-*.json")):
@@ -115,6 +115,9 @@ def main():
         for line in open(hp, encoding="utf-8"):
             try: r = json.loads(line); health[r["key"]] = r
             except Exception: pass
+    from repo_health import derive_scope
+    for r in health.values():
+        if r.get("method") != "github-graphql" or r.get("result_res"): r["scope"] = derive_scope(r)
 
     # ---- repo key resolution: renames (GitHub API) + declared mirrors
     alias, mirror_of = {}, {}
@@ -331,7 +334,13 @@ def main():
                     diffs.append({"sw_id": sw_id, "a": l["listing_id"], "b": "forge:" + l["_key"], "relation": "listing-vs-forge", "field": "licence",
                                   "a_value": l["licence_as_listed"], "b_value": det, "comparison": "different", "type": "conflict",
                                   "evidence_url": "https://" + l["_key"], "note": "licence declared in the catalogue vs licence detected by the forge API"})
-            if hh.get("scope") == "gone" or hh.get("result_dc") == "not-found" and hh.get("result_res") in (None, "not-found", "auth-required"):
+            if not looks_like_repo("https://" + l["_key"]): pass   # a homepage given as repository: not a forge URL, no 'error' diff
+            elif hh.get("scope") == "auth-required":
+                diffs.append({"sw_id": sw_id, "a": l["listing_id"], "b": "repo-health", "relation": "listing-vs-forge", "field": "repo_url",
+                              "a_value": l.get("repo_url"), "b_value": "auth-required", "comparison": "not public", "type": "conflict",
+                              "evidence_url": "mapping/software/repo-health.jsonl#" + l["_key"],
+                              "note": "listed repository requires authentication from both routes (private repository or public project with restricted repository)"})
+            elif hh.get("scope") == "gone":
                 alt = [o for o in ls if o is not l and o["_key"] and (health.get(o["_key"]) or {}).get("scope") == "ok"]
                 diffs.append({"sw_id": sw_id, "a": l["listing_id"], "b": (alt[0]["listing_id"] if alt else "repo-health"), "relation": "listing-vs-forge",
                               "field": "repo_url", "a_value": l.get("repo_url"), "b_value": (alt[0].get("repo_url") if alt else hh.get("result_dc")),
@@ -390,7 +399,9 @@ def main():
     ident_names = collections.defaultdict(set)
     for s in software:
         if s["wikidata"] or any(c in ("fr-sill", "fr-comptoir", "dpga") for c in s["catalogues"]):
-            ident_names[norm_name(s["canonical_name"])].add(s["sw_id"])
+            for lid in s["listing_ids"]:
+                if byid[lid]["catalogue_id"] in ("fr-sill", "fr-comptoir", "dpga", "it-developers-italia", "eu-oss-catalogue") or byid[lid].get("wikidata"):
+                    ident_names[norm_name(byid[lid].get("name_as_listed"))].add(s["sw_id"])
     for r in rel:
         if r["type"] == "depends-on" and r["to"].startswith("name:"):
             c = ident_names.get(norm_name(r["to"][5:]))
@@ -410,7 +421,7 @@ def main():
     od_sw = ident_names.get(norm_name("openDesk")) or {s["sw_id"] for s in software if norm_name(s["canonical_name"]) == "opendesk"}
     od_from = sorted(od_sw)[0] if od_sw else "name:openDesk"
     for c in od.get("components", []):
-        for comp in re.split(r",|/| and ", c["component"]):
+        for comp in re.split(r",|/| and | ft\. ", c["component"]):
             comp = comp.strip()
             if not comp: continue
             cand = ident_names.get(norm_name(comp))
@@ -496,6 +507,7 @@ def main():
             if x["basis"] == "sill-similar": sub_direct[x["product"]] += 1
             if x["basis"] in ("sill-similar", "taxonomy-category"): sub[x["product"]] += 1
     MS365 = re.compile(r"^Microsoft (Office|Word|Excel|PowerPoint|Outlook|Teams|SharePoint|OneNote|Access|Project|365|OneDrive|Exchange|Whiteboard|Clipchamp)")
+    st["microsoft_365_by_product"] = {p: {"any_basis": sub[p], "sill_direct": sub_direct[p]} for p in sorted(sub, key=lambda x: -sub[x]) if MS365.match(p)}
     st["substitutes_top"] = dict(sub.most_common(40)); st["substitutes_direct_top"] = dict(sub_direct.most_common(40))
     st["alternatives_to_microsoft_365"] = {"software_any_basis": sum(1 for s in software if any(MS365.match(x["product"]) and x["basis"] != "sill-similar-unfiltered" for x in s["substitutes"])),
                                            "software_direct_sill": sum(1 for s in software if any(MS365.match(x["product"]) and x["basis"] == "sill-similar" for x in s["substitutes"]))}

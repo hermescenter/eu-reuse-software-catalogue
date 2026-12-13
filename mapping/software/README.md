@@ -122,7 +122,7 @@ Software by number of catalogues listing it:
 | 5 | 4 |
 | 6 | 2 |
 
-Status: maintained-by-community 77, active 14,555, unmaintained 18,001, archived 2,035.
+Status: maintained-by-community 77, active 13,606, unmaintained 18,950, archived 2,035.
 
 Top countries (software records): FR 19,067, NL 4,460, DE 3,770, EU 2,305, IT 1,105, BE 771, EE 653, GR 651, SE 641, PT 264, BG 200, FI 117, HR 87, DK 82, GB 72.
 
@@ -141,15 +141,15 @@ Listings appearing twice in the same catalogue for one software (catalogue dupli
 
 | Software → software relation (status) | Count |
 |---|---:|
-| fork (confirmed) | 785 |
+| fork (confirmed) | 1,020 |
 | variant (confirmed) | 86 |
 | depends-on (confirmed) | 771 |
 | component-of (confirmed) | 101 |
 | deployment (confirmed) | 126 |
-| distribution (confirmed) | 10 |
+| distribution (confirmed) | 12 |
 | successor-of (confirmed) | 1 |
 | mirror (candidate) | 87 |
-| same (candidate) | 3,670 |
+| same (candidate) | 3,656 |
 | same-name-different-software (candidate) | 61 |
 
 Listing → software: same 36,175, mirror 59.
@@ -158,38 +158,46 @@ Sources of software → software relations: `fork` (forge fork flag: GitHub pare
 
 ## Typed differences
 
-For every pair of listings of the same software (`same`/`mirror`), per field. Types: `stale` (one listing is behind: lower version, archived on the forge but listed as active, last update > 365 days apart), `conflict` (contradictory facts: incompatible licences, different repo URLs, disjoint categories, different maintainers), `enrichment` (one listing has data the other lacks, or a narrower category set), `scope` (mirror-specific differences, naming), `error` (verifiably wrong, with evidence: the listed repository is not found on the forge).
+For every pair of listings of the same software (`same`/`mirror`), per field. Types: `stale` (one listing is behind: lower version, archived on the forge but listed as active, last update > 365 days apart), `conflict` (contradictory facts: incompatible licences, different repo URLs, disjoint categories, different maintainers), `enrichment` (one listing has data the other lacks, or a narrower category set), `scope` (mirror-specific differences, naming), `error` (verifiably wrong, with evidence: the listed repository is not found / its host no longer resolves, from both routes). A repository that requires authentication is a `conflict` (listed as open source, not publicly readable).
 
 | Diff type | Count |
 |---|---:|
 | enrichment | 3,359 |
 | scope | 512 |
+| conflict | 1,279 |
 | stale | 1,133 |
-| error | 20 |
-| conflict | 730 |
+| error | 381 |
 
-By field/type: `last_update/stale` 981, `description/enrichment` 683, `version/enrichment` 620, `platforms/enrichment` 547, `categories/enrichment` 450, `name/scope` 403, `licence/enrichment` 366, `metadata_format/enrichment` 361, `licence/conflict` 310, `languages/enrichment` 258, `maintainer/conflict` 177, `status/stale` 114, `repo_url/scope` 108, `repo_url/conflict` 91, `categories/conflict` 57, `maintenance_type/conflict` 55, `version/stale` 38, `maintainer/enrichment` 37, `repo_url/enrichment` 37, `status/conflict` 22, `repo_url/error` 20, `platforms/conflict` 11, `languages/conflict` 7, `maintainer/scope` 1.
+By field/type: `last_update/stale` 981, `description/enrichment` 683, `repo_url/conflict` 637, `version/enrichment` 620, `platforms/enrichment` 547, `categories/enrichment` 450, `name/scope` 403, `repo_url/error` 381, `licence/enrichment` 366, `metadata_format/enrichment` 361, `licence/conflict` 313, `languages/enrichment` 258, `maintainer/conflict` 177, `status/stale` 114, `repo_url/scope` 108, `categories/conflict` 57, `maintenance_type/conflict` 55, `version/stale` 38, `maintainer/enrichment` 37, `repo_url/enrichment` 37, `status/conflict` 22, `platforms/conflict` 11, `languages/conflict` 7, `maintainer/scope` 1.
 
 Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later` ≈ "GNU GPL"); it is coarse on purpose and a `conflict` is a review task, not a finding. Listing-vs-forge rows (`relation: listing-vs-forge`) compare the licence declared in a catalogue with the licence detected by the forge API (GitHub `licenseInfo`, GitLab `license`).
 
 ## Repository health
 
-`repo_health.py`: 11,612 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
+`repo_health.py`: 20,984 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
 
 | Result (datacenter) | Repos |
 |---|---:|
-| ok | 11,498 |
-| empty-repo | 68 |
-| not-found | 22 |
-| error | 7 |
-| not-git | 6 |
-| http-error-403 | 4 |
-| auth-required | 4 |
-| dns-fail | 2 |
-| tls-fail | 1 |
+| ok | 19,668 |
+| auth-required | 569 |
+| dns-fail | 355 |
+| empty-repo | 120 |
+| not-found | 114 |
+| http-error-429 | 60 |
+| error | 42 |
+| timeout | 21 |
+| http-error-403 | 13 |
+| not-git | 8 |
+| tls-fail | 3 |
+| http-error-307 | 3 |
+| http-error-502 | 2 |
+| conn-refused | 2 |
+| http-error-503 | 2 |
+| http-error-402 | 1 |
+| http-error-500 | 1 |
 
-Scope: ok 11,566, gone 26, blocked_everywhere 18, unknown 2. Residential retries: not-found 22, error 7, not-git 6, http-error-403 4, auth-required 4, proxy-error 2, tls-fail 1. Archived (forge flag): 1,568. Licence detected by forge API: 7,340.
-Hosts readable only from a residential IP (`datacenter_blocked`): none. Blocked everywhere: huggingface.co (1), dpgdata.doptor.gov.bd (1), storyweaver.org.in (1), fao.org (1), git.rockylinux.org (1), show.pics.io (1), gitlab.fuss.bz.it (1), commonvoice.mozilla.org (1), landportal.org (1), fpma.fao.org (1), healthsites.io (1), iap.unido.org (1), datastore.iatistandard.org (1), digital.apps.fao.org (1), human-settlement.emergency.copernicus.eu (1), ic.imagery1.arcgis.com (1), data.adb.org (1), plataforma.brasil.mapbiomas.org (1).
+Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): ok 19,788, auth-required 543, gone 466, blocked_everywhere 154, datacenter_blocked 31, unknown 2. Residential retries: auth-required 571, dns-fail 354, not-found 113, error 45, tls-fail 43, ok 31, http-error-403 19, not-git 10, http-error-307 3, http-error-503 2, proxy-error 2, http-error-502 1, http-error-402 1, http-error-500 1. Archived (forge flag): 1,568. Licence detected by forge API: 8,861.
+Hosts readable only from a residential IP (`datacenter_blocked`): gitlab.unistra.fr (31). Blocked everywhere: gitlab.unistra.fr (29), github.com (14), gitlab.maisondelasimulation.fr (11), gitlab.in2p3.fr (7), gitlab-fil.univ-lille.fr (6), gitlab-forge.din.developpement-durable.gouv.fr (6), gitlab.emi.u-bordeaux.fr (5), src.koda.cnrs.fr (4), forge.grandlyon.com (3), gitlab.esrf.fr (3), adullact.net (2), gitlab.has-sante.fr (2), huggingface.co (1), dpgdata.doptor.gov.bd (1), storyweaver.org.in (1), fao.org (1), git.rockylinux.org (1), show.pics.io (1), gitlab.fuss.bz.it (1), commonvoice.mozilla.org (1).
 
 ## Substitutes (proprietary products)
 
@@ -226,6 +234,23 @@ Software records per proprietary product (bases `sill-similar` + `taxonomy-categ
 Directly declared by the SILL and category-checked (`sill-similar`): Microsoft Windows 5, Sublime Text 5, Apple macOS 4, JetBrains WebStorm 4, Microsoft Office 4, VMware 4, Microsoft Teams 3, Microsoft Word 3, GitHub 3, Microsoft Project 3, Atlassian Jira 3, MATLAB 3, Microsoft Excel 3, MobaXterm 3, Adobe Acrobat 3.
 
 Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): 476 software records by category, of which 18 declared directly in the SILL.
+
+| Microsoft product | Software records (any basis) | declared in SILL |
+|---|---:|---:|
+| Microsoft Clipchamp | 167 | 2 |
+| Microsoft Teams | 134 | 3 |
+| Microsoft Access | 125 | 2 |
+| Microsoft Word | 124 | 3 |
+| Microsoft Excel | 124 | 3 |
+| Microsoft 365 / Microsoft Office (kontorpakke) | 53 | 0 |
+| Microsoft Office | 53 | 4 |
+| Microsoft PowerPoint | 53 | 2 |
+| Microsoft Project | 45 | 3 |
+| Microsoft OneNote | 36 | 2 |
+| Microsoft SharePoint | 16 | 1 |
+| Microsoft 365 / Microsoft Office (templates) | 7 | 0 |
+| Microsoft Outlook | 3 | 1 |
+
 
 ## Known limits
 

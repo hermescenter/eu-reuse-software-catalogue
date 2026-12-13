@@ -17,9 +17,11 @@ SRC_COUNTRY = {"Developers Italia": "IT", "Open Code": "DE", "Code Europa EU": "
                "Avoinkoodi.fi": "FI", "Dept. of IT Services": "CY", "ARTE": "PT"}
 
 def get(url):
-    wait("interoperable-europe.ec.europa.eu", 6)
-    st, b = fetch(url, accept="text/html", pace=0, retries=1)
-    if st == 200 and b"<title>Sorry" not in b[:3000]: return b.decode("utf-8", "replace")
+    for attempt in range(2):     # plain request first (10 s pace); the WAF rate-limits bursts with HTTP 429
+        wait("interoperable-europe.ec.europa.eu", 10)
+        st, b = fetch(url, accept="text/html", pace=0, retries=1)
+        if st == 200 and b"<title>Sorry" not in b[:3000]: return b.decode("utf-8", "replace")
+        time.sleep(45)
     for attempt in range(3):
         try:
             out = subprocess.run(["timeout", "120", "google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu",

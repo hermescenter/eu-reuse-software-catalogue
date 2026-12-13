@@ -10,8 +10,8 @@ Per repo:
                http-error-<code> | not-git | error
   result_res = same command through the residential SOCKS tunnel (via-casa, socks5h://127.0.0.1:1080), only when
                result_dc is not ok/empty-repo
-  scope      = ok | datacenter_blocked (only the residential route works) | blocked_everywhere | gone (both routes:
-               not-found / auth-required) | unknown
+  scope      = ok | datacenter_blocked (only the residential route works) | auth-required (both routes) |
+               gone (both routes: not-found or DNS failure) | blocked_everywhere (other errors) | unknown (tunnel down)
   archived, licence_detected, default_branch, renamed_to: forge API (GitHub GraphQL in batches of 100 through gh;
                GitLab /projects/:path?license=true for repos with a declared licence or a GitLab forge listing)
 
@@ -49,6 +49,17 @@ def classify(rc, out, err):
     if "failed to connect" in e or "couldn't connect" in e or "connection reset" in e or "network is unreachable" in e: return "conn-refused"
     if "proxy" in e or "socks" in e: return "proxy-error"
     return "error"
+
+def derive_scope(row):
+    """scope from the two routes: ok | datacenter_blocked | auth-required | gone | blocked_everywhere | unknown"""
+    dc, res = row.get("result_dc"), row.get("result_res")
+    if res == "proxy-error" and "connection to proxy closed" in (row.get("res_msg") or "") and dc == "dns-fail": res = row["result_res"] = "dns-fail"
+    if dc in ("ok", "empty-repo"): return "ok"
+    if res in ("ok", "empty-repo"): return "datacenter_blocked"
+    if res is None or res == "proxy-error": return "unknown"
+    if dc == "auth-required" and res == "auth-required": return "auth-required"
+    if dc in ("not-found", "dns-fail") and res in ("not-found", "dns-fail"): return "gone"
+    return "blocked_everywhere"
 
 def ls_remote(url, residential=False):
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_ASKPASS="/bin/true", SSH_ASKPASS="/bin/true", GCM_INTERACTIVE="never")
@@ -162,6 +173,12 @@ def main():
         for line in open(OUT, encoding="utf-8"):
             try: r = json.loads(line); done[r["key"]] = r
             except Exception: pass
+        for r in done.values():   # re-derive scopes with the current rules, drop duplicate rows, retry proxy failures
+            if r.get("method") != "github-graphql" or r.get("result_res"): r["scope"] = derive_scope(r)
+        done = {k: r for k, r in done.items() if r.get("scope") != "unknown"}
+        with open(OUT + ".tmp", "w", encoding="utf-8") as f:
+            for r in done.values(): f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        os.replace(OUT + ".tmp", OUT)
     keys = [k for k in repos if k not in done and (not hosts_only or k.split("/")[0] in hosts_only)]
     if limit: keys = keys[:limit]
     print("repos", len(repos), "done", len(done), "todo", len(keys), flush=True)
@@ -217,10 +234,7 @@ def main():
             try: rres, rmsg, _ = ls_remote(url, residential=True)
             finally: sched_res.release(host)
             row["result_res"] = rres; row["res_msg"] = rmsg[0][:160] if rmsg else None
-            if rres in ("ok", "empty-repo"): row["scope"] = "datacenter_blocked"
-            elif rres in ("not-found", "auth-required") and row["result_dc"] in ("not-found", "auth-required"): row["scope"] = "gone"
-            elif rres == "proxy-error": row["scope"] = "unknown"
-            else: row["scope"] = "blocked_everywhere"
+            row["scope"] = derive_scope(row)
         else:
             row["scope"] = "unknown"
         write(row)
@@ -239,17 +253,33 @@ def main():
         if k.startswith("github.com/") and k in gh and not gh[k].get("_error") and not gh_ls: check(k)
         else: rest.append(k)
     print("github via API done; ls-remote queue", len(rest), flush=True)
-    it = iter(rest); itlock = threading.Lock(); n = [0]
+    # dispatcher: a free worker takes the next repo of any host that is not in use and whose 5 s pause has elapsed
+    # (host with most remaining work first), so <= 4 checks run at once and never two on the same host
+    queues = collections.defaultdict(collections.deque)
+    for k in rest: queues[k.split("/")[0]].append(k)
+    qlock = threading.Lock(); inuse = set(); ready = collections.defaultdict(float); n = [0]
+    def take():
+        while True:
+            with qlock:
+                if not queues: return None, None
+                now = time.time()
+                cands = [h for h in queues if h not in inuse and ready[h] <= now]
+                if cands:
+                    h = max(cands, key=lambda x: len(queues[x]))
+                    k = queues[h].popleft()
+                    if not queues[h]: del queues[h]
+                    inuse.add(h); return h, k
+            time.sleep(0.3)
     def worker():
         while True:
-            with itlock:
-                try: k = next(it)
-                except StopIteration: return
+            h, k = take()
+            if k is None: return
             try: check(k)
             except Exception as e: print("ERR", k, e, flush=True)
-            with itlock:
+            with qlock:
+                inuse.discard(h); ready[h] = time.time() + PACE
                 n[0] += 1
-                if n[0] % 100 == 0: print("checked", n[0], "/", len(rest), time.strftime("%H:%M:%S"), flush=True)
+                if n[0] % 200 == 0: print("checked", n[0], "/", len(rest), time.strftime("%H:%M:%S"), flush=True)
     ts = [threading.Thread(target=worker) for _ in range(MAXPAR)]
     for t in ts: t.start()
     for t in ts: t.join()

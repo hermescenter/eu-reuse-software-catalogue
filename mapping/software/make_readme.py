@@ -98,7 +98,7 @@ Sources of software → software relations: `fork` (forge fork flag: GitHub pare
 
 ## Typed differences
 
-For every pair of listings of the same software (`same`/`mirror`), per field. Types: `stale` (one listing is behind: lower version, archived on the forge but listed as active, last update > 365 days apart), `conflict` (contradictory facts: incompatible licences, different repo URLs, disjoint categories, different maintainers), `enrichment` (one listing has data the other lacks, or a narrower category set), `scope` (mirror-specific differences, naming), `error` (verifiably wrong, with evidence: the listed repository is not found on the forge).
+For every pair of listings of the same software (`same`/`mirror`), per field. Types: `stale` (one listing is behind: lower version, archived on the forge but listed as active, last update > 365 days apart), `conflict` (contradictory facts: incompatible licences, different repo URLs, disjoint categories, different maintainers), `enrichment` (one listing has data the other lacks, or a narrower category set), `scope` (mirror-specific differences, naming), `error` (verifiably wrong, with evidence: the listed repository is not found / its host no longer resolves, from both routes). A repository that requires authentication is a `conflict` (listed as open source, not publicly readable).
 
 {table(st['diff_types'], 'Diff type', 'Count')}
 By field/type: {', '.join(f'`{k}` {v:,}' for k, v in sorted(st['diff_fields'].items(), key=lambda x: -x[1]))}.
@@ -110,7 +110,7 @@ Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later`
 `repo_health.py`: {rh['checked']:,} distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
 
 {table(rh['result_dc'], 'Result (datacenter)', 'Repos')}
-Scope: {', '.join(f'{k} {v:,}' for k, v in rh['scope'].items())}. Residential retries: {', '.join(f'{k} {v:,}' for k, v in rh['result_res'].items()) or 'none'}. Archived (forge flag): {rh['archived']:,}. Licence detected by forge API: {rh['licence_detected']:,}.
+Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): {', '.join(f'{k} {v:,}' for k, v in rh['scope'].items())}. Residential retries: {', '.join(f'{k} {v:,}' for k, v in rh['result_res'].items()) or 'none'}. Archived (forge flag): {rh['archived']:,}. Licence detected by forge API: {rh['licence_detected']:,}.
 Hosts readable only from a residential IP (`datacenter_blocked`): {', '.join(f'{k} ({v})' for k, v in rh['datacenter_blocked_hosts'].items()) or 'none'}. Blocked everywhere: {', '.join(f'{k} ({v})' for k, v in rh['blocked_hosts'].items()) or 'none'}.
 
 ## Substitutes (proprietary products)
@@ -121,6 +121,10 @@ Software records per proprietary product (bases `sill-similar` + `taxonomy-categ
 Directly declared by the SILL and category-checked (`sill-similar`): {', '.join(f'{k} {v}' for k, v in list(st['substitutes_direct_top'].items())[:15])}.
 
 Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): {st['alternatives_to_microsoft_365']['software_any_basis']:,} software records by category, of which {st['alternatives_to_microsoft_365']['software_direct_sill']} declared directly in the SILL.
+
+| Microsoft product | Software records (any basis) | declared in SILL |
+|---|---:|---:|
+""" + "".join("| %s | %s | %s |\n" % (p, v["any_basis"], v["sill_direct"]) for p, v in st["microsoft_365_by_product"].items()) + f"""
 
 ## Known limits
 
