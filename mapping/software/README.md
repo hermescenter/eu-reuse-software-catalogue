@@ -122,7 +122,7 @@ Software by number of catalogues listing it:
 | 5 | 4 |
 | 6 | 2 |
 
-Status: maintained-by-community 77, active 13,606, unmaintained 18,950, archived 2,035.
+Status: maintained-by-community 77, active 13,580, unmaintained 18,976, archived 2,035.
 
 Top countries (software records): FR 19,067, NL 4,460, DE 3,770, EU 2,305, IT 1,105, BE 771, EE 653, GR 651, SE 641, PT 264, BG 200, FI 117, HR 87, DK 82, GB 72.
 
@@ -141,7 +141,7 @@ Listings appearing twice in the same catalogue for one software (catalogue dupli
 
 | Software → software relation (status) | Count |
 |---|---:|
-| fork (confirmed) | 1,020 |
+| fork (confirmed) | 1,023 |
 | variant (confirmed) | 86 |
 | depends-on (confirmed) | 771 |
 | component-of (confirmed) | 101 |
@@ -164,40 +164,40 @@ For every pair of listings of the same software (`same`/`mirror`), per field. Ty
 |---|---:|
 | enrichment | 3,359 |
 | scope | 512 |
-| conflict | 1,279 |
+| conflict | 1,833 |
 | stale | 1,133 |
-| error | 381 |
+| error | 499 |
 
-By field/type: `last_update/stale` 981, `description/enrichment` 683, `repo_url/conflict` 637, `version/enrichment` 620, `platforms/enrichment` 547, `categories/enrichment` 450, `name/scope` 403, `repo_url/error` 381, `licence/enrichment` 366, `metadata_format/enrichment` 361, `licence/conflict` 313, `languages/enrichment` 258, `maintainer/conflict` 177, `status/stale` 114, `repo_url/scope` 108, `categories/conflict` 57, `maintenance_type/conflict` 55, `version/stale` 38, `maintainer/enrichment` 37, `repo_url/enrichment` 37, `status/conflict` 22, `platforms/conflict` 11, `languages/conflict` 7, `maintainer/scope` 1.
+By field/type: `repo_url/conflict` 1,184, `last_update/stale` 981, `description/enrichment` 683, `version/enrichment` 620, `platforms/enrichment` 547, `repo_url/error` 499, `categories/enrichment` 450, `name/scope` 403, `licence/enrichment` 366, `metadata_format/enrichment` 361, `licence/conflict` 320, `languages/enrichment` 258, `maintainer/conflict` 177, `status/stale` 114, `repo_url/scope` 108, `categories/conflict` 57, `maintenance_type/conflict` 55, `version/stale` 38, `maintainer/enrichment` 37, `repo_url/enrichment` 37, `status/conflict` 22, `platforms/conflict` 11, `languages/conflict` 7, `maintainer/scope` 1.
 
 Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later` ≈ "GNU GPL"); it is coarse on purpose and a `conflict` is a review task, not a finding. Listing-vs-forge rows (`relation: listing-vs-forge`) compare the licence declared in a catalogue with the licence detected by the forge API (GitHub `licenseInfo`, GitLab `license`).
 
 ## Repository health
 
-`repo_health.py`: 20,984 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
+`repo_health.py`: 27,698 distinct repositories checked so far (parallel ≤ 4, ≥ 5 s between requests to the same host). Non-GitHub repos: `git ls-remote --heads` (GIT_TERMINAL_PROMPT=0, 60 s timeout), failures retried through the residential tunnel. **GitHub repos** (≈12k): checked through the GitHub GraphQL API (existence, archived, empty, licence, renames, mirror, fork parent) in batches of 100; `git ls-remote` for all of them at 5 s/host would take ~17 h and adds no information for github.com, which does not block datacenter IPs — run `repo_health.py --github-ls-remote` to do it anyway.
 
 | Result (datacenter) | Repos |
 |---|---:|
-| ok | 19,668 |
-| auth-required | 569 |
-| dns-fail | 355 |
-| empty-repo | 120 |
-| not-found | 114 |
-| http-error-429 | 60 |
-| error | 42 |
-| timeout | 21 |
-| http-error-403 | 13 |
-| not-git | 8 |
-| tls-fail | 3 |
+| ok | 25,418 |
+| auth-required | 1,157 |
+| dns-fail | 467 |
+| not-found | 230 |
+| empty-repo | 151 |
+| http-error-429 | 117 |
+| error | 61 |
+| timeout | 35 |
+| http-error-403 | 26 |
+| not-git | 10 |
+| http-error-502 | 6 |
+| tls-fail | 5 |
+| conn-refused | 5 |
+| http-error-503 | 5 |
 | http-error-307 | 3 |
-| http-error-502 | 2 |
-| conn-refused | 2 |
-| http-error-503 | 2 |
 | http-error-402 | 1 |
 | http-error-500 | 1 |
 
-Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): ok 19,788, auth-required 543, gone 466, blocked_everywhere 154, datacenter_blocked 31, unknown 2. Residential retries: auth-required 571, dns-fail 354, not-found 113, error 45, tls-fail 43, ok 31, http-error-403 19, not-git 10, http-error-307 3, http-error-503 2, proxy-error 2, http-error-502 1, http-error-402 1, http-error-500 1. Archived (forge flag): 1,568. Licence detected by forge API: 8,861.
-Hosts readable only from a residential IP (`datacenter_blocked`): gitlab.unistra.fr (31). Blocked everywhere: gitlab.unistra.fr (29), github.com (14), gitlab.maisondelasimulation.fr (11), gitlab.in2p3.fr (7), gitlab-fil.univ-lille.fr (6), gitlab-forge.din.developpement-durable.gouv.fr (6), gitlab.emi.u-bordeaux.fr (5), src.koda.cnrs.fr (4), forge.grandlyon.com (3), gitlab.esrf.fr (3), adullact.net (2), gitlab.has-sante.fr (2), huggingface.co (1), dpgdata.doptor.gov.bd (1), storyweaver.org.in (1), fao.org (1), git.rockylinux.org (1), show.pics.io (1), gitlab.fuss.bz.it (1), commonvoice.mozilla.org (1).
+Scope (`ok`; `datacenter_blocked` = readable only from the residential IP; `auth-required` = both routes ask for credentials, i.e. private repository or public project with restricted repository — on github.com this is also what a deleted repo returns; `gone` = not found or host no longer resolves on both routes; `blocked_everywhere` = other errors on both routes): ok 25,569, auth-required 1,086, gone 653, blocked_everywhere 351, datacenter_blocked 35, unknown 4. Residential retries: auth-required 1,117, dns-fail 465, not-found 192, tls-fail 85, error 67, conn-refused 56, http-error-429 53, ok 35, http-error-403 33, not-git 12, proxy-error 4, http-error-307 3, http-error-502 2, http-error-503 2, http-error-402 1, http-error-500 1, timeout 1. Archived (forge flag): 1,568. Licence detected by forge API: 8,922.
+Hosts readable only from a residential IP (`datacenter_blocked`): gitlab.unistra.fr (32), gitlab.univ-nantes.fr (3). Blocked everywhere: gitlab.unistra.fr (85), github.com (55), gitlab.in2p3.fr (30), gitlab.maisondelasimulation.fr (14), gitlab.com (10), gitlab-fil.univ-lille.fr (9), gitlab.emi.u-bordeaux.fr (7), forgemia.inra.fr (7), gitlab-forge.din.developpement-durable.gouv.fr (6), src.koda.cnrs.fr (6), adullact.net (5), gitlab.mbb.univ-montp2.fr (4), gitlab.mbb.cnrs.fr (4), git.savannah.gnu.org (4), gitlab.univ-lille.fr (4), gitlab.univ-nantes.fr (4), forge.grandlyon.com (3), forge.naos-cluster.tech (3), gitlab.esrf.fr (3), data.apps.fao.org (3).
 
 ## Substitutes (proprietary products)
 
