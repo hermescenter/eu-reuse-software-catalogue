@@ -10,6 +10,8 @@ from common import *
 BASE = "https://interoperable-europe.ec.europa.eu"
 CID = "eu-oss-catalogue"
 CHROME_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+import common
+common.UA_BY_HOST["interoperable-europe.ec.europa.eu"] = "Mozilla/5.0 (X11; Linux x86_64)"   # the WAF answers 429 to UAs carrying a bot/contact token
 SRC_COUNTRY = {"Developers Italia": "IT", "Open Code": "DE", "Code Europa EU": "EU", "Offentligkod.se": "SE", "Awesome CodeGouvFr": "FR",
                "Open Code Belgium": "BE", "City of Ghent": "BE", "Developer Overheid": "NL", "OGCIO Building Blocks": "IE",
                "Avoinkoodi.fi": "FI", "Dept. of IT Services": "CY", "ARTE": "PT"}

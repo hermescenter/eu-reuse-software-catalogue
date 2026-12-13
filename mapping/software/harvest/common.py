@@ -289,6 +289,11 @@ SPDX_ALIASES = {
     "cecill-b": "CECILL-B", "cecill-c": "CECILL-C", "eupl": "EUPL", "eupl v1.2": "EUPL-1.2", "eupl 1.2": "EUPL-1.2",
     "apache 2.0": "Apache-2.0", "apache v2": "Apache-2.0", "apache license 2.0": "Apache-2.0", "mit license": "MIT",
     "mozilla public license 2.0": "MPL-2.0", "mpl 2.0": "MPL-2.0", "bsd": "BSD", "mpl": "MPL",
+    # Comptoir du Libre licence names
+    "gnu gplv3": "GPL-3.0", "gnu gplv2": "GPL-2.0", "gnu agpl v3": "AGPL-3.0", "lgplv3": "LGPL-3.0", "cecill v2": "CECILL",
+    "mozilla public license, version 2.0": "MPL-2.0", "epl eclipse public license": "EPL", "eupl 1.2": "EUPL-1.2",
+    "creative commons attribution-sharealike 3.0 licence (cc by-sa)": "CC-BY-SA-3.0", "mit licence": "MIT",
+    "common public attribution license (cpal)": "CPAL-1.0", "python license (python-2.0)": "Python-2.0",
 }
 def licence_family(l):
     """Coarse licence family for equality tests: 'GPL-3.0-or-later' -> 'GPL-3.0'; 'EUPL-1.2' -> 'EUPL-1.2'."""
@@ -297,6 +302,15 @@ def licence_family(l):
     low = s.lower()
     if low in ("noassertion", "other", "n/a", "none", "", "propriètaire", "proprietary"): return None
     s = SPDX_ALIASES.get(low, s)
+    t = s.lower()
+    t = re.sub(r"\b(the|version|licen[cs]e|public)\b", " ", t)
+    t = t.replace("gnu affero general", "agpl").replace("gnu lesser general", "lgpl").replace("gnu library general", "lgpl").replace("gnu general", "gpl")
+    t = re.sub(r"\bgnu\s+", "", t).strip()
+    m = re.match(r"^(a|l)?gpl\s*-?\s*v?\s*(\d)(?:\.(\d))?\s*(\+|or later|-or-later|-only)?\s*$", t)
+    if m: s = "%sGPL-%s.%s" % ((m.group(1) or "").upper(), m.group(2), m.group(3) or "0")
+    elif re.match(r"^(a|l)?gpl$", t.strip()): s = t.strip().upper()
+    elif re.match(r"^[a-z0-9.\- ]+$", t) and len(t.split()) <= 2 and not re.search(r"\d", t.replace(".", "")) and t.strip() in ("vim", "mit", "isc", "zlib", "unlicense", "bsd", "mpl", "apache", "eupl", "cecill", "artistic", "postgresql", "python"):
+        s = t.strip().upper()
     s = re.sub(r"-(only|or-later)$|\+$", "", s, flags=re.I)
     s = re.sub(r"\s+", "-", s)
     return s.upper()
@@ -304,6 +318,8 @@ def licence_family(l):
 def licence_set(l):
     """Split SPDX expressions (AND/OR/WITH) into a set of families."""
     if not l: return set()
+    whole = SPDX_ALIASES.get(str(l).strip().lower())
+    if whole: return {licence_family(whole)}
     parts = re.split(r"\s+(?:AND|OR)\s+|\s*/\s*|,\s*|;\s*", str(l).replace("(", " ").replace(")", " "))
     out = set()
     for p in parts:
