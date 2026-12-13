@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://git.egov.bg/api/v4/projects",
+  "country": "BG",
+  "reason": "HTTP 403 (nginx) from datacenter and residential IP on 2026-12-13 (an earlier single request the same morning returned 200 with X-Total 170)",
+  "wanted": "full list of public projects of the Bulgarian state GitLab (track S listing)",
+  "checked": "2026-12-13",
+  "record": "mapping/software (track S harvest)"
+ },
+ {
+  "url": "https://api.developer.overheid.nl/oss-register/v1/repositories",
+  "country": "NL",
+  "reason": "HTTP 401: API key required (registration); listing read from server-rendered pages instead",
+  "wanted": "NL Open Source Register as JSON (publiccode.yml fields, licences, scan results)",
+  "checked": "2026-12-13",
+  "record": "mapping/software (track S harvest)"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/feed.xml",
+  "country": "EU",
+  "reason": "HTTP 429 'Sorry' WAF page for plain HTTP clients (datacenter and residential); pages readable only with headless Chrome; no JSON/RSS endpoint found",
+  "wanted": "machine-readable export of the EU OSS Solutions Catalogue (ADMS-AP / publiccode.yml)",
+  "checked": "2026-12-13",
+  "record": "mapping/software (track S harvest)"
+ }
+]
