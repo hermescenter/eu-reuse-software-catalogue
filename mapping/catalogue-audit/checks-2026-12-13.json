@@ -1,0 +1,4446 @@
+{
+ "generated": "2026-12-13",
+ "method": "audit.py --probe: polite read-only checks, >= 5 s per host; residential route only to diagnose refusals",
+ "by_catalogue": {
+  "bg-egov": {
+   "contact": {
+    "contact_page": "https://midt.gov.bg/bg/contacts",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "ee-egov": {
+   "contact": {
+    "contact_page": "https://www.ria.ee/kontakt",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "be-vlaanderen": {
+   "contact": {
+    "contact_page": "https://www.vlaanderen.be/digitaal-vlaanderen/contact",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "be-belgif": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.belgif.be",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "se-digg": {
+   "contact": {
+    "contact_page": "https://www.digg.se/om-oss/kontakta-oss",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 12,
+    "repos": 11,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "it-italia-github": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://developers.italia.it/it",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 43,
+    "repos": 39,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "fi-dvv": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://dvv.fi/en/",
+    "method": "homepage HTTP 403",
+    "status": 403,
+    "challenge": true
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "pt-ama": {
+   "contact": {
+    "contact_page": "https://www.arte.gov.pt/contactos/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 2,
+    "repos": 2,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "se-helsingborg": {
+   "contact": {
+    "contact_page": "https://helsingborg.se/kommun-och-politik/kontakt-och-paverkan/kontakta-kommunen/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "pl-mc-github": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://mc.gov.pl",
+    "method": "homepage HTTP 0",
+    "status": 0,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "ch-swiss": {
+   "contact": {
+    "contact_page": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 10,
+    "repos": 9,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "uk-gchq": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.gchq.gov.uk/",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "it-italia-software": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://developers.italia.it/it",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 12,
+    "repos": 11,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "it-umbria-rcb": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.regione.umbria.it",
+    "method": "homepage HTTP 404",
+    "status": 404,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 3,
+    "repos": 3,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "es-ctt-github": {
+   "contact": {
+    "contact_page": "https://administracionelectronica.gob.es/contacto",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "pt-fccn": {
+   "contact": {
+    "contact_page": "https://www.fccn.pt/a-fccn/contactos/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "pt-dgt": {
+   "contact": {
+    "contact_page": "https://www.dgterritorio.gov.pt/Contactos",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "pt-tml": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.tmlmobilidade.pt",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "pt-azores": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://portal.azores.gov.pt",
+    "method": "homepage HTTP 403",
+    "status": 403,
+    "challenge": true
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "gr-grnet": {
+   "contact": {
+    "contact_page": "https://grnet.gr/contact-us/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "gr-govgr": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.gov.gr",
+    "method": "homepage HTTP 403",
+    "status": 403,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "gr-eellak": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://gfoss.eu",
+    "method": "homepage HTTP 0",
+    "status": 0,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "gr-ellak-ma": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://ma.ellak.gr",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "mt-govmt-mita": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://mita.gov.mt",
+    "method": "homepage HTTP 403",
+    "status": 403,
+    "challenge": true
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "cy-gov-cy": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.gov.cy/dmrid/",
+    "method": "homepage HTTP 403",
+    "status": 403,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 1,
+    "repos": 1,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "dk-digst-github": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://digst.dk",
+    "method": "homepage HTTP 0",
+    "status": 0,
+    "challenge": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "sk-slovak-egov": {
+   "contact": {
+    "contact_page": "https://mirri.gov.sk/kontakt/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "hr-codeforcroatia": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://codeforcroatia.org",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "fr-lasuite": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://lasuite.numerique.gouv.fr",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 6,
+    "repos": 6,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "be-imio": {
+   "contact": {
+    "contact_page": "https://www.imio.be/contact",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 1,
+    "repos": 1,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "de-muenchen-opensource": {
+   "contact": {
+    "contact_page": "https://opensource.muenchen.de/impress.html",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 5,
+    "repos": 5,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "nl-open-webconcept": {
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://openwebconcept.nl/",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "publiccode": {
+    "files": 0,
+    "repos": 0,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": null
+  },
+  "nl-design-system": {
+   "contact": {
+    "contact_page": "https://nldesignsystem.nl/contact/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "publiccode": {
+    "files": 1,
+    "repos": 1,
+    "method": "GitHub code search filename:publiccode.yml (default branches of indexed, non-fork repositories; a lower bound)",
+    "checked": "2026-12-13"
+   },
+   "contact_functional_address_found": true
+  },
+  "code-europa-eu": {
+   "robots_all": [
+    {
+     "robots_url": "https://code.europa.eu/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://code.europa.eu/sitemap.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://code.europa.eu/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 15461,
+     "sitemap_lastmod": 15461,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://code.europa.eu/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"4178fd88d37d9812b8b1260fd2e8ddfb\"",
+     "link": "<https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=847&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "ratelimit-limit": "120",
+     "ratelimit-name": "throttle_unauthenticated_api",
+     "ratelimit-observed": "1",
+     "ratelimit-remaining": "119",
+     "ratelimit-reset": "1797150480",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "847",
+     "x-total-pages": "847"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://about.code.europa.eu/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "ee-koodivaramu": {
+   "robots_all": [
+    {
+     "robots_url": "https://koodivaramu.eesti.ee/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://koodivaramu.eesti.ee/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"d3b549a59e30b3be32ed93e482dff0a7\"",
+     "ratelimit-limit": "360",
+     "ratelimit-name": "throttle_unauthenticated_api",
+     "ratelimit-observed": "1",
+     "ratelimit-remaining": "359",
+     "ratelimit-reset": "1797150480",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "177",
+     "x-total-pages": "177",
+     "link": "<https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=177&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\""
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://www.ria.ee/kontakt",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "cz-code-gov-cz": {
+   "robots_all": [
+    {
+     "robots_url": "https://code.gov.cz/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/*/-/raw/*",
+      "/*/-/blob/*",
+      "/*/-/tree/*",
+      "/*/-/commit/*",
+      "/*/-/commits/*",
+      "/api/graphql",
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes"
+     ],
+     "sitemap_url": "https://code.gov.cz/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://code.gov.cz/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"6407343cefa7dde140bebe6d01248642\"",
+     "link": "<https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=6&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "ratelimit-limit": "2",
+     "ratelimit-name": "throttle_unauthenticated_api",
+     "ratelimit-observed": "1",
+     "ratelimit-remaining": "99",
+     "ratelimit-reset": "1797152400",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "6",
+     "x-total-pages": "6"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://www.dia.gov.cz/cs/kontakty",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  },
+  "fr-adullact-forge": {
+   "robots_all": [
+    {
+     "robots_url": "https://gitlab.adullact.net/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://gitlab.adullact.net/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://gitlab.adullact.net/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"0e830a055e787aac776e9f1897a19980\"",
+     "link": "<https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=91&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "ratelimit-limit": "30",
+     "ratelimit-name": "throttle_unauthenticated_api",
+     "ratelimit-observed": "2",
+     "ratelimit-remaining": "898",
+     "ratelimit-reset": "1797150600",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "91",
+     "x-total-pages": "91"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://adullact.org/contact",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  },
+  "bg-git-egov": {
+   "robots_all": [
+    {
+     "robots_url": "https://git.egov.bg/robots.txt",
+     "robots_status": 403,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://git.egov.bg/sitemap.xml",
+     "sitemap_status": 403,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 403,
+    "json": false,
+    "headers": {},
+    "challenge": null,
+    "residential_status": 403
+   },
+   "contact": {
+    "contact_page": "https://midt.gov.bg/bg/contacts",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "it-puglia-oros-git": {
+   "robots_all": [
+    {
+     "robots_url": "https://oros-git.regione.puglia.it/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://oros-git.regione.puglia.it/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"924f7c9865bc19eee6534339e8aae0f5\"",
+     "link": "<https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=3&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "3",
+     "x-total-pages": "3"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.regione.puglia.it",
+    "method": "homepage HTTP 0",
+    "status": 0,
+    "challenge": null
+   },
+   "contact_functional_address_found": null
+  },
+  "it-bz-fuss-gitlab": {
+   "robots_all": [
+    {
+     "robots_url": "https://gitlab.fuss.bz.it/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://gitlab.fuss.bz.it/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"30ed9da9db3dddc3c8e34ea7ce751dc5\"",
+     "link": "<https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=7&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "7",
+     "x-total-pages": "7"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://fuss.bz.it/page/contact/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  },
+  "it-salerno-riuso": {
+   "robots_all": [
+    {
+     "robots_url": "https://riuso.comune.salerno.it/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://riuso.comune.salerno.it/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"b04e325085b2a090b2441ae0e264d436\"",
+     "link": "<https://riuso.comune.salerno.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://riuso.comune.salerno.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "x-next-page": "",
+     "x-per-page": "1",
+     "x-total": "1",
+     "x-total-pages": "1"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.comune.salerno.it",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "it-consiglio-puglia-gitlab": {
+   "robots_all": [
+    {
+     "robots_url": "https://gitlab.consiglio.puglia.it/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://gitlab.consiglio.puglia.it/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"711c2a3b76287ba07dd50ab811e73784\"",
+     "link": "<https://gitlab.consiglio.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.consiglio.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "x-next-page": "",
+     "x-per-page": "1",
+     "x-total": "1",
+     "x-total-pages": "1"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.consiglio.puglia.it",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "gr-grnet-gitlab": {
+   "robots_all": [
+    {
+     "robots_url": "https://gitlab.grnet.gr/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://gitlab.grnet.gr/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"4f53cda18c2baa0c0354bb5f9a3ecbe5\"",
+     "link": "<https://gitlab.grnet.gr/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.grnet.gr/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "x-next-page": "",
+     "x-per-page": "1",
+     "x-total": "0",
+     "x-total-pages": "1"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://grnet.gr/contact-us/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "de-opencode": {
+   "robots_all": [
+    {
+     "robots_url": "https://gitlab.opencode.de/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/autocomplete/users",
+      "/autocomplete/projects",
+      "/search",
+      "/admin",
+      "/profile",
+      "/dashboard",
+      "/users",
+      "/api/v*",
+      "/help",
+      "/s/",
+      "/-/profile",
+      "/-/profile/",
+      "/-/user_settings/",
+      "/-/ide/",
+      "/-/experiment",
+      "/*/new",
+      "/*/edit",
+      "/*/raw",
+      "/*/realtime_changes",
+      "/groups/*/-/analytics",
+      "/groups/*/-/analytics/",
+      "/groups/*/-/insights/",
+      "/groups/*/-/issues_analytics",
+      "/groups/*/-/contribution_analytics",
+      "/groups/*/-/group_members"
+     ],
+     "sitemap_url": "https://gitlab.opencode.de/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "api_incremental": {
+    "url": "https://gitlab.opencode.de/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "etag": "W/\"63552d6d1fc2b66a72a9d4a044574e33\"",
+     "link": "<https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1270&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+     "ratelimit-limit": "60",
+     "ratelimit-name": "throttle_unauthenticated_api",
+     "ratelimit-observed": "1486",
+     "ratelimit-remaining": "314",
+     "ratelimit-reset": "1797150600",
+     "x-next-page": "2",
+     "x-per-page": "1",
+     "x-total": "1270",
+     "x-total-pages": "1270"
+    },
+    "challenge": null,
+    "residential_status": null
+   },
+   "contact": {
+    "contact_page": "https://opencode.de/de/kontakt",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  },
+  "nl-code-overheid": {
+   "robots_all": [
+    {
+     "robots_url": "https://code.overheid.nl/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/api/",
+      "/avatars/",
+      "/user/",
+      "/swagger.*.json",
+      "/explore/*?*",
+      "/repo/create",
+      "/repo/migrate",
+      "/org/create",
+      "/*/*/fork",
+      "/*/*/watchers",
+      "/*/*/stargazers",
+      "/*/*/forks",
+      "/*/*/src/",
+      "/*/*/blame/",
+      "/*/*/commit/",
+      "/*/*/commits/",
+      "/*/*/raw/",
+      "/*/*/media/",
+      "/*/*/tags",
+      "/*/*/graph",
+      "/*/*/branches",
+      "/*/*/compare",
+      "/*/*/lastcommit/",
+      "/*/*/rss/branch/",
+      "/*/*/atom/branch/"
+     ],
+     "sitemap_url": "https://code.overheid.nl/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 14,
+     "sitemap_lastmod": 0,
+     "sitemap_index": true
+    }
+   ],
+   "api_incremental": {
+    "url": "https://code.overheid.nl/api/v1/repos/search?limit=1&sort=updated",
+    "status": 200,
+    "json": true,
+    "headers": {
+     "link": "<https://code.overheid.nl/api/v1/repos/search?limit=1&page=2&sort=updated>; rel=\"next\",<https://code.overheid.nl/api/v1/repos/search?limit=1&page=264&sort=updated>; rel=\"last\"",
+     "x-total-count": "264"
+    }
+   },
+   "api_docs": {
+    "url": "https://code.overheid.nl/api/swagger",
+    "status": 200
+   },
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://code.overheid.nl",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "it-developers-italia": {
+   "robots_all": [
+    {
+     "robots_url": "https://catalogo-software.developers.italia.it/robots.txt",
+     "robots_status": "200 (HTML, not a robots file)",
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://catalogo-software.developers.italia.it/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    },
+    {
+     "robots_url": "https://developers.italia.it/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://developers.italia.it/sitemap-index.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [
+      "/it/ricerca/",
+      "/en/search/"
+     ],
+     "sitemap_url": "https://developers.italia.it/sitemap-index.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 1,
+     "sitemap_lastmod": 0,
+     "sitemap_index": true
+    }
+   ],
+   "api_docs": {
+    "url": "https://github.com/italia/developers-italia-api",
+    "status": 200
+   },
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://developers.italia.it/it",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "fr-sill": {
+   "robots_all": [
+    {
+     "robots_url": "https://code.gouv.fr/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://code.gouv.fr/sitemap.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://code.gouv.fr/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 226,
+     "sitemap_lastmod": 226,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://code.gouv.fr/fr/contact/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "fr-code-gouv": {
+   "robots_all": [
+    {
+     "robots_url": "https://code.gouv.fr/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://code.gouv.fr/sitemap.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://code.gouv.fr/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 226,
+     "sitemap_lastmod": 226,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://code.gouv.fr/fr/contact/",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "fr-comptoir": {
+   "robots_all": [
+    {
+     "robots_url": "https://comptoir-du-libre.org/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/api/",
+      "/fr/users/add",
+      "/en/users/add"
+     ],
+     "sitemap_url": "https://comptoir-du-libre.org/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://adullact.org/contact",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  },
+  "nl-oss-register": {
+   "robots_all": [
+    {
+     "robots_url": "https://oss.developer.overheid.nl/robots.txt",
+     "robots_status": 404,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://oss.developer.overheid.nl/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://developer.overheid.nl/contact",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "nl-opencatalogi": {
+   "robots_all": [
+    {
+     "robots_url": "https://opencatalogi.nl/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://opencatalogi.nl/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://opencatalogi.nl",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "se-offentligkod": {
+   "robots_all": [
+    {
+     "robots_url": "https://offentligkod.se/robots.txt",
+     "robots_status": 404,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [],
+     "sitemap_url": "https://offentligkod.se/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://offentligkod.se",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": null
+  },
+  "dk-os2": {
+   "robots_all": [
+    {
+     "robots_url": "https://www.os2.eu/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://www.os2.eu/sitemap.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [
+      "/blog/*/feed",
+      "/web/login"
+     ],
+     "sitemap_url": "https://www.os2.eu/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 814,
+     "sitemap_lastmod": 698,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://www.os2.eu/kontakt",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": null
+  },
+  "dpga": {
+   "robots_all": [
+    {
+     "robots_url": "https://www.digitalpublicgoods.net/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [
+      "https://digitalpublicgoods.net/sitemap.xml"
+     ],
+     "disallow_all": false,
+     "disallow": [
+      "/author/",
+      "/api/",
+      "/_next/"
+     ],
+     "sitemap_url": "https://digitalpublicgoods.net/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 556,
+     "sitemap_lastmod": 179,
+     "sitemap_index": false
+    },
+    {
+     "robots_url": "https://app.digitalpublicgoods.net/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": true,
+     "disallow": [
+      "/"
+     ],
+     "sitemap_url": "https://app.digitalpublicgoods.net/sitemap.xml",
+     "sitemap_status": 404,
+     "sitemap_locs": 0,
+     "sitemap_lastmod": 0,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": null,
+    "homepage": "https://www.digitalpublicgoods.net",
+    "method": "no contact link found on the homepage",
+    "status": null
+   },
+   "contact_functional_address_found": true
+  },
+  "eu-oss-catalogue": {
+   "robots": {
+    "robots_url": "https://interoperable-europe.ec.europa.eu/robots.txt",
+    "robots_status": "snapshot 20261113094802 (Wayback)",
+    "wayback": "http://web.archive.org/web/20261113094802/https://interoperable-europe.ec.europa.eu/robots.txt",
+    "disallow": [
+     "/core/",
+     "/profiles/",
+     "/README.md",
+     "/composer/Metapackage/README.txt",
+     "/composer/Plugin/ProjectMessage/README.md",
+     "/composer/Plugin/Scaffold/README.md",
+     "/composer/Plugin/VendorHardening/README.txt",
+     "/composer/Template/README.txt",
+     "/modules/README.txt",
+     "/sites/README.txt",
+     "/themes/README.txt",
+     "/admin/",
+     "/comment/reply/",
+     "/filter/tips",
+     "/node/add/",
+     "/search/",
+     "/user/register",
+     "/user/password",
+     "/user/login",
+     "/user/logout",
+     "/media/oembed",
+     "/*/media/oembed",
+     "/index.php/admin/",
+     "/index.php/comment/reply/",
+     "/index.php/filter/tips"
+    ],
+    "sitemaps_declared": [],
+    "disallow_all": false,
+    "note": "host not contacted during its harvest"
+   },
+   "contact": {
+    "contact_page": "https://interoperable-europe.ec.europa.eu/contact",
+    "method": "given; verified through the Wayback Machine (host not contacted during its harvest)",
+    "status": 200,
+    "wayback": "http://web.archive.org/web/20261207012409/https://interoperable-europe.ec.europa.eu/contact"
+   },
+   "contact_functional_address_found": null
+  },
+  "de-opencode-softwareverzeichnis": {
+   "robots_all": [
+    {
+     "robots_url": "https://software.opencode.de/robots.txt",
+     "robots_status": 200,
+     "sitemaps_declared": [],
+     "disallow_all": false,
+     "disallow": [
+      "/de/--preview",
+      "/en/--preview"
+     ],
+     "sitemap_url": "https://software.opencode.de/sitemap.xml",
+     "sitemap_status": 200,
+     "sitemap_locs": 456,
+     "sitemap_lastmod": 456,
+     "sitemap_index": false
+    }
+   ],
+   "contact": {
+    "contact_page": "https://opencode.de/de/kontakt",
+    "method": "link found on the maintainer's homepage, verified",
+    "status": 200
+   },
+   "contact_functional_address_found": true
+  }
+ },
+ "requests": [
+  {
+   "url": "https://software.opencode.de/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain",
+   "bytes": 72,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gov.cz/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain",
+   "bytes": 3559,
+   "headers": {
+    "etag": "\"hyakxszqlh14i7ragnx9hgz8sdrcwy5j-de7\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain",
+   "bytes": 6000,
+   "headers": {
+    "last-modified": "Thu, 10 Dec 2026 17:48:00 GMT",
+    "etag": "\"6b1ae5d0-1770\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.vlaanderen.be/digitaal-vlaanderen",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 81067,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.opencode.de/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Tue, 24 Nov 2026 19:02:30 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.imio.be",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 48600,
+   "headers": {
+    "last-modified": "Mon, 16 Nov 2026 09:08:08 GMT",
+    "etag": "W/\"|1794816488.0||Anonymous|1797127806.9842901|1796988662.0251248-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.belgif.be",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 1848,
+   "headers": {
+    "last-modified": "Tue, 08 Mar 2022 23:32:45 GMT",
+    "etag": "W/\"738-5d9bd65e36140-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.bk.admin.ch",
+   "status": 200,
+   "final_url": "https://www.bk.admin.ch/de",
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 258777,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://egov.government.bg",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 45,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.os2.eu/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 173,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.gov.cy/dmrid/",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 7894,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.digitalpublicgoods.net/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 129,
+   "headers": {
+    "etag": "\"83a0861c16ec334115c628b148e18964\"",
+    "last-modified": "Sun, 13 Dec 2026 06:47:24 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://git.egov.bg/robots.txt",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 153,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://opensource.muenchen.de",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 32024,
+   "headers": {
+    "last-modified": "Tue, 01 Dec 2026 07:19:13 GMT",
+    "etag": "\"6b0e74f1-7d18\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://digitalpublicgoods.net/sitemap.xml",
+   "status": 200,
+   "final_url": "https://www.digitalpublicgoods.net/sitemap.xml",
+   "content_type": "application/xml",
+   "bytes": 91045,
+   "headers": {
+    "etag": "\"e8fb546e78d80b14c4d52897ec83874d\"",
+    "last-modified": "Thu, 10 Dec 2026 14:18:33 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://app.digitalpublicgoods.net/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 26,
+   "headers": {
+    "last-modified": "Fri, 02 Jan 2026 17:25:48 GMT",
+    "etag": "\"1a-6476b000d9e03\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/xml",
+   "bytes": 2619751,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 01:00:40 GMT",
+    "etag": "\"6b1dee38-27f967\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.opencode.de/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 34656,
+   "headers": {
+    "x-robots-tag": "noindex"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.vlaanderen.be/digitaal-vlaanderen/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 69568,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.imio.be/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 35710,
+   "headers": {
+    "last-modified": "Wed, 21 Oct 2026 20:47:35 GMT",
+    "etag": "W/\"|1792612055.0||Anonymous|1797127806.9842901|1796988662.0251248-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gov.cz/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {
+    "ratelimit-limit": "2",
+    "ratelimit-name": "throttle_unauthenticated_web",
+    "ratelimit-observed": "31",
+    "ratelimit-remaining": "69",
+    "ratelimit-reset": "1797152400"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://koodivaramu.eesti.ee/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Tue, 08 Dec 2026 11:28:33 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 135618,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:41:42 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 226995,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.os2.eu/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/xml;charset=utf-8",
+   "bytes": 120722,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://software.opencode.de/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/xml",
+   "bytes": 110184,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://administracionelectronica.gob.es/ctt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 300413,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de",
+   "status": 200,
+   "final_url": "https://opencode.de/de",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 277621,
+   "headers": {
+    "link": "<https://opencode.de/en>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"u5lbgkfq2g5xxq\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opensource.muenchen.de/impress.html",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 36912,
+   "headers": {
+    "last-modified": "Tue, 01 Dec 2026 07:19:13 GMT",
+    "etag": "\"6b0e74f1-9030\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://git.egov.bg/sitemap.xml",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 153,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://archive.org/wayback/available?url=interoperable-europe.ec.europa.eu/robots.txt",
+   "status": 200,
+   "checked": "2026-12-13",
+   "note": "Wayback availability (host not contacted)"
+  },
+  {
+   "url": "https://app.digitalpublicgoods.net/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 1130,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digitalpublicgoods.net",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 218395,
+   "headers": {
+    "etag": "\"eg4ebv3j384o93\"",
+    "link": "</_next/static/immutable/media/78eb2d37ccba2007-s.p.00r2o6pv87vbs.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/immutable/media/f87155ad9584d197-s.p.44xy1_c1gkutn.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "http://web.archive.org/web/20261113094802id_/https://interoperable-europe.ec.europa.eu/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=UTF-8",
+   "bytes": 2446,
+   "headers": {
+    "link": "<https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"original\", <http://web.archive.org/web/timemap/link/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"timemap\"; type=\"application/link-format\", <http://web.archive.org/web/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"timegate\", <http://web.archive.org/web/20241025163928/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"first memento\"; datetime=\"Fri, 25 Oct 2024 16:39:28 GMT\", <http://web.archive.org/web/20260925173544/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"prev memento\"; datetime=\"Fri, 25 Sep 2026 17:35:44 GMT\", <http://web.archive.org/web/20261113094802/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"memento\"; datetime=\"Fri, 13 Nov 2026 09:48:02 GMT\", <http://web.archive.org/web/20261113094802/https://interoperable-europe.ec.europa.eu/robots.txt>; rel=\"last memento\"; datetime=\"Fri, 13 Nov 2026 09:48:02 GMT\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://archive.org/wayback/available?url=https://interoperable-europe.ec.europa.eu/contact",
+   "status": 200,
+   "checked": "2026-12-13",
+   "note": "Wayback availability (host not contacted)"
+  },
+  {
+   "url": "https://dvv.fi/en/",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5333,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://gitlab.adullact.net/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Tue, 08 Dec 2026 11:22:58 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 1067,
+   "headers": {
+    "etag": "W/\"4178fd88d37d9812b8b1260fd2e8ddfb\"",
+    "link": "<https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://code.europa.eu/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=847&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "ratelimit-limit": "120",
+    "ratelimit-name": "throttle_unauthenticated_api",
+    "ratelimit-observed": "1",
+    "ratelimit-remaining": "119",
+    "ratelimit-reset": "1797150480",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "847",
+    "x-total-pages": "847"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.opencode.de/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 955,
+   "headers": {
+    "etag": "W/\"63552d6d1fc2b66a72a9d4a044574e33\"",
+    "link": "<https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.opencode.de/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1270&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "ratelimit-limit": "60",
+    "ratelimit-name": "throttle_unauthenticated_api",
+    "ratelimit-observed": "1486",
+    "ratelimit-remaining": "314",
+    "ratelimit-reset": "1797150600",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "1270",
+    "x-total-pages": "1270"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gov.cz/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 1067,
+   "headers": {
+    "etag": "W/\"6407343cefa7dde140bebe6d01248642\"",
+    "link": "<https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://code.gov.cz/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=6&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "ratelimit-limit": "2",
+    "ratelimit-name": "throttle_unauthenticated_api",
+    "ratelimit-observed": "1",
+    "ratelimit-remaining": "99",
+    "ratelimit-reset": "1797152400",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "6",
+    "x-total-pages": "6"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 514960,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:56:20 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 127,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:41:26 GMT",
+    "etag": "\"68d37676-7f\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.os2.eu",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 79800,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://administracionelectronica.gob.es/contacto",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 213413,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://comptoir-du-libre.org/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 477,
+   "headers": {
+    "last-modified": "Tue, 23 Mar 2021 03:12:58 GMT",
+    "etag": "\"1dd-5be2b8f29b96d\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de/de/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212778,
+   "headers": {
+    "link": "<https://opencode.de/en/kontakt>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de/kontakt>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/kontakt>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"x7lhmifvk24k0j\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://lasuite.numerique.gouv.fr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 81370,
+   "headers": {
+    "etag": "\"r3mi074bmb1qgk\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 153,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://koodivaramu.eesti.ee/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 2325,
+   "headers": {
+    "ratelimit-limit": "360",
+    "ratelimit-name": "throttle_unauthenticated_web",
+    "ratelimit-observed": "1",
+    "ratelimit-remaining": "359",
+    "ratelimit-reset": "1797150480"
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 404
+  },
+  {
+   "url": "https://dia.gov.cz",
+   "status": 200,
+   "final_url": "https://www.dia.gov.cz/cs",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 145045,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.dia.gov.cz/cs/kontakty",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 136570,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://egov.government.bg",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 45,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digitalpublicgoods.net/blog/dpga-amm-2026-paris",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 87039,
+   "headers": {
+    "link": "</_next/static/immutable/media/78eb2d37ccba2007-s.p.00r2o6pv87vbs.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/immutable/media/f87155ad9584d197-s.p.44xy1_c1gkutn.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.gov.gr",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 364,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://grnet.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 209082,
+   "headers": {
+    "link": "<https://grnet.gr/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.adullact.net/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {
+    "ratelimit-limit": "30",
+    "ratelimit-name": "throttle_unauthenticated_web",
+    "ratelimit-observed": "2",
+    "ratelimit-remaining": "898",
+    "ratelimit-reset": "1797150600"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu",
+   "status": 200,
+   "final_url": "https://about.code.europa.eu/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 57688,
+   "headers": {
+    "etag": "\"d7d3e62493ca838c73b574cef3c3096dcf74ed74a923d43b86a3ec05474bc9df\"",
+    "last-modified": "Sat, 12 Dec 2026 06:40:14 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 26450,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:24 GMT",
+    "etag": "\"68d376ec-6752\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 962,
+   "headers": {
+    "etag": "W/\"d3b549a59e30b3be32ed93e482dff0a7\"",
+    "ratelimit-limit": "360",
+    "ratelimit-name": "throttle_unauthenticated_api",
+    "ratelimit-observed": "1",
+    "ratelimit-remaining": "359",
+    "ratelimit-reset": "1797150480",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "177",
+    "x-total-pages": "177",
+    "link": "<https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://koodivaramu.eesti.ee/api/v4/projects?imported=false&include_hidden=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=177&per_page=1&repository_checksum_failed=false&simple=false&sort=desc&starred=false&statistics=false&wiki_checksum_failed=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 135618,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:41:42 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.os2.eu/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 52685,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.grnet.gr/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Tue, 08 Dec 2026 11:24:09 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://comptoir-du-libre.org/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "application/xml; charset=UTF-8",
+   "bytes": 128,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 31084,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:14:22 GMT",
+    "etag": "\"70b81cab9b96cc33cc53396ac62ef4e0\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de",
+   "status": 200,
+   "final_url": "https://opencode.de/de",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 277621,
+   "headers": {
+    "link": "<https://opencode.de/en>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"u5lbgkfq2g5xxq\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.adullact.net/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 917,
+   "headers": {
+    "etag": "W/\"0e830a055e787aac776e9f1897a19980\"",
+    "link": "<https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.adullact.net/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=91&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "ratelimit-limit": "30",
+    "ratelimit-name": "throttle_unauthenticated_api",
+    "ratelimit-observed": "2",
+    "ratelimit-remaining": "898",
+    "ratelimit-reset": "1797150600",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "91",
+    "x-total-pages": "91"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr",
+   "status": 200,
+   "final_url": "https://code.gouv.fr/fr/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 30597,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:18 GMT",
+    "etag": "\"68d376e6-7785\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu",
+   "status": 200,
+   "final_url": "https://about.code.europa.eu/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 57688,
+   "headers": {
+    "etag": "\"d7d3e62493ca838c73b574cef3c3096dcf74ed74a923d43b86a3ec05474bc9df\"",
+    "last-modified": "Sat, 12 Dec 2026 06:40:14 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr/contact-us/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 161670,
+   "headers": {
+    "link": "<https://grnet.gr/?p=1237>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://codeforcroatia.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 18694,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.consiglio.puglia.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Tue, 08 Dec 2026 11:25:52 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.fuss.bz.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3209,
+   "headers": {
+    "last-modified": "Tue, 12 Nov 2024 20:58:04 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de/de/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212778,
+   "headers": {
+    "link": "<https://opencode.de/en/kontakt>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de/kontakt>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/kontakt>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"x7lhmifvk24k0j\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 20968,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:27:35 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.grnet.gr/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://catalogo-software.developers.italia.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1122,
+   "headers": {
+    "etag": "\"e72ce37234f9d860ea7e2f2e42558e52\"",
+    "last-modified": "Sun, 06 Dec 2026 01:59:15 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 514960,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:56:20 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/italia/feedback.designers.italia.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 228282,
+   "headers": {
+    "etag": "W/\"466ef181b831cee6177e6e5617eed5fe\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://oros-git.regione.puglia.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Fri, 20 Nov 2026 01:49:57 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 127,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:41:26 GMT",
+    "etag": "\"68d37676-7f\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 31084,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:14:22 GMT",
+    "etag": "\"70b81cab9b96cc33cc53396ac62ef4e0\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://catalogo-software.developers.italia.it/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1122,
+   "headers": {
+    "etag": "\"e72ce37234f9d860ea7e2f2e42558e52\"",
+    "last-modified": "Sun, 06 Dec 2026 01:59:15 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.consiglio.puglia.it/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 2,
+   "headers": {
+    "etag": "W/\"4f53cda18c2baa0c0354bb5f9a3ecbe5\"",
+    "link": "<https://gitlab.grnet.gr/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.grnet.gr/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "x-next-page": "",
+    "x-per-page": "1",
+    "x-total": "0",
+    "x-total-pages": "1"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.fuss.bz.it/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 209082,
+   "headers": {
+    "link": "<https://grnet.gr/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/italia/feedback.designers.italia.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 228282,
+   "headers": {
+    "etag": "W/\"466ef181b831cee6177e6e5617eed5fe\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://riuso.comune.salerno.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 3230,
+   "headers": {
+    "last-modified": "Wed, 28 Oct 2026 05:49:10 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://oros-git.regione.puglia.it/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://digst.dk",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.regione.umbria.it",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 670,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/fr/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25863,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:29 GMT",
+    "etag": "\"68d376f1-6507\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain",
+   "bytes": 1489,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mita.gov.mt",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5372,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://nldesignsystem.nl/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 223277,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 08:18:50 GMT",
+    "etag": "\"3682d-662575782030c\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 20968,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:27:35 GMT",
+    "etag": "\"00aa9922a46eccc8c3a6db37b45d68d5\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 124,
+   "headers": {
+    "etag": "\"fab850beaf30aa8c4b10fc2f2c3571eb\"",
+    "last-modified": "Thu, 10 Dec 2026 15:33:31 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://openwebconcept.nl/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 86396,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 914,
+   "headers": {
+    "etag": "W/\"711c2a3b76287ba07dd50ab811e73784\"",
+    "link": "<https://gitlab.consiglio.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.consiglio.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "x-next-page": "",
+    "x-per-page": "1",
+    "x-total": "1",
+    "x-total-pages": "1"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencatalogi.nl/robots.txt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain",
+   "bytes": 23,
+   "headers": {
+    "last-modified": "Thu, 19 Mar 2026 14:18:54 GMT",
+    "etag": "W/\"69bc05ce-17\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 877,
+   "headers": {
+    "etag": "W/\"30ed9da9db3dddc3c8e34ea7ce751dc5\"",
+    "link": "<https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://gitlab.fuss.bz.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=7&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "7",
+    "x-total-pages": "7"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://fuss.bz.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 29524,
+   "headers": {
+    "last-modified": "Wed, 18 Nov 2026 09:24:41 GMT",
+    "etag": "\"7354-6608994b0ce9d\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr/contact-us/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 161670,
+   "headers": {
+    "link": "<https://grnet.gr/?p=1237>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://riuso.comune.salerno.it/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 1591,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://oss.developer.overheid.nl/robots.txt",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 114068,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 1090,
+   "headers": {
+    "etag": "W/\"924f7c9865bc19eee6534339e8aae0f5\"",
+    "link": "<https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=2&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"next\", <https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://oros-git.regione.puglia.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=3&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "x-next-page": "2",
+    "x-per-page": "1",
+    "x-total": "3",
+    "x-total-pages": "3"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 26450,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:24 GMT",
+    "etag": "\"68d376ec-6752\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/xml",
+   "bytes": 1274,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://nldesignsystem.nl/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 203400,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 08:18:49 GMT",
+    "etag": "\"31a88-6625757808053\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mc.gov.pl",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 128,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it/sitemap-index.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/xml",
+   "bytes": 191,
+   "headers": {
+    "etag": "\"eae8446b3cecfabcc0abafb0cf16b444\"",
+    "last-modified": "Fri, 11 Dec 2026 05:35:16 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencatalogi.nl/sitemap.xml",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 9634,
+   "headers": {
+    "last-modified": "Thu, 19 Mar 2026 14:20:05 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.arte.gov.pt/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 179215,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.consiglio.puglia.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 165116,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://fuss.bz.it/page/contact",
+   "status": 200,
+   "final_url": "https://fuss.bz.it/page/contact/",
+   "content_type": "text/html",
+   "bytes": 12624,
+   "headers": {
+    "last-modified": "Wed, 18 Nov 2026 09:24:41 GMT",
+    "etag": "\"3150-6608994b0ce9d\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://portal.azores.gov.pt",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5492,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.dgterritorio.gov.pt/",
+   "status": 200,
+   "final_url": "https://point.dgterritorio.gov.pt/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 90288,
+   "headers": {
+    "etag": "\"d67b3iogl91wm2\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.fccn.pt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 72164,
+   "headers": {
+    "link": "<https://www.fccn.pt/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/italia/developers-italia-api",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 281531,
+   "headers": {
+    "etag": "W/\"43d97010747be306a8cfabc20acae040\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://oss.developer.overheid.nl/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 114069,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json",
+   "bytes": 965,
+   "headers": {
+    "etag": "W/\"b04e325085b2a090b2441ae0e264d436\"",
+    "link": "<https://riuso.comune.salerno.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"first\", <https://riuso.comune.salerno.it/api/v4/projects?imported=false&last_activity_after=2026-11-13T00%3A00%3A00%2B00%3A00&membership=false&order_by=created_at&owned=false&page=1&per_page=1&simple=false&sort=desc&starred=false&statistics=false&with_custom_attributes=false&with_issues_enabled=false&with_merge_requests_enabled=false>; rel=\"last\"",
+    "x-next-page": "",
+    "x-per-page": "1",
+    "x-total": "1",
+    "x-total-pages": "1"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developer.overheid.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 62319,
+   "headers": {
+    "etag": "\"dnfdnjnetl34-1c33\"",
+    "last-modified": "Tue, 08 Dec 2026 13:15:13 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.comune.salerno.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 173838,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:27:54 GMT",
+    "etag": "\"1797150474\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr",
+   "status": 200,
+   "final_url": "https://code.gouv.fr/fr/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 30597,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:18 GMT",
+    "etag": "\"68d376e6-7785\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl/api/v1/repos/search?limit=1&sort=updated",
+   "status": 200,
+   "final_url": null,
+   "content_type": "application/json;charset=utf-8",
+   "bytes": 2641,
+   "headers": {
+    "link": "<https://code.overheid.nl/api/v1/repos/search?limit=1&page=2&sort=updated>; rel=\"next\",<https://code.overheid.nl/api/v1/repos/search?limit=1&page=264&sort=updated>; rel=\"last\"",
+    "x-total-count": "264"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.tmlmobilidade.pt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 145033,
+   "headers": {
+    "link": "<https://www.tmlmobilidade.pt/wp-json/>; rel=\"https://api.w.org/\", <https://www.tmlmobilidade.pt/wp-json/wp/v2/pages/35>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.tmlmobilidade.pt/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digg.se/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 94718,
+   "headers": {
+    "link": "</webapp-resource/2.129a4fef1939e2e1c1fb/360.12c232431a1e0f387e87ac0/1796664272346/webapp-assets.css>; rel=preload; as=style"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gfoss.eu",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencatalogi.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 9634,
+   "headers": {
+    "last-modified": "Thu, 19 Mar 2026 14:20:05 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://helsingborg.se",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 390474,
+   "headers": {
+    "etag": "\"373651-1797150029;;;\"",
+    "link": "<https://helsingborg.se/wp-json/wp/v2/pages/2>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://offentligkod.se/robots.txt",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 3725,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.arte.gov.pt/contactos/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 135232,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mirri.gov.sk",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 152666,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 17:23:44 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://github.com/italia/feedback.designers.italia.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 228284,
+   "headers": {
+    "etag": "W/\"466ef181b831cee6177e6e5617eed5fe\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://gchq.gov.uk",
+   "status": 200,
+   "final_url": "https://www.gchq.gov.uk/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 167158,
+   "headers": {
+    "last-modified": "Thu, 10 Dec 2026 20:16:05 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.gchq.gov.uk/section/mission/support-to-defence",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 146881,
+   "headers": {
+    "last-modified": "Thu, 10 Dec 2026 20:58:08 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.dgterritorio.gov.pt/contactos",
+   "status": 200,
+   "final_url": "https://www.dgterritorio.gov.pt/Contactos",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 78622,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 21:26:59 GMT",
+    "etag": "\"1797024419\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developer.overheid.nl/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 34291,
+   "headers": {
+    "etag": "\"dnfdni9sp69s-qgj\"",
+    "last-modified": "Tue, 08 Dec 2026 13:15:10 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.fccn.pt/a-fccn/contactos/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 65324,
+   "headers": {
+    "link": "<https://www.fccn.pt/?p=36334>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/fr/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25863,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:29 GMT",
+    "etag": "\"68d376f1-6507\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl/api/swagger",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 733,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://ma.ellak.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 67044,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://www.digg.se/om-oss/kontakta-oss",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 106220,
+   "headers": {
+    "link": "</webapp-resource/4.129a4fef1939e2e1c1f1e3b/360.12c232431a1e0f387e87ac0/1796664272346/webapp-assets.css>; rel=preload; as=style"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://helsingborg.se/kommun-och-politik/kontakt-och-paverkan/kontakta-kommunen/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 297415,
+   "headers": {
+    "etag": "\"358033-1797119680;;;\"",
+    "link": "<https://helsingborg.se/wp-json/wp/v2/kommun-och-politik/2936>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mirri.gov.sk/kontakt/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 136507,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 17:28:52 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://offentligkod.se/sitemap.xml",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 3725,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 12354,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://offentligkod.se",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212907,
+   "headers": {
+    "etag": "\"48d53a33f0b9b244e7e63cd28ea604c6e021be82a6e96a4fab1fe1b885d338b9\"",
+    "last-modified": "Fri, 21 Aug 2026 07:30:48 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.regione.puglia.it",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/json/licenses.json",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/plain; charset=utf-8",
+   "bytes": 342397,
+   "headers": {
+    "etag": "\"adf85ae7bcd3ca0aacad050cd08a3307a79dc2943696dbff0702240e0a2f8a3f\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.belgif.be",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 1848,
+   "headers": {
+    "last-modified": "Tue, 08 Mar 2022 23:32:45 GMT",
+    "etag": "W/\"738-5d9bd65e36140-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.imio.be",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 48600,
+   "headers": {
+    "last-modified": "Mon, 16 Nov 2026 09:08:08 GMT",
+    "etag": "W/\"|1794816488.0||Anonymous|1797127806.9842901|1796988662.0251248-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.vlaanderen.be/digitaal-vlaanderen",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 81067,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu",
+   "status": 200,
+   "final_url": "https://about.code.europa.eu/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 57688,
+   "headers": {
+    "etag": "\"d7d3e62493ca838c73b574cef3c3096dcf74ed74a923d43b86a3ec05474bc9df\"",
+    "last-modified": "Sat, 12 Dec 2026 06:40:14 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de",
+   "status": 200,
+   "final_url": "https://opencode.de/de",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 277621,
+   "headers": {
+    "link": "<https://opencode.de/en>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"u5lbgkfq2g5xxq\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.bk.admin.ch",
+   "status": 200,
+   "final_url": "https://www.bk.admin.ch/de",
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 259144,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://egov.government.bg",
+   "status": 200,
+   "final_url": "https://midt.gov.bg/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 55976,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://midt.gov.bg/bg/contacts",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 42337,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opensource.muenchen.de",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 32024,
+   "headers": {
+    "last-modified": "Tue, 01 Dec 2026 07:19:13 GMT",
+    "etag": "\"6b0e74f1-7d18\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://dia.gov.cz",
+   "status": 200,
+   "final_url": "https://www.dia.gov.cz/cs",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 145045,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.gov.cy/dmrid/",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 7896,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.os2.eu",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 79800,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.dia.gov.cz/cs/kontakty",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 136570,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 135618,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:41:42 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digitalpublicgoods.net",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 218395,
+   "headers": {
+    "etag": "\"eg4ebv3j384o93\"",
+    "link": "</_next/static/immutable/media/78eb2d37ccba2007-s.p.00r2o6pv87vbs.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/immutable/media/f87155ad9584d197-s.p.44xy1_c1gkutn.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.imio.be/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 35710,
+   "headers": {
+    "last-modified": "Wed, 21 Oct 2026 20:47:35 GMT",
+    "etag": "W/\"|1792612055.0||Anonymous|1797127806.9842901|1796988662.0251248-gzip\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.vlaanderen.be/digitaal-vlaanderen/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 69568,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de",
+   "status": 200,
+   "final_url": "https://opencode.de/de",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 277621,
+   "headers": {
+    "link": "<https://opencode.de/en>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"u5lbgkfq2g5xxq\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.europa.eu",
+   "status": 200,
+   "final_url": "https://about.code.europa.eu/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 57688,
+   "headers": {
+    "etag": "\"d7d3e62493ca838c73b574cef3c3096dcf74ed74a923d43b86a3ec05474bc9df\"",
+    "last-modified": "Sat, 12 Dec 2026 06:40:14 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 226995,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://administracionelectronica.gob.es/ctt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 290747,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 31084,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:30:23 GMT",
+    "etag": "\"70b81cab9b96cc33cc53396ac62ef4e0\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://archive.org/wayback/available?url=https://interoperable-europe.ec.europa.eu/contact",
+   "status": 200,
+   "checked": "2026-12-13",
+   "note": "Wayback availability (host not contacted)"
+  },
+  {
+   "url": "https://code.gouv.fr",
+   "status": 200,
+   "final_url": "https://code.gouv.fr/fr/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 30597,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:18 GMT",
+    "etag": "\"68d376e6-7785\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.os2.eu/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 52685,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://egov.government.bg",
+   "status": 200,
+   "final_url": "https://midt.gov.bg/",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 55976,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 514960,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:56:20 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://midt.gov.bg/bg/contacts",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 42337,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://lasuite.numerique.gouv.fr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 81370,
+   "headers": {
+    "etag": "\"r3mi074bmb1qgk\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opensource.muenchen.de/impress.html",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 36912,
+   "headers": {
+    "last-modified": "Tue, 01 Dec 2026 07:19:13 GMT",
+    "etag": "\"6b0e74f1-9030\""
+   },
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  },
+  {
+   "url": "https://dvv.fi/en/",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5325,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.gov.gr",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 364,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://grnet.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 209084,
+   "headers": {
+    "link": "<https://grnet.gr/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de/de/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212778,
+   "headers": {
+    "link": "<https://opencode.de/en/kontakt>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de/kontakt>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/kontakt>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"x7lhmifvk24k0j\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://administracionelectronica.gob.es/contacto",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=utf-8",
+   "bytes": 223079,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 20968,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:27:35 GMT",
+    "etag": "\"00aa9922a46eccc8c3a6db37b45d68d5\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://codeforcroatia.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 18694,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://fuss.bz.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 29524,
+   "headers": {
+    "last-modified": "Wed, 18 Nov 2026 09:24:41 GMT",
+    "etag": "\"7354-6608994b0ce9d\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/fr/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25863,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:29 GMT",
+    "etag": "\"68d376f1-6507\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 135618,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:41:42 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencode.de/de/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212778,
+   "headers": {
+    "link": "<https://opencode.de/en/kontakt>; rel=\"alternate\"; hreflang=\"en\", <https://opencode.de/de/kontakt>; rel=\"alternate\"; hreflang=\"de\", <https://opencode.de/kontakt>; rel=\"alternate\"; hreflang=\"x-default\"",
+    "etag": "\"x7lhmifvk24k0j\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 31084,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:30:23 GMT",
+    "etag": "\"70b81cab9b96cc33cc53396ac62ef4e0\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.consiglio.puglia.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 165116,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr",
+   "status": 200,
+   "final_url": "https://code.gouv.fr/fr/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 30597,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:18 GMT",
+    "etag": "\"68d376e6-7785\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://fuss.bz.it/page/contact",
+   "status": 200,
+   "final_url": "https://fuss.bz.it/page/contact/",
+   "content_type": "text/html",
+   "bytes": 12624,
+   "headers": {
+    "last-modified": "Wed, 18 Nov 2026 09:24:41 GMT",
+    "etag": "\"3150-6608994b0ce9d\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.ria.ee/kontakt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 514960,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 07:56:20 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.regione.umbria.it",
+   "status": 404,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 670,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.comune.salerno.it",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 173838,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:33:13 GMT",
+    "etag": "\"1797150793\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.overheid.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 12354,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr/contact-us/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 161670,
+   "headers": {
+    "link": "<https://grnet.gr/?p=1237>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://nldesignsystem.nl/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 223277,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 08:18:50 GMT",
+    "etag": "\"3682d-662575782030c\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://opencatalogi.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html",
+   "bytes": 9634,
+   "headers": {
+    "last-modified": "Thu, 19 Mar 2026 14:20:05 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developer.overheid.nl",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 62319,
+   "headers": {
+    "etag": "\"dnfdnjnetl34-1c33\"",
+    "last-modified": "Tue, 08 Dec 2026 13:15:13 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://openwebconcept.nl/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 86396,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mc.gov.pl",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 128,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mita.gov.mt",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5370,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.arte.gov.pt/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 179215,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://portal.azores.gov.pt",
+   "status": 403,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 5497,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 403
+  },
+  {
+   "url": "https://www.dgterritorio.gov.pt/",
+   "status": 200,
+   "final_url": "https://point.dgterritorio.gov.pt/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 90288,
+   "headers": {
+    "etag": "\"d67b3iogl91wm2\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://adullact.org/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 20968,
+   "headers": {
+    "last-modified": "Sun, 13 Dec 2026 08:27:35 GMT",
+    "etag": "\"00aa9922a46eccc8c3a6db37b45d68d5\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://code.gouv.fr/fr/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25863,
+   "headers": {
+    "last-modified": "Wed, 24 Sep 2025 04:43:29 GMT",
+    "etag": "\"68d376f1-6507\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developers.italia.it",
+   "status": 200,
+   "final_url": "https://developers.italia.it/it",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 698883,
+   "headers": {
+    "etag": "\"77d066c1da23d21bf594a61cff268481\"",
+    "last-modified": "Fri, 11 Dec 2026 08:18:51 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.tmlmobilidade.pt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 145033,
+   "headers": {
+    "link": "<https://www.tmlmobilidade.pt/wp-json/>; rel=\"https://api.w.org/\", <https://www.tmlmobilidade.pt/wp-json/wp/v2/pages/35>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.tmlmobilidade.pt/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.fccn.pt",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 72164,
+   "headers": {
+    "link": "<https://www.fccn.pt/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digg.se/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 94718,
+   "headers": {
+    "link": "</webapp-resource/2.129a4fef1939e2e1c1fb/360.12c232431a1e0f387e87ac0/1796664272346/webapp-assets.css>; rel=preload; as=style"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://helsingborg.se",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 390474,
+   "headers": {
+    "etag": "\"373651-1797150029;;;\"",
+    "link": "<https://helsingborg.se/wp-json/wp/v2/pages/2>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://nldesignsystem.nl/contact/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 203400,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 08:18:49 GMT",
+    "etag": "\"31a88-6625757808053\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://developer.overheid.nl/contact",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 34291,
+   "headers": {
+    "etag": "\"dnfdni9sp69s-qgj\"",
+    "last-modified": "Tue, 08 Dec 2026 13:15:10 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mirri.gov.sk",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 152666,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 17:23:44 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://offentligkod.se",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 212907,
+   "headers": {
+    "etag": "\"48d53a33f0b9b244e7e63cd28ea604c6e021be82a6e96a4fab1fe1b885d338b9\"",
+    "last-modified": "Fri, 21 Aug 2026 07:30:48 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.arte.gov.pt/contactos/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 135232,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gchq.gov.uk",
+   "status": 200,
+   "final_url": "https://www.gchq.gov.uk/",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 167158,
+   "headers": {
+    "last-modified": "Thu, 10 Dec 2026 20:16:05 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 209084,
+   "headers": {
+    "link": "<https://grnet.gr/>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.dgterritorio.gov.pt/contactos",
+   "status": 200,
+   "final_url": "https://www.dgterritorio.gov.pt/Contactos",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 78622,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 21:26:59 GMT",
+    "etag": "\"1797024419\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.digg.se/om-oss/kontakta-oss",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html;charset=UTF-8",
+   "bytes": 106220,
+   "headers": {
+    "link": "</webapp-resource/4.129a4fef1939e2e1c1f1e3b/360.12c232431a1e0f387e87ac0/1796664272346/webapp-assets.css>; rel=preload; as=style"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://helsingborg.se/kommun-och-politik/kontakt-och-paverkan/kontakta-kommunen/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 297415,
+   "headers": {
+    "etag": "\"358033-1797119680;;;\"",
+    "link": "<https://helsingborg.se/wp-json/wp/v2/kommun-och-politik/2936>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.fccn.pt/a-fccn/contactos/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 65324,
+   "headers": {
+    "link": "<https://www.fccn.pt/?p=36334>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://mirri.gov.sk/kontakt/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 136507,
+   "headers": {
+    "last-modified": "Fri, 11 Dec 2026 17:28:52 GMT"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://grnet.gr/contact-us/",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 161672,
+   "headers": {
+    "link": "<https://grnet.gr/?p=1237>; rel=shortlink"
+   },
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://digst.dk",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://gfoss.eu",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://www.regione.puglia.it",
+   "status": 0,
+   "final_url": null,
+   "content_type": null,
+   "bytes": 25,
+   "headers": {},
+   "challenge": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "url": "https://ma.ellak.gr",
+   "status": 200,
+   "final_url": null,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 67044,
+   "headers": {},
+   "challenge": true,
+   "checked": "2026-12-13",
+   "residential_status": 200
+  }
+ ],
+ "contacts_rechecked": "2026-12-13"
+}

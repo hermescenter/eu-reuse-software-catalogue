@@ -225,6 +225,59 @@
       "manual": "residential route and real browser optional; run several rounds hours apart"
     },
     {
+      "id": "catalogue-audit-probe",
+      "track": "C",
+      "cmd": [
+        "python3",
+        "mapping/catalogue-audit/audit.py",
+        "--probe"
+      ],
+      "reads": [
+        "catalogues/catalogues.json",
+        "mapping/catalogue-audit/profiles.py"
+      ],
+      "writes": [
+        "mapping/catalogue-audit/checks-*.json",
+        "mapping/catalogue-audit/spdx-licenses.json"
+      ],
+      "network": true,
+      "kind": "check",
+      "note": "light polite checks: robots.txt, sitemap, API headers/filters, API docs, contact page, publiccode.yml per GitHub org (gh), SPDX list; >=5 s per host; residential route only to diagnose refusals; functional contact addresses only to /home/ubuntu/outreach-private/ (chmod 600)"
+    },
+    {
+      "id": "catalogue-audit",
+      "track": "C",
+      "cmd": [
+        "python3",
+        "mapping/catalogue-audit/audit.py"
+      ],
+      "reads": [
+        "mapping/software/listings-*.jsonl",
+        "mapping/software/repo-health.jsonl",
+        "mapping/software/diffs.jsonl",
+        "mapping/software/software.jsonl",
+        "mapping/software/unreadable.json",
+        "mapping/software/raw/*",
+        "mapping/data/access-checks/*.json",
+        "mapping/data/access-failures.jsonl",
+        "catalogues/catalogues.json",
+        "mapping/data/deep-catalogues-*.json",
+        "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json",
+        "mapping/catalogue-audit/checks-*.json",
+        "mapping/catalogue-audit/spdx-licenses.json",
+        "mapping/catalogue-audit/profiles.py"
+      ],
+      "writes": [
+        "mapping/catalogue-audit/audit.json",
+        "mapping/catalogue-audit/README.md",
+        "outreach/catalogue-recommendations/*.en.md",
+        "outreach/catalogue-recommendations/INDEX.md"
+      ],
+      "network": false,
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
       "id": "access-index",
       "track": "X",
       "cmd": [
@@ -284,6 +337,7 @@
     "i18n-validate",
     "access-index",
     "queue",
+    "catalogue-audit",
     "site"
   ]
 }

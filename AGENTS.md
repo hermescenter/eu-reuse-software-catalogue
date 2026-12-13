@@ -25,6 +25,8 @@ Open Source First is a living, **agent-assisted** comparative research project o
 | `research/prompts/` | Ready-to-use agent prompts (country research, translation review, link repair) |
 | `research/tracks/`, `research/queue/` | Research track specs and the work queue |
 | `mapping/` | Mapping data (entities, associations, catalogues, taxonomy, LLM logs, access failures) and methodology |
+| `mapping/catalogue-audit/` | Crawlability/freshness audit of every harvested catalogue (`audit.py`, `profiles.py`, `audit.json`, README); dashboard `/en/catalogue-health/` |
+| `outreach/catalogue-recommendations/` | Per-catalogue outreach drafts (English + native language, machine-drafted, not sent) |
 | `scripts/` | `build.py` (+ `common.py`, `seo.py`, `pages.py`), `check_i18n.py`, `check_countries.py`, `check_links.py`, `indexnow.py`, `og/render.sh` |
 
 ## Commands (run before every PR)

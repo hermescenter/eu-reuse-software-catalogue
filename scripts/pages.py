@@ -46,7 +46,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up}en/"><span class="logo">OS<sup>1st</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/catalogues/">Catalogues</a><a href="{up}en/mapping/">Mapping</a><a href="{up}en/software/">Explore</a><a href="{up}en/stakeholders/">Stakeholders</a><a href="{up}en/health/">Health</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a></nav>
+<nav class="topnav"><a href="{up}en/#matrix">Matrix</a><a href="{up}en/catalogues/">Catalogues</a><a href="{up}en/mapping/">Mapping</a><a href="{up}en/software/">Explore</a><a href="{up}en/stakeholders/">Stakeholders</a><a href="{up}en/health/">Health</a><a href="{up}en/catalogue-health/">Catalogue health</a><a href="{up}en/changelog/">Changelog</a><a href="{up}en/#contribute">Contribute</a></nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
@@ -217,7 +217,8 @@ def catalogues_page(cat: dict, en: dict, avail: list[str], modified: str) -> tup
     body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Catalogues</nav>'
             f'<h1>Catalogues of reusable open-source software</h1><p class="lead">Where EU, national, regional and local administrations publish software for reuse, and how to reach it. '
             f'Data: <a href="{BASE}/api/catalogues.json">JSON</a> · <a href="{REPO}/tree/main/catalogues" rel="noopener">report and CSV on GitHub</a>. '
-            f'Counts are those returned by the cited API or page on {e(cat["consulted"])}; <em>n/v</em> means not verified. Compiled by an agent, pending human review.</p>'
+            f'Counts are those returned by the cited API or page on {e(cat["consulted"])}; <em>n/v</em> means not verified. Compiled by an agent, pending human review. '
+            f'How easy each harvested catalogue is to crawl and keep up to date: <a href="../catalogue-health/">catalogue health audit</a>.</p>'
             f'<h2>Summary</h2>{tbl}<h2>Gaps</h2><p>No catalogue was verified for AT, CY, CZ, GR, HR, HU, IE, LT, LV, LU, MT, RO, SK, SI; this is a research gap, not proof of absence. '
             f'Regional catalogues (Spanish autonomous communities, German Länder, Italian regions beyond Developers Italia) are largely unmapped. Help: <a href="{REPO}/issues" rel="noopener">open an issue or pull request</a>.</p>'
             f'<h2>Catalogues</h2>{cards}')

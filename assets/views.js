@@ -3,6 +3,23 @@
    detail panel. State lives in the URL hash (#country=IT&q=…, #sw=<id>, #id=<id>) so every view is linkable. */
 (function () {
   'use strict';
+  /* Sortable tables (catalogue health): header buttons sort by data-v (number when numeric) or text; aria-sort announces state. */
+  Array.prototype.forEach.call(document.querySelectorAll('table.sortable'), function (t) {
+    var ths = t.querySelectorAll('thead th');
+    Array.prototype.forEach.call(ths, function (th, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'lnk'; b.textContent = th.textContent;
+      th.textContent = ''; th.appendChild(b);
+      b.addEventListener('click', function () {
+        var asc = th.getAttribute('aria-sort') !== 'ascending';
+        Array.prototype.forEach.call(ths, function (x) { x.removeAttribute('aria-sort'); });
+        th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+        var tb = t.tBodies[0], rows = Array.prototype.slice.call(tb.rows);
+        var key = function (r) { var c = r.cells[i]; var v = c.getAttribute('data-v'); v = v == null ? c.textContent.trim() : v; var n = parseFloat(String(v).replace(/,/g, '')); return isNaN(n) || /[a-z]/i.test(v) && !/^[-\d.,]+$/.test(v) ? String(v).toLowerCase() : n; };
+        rows.sort(function (a, b) { var x = key(a), y = key(b); var r = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y)); return asc ? r : -r; });
+        rows.forEach(function (r) { tb.appendChild(r); });
+      });
+    });
+  });
   var root = document.querySelector('.xp');
   if (!root) return;
   var view = root.dataset.view, src = root.dataset.src;

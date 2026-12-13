@@ -5,10 +5,12 @@ The project is a pipeline of small, independent stages. Each stage reads named i
 ```
            ┌─ legal (countries/*.json) ─────────────────────────────┐
 sources ──►├─ catalogues ─► software-harvest ─► software-match ─► repo-health ─┐
-           ├─ entities / associations (research agents, track E/A) ──┤          ├─► access-index ─► queue ─► site (/software /stakeholders /health)
+           ├─ entities / associations (research agents, track E/A) ──┤          ├─► access-index ─► queue ─► site (/software /stakeholders /health /catalogue-health)
            ├─ taxonomy (vocabularies) ─► offers ─────────────────────┤          │
            └─ llm-sweep ─► llm-verify ───────────────────────────────┘          │
                          access-probe (multi-route retries) ─────────────────────┘
+software harvest + repo-health + access checks ─► catalogue-audit-probe (light checks) ─► catalogue-audit
+        ─► mapping/catalogue-audit/audit.json, outreach/catalogue-recommendations/ ─► site (/catalogue-health)
 ```
 
 ## Run it
@@ -36,7 +38,8 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 
 | Stage | Re-runnable today | Note |
 |---|---|---|
-| legal-validate, i18n-validate, access-index, queue, site | yes | offline |
+| legal-validate, i18n-validate, catalogue-audit, access-index, queue, site | yes | offline |
+| catalogue-audit-probe | yes | network, light (minutes): robots.txt, sitemap, API headers, contact pages, publiccode.yml per GitHub organisation; see `mapping/catalogue-audit/README.md` |
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
 | software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
 | taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |

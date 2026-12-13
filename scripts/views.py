@@ -1015,6 +1015,8 @@ def health_view(en: dict, avail: list[str], modified: str, stake: list[dict], sw
             '<h1>Research health dashboard</h1>'
             f'<p class="lead">How the research is run and what needs fixing: every data operation, every access-check round and LLM run, and the open issues '
             f'that block verification. Generated <strong>{e(gen)}</strong> from the repository at build time. Data: <a href="{BASE}/api/health.json">JSON</a>.</p>'
+            '<p>How easy is each software catalogue to crawl and keep up to date? See the <a href="../catalogue-health/">catalogue health audit</a> '
+            '(scores, evidence and recommendations per catalogue).</p>'
             + tiles([("open issues", len(issues)), ("access failures open", af_status.get("open", 0)), ("access failures resolved", af_status.get("resolved", 0)),
                      ("open research tasks", kc.get("queue", 0)), ("data commits logged", len(log))])
             + '<section id="issues"><h2>Issues to fix</h2><div class="grid2">'
@@ -1075,4 +1077,11 @@ def build_views(en: dict, avail: list[str], modified: str) -> list[dict]:
         print(f"software view skipped: {ex}")
     out.append(stakeholders_view(stake, en, avail, modified, tx))
     out.append(health_view(en, avail, modified, stake, sw, cidx))
+    try:
+        from catalogue_health import catalogue_health_view
+        out.append(catalogue_health_view(en, avail, modified))
+    except Exception as ex:  # an in-progress audit file must not break the site build
+        import traceback
+        traceback.print_exc()
+        print(f"catalogue health view skipped: {ex}")
     return out
