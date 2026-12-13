@@ -38,7 +38,7 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 |---|---|---|
 | legal-validate, i18n-validate, access-index, queue, site | yes | offline |
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
-| software-harvest, software-match | being finalised | `mapping/software/` |
+| software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
 | taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |
 | llm-sweep | manual | needs a browser session with LLM web UIs; see `mapping/llm-sweep/README.md` |
 | entity/association research | agent tasks | not a script: research agents follow `research/tracks/*.md`; one-off scripts used so far are in `mapping/data/*.py` for transparency |
