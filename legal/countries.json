@@ -1,0 +1,1617 @@
+{
+ "source": "https://hermescenter.github.io/opensource1st/api/countries.json",
+ "source_project": "https://github.com/hermescenter/opensource1st",
+ "fetched": "2026-12-14",
+ "version": "0.2.0",
+ "snapshot": "2026-12-05",
+ "license": "CC BY 4.0",
+ "categories": {
+  "A": "Software-specific evaluation / reuse",
+  "B": "General procurement analysis / competition",
+  "C": "ICT governance / approval",
+  "D": "Open-source, standards or interoperability",
+  "E": "No equivalent identified"
+ },
+ "note": "Summary imported from Open Source First; guidance, not legal advice. Edit the source, not this file.",
+ "countries": [
+  {
+   "code": "AT",
+   "name": "Austria",
+   "categories": [
+    "B",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "No statutory duty to prefer or compare open-source software before procuring software was identified in Austria. The BVergG 2018 requires product-neutral technical specifications (§ 106). OSS is treated as federal policy: guidelines on OSS use by the federal administration (CDO working group), the E-Government Strategy 2023, a 2023 parliamentary resolution and, since November 2025, a cabinet memo on digital sovereignty that proposes (not yet enacted, as far as verified) procurement-law changes favouring European and open-source solutions.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "AT-BVERGG-106",
+     "title": "Bundesvergabegesetz 2018, § 106 Technische Spezifikationen",
+     "citation": "BVergG 2018, BGBl. I Nr. 65/2018 (RIS consolidated version read on 5 Dec 2026; reported last amendment BGBl. I Nr. 8/2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010295&Paragraf=106",
+     "official_language": "de"
+    },
+    {
+     "id": "AT-MRV-2025",
+     "title": "Vortrag an den Ministerrat 30/13: Maßnahmen zur Stärkung der digitalen Souveränität der österreichischen Verwaltung",
+     "citation": "Bundeskanzleramt, GZ BKA-2025-0.924.111 (Ministerrat of 12 Nov 2025 as reported by secondary sources; the document itself carries no date in the text read)",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:25e542d4-887a-44f9-8076-63a6e524e83b/30_13_mrv.pdf",
+     "official_language": "de"
+    },
+    {
+     "id": "AT-OSOR-2025",
+     "title": "OSOR, OSS Country Intelligence Report - Austria 2025",
+     "citation": "European Commission, Interoperable Europe / Open Source Observatory, 2025",
+     "type": "other",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Austria%202025.pdf",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/at/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/at.json"
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "categories": [
+    "E"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "No binding Belgian rule requiring a comparative assessment, reuse check, open-source priority or prior ICT approval before software procurement was identified; ordinary procurement law (Act of 17 June 2016) applies. This is a research gap, not a negative finding: federal (BOSA), Flemish (Digitaal Vlaanderen), Walloon and Brussels instruments were not read in primary text. A 2026 OSOR report is reported by search snippets to say there is no dedicated federal OSS framework.",
+   "check": "uncertain",
+   "instruments": [
+    {
+     "id": "BE-PPA-2016",
+     "title": "Act of 17 June 2016 on public procurement (Wet van 17 juni 2016 inzake overheidsopdrachten / loi du 17 juin 2016 relative aux marchés publics)",
+     "citation": "Act of 17 June 2016, ELI 2016021053",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://procurelex.be/en/act",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 4,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/be/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/be.json"
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "categories": [
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Art. 58a of the Electronic Governance Act (Закон за електронното управление) obliges administrative bodies and public/sector contracting authorities that are public enterprises to include open-source, full-IP-transfer and repository requirements in specifications for developing or upgrading software. Conformity of specifications above a value threshold is certified by the minister (Art. 58b), with ex-ante cost approval under Art. 7g. It is a specification rule, not a duty to compare existing products.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "BG-ZEU-58a",
+     "title": "Electronic Governance Act, Art. 58a (technical specifications)",
+     "citation": "Закон за електронното управление, Art. 58a (new ДВ бр. 50/2016; amended ДВ бр. 94/2019 and 80/2023)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.lex.bg/laws/ldoc/2135555445",
+     "official_language": "bg"
+    },
+    {
+     "id": "BG-ZEU-58b",
+     "title": "Electronic Governance Act, Art. 58b (certification of conformity)",
+     "citation": "Закон за електронното управление, Art. 58b (amended ДВ бр. 55/2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.lex.bg/laws/ldoc/2135555445",
+     "official_language": "bg"
+    },
+    {
+     "id": "BG-ZEU-7g",
+     "title": "Electronic Governance Act, Art. 7g (ex-ante control and budget coordination) and Art. 63 (penalties)",
+     "citation": "Закон за електронното управление, Arts. 7г, 63",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.lex.bg/laws/ldoc/2135555445",
+     "official_language": "bg"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/bg/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/bg.json"
+  },
+  {
+   "code": "HR",
+   "name": "Croatia",
+   "categories": [
+    "B"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Croatia has no software-specific comparative-assessment, reuse-first or open-source-priority duty identified. What binds all contracting authorities is a general pre-procurement duty: since 16 May 2026 (NN 48/2026) the market analysis under Art. 198(1) ZJN 2016 is 'obvezno' (previously 'u pravilu'), and covered open/restricted works procedures and high-value supply/service procedures require publication of the draft tender documents for 'prethodno savjetovanje' for at least seven days (previously five). The 2026 Pravilnik (NN 86/2026) makes the process run through EOJN RH and requires a report. Central IT governance (Zakon o državnoj informacijskoj infrastrukturi, NN 72/2025) adds prior consent on the technical design of registers and project registration in ProDII, but no procurement-stage software comparison was found.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "HR-ZJN-198",
+     "title": "Zakon o javnoj nabavi, Arts. 198-200, 207-209 (market analysis, prior consultation, technical specifications)",
+     "citation": "Zakon o javnoj nabavi, NN 120/2016, 114/2022, 48/2026",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_12_120_2607.html",
+     "official_language": "hr"
+    },
+    {
+     "id": "HR-ZJN-NN48-2026",
+     "title": "Zakon o izmjenama i dopunama Zakona o javnoj nabavi, Arts. 20-22, 86-89",
+     "citation": "NN 48/2026 (8.5.2026), item 584",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_48_584.html",
+     "official_language": "hr"
+    },
+    {
+     "id": "HR-PRAV-86-2026",
+     "title": "Pravilnik o planu nabave, registru ugovora i pripremi postupka javne nabave, Arts. 8-15",
+     "citation": "NN 86/2026 (7.8.2026), item 1074",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2026_08_86_1074.html",
+     "official_language": "hr"
+    },
+    {
+     "id": "HR-ZDII-2025",
+     "title": "Zakon o državnoj informacijskoj infrastrukturi, Arts. 7, 12, 14, 22, 33",
+     "citation": "NN 72/2025 (23.4.2025), item 934",
+     "type": "statute",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_04_72_934.html",
+     "official_language": "hr"
+    },
+    {
+     "id": "HR-NN57-2024",
+     "title": "Zakon o izmjenama i dopunama Zakona o ustrojstvu i djelokrugu tijela državne uprave, Arts. 14-15",
+     "citation": "NN 57/2024 (16.5.2024), item 982",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_05_57_982.html",
+     "official_language": "hr"
+    }
+   ],
+   "open_questions": 6,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/hr/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/hr.json"
+  },
+  {
+   "code": "CY",
+   "name": "Cyprus",
+   "categories": [
+    "E"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "No software-specific pre-procurement rule (comparative assessment, reuse, OSS priority or prior ICT approval) has been identified for Cyprus. The framework found is general: Law 73(I)/2016 on public procurement and the Deputy Ministry of Research, Innovation and Digital Policy as digital-policy coordinator, with the EU OSOR 2024 report stating that national digital and eGovernment strategies make no explicit reference to open source. This is a research gap, not a negative finding: the primary legal texts could not be opened.",
+   "check": "uncertain",
+   "instruments": [
+    {
+     "id": "CY-73-2016",
+     "title": "Ο περί της Ρύθμισης των Διαδικασιών Σύναψης Δημοσίων Συμβάσεων και για Συναφή Θέματα Νόμος του 2016 (Public Procurement Procedures Regulation Law)",
+     "citation": "Law 73(I)/2016, as amended",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.cylaw.org/nomoi/enop/non-ind/2016_1_73/full.html",
+     "official_language": "el"
+    },
+    {
+     "id": "CY-14-2020",
+     "title": "Law establishing the Deputy Ministry of Research, Innovation and Digital Policy",
+     "citation": "Law 14(I)/2020",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Cyprus%202024.pdf",
+     "official_language": "el"
+    }
+   ],
+   "open_questions": 4,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/cy/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/cy.json"
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "categories": [
+    "B",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Under Act 365/2000 Sb., public authorities must submit programmes, investment intents and projects for designated information systems (určené informační systémy) to the Digital and Information Agency (Digitální a informační agentura, DIA) and may carry them out only after its favourable statement or a favourable Government decision; breach counts as a breach of budgetary discipline. Before acquiring or changing any public-administration system they must also assess economic advantageousness of operation. No rule on software ownership, source code or open-source priority was found in the Act or in the procurement law read.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "CZ-365-2000",
+     "title": "Zákon o informačních systémech veřejné správy, §§2, 3, 4, 5, 5a, 5c",
+     "citation": "Zákon č. 365/2000 Sb., current version 41 effective 1 November 2026 (read on zakonyprolidi.cz, not the official e-Sbírka)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.zakonyprolidi.cz/cs/2000-365",
+     "official_language": "cs"
+    },
+    {
+     "id": "CZ-134-2016",
+     "title": "Zákon o zadávání veřejných zakázek, §§33, 36, 89-90",
+     "citation": "Zákon č. 134/2016 Sb., version 17 valid 3 April 2025 to 31 December 2026",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.zakonyprolidi.cz/cs/2016-134",
+     "official_language": "cs"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/cz/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/cz.json"
+  },
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "categories": [
+    "A",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Denmark has no statute requiring a comparative software assessment or open-source priority; the Danish Agency for Digital Government (Digitaliseringsstyrelsen) itself states in its 2025 report that there are no central rules on when or how authorities must use or contribute to open source. The binding layer is central-government ICT governance: Statens It-råd (State IT Council) was not abolished; a new Circular (CIR1H no. 10064 of 30 October 2025, in force) gives it risk assessment of state IT projects of DKK 50 million or more and IT acquisitions of DKK 70 million or more, before implementation spending, and the State IT Project Model (mandatory from DKK 50 million) contains a reuse-first principle. Procurement law (udbudsloven) supplies only generic market-survey and technical-specification rules.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "DK-CIR-IT-RAAD-2025",
+     "title": "Circular on Statens It-råd (State IT Council)",
+     "citation": "Cirkulære om Statens It-råd, CIR1H nr. 10064 af 30/10/2025 (Finansministeriet, Økonomistyrelsen j.nr. 2025-741)",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064/pdf",
+     "official_language": "da"
+    },
+    {
+     "id": "DK-IT-PROJEKTMODEL-2-1",
+     "title": "Guidance to the State IT Project Model, version 2.1 (October 2025)",
+     "citation": "Økonomistyrelsen, Vejledning til Statens it-projektmodel, version 2.1, October 2025",
+     "type": "guideline",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://oes.dk/media/wphbrlnb/vejledning-til-statens-it-projektmodel-version-21.pdf",
+     "official_language": "da"
+    },
+    {
+     "id": "DK-RISIKOVEJLEDNING-2-1",
+     "title": "Guidance on risk assessment and advice by Statens It-råd, version 2.1 (October 2025)",
+     "citation": "Økonomistyrelsen, It-projekter: Vejledning til risikovurdering og rådgivning ved Statens It-råd, version 2.1, October 2025",
+     "type": "guideline",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://oes.dk/media/fxrfc0mv/vejledning-til-risikovurdering-og-raadgivning-ved-statens-it-raad-version-21.pdf",
+     "official_language": "da"
+    },
+    {
+     "id": "DK-UDBUDSLOVEN",
+     "title": "Public Procurement Act (udbudsloven), sections 39-44",
+     "citation": "Bekendtgørelse af udbudsloven, LBK nr. 10 af 6. januar 2023 (Lov nr. 1564 af 15. december 2015 as amended)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.retsinformation.dk/eli/lta/2023/10/pdf",
+     "official_language": "da"
+    },
+    {
+     "id": "DK-DIGST-OSS-2025",
+     "title": "Digitaliseringsstyrelsen report: Open source i den offentlige sektor (2025)",
+     "citation": "Digitaliseringsstyrelsen, Open source i den offentlige sektor, report of 2025 (news item 18 December 2025)",
+     "type": "guideline",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://digst.dk/media/2zlfki2v/open-source-i-den-offentlige-sektor.pdf",
+     "official_language": "da"
+    },
+    {
+     "id": "DK-DIGST-SOVEREIGNTY",
+     "title": "Digital sovereignty analysis and action plan funding (Joint Government Digital Strategy 2026-2029)",
+     "citation": "Digitaliseringsstyrelsen, 'Digital suverænitet i den offentlige sektor' (PA Consulting analysis for the Ministry of Digital Affairs, Digst, KL and Danske Regioner; file dated 28.01.2026) and digst.dk page on digital sovereignty",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://en.digst.dk/digital-transformation/digital-sovereignty/",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 7,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/dk/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/dk.json"
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "categories": [
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Estonia's pre-procurement control is an ICT-governance mechanism, not a procurement-law test: databases (andmekogud) and information systems of the state and other public bodies must be coordinated with and registered by the Information System Authority (RIA) in RIHA before they are established or put into use. Since 1 June 2021 the State Property Act also lets the responsible authority publish state-owned software, with a national-security/public-order exception. The Riigihangete seadus (Public Procurement Act) could not be read in this pass (Riigi Teataja serves only a JavaScript shell to automated clients), so nothing is asserted about market consultation or technical-specification rules under it.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "EE-RIA-RIHA",
+     "title": "RIA procedure for coordination and registration in RIHA (RIHAs kooskõlastamise ja registreerimise kord)",
+     "citation": "Riigi Infosüsteemi Amet, procedure document (undated; file published 2022-11)",
+     "type": "guideline",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.ria.ee/sites/default/files/documents/2022-11/RIHAs-kooskolastamise-ja-registreerimise-kord.pdf",
+     "official_language": "et"
+    },
+    {
+     "id": "EE-AVTS-43",
+     "title": "Avaliku teabe seadus (Public Information Act), §§ 43^3 and 43^7 (database coordination and registration)",
+     "citation": "Avaliku teabe seadus, Riigi Teataja consolidated text",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.riigiteataja.ee/akt/AvTS",
+     "official_language": "et"
+    },
+    {
+     "id": "EE-RIHA-58",
+     "title": "Government Regulation No. 58 'Riigi infosüsteemi haldussüsteem' (RIHA Regulation)",
+     "citation": "Vabariigi Valitsuse 28.02.2008 määrus nr 58",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.ria.ee/en/state-information-system/data-based-governance-and-reuse-data/administration-system-riha-and-rihake",
+     "official_language": "et"
+    },
+    {
+     "id": "EE-RVS-2021",
+     "title": "Riigivaraseadus (State Property Act) amendment on publication of state-owned software",
+     "citation": "Amending act of 12.05.2021, Riigi Teataja akt 122052021002; in force 1 June 2021 (per OSOR)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.riigiteataja.ee/akt/122052021002",
+     "official_language": "et"
+    },
+    {
+     "id": "EE-RHS",
+     "title": "Riigihangete seadus (Public Procurement Act)",
+     "citation": "Riigihangete seadus, Riigi Teataja",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.riigiteataja.ee/akt/RHS",
+     "official_language": "et"
+    },
+    {
+     "id": "EE-RK-2019",
+     "title": "Riigikontroll, 'Avaliku sektori tarkvaraarenduse projektide juhtimine' (Management of public-sector software development projects), audit report to the Riigikogu",
+     "citation": "Riigikontroll, 5 September 2019",
+     "type": "audit",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.riigikontroll.ee/sites/default/files/documents/2026-04/KA_80001_Avaliku%20sektori%20tarkvaraarendusprojektide%20juhtimine_2018.pdf",
+     "official_language": "et"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/ee/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/ee.json"
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "categories": [
+    "B",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Finland has no statutory software-specific comparative assessment, reuse or open-source priority rule that was identified. Two binding general rules matter before an ICT purchase: (1) since 18 June 2026, section 65(3) of the Public Procurement Act (1397/2016, inserted by amending Act 519/2026) requires a market survey (*markkinakartoitus*) or an assessment of implementation alternatives as part of planning for any procurement above EUR 10 million excluding VAT; (2) the Information Management Act (906/2019) requires an impact assessment of information-management changes and, for state agencies above cost thresholds, a prior Ministry of Finance statement. Open-source preference exists only as soft-law/policy (JHS 169 recommendation, JIT open-source contract terms, 2019 government programme), and the OSOR 2025 report says the current government programme does not mention it.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "FI-519-2026",
+     "title": "Act amending the Public Procurement and Concession Contracts Act (new section 65(3) on market survey / alternatives assessment; section 124(1)(12) procurement report)",
+     "citation": "Laki julkisista hankinnoista ja käyttöoikeussopimuksista annetun lain muuttamisesta 519/2026 (signed 16.6.2026; HE 2/2026, TaVM 16/2026, EV 87/2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/519",
+     "official_language": "fi"
+    },
+    {
+     "id": "FI-1397-2016",
+     "title": "Public Procurement and Concession Contracts Act, sections 65, 66, 71 and 72",
+     "citation": "Laki julkisista hankinnoista ja käyttöoikeussopimuksista 1397/2016",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.finlex.fi/fi/lainsaadanto/2016/1397",
+     "official_language": "fi"
+    },
+    {
+     "id": "FI-906-2019",
+     "title": "Act on Information Management in Public Administration, sections 5, 8, 9, 10, 13 and 22-24",
+     "citation": "Laki julkisen hallinnon tiedonhallinnasta (tiedonhallintalaki) 906/2019",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.finlex.fi/fi/lainsaadanto/2019/906",
+     "official_language": "fi"
+    },
+    {
+     "id": "FI-VM-LAUSUNTO",
+     "title": "Ministry of Finance: statement procedure under section 9 of the Information Management Act (thresholds and templates)",
+     "citation": "Valtiovarainministeriö, Tiedonhallintalain lausuntomenettely (refers to Government Decree 1301/2019, section 2)",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://vm.fi/tiedonhallintalain-lausuntomenettely",
+     "official_language": "fi"
+    },
+    {
+     "id": "FI-VM-2027",
+     "title": "Government bill proposal to reorganise information-management steering from 2027 (abolition of the Information Management Board)",
+     "citation": "Valtiovarainministeriö, news item 'Tiedonhallinnan ohjaus järjestetään uudelleen', 6.3.2026",
+     "type": "policy",
+     "binding": "policy",
+     "status": "pending",
+     "url": "https://vm.fi/-/tiedonhallinnan-ohjaus-jarjestetaan-uudelleen",
+     "official_language": "fi"
+    },
+    {
+     "id": "FI-JHS-169",
+     "title": "JHS 169 recommendation on the use of open source software in public administration (2009) and JUHTA open-source procurement guide (2008)",
+     "citation": "JUHTA/COSS, JHS 169 'Avoimen lähdekoodin ohjelmien käyttö julkisessa hallinnossa' (Feb. 2009); described in OSOR, Open Source Software Country Intelligence Report - Finland 2025",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Finland%202025_0.pdf",
+     "official_language": "en"
+    },
+    {
+     "id": "FI-JIT-OSS",
+     "title": "JIT 2015 special terms for client application procurement under open-source terms",
+     "citation": "JHS 166 / JIT 2015 (Julkisen hallinnon IT-hankintojen yleiset sopimusehdot), special terms for open source v2.1 (15.5.2018); JIT 2025 v1.0 (7.2.2025) reported as successor",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Finland%202025_0.pdf",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 7,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/fi/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/fi.json"
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "categories": [
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "France combines a soft OSS duty (Loi 2016-1321 Art. 16: administrations must 'encourage' free software and open formats and preserve control, durability and independence of their information systems) with a binding ICT-governance gate: State digital projects above cost criteria need an avis conforme (binding opinion) of the DINUM director under Décret 2019-1088 Art. 3, extended in March 2026 (Décret 2026-193) to contracts for collaborative suites or on-demand software hosted on a private cloud (Art. 3 bis). The DINUM review covers reuse and pooling of existing services. The monetary thresholds sit in a Prime Ministerial order that could not be located.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "FR-DEC-2026-193",
+     "title": "Décret n° 2026-193 du 18 mars 2026 modifiant le décret n° 2019-1088",
+     "citation": "Décret n° 2026-193, JORF n° 0067 of 19 March 2026, text n° 35",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053700822",
+     "official_language": "fr"
+    },
+    {
+     "id": "FR-DEC-2019-1088",
+     "title": "Décret n° 2019-1088 du 25 octobre 2019 relatif au système d'information et de communication de l'État et à la DINUM",
+     "citation": "Décret n° 2019-1088, JORF n° 0251 of 27 October 2019 (NOR PRMG1929496D), version in force 2026",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000039281619/",
+     "official_language": "fr"
+    },
+    {
+     "id": "FR-LRN-16",
+     "title": "Loi n° 2016-1321 du 7 octobre 2016 pour une République numérique, Art. 16",
+     "citation": "Loi n° 2016-1321, Art. 16",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033205068",
+     "official_language": "fr"
+    },
+    {
+     "id": "FR-CIRC-2023",
+     "title": "Circulaire du 31 mai 2023 actualisant la doctrine 'cloud au centre' (n° 6404/SG; original circulaire n° 6282-SG of 5 July 2021)",
+     "citation": "Circulaire NOR PRMG2314778C",
+     "type": "guideline",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://www.legifrance.gouv.fr/circulaire/id/45446",
+     "official_language": "fr"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/fr/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/fr.json"
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "categories": [
+    "A",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Since 24 July 2024 section 16a EGovG says that federal authorities 'should' use open standards and, when acquiring new software, give priority to open-source software over software with closed source code or restrictive licences. It is a federal, software-specific priority rule, not a duty to run a documented comparative assessment, and it sits beside general procurement law that demands product-neutral specifications. Revised EVB-IT contract templates (IT-Planungsrat, 2025) and the Deutschland-Stack work operationalise it; Länder rules and policies vary (e.g. Schleswig-Holstein strategy).",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "DE-EGOVG-16A",
+     "title": "E-Government-Gesetz (EGovG), § 16a Open Source",
+     "citation": "Gesetz zur Förderung der elektronischen Verwaltung of 25 July 2013 (BGBl. I S. 2749), § 16a as inserted by the OZG-Änderungsgesetz; EGovG last amended by Art. 11 of the Act of 2 Dec 2025 (BGBl. 2025 I Nr. 301)",
+     "type": "statute",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/egovg/__16a.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-EGOVG-1",
+     "title": "E-Government-Gesetz (EGovG), § 1 Geltungsbereich",
+     "citation": "EGovG of 25 July 2013 (BGBl. I S. 2749)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/egovg/BJNR274910013.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-GWB-97",
+     "title": "Gesetz gegen Wettbewerbsbeschränkungen (GWB), § 97 Grundsätze der Vergabe",
+     "citation": "GWB, Part 4 (§§ 97-184)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/gwb/__97.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-GWB-121",
+     "title": "GWB, § 121 Leistungsbeschreibung",
+     "citation": "GWB",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/gwb/__121.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-VGV-28",
+     "title": "Vergabeverordnung (VgV), § 28 Vorbereitung des Vergabeverfahrens",
+     "citation": "VgV",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/vgv_2016/__28.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-VGV-31",
+     "title": "VgV, § 31 Leistungsbeschreibung",
+     "citation": "VgV",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.gesetze-im-internet.de/vgv_2016/__31.html",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-EVB-IT-OSS",
+     "title": "Einkauf von Open-Source-Software mit EVB-IT - Übersicht der angepassten EVB-IT Vertragsmuster",
+     "citation": "Bund (BMDS), AG EVB-IT, version 1 of 9 Sep 2025, submitted to the IT-Planungsrat (48th meeting)",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_48_EVB-IT_%C3%9Cbersicht_Anpassungen.pdf",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-DSTACK-STD",
+     "title": "Deutschland-Stack - Anlage Standards zum Beschlussvorschlag 49. IT-Planungsrat",
+     "citation": "IT-Planungsrat, annex file named Beschluss_2026_03_Deutschland-Stack_Standards.pdf (headed 'Beschlussvorschlag')",
+     "type": "policy",
+     "binding": "policy",
+     "status": "pending",
+     "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2026/Beschluss_2026_03_Deutschland-Stack_Standards.pdf",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-BT-WD7-010-26",
+     "title": "Wissenschaftliche Dienste des Bundestages, WD 7 - 3000 - 010/26: Zur Zulässigkeit der Beschränkung eines öffentlichen Auftragsgegenstandes auf 'Open Source Software'",
+     "citation": "Deutscher Bundestag, 5 March 2026",
+     "type": "other",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.bundestag.de/resource/blob/1165534/WD-7-010-26.pdf",
+     "official_language": "de"
+    },
+    {
+     "id": "DE-SH-OSS",
+     "title": "Schleswig-Holstein, Open Innovation und Open Source Strategie (press release of the Staatskanzlei)",
+     "citation": "Landesregierung Schleswig-Holstein, published 25 Nov 2024",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2024/IV/241125_open-source-strategie",
+     "official_language": "de"
+    }
+   ],
+   "open_questions": 6,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/de/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/de.json"
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "categories": [
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Law 4727/2020 (ΦΕΚ Α' 184/23.09.2020) requires every ICT project, whatever its funding, to be aligned with the Digital Transformation Bible (Βίβλος Ψηφιακού Μετασχηματισμού) and to obtain a relevance certificate (βεβαίωση συνάφειας) and pre-approval of the technical sheet (τεχνικό δελτίο) from the Ministry of Digital Governance (Art. 6). Art. 88(2) separately requires software development contracts to deliver source code and adaptation/publication rights. No comparative-assessment or open-source-first duty was identified.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "GR-L4727-6",
+     "title": "Law 4727/2020 on Digital Governance, Art. 6 (alignment of ICT projects with the Bible; Βεβαίωση συνάφειας)",
+     "citation": "Ν. 4727/2020, ΦΕΚ Α' 184/23.09.2020",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+     "official_language": "el"
+    },
+    {
+     "id": "GR-L4727-88",
+     "title": "Law 4727/2020, Art. 88 (registry of software and software development contracts)",
+     "citation": "Ν. 4727/2020, Art. 88(1)-(2)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://aped.gov.gr/wp-content/uploads/N.4727.pdf",
+     "official_language": "el"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/gr/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/gr.json"
+  },
+  {
+   "code": "HU",
+   "name": "Hungary",
+   "categories": [
+    "C",
+    "A"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Hungary has the most developed central ICT approval regime in this batch. Government Decree 301/2018 (XII. 27.) makes 'kormányzati informatikai fejlesztés és beszerzés' by state bodies conditional on prior ministerial approval (5. § (6)); contracts concluded in breach are void (5. § (7)). Entities file annual IT procurement and development plans and individual procurement needs through the DKÜ application; DKÜ screens them, NHIT and DMÜ give opinions, and the minister approves. Separately, Government Decree 314/2018 requires the ordering body to check the Állami Alkalmazás-katalógus (state application catalogue) for an existing state-owned application, open or closed source, before an application development is supported. General procurement law (Kbt.) allows market consultation and Government Decree 63/2022 makes it mandatory in defined cases.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "HU-301-2018",
+     "title": "301/2018. (XII. 27.) Korm. rendelet a Nemzeti Hírközlési és Informatikai Tanácsról, valamint a Digitális Kormányzati Ügynökség Zártkörűen Működő Részvénytársaság és a kormányzati informatikai beszerzések központosított közbeszerzési rendszeréről (DKÜ-rendelet), 1., 3.-5., 7.-11. §",
+     "citation": "Government Decree 301/2018 (XII. 27.), version in force from 31 October 2026 as shown on the portal",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2018-301-20-22",
+     "official_language": "hu"
+    },
+    {
+     "id": "HU-314-2018",
+     "title": "314/2018. (XII. 27.) Korm. rendelet az egységes Állami Alkalmazás-fejlesztési Környezetről és az Állami Alkalmazás-katalógusról, 14. §, 16. §, 11. §",
+     "citation": "Government Decree 314/2018 (XII. 27.), version shown as 2025.12.01",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2018-314-20-22",
+     "official_language": "hu"
+    },
+    {
+     "id": "HU-KBT",
+     "title": "2015. évi CXLIII. törvény a közbeszerzésekről (Kbt.), 3. § (22), 28. §",
+     "citation": "Act CXLIII of 2015 on public procurement, version shown as 2026.09.01",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2015-143-00-00",
+     "official_language": "hu"
+    },
+    {
+     "id": "HU-63-2022",
+     "title": "63/2022. (II. 28.) Korm. rendelet az egyajánlatos közbeszerzések számának csökkentését szolgáló intézkedésekről, 1. §",
+     "citation": "Government Decree 63/2022 (II. 28.), version shown as 2024.03.15",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2022-63-20-22",
+     "official_language": "hu"
+    }
+   ],
+   "open_questions": 6,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/hu/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/hu.json"
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "categories": [
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Ireland has no statute or circular identified that requires a comparative assessment, reuse check or open-source priority before buying software. What exists is a prior-approval gate: under Circular 14/2021 digital and ICT initiatives of Civil and Public Service bodies are reviewed by the Digital Government Oversight Unit (DGOU) in the Office of the Government CIO before procurement, and the predecessor Circular 02/16 also required prior approval for ICT spend of EUR 25,000 or more and use of build-to-share and centrally established frameworks unless exempted. The text of Circular 14/2021 itself could not be opened, so its exact tests remain unverified.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "IE-C14-2021",
+     "title": "Circular 14/2021 - Arrangements for Oversight of Digital and ICT-related Initiatives in the Civil and Public Service",
+     "citation": "DPENDR Circular 14/2021, 18 August 2021",
+     "type": "policy",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/circulars/142021-arrangements-for-oversight-of-digital-and-ict-related-initiatives-in-the-civil-and-public-service/",
+     "official_language": "en"
+    },
+    {
+     "id": "IE-OGCIO-DGOU",
+     "title": "OGCIO - Digital Oversight (DGOU) page",
+     "citation": "Office of the Government Chief Information Officer, gov.ie/ogcio.gov.ie",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.ogcio.gov.ie/en/corporate-pages/policy/digital-oversight/",
+     "official_language": "en"
+    },
+    {
+     "id": "IE-C02-2016",
+     "title": "Circular 02/16 - Arrangements for Digital and ICT-related Expenditure in the Civil and Public Service",
+     "citation": "DPER Circular 02/16, 21 April 2016",
+     "type": "policy",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://circulars.gov.ie/pdf/circular/per/2016/02.pdf",
+     "official_language": "en"
+    },
+    {
+     "id": "IE-SI284-2016",
+     "title": "European Union (Award of Public Authority Contracts) Regulations 2016, Regs. 40-42, 67-68",
+     "citation": "S.I. No. 284 of 2016",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.irishstatutebook.ie/eli/2016/si/284/made/en/print",
+     "official_language": "en"
+    },
+    {
+     "id": "IE-CG2030",
+     "title": "Connecting Government 2030 - A Digital and ICT Strategy for Ireland's Public Service (2022)",
+     "citation": "Government of Ireland, 2022",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSS%20Country%20Intelligence%20Report%20Ireland%202024_0.pdf",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/ie/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/ie.json"
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "categories": [
+    "A"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Italy has the most explicit statutory pre-procurement software duty in the sample: Art. 68 CAD requires every public administration to acquire software only after a technical-economic comparison of six solution types (including reuse and free/open-source software), and permits proprietary licences only if that comparison reasonedly shows no adequate public-sector or open-source solution exists. Art. 69 CAD adds a publication/reuse duty for publicly commissioned code. AgID guidelines turn this into a phased procedure, with Developers Italia as the search catalogue. Enforcement relies on general digital-transition oversight rather than a dedicated approval body, and published case law or audits were not found.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "IT-CAD-68",
+     "title": "Codice dell'Amministrazione Digitale, Art. 68 (Analisi comparativa delle soluzioni)",
+     "citation": "D.Lgs. 7 March 2005, n. 82, Art. 68 (as amended by D.Lgs. 179/2016 and D.Lgs. 217/2017)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "official_language": "it"
+    },
+    {
+     "id": "IT-CAD-69",
+     "title": "Codice dell'Amministrazione Digitale, Art. 69 (Riuso delle soluzioni e standard aperti)",
+     "citation": "D.Lgs. 7 March 2005, n. 82, Art. 69",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+     "official_language": "it"
+    },
+    {
+     "id": "IT-AGID-LG",
+     "title": "Linee guida su acquisizione e riuso di software per le pubbliche amministrazioni (AgID)",
+     "citation": "AgID guidelines implementing Arts. 68 and 69 CAD (adoption act and date to be confirmed)",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/valutazione-comparativa.html",
+     "official_language": "it"
+    },
+    {
+     "id": "IT-AGID-ALL-E",
+     "title": "Allegato E - Tabella sinottica degli elementi necessari al percorso decisionale",
+     "citation": "Annex E to the AgID guidelines",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/attachments/allegato-e-tabella-sinottica-degli-elementi-necessari-al-percorso-decisionale.html",
+     "official_language": "it"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/it/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/it.json"
+  },
+  {
+   "code": "LV",
+   "name": "Latvia",
+   "categories": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Latvia has two layers. The Public Procurement Law (Publisko iepirkumu likums, PIL) makes pre-procurement consultation voluntary (§ 18(2)), but a qualifying consultation under § 18(2.1) avoids mandatory suspension of a procedure that receives a single tender (§ 41(12)). More importantly for software, Cabinet Regulation No. 581 of 22 September 2026 (published 1 October 2026) requires that ICT development activities above EUR 140,000 are registered in VIRSIS, justified with alternatives (including COTS / open source and reuse of existing public-sector software and shared services) and approved by VARAM before the procurement procedure may start (pt 49). The existing matrix row covers only the PIL layer.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "LV-MK-581",
+     "title": "Cabinet Regulation No. 581 'Valsts digitālās pārvaldes informācijas un komunikācijas tehnoloģiju resursu attīstības kārtība' (Procedure for development of ICT resources of state digital governance)",
+     "citation": "Ministru kabineta 2026. gada 22. septembra noteikumi Nr. 581, Latvijas Vēstnesis 1.10.2026, Nr. 189 (2026/189.20)",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.vestnesis.lv/op/2026/189.20",
+     "official_language": "lv"
+    },
+    {
+     "id": "LV-PIL",
+     "title": "Publisko iepirkumu likums (Public Procurement Law), Sections 18 and 41",
+     "citation": "Publisko iepirkumu likums, likumi.lv English consolidated text (amendments to 14 May 2026, in force 9 June 2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://likumi.lv/ta/en/en/id/287760",
+     "official_language": "en"
+    },
+    {
+     "id": "LV-VSIL",
+     "title": "Valsts informācijas sistēmu likums (State Information Systems Law), Arts. 4-5",
+     "citation": "Valsts informācijas sistēmu likums, 02.05.2002, likumi.lv",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://likumi.lv/ta/id/62324",
+     "official_language": "lv"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/lv/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/lv.json"
+  },
+  {
+   "code": "LT",
+   "name": "Lithuania",
+   "categories": [
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Lithuania's Public Procurement Law (Viešųjų pirkimų įstatymas, VPĮ) Art. 27(1)(1) allows consultations with experts, authorities and market participants, and, as amended with effect from 1 January 2022, makes market consultation mandatory for an advertised, non-low-value purchase when the last comparable advertised, non-low-value purchase in the previous 12 months received no or only one suitable application or tender. This confirms the existing matrix row, but only through secondary consolidated texts: the official e-TAR/e-seimas and VPT pages blocked automated access. Software-specific rules sit outside procurement law (state information resources law, SDSA lifecycle methodology that reportedly prioritises open source) and were identified only through secondary sources.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "LT-VPI-27",
+     "title": "Viešųjų pirkimų įstatymas (Law on Public Procurement), Art. 27 'Pasirengimas pirkimui' (Preparation for procurement)",
+     "citation": "Lietuvos Respublikos viešųjų pirkimų įstatymas, consolidated; Art. 27 amended by Laws No. XIII-2158 (30.05.2019) and No. XIV-545 (30.09.2021, from 2022-01-01); part 5 repealed by Law No. XIV-954 (17.03.2022)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.infolex.lt/ta/40606:str27",
+     "official_language": "lt"
+    },
+    {
+     "id": "LT-VPT-GUIDE",
+     "title": "VPT guidance 'Privaloma rinkos konsultacija: kaip skaičiuoti 12 mėnesių' and 'Art. 27 straipsnis. Pasirengimas pirkimui'",
+     "citation": "Viešųjų pirkimų tarnyba (VPT), help-centre articles",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://klausk.vpt.lt/hc/lt/articles/4426834638226-Privaloma-rinkos-konsultacija-kaip-skai%C4%8Diuoti-12-m%C4%97nesi%C5%B3",
+     "official_language": "lt"
+    },
+    {
+     "id": "LT-VIIV",
+     "title": "Valstybės informacinių išteklių valdymo įstatymas (Law on Management of State Information Resources)",
+     "citation": "Law No. XI-1807 of 15.12.2011, consolidated (2026-01-01 version listed on e-seimas per search results)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/TAIS.432270/",
+     "official_language": "lt"
+    },
+    {
+     "id": "LT-SDSA-METH",
+     "title": "State Digital Solutions Agency methodology for lifecycle management of public information systems (2024), as described by OSOR",
+     "citation": "Valstybės skaitmeninių sprendimų agentūra (VSSA), 2024; reported in OSOR Lithuania factsheet (30 May 2025)",
+     "type": "guideline",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/OSOR%20Lithuania%20factsheet_0.pdf",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/lt/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/lt.json"
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "categories": [
+    "B",
+    "E"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "No Luxembourg rule requiring a software comparison, reuse check or open-source priority before procurement was identified; this is a research gap, not a negative finding. The public procurement law of 8 April 2018 transposes the general rules (optional prior market consultation, Art. 26; technical specifications by regulation, Art. 36). Open source appears in policy: the 2019 interoperability framework and, per the 2026-2030 digital government strategy, the state GovCloud relies largely on open-source components.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "LU-LOI-2018-MP",
+     "title": "Loi du 8 avril 2018 sur les marchés publics, Arts. 26 and 36",
+     "citation": "Mémorial A - N° 243 du 8 avril 2018 (text read in a university-hosted copy of the official PDF; legilux page itself did not render for retrieval)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://legilux.public.lu/eli/etat/leg/loi/2018/04/08/a243/jo",
+     "official_language": "fr"
+    },
+    {
+     "id": "LU-STRAT-2026",
+     "title": "Stratégie Gouvernement numérique 2026-2030",
+     "citation": "Ministère de la Digitalisation / CTIE (document of the Conseil de gouvernement; adoption date not verified from the document)",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://mindigital.gouvernement.lu/dam-assets/publications/document-de-reference/strategie-gouvernement-numerique-2026-2030/strategie-gouvernement-numrique-2026-2030-.pdf",
+     "official_language": "fr"
+    },
+    {
+     "id": "LU-OSOR-2025",
+     "title": "OSOR factsheet Luxembourg 2025",
+     "citation": "European Commission, Open Source Observatory, 2025",
+     "type": "other",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/osor-factsheet-lu-2025_0.pdf",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/lu/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/lu.json"
+  },
+  {
+   "code": "MT",
+   "name": "Malta",
+   "categories": [
+    "A",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Malta has a dedicated government ICT policy on open source: MITA's GMICT P 0097 Open Source Software Policy (version 3.0, effective 18 July 2019) expects Public Administration bodies to actively consider and pursue OSS that is cost-effective and non-disruptive and to promote reuse. It is a policy issued under the GMICT framework, not a statute, and the PDF could not be opened in this run, so the reuse and justification clauses of the existing entry are unverified. The Public Procurement Regulations (S.L. 601.03) transpose Directive 2014/24/EU without a specific OSS rule found.",
+   "check": "uncertain",
+   "instruments": [
+    {
+     "id": "MT-GMICT-P0097",
+     "title": "GMICT P 0097 Open Source Software Policy, v3.0",
+     "citation": "MITA, Government of Malta ICT Policies framework (GMICT), effective 18 July 2019",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
+     "official_language": "en"
+    },
+    {
+     "id": "MT-SL601.03",
+     "title": "Public Procurement Regulations (transposing Directive 2014/24/EU)",
+     "citation": "S.L. 601.03 (L.N. 352 of 2016, as amended, e.g. L.N. 196 of 2020)",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://legislation.mt/eli/sl/601.3/eng",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 4,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/mt/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/mt.json"
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "categories": [
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "The Dutch rule that is binding on central government is the 'pas toe of leg uit' (comply or explain) policy on open standards: relevant standards on the Forum Standaardisatie list must be used for ICT purchases from EUR 50,000 unless a valid reason is given in the annual report. For central government it follows from the Instructie Rijksdienst; for municipalities, provinces and water boards from administrative agreements; for others it is strong advice. The government-wide 'open (source), tenzij' principle (Kamerbrief 17 April 2020) concerns releasing source code and was not read in primary text. No mandatory open-source comparison before procurement was identified.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "NL-FS-LIJST",
+     "title": "Lijst open standaarden (pas toe of leg uit), Forum Standaardisatie",
+     "citation": "Forum Standaardisatie list, published 24 June 2022",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://www.forumstandaardisatie.nl/publicaties/lijst-verplichte-open-standaarden",
+     "official_language": "nl"
+    },
+    {
+     "id": "NL-FS-HANDREIKING",
+     "title": "Handreiking open standaarden bij aanschaf ICT (Handreiking inkoop 2021)",
+     "citation": "Forum Standaardisatie, last updated 17 July 2023",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.forumstandaardisatie.nl/publicaties/handreiking-inkoop-2021",
+     "official_language": "nl"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/nl/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/nl.json"
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "categories": [
+    "B",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Poland has two separate gates. For classical above-EU-threshold procurement, Pzp Art. 83 obliges the contracting authority to carry out an analiza potrzeb i wymagań before starting the procedure, covering own resources, alternative means and variants, cost, lots, risks and (since the 2026 text) ways to raise competition. Separately, the informatyzacja act makes a positive opinion of the Komitet do spraw Cyfryzacji on the założenia of larger IT undertakings (over PLN 5m, or any value if EU-funded; PLN 15m for infrastructure) a necessary condition for carrying them out and for public financing. Neither provision contains a software-specific reuse or open-source priority rule; KRI imposes technological neutrality and interoperability.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "PL-PZP-83",
+     "title": "Prawo zamówień publicznych, Art. 83 (analysis of needs and requirements), Art. 84 (preliminary market consultation), Arts. 99-101 (description of the subject matter)",
+     "citation": "Ustawa z dnia 11 września 2019 r.; consolidated text Dz.U. 2026 poz. 793 (Obwieszczenie Marszałka Sejmu of 27 May 2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://eli.gov.pl/api/acts/DU/2026/793/text/T/D20260793L.pdf",
+     "official_language": "pl"
+    },
+    {
+     "id": "PL-INF-17A",
+     "title": "Ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne, Arts. 3(6), 13, 17a-17c",
+     "citation": "Ustawa z dnia 17 lutego 2005 r.; consolidated text Dz.U. 2026 poz. 1241 (Obwieszczenie Marszałka Sejmu of 1 September 2026)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1241/text/T/D20261241L.pdf",
+     "official_language": "pl"
+    },
+    {
+     "id": "PL-KRI-2024",
+     "title": "Rozporządzenie Rady Ministrów w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych",
+     "citation": "Dz.U. 2024 poz. 773 (of 21 May 2024)",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://eli.gov.pl/api/acts/DU/2024/773/text.html",
+     "official_language": "pl"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/pl/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/pl.json"
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "categories": [
+    "A",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Portugal operates a binding prior-opinion regime for state ICT procurement: DL 107/2012 (as amended, latest by DL 33/2026, in force 1 May 2026) requires contracting bodies to notify the digital agency (now ARTE, I.P., formerly AMA) before starting an ICT procurement; ARTE decides whether to issue a binding parecer prévio, which may carry conditions, and contracts concluded without the notification or a positive opinion are null. Software licences carry a free/open-source and total-cost assessment. DL 177/2026 (in force 1 October 2026) revises the Public Contracts Code and adds, among other things, an optional pre-procurement test period for IT systems (Art. 35-C CCP).",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "PT-DL33-2026",
+     "title": "Decreto-Lei n.º 33/2026 (fourth amendment to DL 107/2012)",
+     "citation": "Decreto-Lei n.º 33/2026, de 11 de fevereiro (DR 1.ª série, n.º 29)",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://files.diariodarepublica.pt/1s/2026/02/02900/0000200006.pdf",
+     "official_language": "pt"
+    },
+    {
+     "id": "PT-DL107-2012",
+     "title": "Decreto-Lei n.º 107/2012, original text",
+     "citation": "Decreto-Lei n.º 107/2012, de 18 de maio (DR 1.ª série, n.º 97)",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2012/05/09700.pdf",
+     "official_language": "pt"
+    },
+    {
+     "id": "PT-DL107-CONSOL",
+     "title": "Decreto-Lei n.º 107/2012, consolidated text (DRE)",
+     "citation": "Decreto-Lei n.º 107/2012, de 18 de maio, current consolidated version",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-58765283",
+     "official_language": "pt"
+    },
+    {
+     "id": "PT-DL177-2026",
+     "title": "Decreto-Lei n.º 177/2026 (revision of the Código dos Contratos Públicos)",
+     "citation": "Decreto-Lei n.º 177/2026, de 4 de setembro (DR 1.ª série, n.º 172)",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/09/17200.pdf",
+     "official_language": "pt"
+    }
+   ],
+   "open_questions": 6,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/pt/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/pt.json"
+  },
+  {
+   "code": "RO",
+   "name": "Romania",
+   "categories": [
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "Romania has no general rule requiring a comparative assessment or open-source priority before buying software. Its main pre-procurement control is the mandatory opinion (aviz) of the Comitetul Tehnico-Economic pentru Societatea Informațională (CTE) at ADR for projects with an IT component above 5 million lei excl. VAT, plus interoperability duties under Law 242/2022. Only Law 242/2022 and the ADR CTE page were read directly; HG 941/2013, HG 824/2023, Law 98/2016 and any 2025 governance act were not opened.",
+   "check": "uncertain",
+   "instruments": [
+    {
+     "id": "RO-L242-2022",
+     "title": "Law on data exchange between IT systems and the National Interoperability Platform (Legea 242/2022)",
+     "citation": "Legea nr. 242 din 20 iulie 2022, M.Of. nr. 752 of 27 July 2022",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257856",
+     "official_language": "ro"
+    },
+    {
+     "id": "RO-HG941-2013",
+     "title": "Government Decision on organisation and functioning of the CTE, as amended (HG 941/2013, amended by HG 824/2023)",
+     "citation": "Hotărârea Guvernului nr. 941/2013; HG 824/2023 (amendment cited by press, not opened)",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.adr.gov.ro/cte",
+     "official_language": "ro"
+    },
+    {
+     "id": "RO-ADR-CTE",
+     "title": "ADR page on the CTE: submission requirements and annexes",
+     "citation": "Autoritatea pentru Digitalizarea României, adr.gov.ro/cte",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.adr.gov.ro/cte",
+     "official_language": "ro"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/ro/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/ro.json"
+  },
+  {
+   "code": "SK",
+   "name": "Slovakia",
+   "categories": [
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Under Act 95/2019 Z. z. §15, every public IT owner (správca) must justify the chosen solution of a large project against the possible alternatives, justify the procurement and implementation approach in terms of value for money and publish this, and must submit a large project to the orgán vedenia (the Ministry of Investments, Regional Development and Informatisation, MIRRI) for assessment and approval before implementation starts; breach carries fines of up to EUR 250,000. §15 also fixes mandatory contract terms on licences and source code and requires a check of reusing existing IT. A large project is one above EUR 1m under the 2023 implementing decree.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "SK-95-2019-15",
+     "title": "Zákon o informačných technológiách vo verejnej správe, §§5, 11, 15, 17, 29",
+     "citation": "Zákon č. 95/2019 Z. z., consolidated version effective 30 April 2026 to 31 December 2026",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://static.slov-lex.sk/static/SK/ZZ/2019/95/20260430.print.html",
+     "official_language": "sk"
+    },
+    {
+     "id": "SK-401-2023",
+     "title": "Vyhláška o riadení projektov a zmenových požiadaviek v prevádzke informačných technológií verejnej správy",
+     "citation": "Vyhláška MIRRI č. 401/2023 Z. z. (effective 15 November 2023; amended by 46/2025 Z. z.)",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://static.slov-lex.sk/static/SK/ZZ/2023/401/20231115.html",
+     "official_language": "sk"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/sk/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/sk.json"
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "categories": [
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "low",
+   "last_verified": "2026-12-05",
+   "summary": "No Slovenian statute requiring a comparative software assessment, reuse check or open-source priority was identified. Two things were found beyond the OSOR report: (1) an administrative prior-opinion mechanism, the Svet IT working group of the ministry responsible for digital transformation (now merged into the Ministry of the Interior and Public Administration), which reviews state-administration IT projects and procurements at or above the ZJN-3 Art. 21 threshold before they start; (2) soft-law policy: the 2017 MJU Smernice za javno naročanje informacijskih rešitev (open standards, vendor lock-in, source code ownership) and the Strategija digitalnih javnih storitev 2030 (open standards and open-source solutions 'wherever possible'). ZJN-3 Art. 64 provides the general preliminary market check. The primary law was read from an unofficial consolidated text because the Uradni list server was not reachable.",
+   "check": "corrected",
+   "instruments": [
+    {
+     "id": "SI-ZJN3-64",
+     "title": "Zakon o javnem naročanju (ZJN-3), Arts. 21, 64, 65, 68",
+     "citation": "ZJN-3, Uradni list RS, No. 91/2015, as amended by ZJN-3A (14/18), ZJN-3B (121/21), ZJN-3C (10/22), ZJN-3D (88/23) and others (unofficial consolidated text NPB8)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://pisrs.si/api/datoteke/integracije/388091116",
+     "official_language": "sl"
+    },
+    {
+     "id": "SI-SVETIT-2026",
+     "title": "Svet IT (Delovna skupina za področje razvoja informatike v državni upravi): founding decision and procedure",
+     "citation": "Sklep o ustanovitvi Delovne skupine za področje razvoja informatike v državni upravi (Svet IT), No. 382-39/2026-3150-1, 2 February 2026 (Ministrstvo za digitalno preobrazbo); successor to the Svet za razvoj informatike (Odlok, Uradni list RS 26/22)",
+     "type": "decree",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.gov.si/assets/ministrstva/MDP/DRDRPE/DI/Svet-IT/MDP-Nova-delovna-skupina/Sklep_DS_svetIT.pdf",
+     "official_language": "sl"
+    },
+    {
+     "id": "SI-SVETIT-PAGE",
+     "title": "Svet za razvoj informatike (Svet IT): role and submission obligation (government web page)",
+     "citation": "gov.si, 'Svet za razvoj informatike', consulted 2026-12-05 (page undated)",
+     "type": "guideline",
+     "binding": "binding-central-only",
+     "status": "in-force",
+     "url": "https://www.gov.si/zbirke/delovna-telesa/svet-za-razvoj-informatike/",
+     "official_language": "sl"
+    },
+    {
+     "id": "SI-SMERNICE-2017",
+     "title": "Smernice za javno naročanje informacijskih rešitev (MJU, with GZS, Združenje nabavnikov Slovenije and FURS), Sections 2.4.4, 2.5, 3.1",
+     "citation": "Ministrstvo za javno upravo, January 2017",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.gov.si/assets/ministrstva/MDP/DI/Smernice_JN_IT-v2.pdf.pdf",
+     "official_language": "sl"
+    },
+    {
+     "id": "SI-SDJS-2030",
+     "title": "Strategija digitalnih javnih storitev 2030",
+     "citation": "Ministrstvo za javno upravo, 2023, ISBN 978-961-6651-22-6",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://www.gov.si/assets/ministrstva/MDP/Dokumenti/Strategija_digitalnih_javnih_storitev_2030-1.pdf",
+     "official_language": "sl"
+    }
+   ],
+   "open_questions": 6,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/si/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/si.json"
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "categories": [
+    "A"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "Spain imposes a statutory reuse-first duty: before acquiring, developing or maintaining an application, every public administration must consult the State general directory of reusable applications (the Centro de Transferencia de Tecnología, CTT) and must use an available full or partial solution unless non-reuse is justified in efficiency terms. RD 203/2021 requires the result of the consultation to be recorded in the contracting file. No general open-source-first or comparative-assessment duty was identified; open-source status is a declaration option for applications the administration owns.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "ES-L40-157",
+     "title": "Ley 40/2015, Art. 157 (Reutilización de sistemas y aplicaciones de propiedad de la Administración) and Art. 158",
+     "citation": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.boe.es/eli/es/l/2015/10/01/40",
+     "official_language": "es"
+    },
+    {
+     "id": "ES-RD203-64",
+     "title": "Real Decreto 203/2021, Arts. 64 and 17 (reutilización; directorios), and amendments to ENI (RD 4/2010) Arts. 16-17",
+     "citation": "Real Decreto 203/2021, de 30 de marzo, Reglamento de actuación y funcionamiento del sector público por medios electrónicos",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+     "official_language": "es"
+    },
+    {
+     "id": "ES-L9-115",
+     "title": "Ley 9/2017, de Contratos del Sector Público, Arts. 115 and 126",
+     "citation": "Ley 9/2017, de 8 de noviembre",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.boe.es/eli/es/l/2017/11/08/9",
+     "official_language": "es"
+    }
+   ],
+   "open_questions": 5,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/es/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/es.json"
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "categories": [
+    "E"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "No Swedish statute or ordinance requiring a comparative assessment, reuse check, open-source priority or prior approval before acquiring software was identified; this is a research gap, not a finding that none exists. The Public Procurement Act (2016:1145) contains only the generic Directive 2014/24/EU rules read: a rule on suppliers involved in preparation (4 kap. 8 §) and technical-specification rules (9 kap. 1-7 §§); a provision on preliminary market consultation was not located and needs re-checking. Open-source preference exists only as agency-level policy: Digg's own guideline for open software (decided 7 April 2026) binds Digg alone, and Upphandlingsmyndigheten answers on open source are non-binding guidance. The Swedish National Audit Office (Riksrevisionen) report RiR 2025:8 on strategic state digitalisation projects recommends reuse of existing building blocks but is not an open-source audit.",
+   "check": "confirmed",
+   "instruments": [
+    {
+     "id": "SE-LOU-2016-1145",
+     "title": "Public Procurement Act (LOU), 4 kap. 1-2, 8 §§; 9 kap. 1-7 §§",
+     "citation": "Lag (2016:1145) om offentlig upphandling (Riksdag consolidated text; header states amended up to SFS 2026:1979)",
+     "type": "statute",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20161145-om-offentlig-upphandling_sfs-2016-1145/",
+     "official_language": "sv"
+    },
+    {
+     "id": "SE-DIGG-OSS-2026",
+     "title": "Digg: Riktlinje för öppen programvara (internal guideline of the Agency for Digital Government)",
+     "citation": "Myndigheten för digital förvaltning (Digg), Riktlinje för öppen programvara, decided 2026-04-07 by the Director-General (diary no. 2026-02797), valid until 2029-03-06; implements Digg's Policy för öppen programvara",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.digg.se/download/18.7069295d19e7ac21c04747/1780485362831/Riktlinje%20f%C3%B6r%20%C3%B6ppen%20programvara.pdf",
+     "official_language": "sv"
+    },
+    {
+     "id": "SE-UHM-OSS-QA",
+     "title": "Upphandlingsmyndigheten (National Agency for Public Procurement) Q&A on open source: duty to procure and proportionality of an anti-open-source requirement",
+     "citation": "Upphandlingsmyndigheten, Frågeportalen, 'Omfattas öppen källkod av upphandlingsplikt?' (published 20.5.2022, updated 18.8.2025) and 'Får en upphandlande organisation hindra användningen av öppen källkod i upphandling?' (answer 15.6.2022, updated 18.8.2025)",
+     "type": "guideline",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.upphandlingsmyndigheten.se/frageportalen/2616941/omfattas-oppen-kallkod-av-upphandlingsplikt/",
+     "official_language": "sv"
+    },
+    {
+     "id": "SE-RIR-2025-8",
+     "title": "Riksrevisionen audit: state strategic digitalisation projects",
+     "citation": "Riksrevisionen, RiR 2025:8 'Statliga strategiska digitaliseringsprojekt - stora gemensamma utmaningar' (PDF created 27.4.2025); government response in skrivelse 2025/26:33 (not opened)",
+     "type": "audit",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://www.riksrevisionen.se/download/18.572f3faf1966b8b95936aea/1746452855623/RiR-2025-8-rapport.pdf",
+     "official_language": "sv"
+    },
+    {
+     "id": "SE-DIGG-TRANSFER",
+     "title": "Government assignment to Digg to prepare transfer of certain tasks to Upphandlingsmyndigheten",
+     "citation": "Regeringen, Uppdrag till Myndigheten för digital förvaltning att förbereda en överföring av vissa uppgifter till Upphandlingsmyndigheten, Fi2025/01826, published 16.12.2025",
+     "type": "decree",
+     "binding": "policy",
+     "status": "pending",
+     "url": "https://regeringen.se/regeringsuppdrag/2025/12/uppdrag-till-myndigheten-for-digital-forvaltning-att-forbereda-en-overforing-av-vissa-uppgifter-till-upphandlingsmyndigheten/",
+     "official_language": "sv"
+    }
+   ],
+   "open_questions": 7,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/se/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/se.json"
+  },
+  {
+   "code": "EU",
+   "name": "European Union (institutions, bodies and agencies as buyers)",
+   "categories": [
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "agent-draft",
+   "confidence": "medium",
+   "last_verified": "2026-12-05",
+   "summary": "EU institutions buying software are bound by the Financial Regulation (EU, Euratom) 2024/2509, which requires maximum competition, non-discriminatory technical specifications and allows (does not require) preliminary market consultation; it contains no software-specific comparative assessment or open-source priority. The only binding open-source preference found is Art. 4(6) of the Interoperable Europe Act (Reg. 2024/903), limited to interoperability solutions supporting trans-European digital public services. Commission-internal reuse-first and open-source orientation rests on policy (Digital Strategy C(2022) 4388, Open Source Strategy 2020-2023) and, since 3 June 2026, on the non-binding Communication COM(2026) 503, which announces but does not yet create new procurement or investment-approval rules.",
+   "check": "uncertain",
+   "instruments": [
+    {
+     "id": "EU-FR-2024-2509",
+     "title": "Financial Regulation (recast), Title VII (Arts. 163-182) and Annex I points 15 and 17",
+     "citation": "Regulation (EU, Euratom) 2024/2509 of 23 September 2024 on the financial rules applicable to the general budget of the Union, OJ L, 26.9.2024",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/2509/oj",
+     "official_language": "es"
+    },
+    {
+     "id": "EU-IEA-2024-903",
+     "title": "Interoperable Europe Act, Arts. 3, 4, 9, 13 and Art. 8(4)",
+     "citation": "Regulation (EU) 2024/903 of 13 March 2024, OJ L, 22.3.2024",
+     "type": "regulation",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/903/oj",
+     "official_language": "es"
+    },
+    {
+     "id": "EU-COM-2026-503",
+     "title": "Communication on European Tech Sovereignty, accompanied by an EU Open Source Strategy (section 4.3)",
+     "citation": "COM(2026) 503 final, Brussels, 3.6.2026",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0503",
+     "official_language": "en"
+    },
+    {
+     "id": "EU-DEC-2021-8759",
+     "title": "Commission Decision on the open source licensing and reuse of Commission software",
+     "citation": "Commission Decision of 8 December 2021, C(2021) 8759, OJ C 495 I, 9.12.2021, p. 1 (2021/C 495 I/01)",
+     "type": "decree",
+     "binding": "binding",
+     "status": "in-force",
+     "url": "https://www.boe.es/doue/2021/495/Y00001-00005.pdf",
+     "official_language": "es"
+    },
+    {
+     "id": "EU-OSS-2020",
+     "title": "Open Source Software Strategy 2020-2023, 'Think Open'",
+     "citation": "Communication to the Commission C(2020) 7149 final, 21 October 2020",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/informatics/open-source-software-strategy_en",
+     "official_language": "en"
+    },
+    {
+     "id": "EU-DIGSTRAT-2022",
+     "title": "European Commission Digital Strategy: Next generation digital Commission (IT investment governance, reuse-first)",
+     "citation": "Communication to the Commission C(2022) 4388 final, 30 June 2022",
+     "type": "policy",
+     "binding": "policy",
+     "status": "in-force",
+     "url": "https://commission.europa.eu/system/files/2022-06/c_2022_4388_1_de_act.pdf",
+     "official_language": "de"
+    },
+    {
+     "id": "EU-ITGOV-WEB",
+     "title": "Commission information technology governance (DIGIT web page)",
+     "citation": "European Commission, Directorate-General for Digital Services (DIGIT), 'Information technology governance'",
+     "type": "other",
+     "binding": "soft-law",
+     "status": "in-force",
+     "url": "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/informatics/it-governance_en",
+     "official_language": "en"
+    }
+   ],
+   "open_questions": 8,
+   "url": "https://hermescenter.github.io/opensource1st/en/country/eu/",
+   "json": "https://hermescenter.github.io/opensource1st/api/countries/eu.json"
+  }
+ ]
+}
