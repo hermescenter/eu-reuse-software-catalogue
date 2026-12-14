@@ -6,6 +6,7 @@
   "nl-oss-register": 3238,
   "code-europa-eu": 2305,
   "nl-opencatalogi": 1611,
+  "eu-oss-catalogue": 1286,
   "fr-comptoir": 816,
   "fr-sill": 672,
   "it-developers-italia": 648,
@@ -68,6 +69,7 @@
   "pt-fccn": "2026-12-13",
   "it-consiglio-puglia-gitlab": "2026-12-13",
   "it-developers-italia": "2026-12-13",
+  "eu-oss-catalogue": "2026-12-13",
   "nl-oss-register": "2026-12-13",
   "gr-grnet": "2026-12-13",
   "mt-govmt-mita": "2026-12-13",
@@ -108,25 +110,26 @@
   "de-opencode": "2026-12-13",
   "pt-dgt": "2026-12-13"
  },
- "n_listings": 36234,
- "n_software": 34668,
+ "n_listings": 37520,
+ "n_software": 34820,
  "software_by_n_catalogues": {
-  "1": 33376,
-  "2": 1179,
-  "3": 99,
-  "4": 8,
+  "1": 32627,
+  "2": 1874,
+  "3": 286,
+  "4": 24,
   "5": 4,
-  "6": 2
+  "6": 3,
+  "7": 2
  },
- "listings_with_repo": 35797,
+ "listings_with_repo": 37083,
  "merge_methods": {
-  "repo-url": 36029,
-  "publiccode url/alias": 26,
+  "repo-url": 37310,
+  "publiccode url/alias": 31,
   "catalogue cross-link": 120,
   "repo-url (Forgejo mirror original_url)": 59
  },
  "relation_types": {
-  "fork (confirmed)": 1023,
+  "fork (confirmed)": 1085,
   "variant (confirmed)": 86,
   "depends-on (confirmed)": 771,
   "component-of (confirmed)": 101,
@@ -134,65 +137,65 @@
   "distribution (confirmed)": 12,
   "successor-of (confirmed)": 1,
   "mirror (candidate)": 87,
-  "same (candidate)": 3656,
-  "same-name-different-software (candidate)": 61
+  "same (candidate)": 3694,
+  "same-name-different-software (candidate)": 70
  },
  "listing_relations": {
-  "same": 36175,
+  "same": 37461,
   "mirror": 59
  },
  "diff_types": {
-  "enrichment": 3359,
-  "scope": 512,
-  "conflict": 1833,
-  "stale": 1133,
+  "enrichment": 8783,
+  "scope": 704,
+  "stale": 1226,
+  "conflict": 2582,
   "error": 499
  },
  "diff_fields": {
-  "licence/enrichment": 366,
-  "version/enrichment": 620,
-  "repo_url/scope": 108,
-  "platforms/enrichment": 547,
-  "languages/enrichment": 258,
-  "metadata_format/enrichment": 361,
-  "repo_url/conflict": 1184,
-  "status/stale": 114,
+  "version/enrichment": 1180,
+  "categories/enrichment": 1036,
+  "name/scope": 563,
+  "platforms/enrichment": 1247,
+  "languages/enrichment": 1077,
+  "metadata_format/enrichment": 1176,
+  "licence/enrichment": 995,
+  "description/enrichment": 1194,
+  "repo_url/scope": 140,
+  "version/stale": 125,
+  "maintainer/enrichment": 839,
+  "languages/conflict": 558,
+  "categories/conflict": 105,
+  "repo_url/conflict": 1209,
+  "status/conflict": 57,
+  "status/stale": 120,
   "repo_url/error": 499,
-  "licence/conflict": 320,
-  "version/stale": 38,
-  "categories/enrichment": 450,
-  "platforms/conflict": 11,
-  "maintainer/enrichment": 37,
-  "repo_url/enrichment": 37,
+  "licence/conflict": 395,
+  "platforms/conflict": 25,
+  "repo_url/enrichment": 39,
   "last_update/stale": 981,
-  "description/enrichment": 683,
   "maintainer/conflict": 177,
-  "categories/conflict": 57,
-  "status/conflict": 22,
-  "name/scope": 403,
-  "languages/conflict": 7,
-  "maintenance_type/conflict": 55,
+  "maintenance_type/conflict": 56,
   "maintainer/scope": 1
  },
  "status": {
-  "maintained-by-community": 77,
+  "maintained-by-community": 233,
+  "unmaintained": 18972,
   "active": 13580,
-  "unmaintained": 18976,
   "archived": 2035
  },
  "countries": {
   "FR": 19067,
-  "NL": 4460,
-  "DE": 3770,
-  "EU": 2305,
-  "IT": 1105,
-  "BE": 771,
+  "NL": 4461,
+  "DE": 3879,
+  "EU": 2335,
+  "IT": 1107,
+  "BE": 779,
   "EE": 653,
   "GR": 651,
   "SE": 641,
   "PT": 264,
   "BG": 200,
-  "FI": 117,
+  "FI": 118,
   "HR": 87,
   "DK": 82,
   "GB": 72,
@@ -202,9 +205,10 @@
   "CZ": 29,
   "SK": 28,
   "MT": 8,
-  "PL": 3
+  "PL": 3,
+  "IE": 2
  },
- "with_taxonomy": 1913,
+ "with_taxonomy": 2460,
  "with_sectors": 544,
  "duplicates_in_catalogue": {
   "it-developers-italia": 18,
@@ -214,48 +218,48 @@
   "nl-oss-register": 3,
   "fr-code-gouv": 1
  },
- "renames": 245,
+ "renames": 247,
  "declared_mirrors": 111,
  "cross_links": 738,
  "microsoft_365_by_product": {
-  "Microsoft Clipchamp": {
-   "any_basis": 167,
-   "sill_direct": 2
-  },
   "Microsoft Teams": {
-   "any_basis": 134,
+   "any_basis": 283,
    "sill_direct": 3
   },
+  "Microsoft Clipchamp": {
+   "any_basis": 189,
+   "sill_direct": 2
+  },
   "Microsoft Access": {
-   "any_basis": 125,
+   "any_basis": 174,
    "sill_direct": 2
   },
   "Microsoft Word": {
-   "any_basis": 124,
+   "any_basis": 173,
    "sill_direct": 3
   },
   "Microsoft Excel": {
-   "any_basis": 124,
-   "sill_direct": 3
-  },
-  "Microsoft 365 / Microsoft Office (kontorpakke)": {
-   "any_basis": 53,
-   "sill_direct": 0
-  },
-  "Microsoft Office": {
-   "any_basis": 53,
-   "sill_direct": 4
-  },
-  "Microsoft PowerPoint": {
-   "any_basis": 53,
-   "sill_direct": 2
-  },
-  "Microsoft Project": {
-   "any_basis": 45,
+   "any_basis": 173,
    "sill_direct": 3
   },
   "Microsoft OneNote": {
-   "any_basis": 36,
+   "any_basis": 106,
+   "sill_direct": 2
+  },
+  "Microsoft Project": {
+   "any_basis": 103,
+   "sill_direct": 3
+  },
+  "Microsoft 365 / Microsoft Office (kontorpakke)": {
+   "any_basis": 102,
+   "sill_direct": 0
+  },
+  "Microsoft Office": {
+   "any_basis": 102,
+   "sill_direct": 4
+  },
+  "Microsoft PowerPoint": {
+   "any_basis": 102,
    "sill_direct": 2
   },
   "Microsoft SharePoint": {
@@ -272,46 +276,46 @@
   }
  },
  "substitutes_top": {
-  "Dataiku": 206,
-  "GraphPad Prism": 206,
-  "LabVIEW": 206,
-  "MATLAB": 206,
-  "SAS": 206,
-  "Stata": 206,
-  "Tableau": 206,
-  "ACDSee": 167,
-  "Adobe After Effects": 167,
-  "Adobe Illustrator": 167,
-  "Adobe Lightroom": 167,
-  "Adobe Photoshop": 167,
-  "Adobe Photoshop Elements": 167,
-  "Adobe Premiere Elements": 167,
-  "Adobe Premiere Pro": 167,
-  "Adobe XD": 167,
-  "Affinity Photo": 167,
-  "Corel AfterShot Pro": 167,
-  "CorelDRAW": 167,
-  "FastStone Image Viewer": 167,
-  "Figma": 167,
-  "Google Photos": 167,
-  "InVision": 167,
-  "Microsoft Clipchamp": 167,
-  "PaintShop Pro": 167,
-  "Sibelius": 167,
-  "Windows Movie Maker": 167,
-  "Microsoft Teams": 134,
-  "Microsoft Access": 125,
-  "Microsoft Word": 124,
-  "Microsoft Excel": 124,
-  "Sencha Ext JS": 117,
-  "Contentful": 105,
-  "Squarespace": 105,
-  "Webflow": 105,
-  "Microsoft Hyper-V": 98,
-  "Nutanix": 98,
-  "VMware": 98,
-  "VMware ESXi": 98,
-  "VMware Workstation Player": 98
+  "Dataiku": 352,
+  "GraphPad Prism": 352,
+  "LabVIEW": 352,
+  "MATLAB": 352,
+  "SAS": 352,
+  "Stata": 352,
+  "Tableau": 352,
+  "Microsoft Teams": 283,
+  "Sencha Ext JS": 192,
+  "ACDSee": 189,
+  "Adobe After Effects": 189,
+  "Adobe Illustrator": 189,
+  "Adobe Lightroom": 189,
+  "Adobe Photoshop": 189,
+  "Adobe Photoshop Elements": 189,
+  "Adobe Premiere Elements": 189,
+  "Adobe Premiere Pro": 189,
+  "Adobe XD": 189,
+  "Affinity Photo": 189,
+  "Corel AfterShot Pro": 189,
+  "CorelDRAW": 189,
+  "FastStone Image Viewer": 189,
+  "Figma": 189,
+  "Google Photos": 189,
+  "InVision": 189,
+  "Microsoft Clipchamp": 189,
+  "PaintShop Pro": 189,
+  "Sibelius": 189,
+  "Windows Movie Maker": 189,
+  "Atlassian Jira": 174,
+  "Microsoft Access": 174,
+  "Microsoft Word": 173,
+  "Microsoft Excel": 173,
+  "Contentful": 170,
+  "Squarespace": 170,
+  "Webflow": 170,
+  "Microsoft Hyper-V": 109,
+  "Nutanix": 109,
+  "VMware": 109,
+  "VMware ESXi": 109
  },
  "substitutes_direct_top": {
   "Microsoft Windows": 5,
@@ -321,9 +325,9 @@
   "Microsoft Office": 4,
   "VMware": 4,
   "Microsoft Teams": 3,
-  "Microsoft Word": 3,
   "GitHub": 3,
   "Microsoft Project": 3,
+  "Microsoft Word": 3,
   "Atlassian Jira": 3,
   "MATLAB": 3,
   "Microsoft Excel": 3,
@@ -356,13 +360,13 @@
   "Notion": 2
  },
  "alternatives_to_microsoft_365": {
-  "software_any_basis": 476,
+  "software_any_basis": 688,
   "software_direct_sill": 18
  },
  "repo_health": {
-  "checked": 34608,
+  "checked": 34766,
   "result_dc": {
-   "ok": 31979,
+   "ok": 32137,
    "auth-required": 1414,
    "dns-fail": 467,
    "not-found": 238,
@@ -381,19 +385,19 @@
    "http-error-500": 1
   },
   "scope": {
-   "ok": 32199,
-   "auth-required": 1086,
-   "gone": 653,
-   "blocked_everywhere": 630,
+   "ok": 32357,
+   "auth-required": 1087,
+   "gone": 654,
+   "blocked_everywhere": 631,
    "datacenter_blocked": 35,
-   "unknown": 5
+   "unknown": 2
   },
   "result_res": {
-   "auth-required": 1117,
+   "auth-required": 1118,
    "dns-fail": 465,
    "conn-refused": 329,
-   "not-found": 192,
-   "tls-fail": 85,
+   "not-found": 193,
+   "tls-fail": 86,
    "error": 67,
    "http-error-429": 53,
    "ok": 35,
@@ -403,11 +407,12 @@
    "http-error-307": 3,
    "http-error-502": 2,
    "http-error-503": 2,
+   "proxy-error": 2,
    "http-error-402": 1,
    "http-error-500": 1
   },
-  "archived": 1568,
-  "licence_detected": 8922,
+  "archived": 1570,
+  "licence_detected": 9068,
   "datacenter_blocked_hosts": {
    "gitlab.unistra.fr": 32,
    "gitlab.univ-nantes.fr": 3
@@ -416,7 +421,7 @@
    "github.com": 212,
    "gitlab.unistra.fr": 85,
    "gitlab.univ-nantes.fr": 64,
-   "gitlab.in2p3.fr": 42,
+   "gitlab.in2p3.fr": 43,
    "gitlab.univ-lille.fr": 25,
    "gitlab.opencode.de": 22,
    "gitlab.maisondelasimulation.fr": 14,
