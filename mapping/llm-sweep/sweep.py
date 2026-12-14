@@ -39,6 +39,8 @@ class Chat:
         ok = s.wait(f"!!document.querySelector({json.dumps(c['input'])})", 60)
         if re.search(r"sign[_-]?in|login|log-in|auth", t.js("location.href") or "", re.I):
             raise RuntimeError("LOGGED OUT: sign-in page, owner must log in again")  # stop at once, never hammer a login wall
+        if re.search(r"suspended|violation of (user|usage) polic|account (has been )?(banned|restricted)", t.js("document.body.innerText") or "", re.I):
+            raise RuntimeError("SUSPENDED: account warning on the page, stop and tell the owner")
         if not ok: raise RuntimeError("input not found")
         time.sleep(4)
         t.js("(()=>{const b=[...document.querySelectorAll('[role=dialog] button, dialog button')].find(x=>/^(continue|continua|ok|got it|accept|accetta)$/i.test(x.innerText.trim()));if(b)b.click()})()")
