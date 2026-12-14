@@ -1,0 +1,28 @@
+{
+ "about": "Measurable targets of the EU OSS improvement plan (docs/EU-OSS-IMPROVEMENT-PLAN.md). Each metric is recomputed on every site build from mapping/eu-oss/coverage.json, premarket-coverage.json, premarket-schema.json, federation.json and mapping/catalogue-audit/audit.json by scripts/eu_oss.py (function metrics()), and shown with its progress on /en/eu-oss/#targets. Targets are proposals for discussion with the EU OSS team, national catalogue owners and the publiccode.yml Steering Committee, not commitments by them.",
+ "baseline_date": "2026-12-14",
+ "phases": {
+  "1": {"label": "Phase 1: quick wins", "by": "2027-06-30", "summary": "export, change feed, keep the data already read, fix the frozen entries"},
+  "2": {"label": "Phase 2: widen federation", "by": "2027-12-31", "summary": "more providers, Forgejo/Gitea, product-level catalogues, publisher notifications"},
+  "3": {"label": "Phase 3: one EU-wide index", "by": "2028-12-31", "summary": "every national/regional catalogue federated, pre-market capabilities in publiccode.yml and shown"}
+ },
+ "metrics": [
+  {"id": "audit_score", "audience": "portal", "label": "EU OSS Catalogue machine-reusability score (our catalogue audit, 0-100)", "direction": "up", "baseline": 41, "targets": {"1": 60, "2": 75, "3": 85}},
+  {"id": "machine_access", "audience": "portal", "label": "API + bulk export + change feed (audit criteria api, bulk, incremental; 0-6)", "direction": "up", "baseline": 0, "targets": {"1": 4, "2": 6, "3": 6}},
+  {"id": "providers", "audience": "portal", "label": "EU OSS providers (sources it federates)", "direction": "up", "baseline": 13, "targets": {"1": 15, "2": 20, "3": 27}},
+  {"id": "member_states_with_provider", "audience": "national", "label": "EU member states with at least one EU OSS provider", "direction": "up", "baseline": 10, "targets": {"1": 12, "2": 17, "3": 22}},
+  {"id": "catalogues_federated", "audience": "national", "label": "Our 51 harvested catalogues/forges that are EU OSS providers", "direction": "up", "baseline": 8, "targets": {"1": 10, "2": 18, "3": 30}},
+  {"id": "curated_active_in_eu_pct", "audience": "national", "label": "Active software listed in a curated catalogue that is in the EU OSS Catalogue (%)", "direction": "up", "baseline": 19.6, "targets": {"1": 22, "2": 40, "3": 65}},
+  {"id": "curated_missing_with_publiccode", "audience": "portal", "label": "Active curated software with a publiccode.yml-based listing that is still missing", "direction": "down", "baseline": 62, "targets": {"1": 30, "2": 10, "3": 0}},
+  {"id": "frozen_pct", "audience": "publishers", "label": "EU OSS entries not showing a valid publiccode.yml (frozen, %)", "direction": "down", "baseline": 21.2, "targets": {"1": 15, "2": 8, "3": 3}},
+  {"id": "invalid_missing", "audience": "publishers", "label": "Records in a provider's reach with a publiccode.yml but not in the catalogue (invalid or sync failure)", "direction": "down", "baseline": 143, "targets": {"1": 100, "2": 40, "3": 10}},
+  {"id": "unsupported_forge", "audience": "portal", "label": "Records blocked only because their forge has no plugin (Forgejo/Gitea…)", "direction": "down", "baseline": 104, "targets": {"1": 104, "2": 0, "3": 0}},
+  {"id": "loss_org_identifier", "audience": "portal", "label": "Loss of the organisation identifier (publiccode organisation.uri / IPA code), %", "direction": "down", "baseline": 100.0, "targets": {"1": 0, "2": 0, "3": 0}},
+  {"id": "loss_relations", "audience": "portal", "label": "Loss of isBasedOn and dependsOn, % (mean of the two)", "direction": "down", "baseline": 100.0, "targets": {"1": 0, "2": 0, "3": 0}},
+  {"id": "sync_offentligkod", "audience": "national", "label": "Offentligkod.se list entries that reach the catalogue (%)", "direction": "up", "baseline": 18.1, "targets": {"1": 25, "2": 50, "3": 75}},
+  {"id": "sync_avoinkoodi", "audience": "national", "label": "Avoinkoodi.fi list entries that reach the catalogue (%)", "direction": "up", "baseline": 1.9, "targets": {"1": 10, "2": 35, "3": 60}},
+  {"id": "eu_premarket_present", "audience": "portal", "label": "Pre-market capabilities fully shown by the EU OSS Catalogue (of 23)", "direction": "up", "baseline": 7, "targets": {"1": 9, "2": 13, "3": 16}},
+  {"id": "pc_supports_key", "audience": "standard", "label": "Developers Italia publiccode.yml files that use the 'supports' key (standards/platforms), %", "direction": "up", "baseline": 0.9, "targets": {"1": 5, "2": 20, "3": 40}},
+  {"id": "pc_interoperability", "audience": "publishers", "label": "Developers Italia publiccode.yml files declaring interoperability (%)", "direction": "up", "baseline": 22.7, "targets": {"1": 25, "2": 40, "3": 60}}
+ ]
+}

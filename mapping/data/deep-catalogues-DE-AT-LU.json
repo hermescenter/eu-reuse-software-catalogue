@@ -1,0 +1,245 @@
+[
+ {
+  "id": "de-opencode-softwareverzeichnis",
+  "name": "openCode Softwareverzeichnis (software directory)",
+  "owner": "ZenDiS GmbH (federal) on behalf of Bund and Länder",
+  "level": "national",
+  "country": "DE",
+  "url": "https://software.opencode.de/de/verzeichnis",
+  "access": [
+   "web"
+  ],
+  "lists": "Curated directory of validated open-source solutions for public administrations, filterable by level (Bund/Land/Kommune), 'actively in use' and categories (citizen services, smart city, service consolidation)",
+  "count": "450",
+  "count_basis": "Number of search results shown on the directory page with no filter (2026-12-12); subset of the openCode forge (de-opencode)",
+  "metadata": "Directory fields: region/level, category, in-use flag",
+  "catalogue_licence": "per project",
+  "policy": "openCode operated by ZenDiS since early 2024; EGovG § 16a (open source priority for federal bodies)",
+  "status": "active",
+  "notes": "Linked from https://opencode.de/de/software (redirect). Complements de-opencode, which counts all public GitLab projects.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-efa-marktplatz",
+  "name": "Marktplatz für EfA-Leistungen",
+  "owner": "IT-Planungsrat product; providers FITKO and govdigital eG (operator of the platform)",
+  "level": "national",
+  "country": "DE",
+  "url": "https://marktplatz.govdigital.de/",
+  "access": [
+   "web (registration and accreditation required; guest view)"
+  ],
+  "lists": "'Einer für Alle' (EfA) online administrative services offered for reuse by Länder, public IT providers and municipalities, with digital ordering and contract templates; roles: provider, customer, bundling organisation, client",
+  "count": "n/v",
+  "count_basis": "Offer list requires login; third-party/IT-PLR documents cite ~130 federal OZG services (not verified)",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v (services are contracted, not necessarily open source)",
+  "policy": "IT-Planungsrat decisions 2021-39 (municipal reuse via govdigital) and 2024/13 (migration of FIT-Store contracts to the Marktplatz)",
+  "status": "active",
+  "notes": "A reuse marketplace for services, not a code catalogue: listed services are not necessarily open source. IT-Planungsrat product since April 2024; FITKO product management, govdigital operation (govdigital press release 12.04.2024: https://govdigital.de/marktplatz-fuer-efa-leistungen-wird-produkt-des-it-planungsrats/).",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-fit-store",
+  "name": "FIT-Store (FITKO)",
+  "owner": "FITKO (Föderale IT-Kooperation, AöR)",
+  "level": "national",
+  "country": "DE",
+  "url": "https://www.fitko.de/fit-store",
+  "access": [
+   "web"
+  ],
+  "lists": "Legacy FITKO store of reusable EfA services and IT-Planungsrat products",
+  "count": "3",
+  "count_basis": "Services listed on the FIT-Store page (2026-12-12)",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v",
+  "policy": "IT-Planungsrat Beschluss 2024/13 (20.03.2024): move to the Marktplatz für EfA-Leistungen",
+  "status": "being migrated",
+  "notes": "Superseded by de-efa-marktplatz.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-deutschland-stack-landscape",
+  "name": "Deutschland-Stack Tech-Stack Landkarte (D-Stack Landscape)",
+  "owner": "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)",
+  "level": "national",
+  "country": "DE",
+  "url": "https://technologie.deutschland-stack.gov.de/",
+  "access": [
+   "web",
+   "JSON (landscape2 data: /data/full.json)"
+  ],
+  "lists": "Initial selection of technologies and standards for the national sovereign technology platform, by layer (access, platform, operations, infrastructure)",
+  "count": "128",
+  "count_basis": "Items in https://technologie.deutschland-stack.gov.de/data/full.json (2026-12-12)",
+  "metadata": "CNCF landscape2 format (categories, repositories)",
+  "catalogue_licence": "n/v",
+  "policy": "Deutschland-Stack (Koalitionsvertrag 2025; decisions of MPK, Digitalministerkonferenz and federal cabinet as stated on deutschland-stack.gov.de)",
+  "status": "active (work in progress)",
+  "notes": "Landscape of building blocks (mostly third-party OSS and standards), not software produced by administrations. Site states criteria are guidance only.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-dvc-cloud-service-portal",
+  "name": "Deutsche Verwaltungscloud – Cloud-Service-Portal",
+  "owner": "FITKO-led DVC coordination on behalf of the IT-Planungsrat",
+  "level": "national",
+  "country": "DE",
+  "url": "https://www.deutsche-verwaltungscloud.de",
+  "access": [
+   "web (public-sector users)"
+  ],
+  "lists": "Planned/early marketplace of cloud services from public IT service providers under standard contract models",
+  "count": "n/v",
+  "count_basis": "No public listing found",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v",
+  "policy": "IT-Planungsrat decisions 2024-42 and 2025-15 (DVC framework)",
+  "status": "pilot / in development",
+  "notes": "Not a code catalogue; included because DVC is positioned as the federated reuse marketplace for cloud services. Verify status.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-sovereign-tech-portfolio",
+  "name": "Sovereign Tech Agency – funded technologies",
+  "owner": "Sovereign Tech Agency GmbH (subsidiary of SPRIND, federally funded)",
+  "level": "national",
+  "country": "DE",
+  "url": "https://www.sovereign.tech/tech",
+  "access": [
+   "web"
+  ],
+  "lists": "Open-source infrastructure projects funded by the federal Sovereign Tech Fund/Agency",
+  "count": "137",
+  "count_basis": "Distinct /tech/ entry links on https://www.sovereign.tech/tech (2026-12-12)",
+  "metadata": "n/v",
+  "catalogue_licence": "per project (all OSS)",
+  "policy": "Federal funding (BMWK/BMDS); named in Koalitionsvertrag 2025",
+  "status": "active",
+  "notes": "Portfolio of funded community OSS, not software produced by public administrations.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-muenchen-opensource",
+  "name": "Munich Open Source (opensource.muenchen.de)",
+  "owner": "Landeshauptstadt München – it@M / OSPO",
+  "level": "city",
+  "country": "DE",
+  "url": "https://opensource.muenchen.de/",
+  "access": [
+   "web",
+   "GitHub org https://github.com/it-at-m"
+  ],
+  "lists": "Open-source projects developed, commissioned or sponsored by the City of Munich (Use / Improve / Publish)",
+  "count": "n/v",
+  "count_basis": "Overview page /software/ returned HTTP 503 on 2026-12-12; GitHub org it-at-m reports 228 public repositories (GitHub API, 2026-12-12)",
+  "metadata": "n/v",
+  "catalogue_licence": "per project",
+  "policy": "City council decision 05.05.2021; IT strategy 11.11.2020; BayDiG Art. 3(4)",
+  "status": "active",
+  "notes": "Municipal catalogue + OSPO site.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "at-data-gv-at-anwendungen",
+  "name": "data.gv.at – Anwendungen (open-source filter)",
+  "owner": "Bundesministerium / Cooperation OGD Österreich (data.gv.at)",
+  "level": "national",
+  "country": "AT",
+  "url": "https://www.data.gv.at/anwendungen/?opensource=true",
+  "access": [
+   "web"
+  ],
+  "lists": "Applications built on Austrian open government data; since Dec 2024 a filter shows those that are open source",
+  "count": "n/v",
+  "count_basis": "Count rendered client-side",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v",
+  "policy": "Informationsweiterverwendungsgesetz (IWG) amendment 2022 (per OSOR AT report 2025)",
+  "status": "active",
+  "notes": "Open-data reuse catalogue with OSS flag; not limited to public-sector software.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "at-egiz-software",
+  "name": "A-SIT / EGIZ open-source software",
+  "owner": "A-SIT Zentrum für sichere Informationstechnologie – Austria (EGIZ, with the Federal Chancellery)",
+  "level": "national",
+  "country": "AT",
+  "url": "https://technology.a-sit.at/software",
+  "access": [
+   "web"
+  ],
+  "lists": "Open-source e-government tools maintained by EGIZ (electronic signatures: PDF-Over, PDF-AS, MOA-SP/SS, Signaturprüfservice) plus archive",
+  "count": "4",
+  "count_basis": "Active tools on the Software page (2026-12-12); older tools in archive not counted",
+  "metadata": "n/v",
+  "catalogue_licence": "per project (OSS)",
+  "policy": "E-Government Innovationszentrum (EGIZ), joint initiative with the Federal Chancellery",
+  "status": "active",
+  "notes": "Successor of the federal OSS module repository formerly hosted by Digital Austria (per OSOR AT report 2025). GitHub org a-sit-plus (A-SIT Plus GmbH) is separate.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "at-oss-digitales-wien",
+  "name": "OSS Digitales Wien (oss.wien.gv.at)",
+  "owner": "Stadt Wien – Wien Digital",
+  "level": "city",
+  "country": "AT",
+  "url": "https://digitales.wien.gv.at/projekt/open-source-software-oss/",
+  "access": [
+   "web"
+  ],
+  "lists": "Open-source software used by the City of Vienna (data centre, web/collaboration, end-user devices, development) and OSS the city supports",
+  "count": "~200",
+  "count_basis": "Approximate number of entries on the page incl. duplicates across sections (2026-12-12)",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v",
+  "policy": "Open Source Bericht der Stadt Wien 2025 (dual/hybrid strategy)",
+  "status": "active",
+  "notes": "Inventory of used software, not of city-produced code; no city forge linked.",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "lu-data-public-lu-reuses",
+  "name": "data.public.lu – Reuses",
+  "owner": "Service information et presse (SIP) / Luxembourg government open data portal",
+  "level": "national",
+  "country": "LU",
+  "url": "https://data.public.lu/en/reuses/",
+  "access": [
+   "web",
+   "udata API https://data.public.lu/api/1/reuses/"
+  ],
+  "lists": "Reuses (applications, visualisations, code) of Luxembourg open data",
+  "count": "301",
+  "count_basis": "'total' from https://data.public.lu/api/1/reuses/ (2026-12-12); only 2 tagged open-source",
+  "metadata": "udata",
+  "catalogue_licence": "n/v",
+  "policy": "Digital Government Strategy 2026-2030",
+  "status": "active",
+  "notes": "No dedicated LU public-code catalogue identified; GitHub org opendatalu (25 repos).",
+  "consulted": "2026-12-12"
+ },
+ {
+  "id": "de-marktplatz-deutschland-digital",
+  "name": "Marktplatz Deutschland Digital",
+  "owner": "n/v (govdigital eG offers bookable there; ZenDiS/BMDS context)",
+  "level": "national",
+  "country": "DE",
+  "url": "https://govdigital.de/opendesk-von-zendis-ueber-govdigital-flaechendeckend-als-saas-beziehbar/",
+  "access": [
+   "web (procurement platform; public URL not identified)"
+  ],
+  "lists": "Bookable offers for public administrations, incl. openDesk SaaS subscriptions (ZenDiS) bundled with hosting via govdigital gd.Cloud-Broker (STACKIT); pilot packages",
+  "count": "n/v",
+  "count_basis": "Platform URL not identified; evidence is govdigital announcement of 13.10.2026",
+  "metadata": "n/v",
+  "catalogue_licence": "n/v",
+  "policy": "openDesk developed by ZenDiS on behalf of BMDS; in-house procurement via govdigital 'without further tender'",
+  "status": "pilot (productive offer planned January 2027)",
+  "notes": "Related openCoDE group DEUTSCHLAND.DIGITAL (https://gitlab.opencode.de/DEUTSCHLAND.DIGITAL) has 25 public projects (recursive count, 2026-12-12). Relation to Marktplatz für EfA-Leistungen not stated. Confidence medium.",
+  "consulted": "2026-12-12"
+ }
+]

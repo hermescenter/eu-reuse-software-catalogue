@@ -1,0 +1,137 @@
+[
+{
+"entity": "Lithuania (national; Informacinės visuomenės plėtros komitetas, Infostruktūra)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "VĮ Registrų centras",
+"legal_form": "Valstybės įmonė; 100% state-owned; owner rights exercised by the Ministry of Economy and Innovation",
+"url": "https://www.registrucentras.lt/",
+"oss_urls": []
+},
+{
+"name": "VĮ Infostruktūra",
+"legal_form": "Valstybės įmonė; state-owned; historically owner rights exercised by the Ministry of Transport and Communications",
+"url": "unknown",
+"oss_urls": []
+}
+],
+"unknown": [
+"Current institutional succession and IT-service allocation between Informacinės visuomenės plėtros komitetas, Valstybės skaitmeninių sprendimų agentūra and Infostruktūra.",
+"Official source-code publication repositories for the national body and the two enterprises.",
+"Whether Registrų centras or Infostruktūra publishes reusable software under an OSI-approved licence."
+]
+},
+{
+"entity": "Vilnius",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "UAB ID Vilnius (formerly Vilniaus planas)",
+"legal_form": "Uždaroji akcinė bendrovė (UAB); 100% owned by Vilnius City Municipality",
+"url": "https://idvilnius.lt/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official municipal GitHub: https://github.com/vilnius. Public repositories include an Android application and other software projects, but an open-source licence could not be verified for the repositories.",
+"ID Vilnius open-source publication and licensing status unknown."
+]
+},
+{
+"entity": "Kaunas",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "UAB Kauno planas (formerly Kauno SĮ Kauno planas)",
+"legal_form": "Uždaroji akcinė bendrovė (UAB); municipality-controlled company, formerly a savivaldybės įmonė",
+"url": "https://www.kaunoplanas.lt/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official municipal GitHub: https://github.com/Kauno-miestas. Contains 21 public repositories, primarily datasets. The organisation specifies ODbL for datasets; this does not establish publication of reusable software under an open-source software licence.",
+"Kauno planas publishes GIS-related services and digital solutions, but its software licensing and source-code publication status are unknown."
+]
+},
+{
+"entity": "Klaipėda",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Šiauliai",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Panevėžys",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Alytus",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Marijampolė",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Mažeikiai",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Jonava",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+},
+{
+"entity": "Utena",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Municipal open-source software repository not identified.",
+"A publicly owned dedicated in-house IT company or association could not be verified.",
+"Municipal IT outsourcing and service-provider allocation unknown."
+]
+}
+]

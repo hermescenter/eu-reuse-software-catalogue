@@ -1,0 +1,32 @@
+{
+ "source_url": "https://specs.govstack.global/technical-specifications/building-blocks.md",
+ "release": "26Q1.3",
+ "fetched": "2026-12-12",
+ "building_blocks": [
+  "Cloud Infrastructure",
+  "Consent",
+  "Digital Registries",
+  "E-Marketplace",
+  "E-Signature",
+  "Geographic Information System (GIS)",
+  "Identity",
+  "Information Mediator",
+  "Messaging",
+  "Payments",
+  "Registration",
+  "Scheduler",
+  "Wallet",
+  "Workflow"
+ ],
+ "other_repos_not_in_release_list": {
+  "source_url": "https://github.com/orgs/GovStackWorkingGroup/repositories",
+  "names": [
+   "bb-analytics",
+   "bb-cms",
+   "bb-file-management",
+   "bb-ux",
+   "bb-adapter",
+   "bb-im-connector"
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+"""Public-sector GitHub organisations listed as catalogues in catalogues/catalogues.json and
+mapping/data/deep-catalogues-*.json (url = github.com/<org>), plus forge orgs named in their access field.
+Read with the authenticated gh CLI (read-only REST). For forks, the parent repository is read (fork relation)."""
+import sys, os, json
+sys.path.insert(0, os.path.dirname(__file__))
+from common import *
+
+ORGS = [  # catalogue_id, org, country
+    ("bg-egov", "governmentbg", "BG"), ("ee-egov", "e-gov", "EE"), ("be-vlaanderen", "Informatievlaanderen", "BE"),
+    ("be-belgif", "belgif", "BE"), ("se-digg", "diggsweden", "SE"), ("it-italia-github", "italia", "IT"),
+    ("fi-dvv", "vrk-kpa", "FI"), ("pt-ama", "amagovpt", "PT"), ("se-helsingborg", "helsingborg-stad", "SE"),
+    ("pl-mc-github", "Ministerstwo-Cyfryzacji", "PL"), ("ch-swiss", "swiss", "CH"), ("uk-gchq", "gchq", "GB"),
+    ("it-italia-software", "italia-software", "IT"), ("it-umbria-rcb", "RegioneUmbria-RCB", "IT"),
+    ("es-ctt-github", "ctt-gob-es", "ES"), ("pt-fccn", "fccn", "PT"), ("pt-dgt", "dgterritorio", "PT"),
+    ("pt-tml", "tmlmobilidade", "PT"), ("pt-azores", "GovernoRegionalAcores", "PT"), ("gr-grnet", "grnet", "GR"),
+    ("gr-govgr", "govgr", "GR"), ("gr-eellak", "eellak", "GR"), ("gr-ellak-ma", "ellak-monades-aristeias", "GR"),
+    ("mt-govmt-mita", "GOVMT-MITA", "MT"), ("cy-gov-cy", "gov-cy", "CY"), ("dk-digst-github", "digst", "DK"),
+    ("sk-slovak-egov", "slovak-egov", "SK"), ("hr-codeforcroatia", "codeforcroatia", "HR"),
+    ("fr-lasuite", "suitenumerique", "FR"), ("be-imio", "IMIO", "BE"), ("de-muenchen-opensource", "it-at-m", "DE"),
+    ("nl-open-webconcept", "OpenWebconcept", "NL"), ("nl-design-system", "nl-design-system", "NL"),
+]
+
+def main(refresh=False, only=None):
+    for cid, org, country in ORGS:
+        if only and cid not in only: continue
+        cp = cache_path("github", org + ".json")
+        if refresh or not os.path.exists(cp):
+            try:
+                info = gh_api("orgs/%s" % org)
+            except Exception as e:
+                try: info = gh_api("users/%s" % org)
+                except Exception as e2:
+                    add_unreadable("https://github.com/" + org, "GitHub API: " + str(e2)[:150], "repository list of the organisation (track S)", country); continue
+            repos = gh_api("%s/%s/repos?per_page=100&type=public" % ("orgs" if info.get("type") == "Organization" else "users", org))
+            parents = {}
+            for r in repos:
+                if r.get("fork"):
+                    try:
+                        full = gh_api("repos/%s" % r["full_name"])
+                        parents[r["full_name"]] = {"parent": (full.get("parent") or {}).get("html_url"), "source": (full.get("source") or {}).get("html_url")}
+                    except Exception: pass
+            save_json(cp, {"org": {"login": info.get("login"), "name": info.get("name"), "type": info.get("type"), "blog": info.get("blog")}, "repos": repos, "parents": parents})
+            print(cid, org, len(repos), flush=True)
+        d = load_json(cp)
+        oname = d["org"].get("name") or org
+        rows = []
+        for r in d["repos"]:
+            topics = r.get("topics") or []
+            cats, doms = map_codes("pc", topics)
+            ex = example_cats(r["name"]); cats = sorted(set(cats) | set(ex)); doms = sorted(set(doms) | {c.split(".")[0] for c in cats})
+            lic = (r.get("license") or {}).get("spdx_id")
+            par = d["parents"].get(r["full_name"], {})
+            rows.append(dict(
+                catalogue_entry_id=r["full_name"], catalogue_entry_url=r["html_url"], name_as_listed=r["name"],
+                description_as_listed={"und": r["description"]} if r.get("description") else None,
+                repo_url=r["html_url"], homepage=r.get("homepage") or None,
+                licence_as_listed=lic if lic and lic != "NOASSERTION" else None,
+                publisher_as_listed={"name": oname, "id": org},
+                categories_as_listed=["topic:" + t for t in topics], taxonomy_categories=cats, taxonomy_domains=doms,
+                metadata_format="own (GitHub repository)",
+                status_as_listed=("archived" if r.get("archived") else "active") + ("/fork" if r.get("fork") else "") + ("/empty" if r.get("size") == 0 else ""),
+                last_update_as_listed=r.get("pushed_at"), country=country,
+                forked_from=par.get("source") or par.get("parent"), stars=r.get("stargazers_count"), language=r.get("language"),
+                created=r.get("created_at"), raw_hash=sha({k: r.get(k) for k in ("full_name", "description", "pushed_at", "license", "archived", "topics")}),
+            ))
+        write_listings(cid, rows)
+
+if __name__ == "__main__":
+    main("--refresh" in sys.argv, [a for a in sys.argv[1:] if not a.startswith("--")])

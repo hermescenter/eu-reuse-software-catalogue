@@ -1,0 +1,663 @@
+[
+{
+"entity": "Belgique fédérale (Etat fédéral, FPS BOSA)",
+"level": "national",
+"oss_urls": [
+"https://github.com/fedict"
+],
+"inhouse": [
+{
+"name": "Smals",
+"legal_form": "ASBL / VZW, private-law non-profit association",
+"owners": "Member-controlled association of public institutions, principally social-security institutions, Crossroads Bank for Social Security and federal public services. Not a state-owned company.",
+"url": "https://www.smals.be/",
+"oss_urls": [
+"https://github.com/smals-belgium"
+]
+}
+],
+"unknown": [
+"Whether FPS BOSA has additional repositories under other official accounts.",
+"Whether Smals has a separate national software catalogue beyond its public GitHub organisation."
+]
+},
+{
+"entity": "Vlaanderen (Flemish Region/Government)",
+"level": "region",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+],
+"inhouse": [
+{
+"name": "Digitaal Vlaanderen",
+"legal_form": "Intern verzelfstandigd agentschap (IVA) without separate legal personality",
+"owners": "Part of the Flemish Government; ultimately owned by the Flemish Region.",
+"url": "https://www.vlaanderen.be/digitaal-vlaanderen",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+]
+}
+],
+"unknown": [
+"Whether all Flemish-government repositories are consolidated under the Informatievlaanderen GitHub organisation."
+]
+},
+{
+"entity": "Wallonie (Région wallonne)",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "iMio",
+"legal_form": "Intercommunale; public-law legal person, cooperative-company form under the applicable statutory regime",
+"owners": "Participating Walloon municipalities and other public authorities. Public intermunicipal organisation.",
+"url": "https://www.imio.be/",
+"oss_urls": [
+"https://github.com/imio"
+]
+}
+],
+"unknown": [
+"A single official GitHub organisation covering the Walloon Government and all its administrations.",
+"Whether iMio is formally the regional government's in-house IT provider; its established principal constituency is local government."
+]
+},
+{
+"entity": "Région de Bruxelles-Capitale",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Paradigm (formerly CIRB/CIBG)",
+"legal_form": "Organisme d'intérêt public (OIP), type A",
+"owners": "Brussels-Capital Region; regional public institution established by legislation.",
+"url": "https://www.paradigm.brussels/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official public source-code forge or GitHub organisation belonging to Paradigm.",
+"Whether regional administrations publish software through a shared institutional account."
+]
+},
+{
+"entity": "Fédération Wallonie-Bruxelles",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ETNIC",
+"legal_form": "Organisme d'intérêt public (OIP), with legal personality",
+"owners": "French Community / Fédération Wallonie-Bruxelles; public institution established by decree.",
+"url": "https://www.etnic.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official ETNIC source-code forge or institutional GitHub account.",
+"Whether software is published through another Community-government account."
+]
+},
+{
+"entity": "Deutschsprachige Gemeinschaft",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Dedicated public-sector IT company or intercommunale.",
+"Official government GitHub/GitLab account.",
+"Whether IT services are provided internally or through shared federal/regional arrangements.",
+"Potential use of Smals; membership does not establish that Smals is its exclusive in-house provider."
+]
+},
+{
+"entity": "Brussels",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Paradigm (formerly CIRB/CIBG)",
+"legal_form": "Regional OIP, type A",
+"owners": "Brussels-Capital Region. Regional public institution, not a city-owned company.",
+"url": "https://www.paradigm.brussels/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether the City of Brussels has a separate municipal software-publication account.",
+"Whether Paradigm is the direct in-house IT provider for every City of Brussels department."
+]
+},
+{
+"entity": "Antwerpen",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Digipolis Antwerpen",
+"legal_form": "Municipal ICT organisation; historical organisational structure and current legal succession require confirmation.",
+"owners": "Historically associated with the City of Antwerp and its public-sector partners.",
+"url": "https://www.digipolisantwerpen.be/",
+"oss_urls": [
+"https://github.com/digipolisantwerp"
+]
+}
+],
+"unknown": [
+"Current legal entity and ownership following organisational restructuring.",
+"Whether all historic Digipolis repositories remain maintained by the current municipal IT organisation.",
+"Separate official City of Antwerp software-publication account."
+]
+},
+{
+"entity": "Gent",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "District09",
+"legal_form": "Autonomous municipal company (AG)",
+"owners": "City of Ghent; municipal public ownership.",
+"url": "https://district09.gent/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official District09 GitHub/GitLab organisation.",
+"Whether the City of Ghent publishes software under a separate municipal account."
+]
+},
+{
+"entity": "Charleroi",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVADIS",
+"legal_form": "SA/NV, private-law commercial company",
+"owners": "Subsidiary of KEYES (formerly NRB group). Not currently demonstrated to be publicly owned.",
+"url": "https://www.civadis.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether Charleroi has a dedicated municipal IT organisation.",
+"Official municipal source-code account.",
+"Whether Civadis qualifies as an in-house provider under public procurement rules."
+]
+},
+{
+"entity": "Liège",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVADIS",
+"legal_form": "SA/NV",
+"owners": "KEYES group subsidiary; not demonstrated to be publicly owned.",
+"url": "https://www.civadis.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Dedicated publicly owned municipal IT company.",
+"Official City of Liège software-publication account.",
+"Whether Civadis is the city's formally designated in-house IT provider."
+]
+},
+{
+"entity": "Brugge",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Dedicated municipal IT company or intercommunale.",
+"Whether CEVI provides services under a formal in-house arrangement.",
+"Official municipal GitHub/GitLab account."
+]
+},
+{
+"entity": "Namur",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVADIS",
+"legal_form": "SA/NV",
+"owners": "KEYES group subsidiary; not demonstrated to be publicly owned.",
+"url": "https://www.civadis.be/",
+"oss_urls": []
+},
+{
+"name": "iMio",
+"legal_form": "Intercommunale; public-law legal person",
+"owners": "Participating Walloon municipalities and public authorities.",
+"url": "https://www.imio.be/",
+"oss_urls": [
+"https://github.com/imio"
+]
+}
+],
+"unknown": [
+"Which provider is formally designated as the City's in-house IT provider.",
+"Whether the City has its own source-code repositories."
+]
+},
+{
+"entity": "Leuven",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Dedicated municipal IT company or intercommunale.",
+"Whether CEVI or another shared municipal ICT provider has a formal in-house relationship.",
+"Official municipal GitHub/GitLab account."
+]
+},
+{
+"entity": "Mons",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVADIS",
+"legal_form": "SA/NV",
+"owners": "KEYES group subsidiary; not demonstrated to be publicly owned.",
+"url": "https://www.civadis.be/",
+"oss_urls": []
+},
+{
+"name": "iMio",
+"legal_form": "Intercommunale; public-law legal person",
+"owners": "Participating Walloon municipalities and public authorities.",
+"url": "https://www.imio.be/",
+"oss_urls": [
+"https://github.com/imio"
+]
+}
+],
+"unknown": [
+"Formal designation of either organisation as the city's in-house IT provider.",
+"Official municipal software-publication account."
+]
+},
+{
+"entity": "Aalst",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Dedicated municipal IT company or intercommunale.",
+"Whether CEVI or Cipal provides services under a formal in-house arrangement.",
+"Official municipal GitHub/GitLab account."
+]
+},
+{
+"entity": "Smals",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/smals-belgium"
+],
+"inhouse": [
+{
+"name": "Smals",
+"legal_form": "ASBL / VZW",
+"owners": "Member-controlled association. Members are principally public social-security institutions, federal public services and related public organisations. Members control its governing bodies. Private-law legal person, not a public institution.",
+"url": "https://www.smals.be/",
+"oss_urls": [
+"https://github.com/smals-belgium"
+]
+}
+],
+"unknown": [
+"Whether all published repositories are available under open-source licences; individual repository licences need checking.",
+"Complete mapping of repositories to member organisations."
+]
+},
+{
+"entity": "Digitaal Vlaanderen",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+],
+"inhouse": [
+{
+"name": "Digitaal Vlaanderen",
+"legal_form": "Intern verzelfstandigd agentschap (IVA) without separate legal personality",
+"owners": "Flemish Government. An administrative agency, not a separately incorporated company.",
+"url": "https://www.vlaanderen.be/digitaal-vlaanderen",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+]
+}
+],
+"unknown": [
+"Whether the organisation has additional official repositories on another forge.",
+"Whether all repositories in the GitHub organisation are actively maintained."
+]
+},
+{
+"entity": "iMio",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/imio"
+],
+"inhouse": [
+{
+"name": "Intercommunale de Mutualisation Informatique et Organisationnelle (iMio)",
+"legal_form": "Intercommunale; cooperative-company form (historically SCRL)",
+"owners": "Participating Walloon municipalities and public authorities. A public intermunicipal organisation dedicated to pooling and developing municipal IT solutions.",
+"url": "https://www.imio.be/",
+"oss_urls": [
+"https://github.com/imio"
+]
+}
+],
+"unknown": [
+"Current statutory legal-form designation following Belgian company-law reforms.",
+"Complete licence audit of all public repositories."
+]
+},
+{
+"entity": "CIRB / Paradigm",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Paradigm (Centre d'Informatique pour la Région Bruxelloise, formerly CIRB/CIBG)",
+"legal_form": "Organisme d'intérêt public (OIP), type A",
+"owners": "Brussels-Capital Region; established and governed under regional legislation.",
+"url": "https://www.paradigm.brussels/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code account.",
+"Whether repositories are hosted on an internal or regional forge.",
+"Whether the organisation has published reusable software outside its official website."
+]
+},
+{
+"entity": "ETNIC",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Entreprise publique des Technologies Numériques de l'Information et de la Communication (ETNIC)",
+"legal_form": "Organisme d'intérêt public (OIP) with legal personality",
+"owners": "Fédération Wallonie-Bruxelles / French Community. Established by the decree of 25 October 2018.",
+"url": "https://www.etnic.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official GitHub/GitLab organisation or other public software forge.",
+"Whether the organisation publishes reusable software under open-source licences."
+]
+},
+{
+"entity": "Digipolis (Antwerpen)",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/digipolisantwerp"
+],
+"inhouse": [
+{
+"name": "Digipolis Antwerpen",
+"legal_form": "Historical municipal ICT organisation; current legal succession and corporate form require verification.",
+"owners": "Historically connected to the City of Antwerp and public-sector partners.",
+"url": "https://www.digipolisantwerpen.be/",
+"oss_urls": [
+"https://github.com/digipolisantwerp"
+]
+}
+],
+"unknown": [
+"Current legal identity, ownership and successor organisation.",
+"Current status of the GitHub organisation following restructuring.",
+"Whether all repositories are maintained or supported by the City of Antwerp."
+]
+},
+{
+"entity": "Civadis",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVADIS",
+"legal_form": "SA/NV, private-law commercial company",
+"owners": "Subsidiary of KEYES, formerly NRB. Its corporate history includes the former public-sector-founded ASBL CIGER, but current ownership is not municipal or intermunicipal.",
+"url": "https://www.civadis.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Any official open-source source-code account.",
+"Any current publicly owned shareholding.",
+"Whether individual software products contain open-source components or are themselves released under open-source licences."
+]
+},
+{
+"entity": "Cevi",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CEVI",
+"legal_form": "Commercial company; current exact corporate form and statutory ownership require verification.",
+"owners": "Part of the KEYES group. Historical ownership involved the CEVI non-profit association and public-sector origins; current public ownership is not established.",
+"url": "https://www.cevi.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Current official source-code forge or GitHub organisation.",
+"Current detailed shareholder structure.",
+"Whether CEVI qualifies as a publicly owned in-house IT provider."
+]
+},
+{
+"entity": "Informatie Vlaanderen",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+],
+"inhouse": [
+{
+"name": "Agentschap Informatie Vlaanderen / Digitaal Vlaanderen",
+"legal_form": "Former Flemish Government agency; functions incorporated into Digitaal Vlaanderen in 2021.",
+"owners": "Flemish Government.",
+"url": "https://www.vlaanderen.be/digitaal-vlaanderen",
+"oss_urls": [
+"https://github.com/Informatievlaanderen"
+]
+}
+],
+"unknown": [
+"Whether any historical Informatie Vlaanderen repositories have migrated to a different account.",
+"Whether all repositories in the legacy account remain maintained."
+]
+},
+{
+"entity": "Cipal Dienstverlenende Vereniging (C-smart)",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Cipal Dienstverlenende Vereniging / C-smart",
+"legal_form": "Dienstverlenende vereniging (DV), Flemish intermunicipal cooperation structure",
+"owners": "Participating Flemish municipalities and other public authorities.",
+"url": "https://www.c-smart.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official open-source software-publication account.",
+"Whether software subsidiaries publish independently."
+]
+},
+{
+"entity": "District09",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "District09",
+"legal_form": "Autonomous municipal company (AG)",
+"owners": "City of Ghent.",
+"url": "https://district09.gent/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official public GitHub/GitLab organisation.",
+"Whether software is published through another municipal account."
+]
+},
+{
+"entity": "Belnet",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Belnet",
+"legal_form": "Federal public-sector organisation; public-service institution. Exact current statutory classification requires verification.",
+"owners": "Belgian Federal State; federal public research and education networking infrastructure.",
+"url": "https://www.belnet.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code publication account.",
+"Whether internally developed software is released under open-source licences."
+]
+},
+{
+"entity": "ASTRID",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ASTRID SA/NV",
+"legal_form": "Public limited company (SA/NV)",
+"owners": "Belgian Federal State; public company established for the emergency and security communications infrastructure.",
+"url": "https://www.astrid.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official open-source software-publication account.",
+"Whether any ASTRID-developed software is publicly reusable under an open-source licence."
+]
+},
+{
+"entity": "eGov Select",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "eGov Select",
+"legal_form": "ASBL / VZW",
+"owners": "Association involving public-sector institutions; membership and current ownership structure require verification.",
+"url": "https://www.egovselect.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether it operates as a shared IT service provider or primarily as a staffing and expertise organisation.",
+"Official software-publication account.",
+"Complete current member list."
+]
+},
+{
+"entity": "V-ICT-OR",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "V-ICT-OR (Vlaamse ICT Organisatie)",
+"legal_form": "ASBL / VZW",
+"owners": "Member-based non-profit association supporting Flemish local-government ICT professionals and administrations. Its board includes representatives of municipalities.",
+"url": "https://www.v-ict-or.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether V-ICT-OR qualifies as an in-house IT company rather than a professional association.",
+"Official source-code publication account."
+]
+},
+{
+"entity": "Agence du Numérique (AdN)",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Agence du Numérique",
+"legal_form": "ASBL",
+"owners": "Walloon public-policy digital agency; governance and financing involve the Walloon Region and public/private stakeholders.",
+"url": "https://www.adn.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether it qualifies as a publicly owned in-house IT operator rather than a digital-policy and coordination agency.",
+"Official software-publication account."
+]
+},
+{
+"entity": "Egov Select",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Egov Select",
+"legal_form": "ASBL / VZW",
+"owners": "Public-sector-oriented membership organisation; exact membership and control structure require verification.",
+"url": "https://www.egovselect.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Whether this organisation is distinct in operational terms from the eGov Select entry above.",
+"Open-source repositories."
+]
+},
+{
+"entity": "Cipal Schaubroeck",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Cipal Schaubroeck",
+"legal_form": "NV",
+"owners": "Commercial subsidiary historically within the Cipal group. Not itself an intercommunale or public-law entity; ultimate current ownership requires verification.",
+"url": "https://www.cipalschaubroeck.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Current ultimate shareholder structure.",
+"Official open-source source-code account.",
+"Whether it qualifies as a publicly owned in-house provider."
+]
+},
+{
+"entity": "CIVIOS",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "CIVIOS",
+"legal_form": "BV",
+"owners": "Private spin-off of V-ICT-OR; not established as a publicly owned IT company.",
+"url": "https://www.v-ict-or.be/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official open-source repositories.",
+"Current shareholder details and independent corporate website."
+]
+}
+]

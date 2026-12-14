@@ -1,0 +1,1663 @@
+{
+ "source_url": "https://offentligkod.se/api/",
+ "fetched": "2026-12-12",
+ "note": "offentligkod.se catalogue API: one free keyword per entry; 'user' = organisations using the software (organisation ids/names).",
+ "n_entries": 166,
+ "keywords": {
+  "kommunikation": 21,
+  "devops": 16,
+  "(none)": 16,
+  "security": 12,
+  "integration": 11,
+  "e-service": 9,
+  "datadelning": 7,
+  "cms": 7,
+  "ramverk": 7,
+  "arkiv": 7,
+  "network": 7,
+  "sprakmodeller": 7,
+  "dataprocessering": 6,
+  "operativsystem": 4,
+  "utvecklarverktyg": 4,
+  "geodata": 4,
+  "utvecklingsplattform": 3,
+  "ai": 3,
+  "ml": 2,
+  "dataanalys": 2,
+  "iot": 1,
+  "database": 1,
+  "webbanalys": 1,
+  "e-learning": 1,
+  "crm": 1,
+  "databas": 1,
+  "search": 1,
+  "projekthantering": 1,
+  "dokumentation": 1,
+  "middleware": 1,
+  "krav": 1
+ },
+ "entries": [
+  {
+   "name": "Alaveteli (Handlingar.se)",
+   "url": "https://github.com/mysociety/alaveteli",
+   "keyword": "datadelning",
+   "users": [
+    "Open Knowledge Sverige"
+   ]
+  },
+  {
+   "name": "Alfresco",
+   "url": "https://www.alfresco.com/ecm-software/alfresco-community-editions",
+   "keyword": "cms",
+   "users": [
+    "Alingsås kommun",
+    "Region Västra Götaland",
+    "Havs- och Vattenmyndigheten",
+    "Sveriges meteorologiska och hydrologiska institut",
+    "Svenska kraftnät",
+    "Lunds universitet"
+   ]
+  },
+  {
+   "name": "Angular",
+   "url": "https://angular.io",
+   "keyword": "ramverk",
+   "users": [
+    "Sundsvalls kommun",
+    "Statskontoret",
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Anmäl hinder",
+   "url": "https://github.com/GoteborgsStad/anmalhinder-android",
+   "keyword": "e-service",
+   "users": [
+    "Göteborgs kommun"
+   ]
+  },
+  {
+   "name": "Ansible",
+   "url": "https://github.com/ansible/ansible",
+   "keyword": "arkiv",
+   "users": [
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Apache Camel",
+   "url": "https://github.com/apache/camel",
+   "keyword": "integration",
+   "users": [
+    "LFV"
+   ]
+  },
+  {
+   "name": "Apache HTTP Server Project",
+   "url": "https://github.com/apache/httpd",
+   "keyword": "kommunikation",
+   "users": [
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "Archivematica",
+   "url": "https://www.archivematica.org/",
+   "keyword": "arkiv",
+   "users": [
+    "Kungliga Biblioteket",
+    "Sveriges geologiska undersökning"
+   ]
+  },
+  {
+   "name": "ArgoCD",
+   "url": "https://argoproj.github.io/cd/",
+   "keyword": "devops",
+   "users": [
+    "Sundsvalls kommun",
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV"
+   ]
+  },
+  {
+   "name": "AtoM",
+   "url": "https://www.accesstomemory.org/",
+   "keyword": "arkiv",
+   "users": [
+    "Kungliga Biblioteket",
+    "Sveriges geologiska undersökning"
+   ]
+  },
+  {
+   "name": "BasicUse",
+   "url": "https://github.com/umea-kommun/BasicUse",
+   "keyword": "e-service",
+   "users": [
+    "Umeå kommun"
+   ]
+  },
+  {
+   "name": "BeautifulSoup",
+   "url": "https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "BigBlueButton",
+   "url": "https://bigbluebutton.org",
+   "keyword": "kommunikation",
+   "users": [
+    "Lantmäteriet",
+    "Högskolan i Skövde"
+   ]
+  },
+  {
+   "name": "CNaaS-NMS",
+   "url": "https://github.com/SUNET/cnaas-nms",
+   "keyword": "network",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "Caddy",
+   "url": "https://caddyserver.com",
+   "keyword": "network",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Camunda",
+   "url": "https://camunda.com/",
+   "keyword": "devops",
+   "users": [
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "CentOS",
+   "url": "https://www.centos.org/",
+   "keyword": "operativsystem",
+   "users": [
+    "Arbetsförmedlingen",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Codeberg",
+   "url": "https://codeberg.org",
+   "keyword": "utvecklingsplattform",
+   "users": [
+    "Network open source and data"
+   ]
+  },
+  {
+   "name": "Codex CLI",
+   "url": "https://github.com/openai/codex",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Collabora",
+   "url": "https://www.collaboraoffice.com/",
+   "keyword": "kommunikation",
+   "users": [
+    "Boverket",
+    "Försäkringskassan",
+    "Kemikalieinspektionen",
+    "Universitetskanslersämbetet"
+   ]
+  },
+  {
+   "name": "Continue.dev",
+   "url": "https://continue.dev",
+   "keyword": "utvecklarverktyg",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "DCAT-AP-SE-Processorn",
+   "url": "https://github.com/DIGGSweden/DCAT-AP-SE-Processor",
+   "keyword": "datadelning",
+   "users": [
+    "Digg"
+   ]
+  },
+  {
+   "name": "Datahike",
+   "url": "https://github.com/replikativ/datahike",
+   "keyword": null,
+   "users": [
+    "Arbetsförmedlingen"
+   ]
+  },
+  {
+   "name": "Decidim",
+   "url": "https://decidim.org",
+   "keyword": "e-service",
+   "users": [
+    "Botkyrka kommun",
+    "Göteborgs kommun",
+    "Helsingborgs kommun",
+    "Stockholm kommun"
+   ]
+  },
+  {
+   "name": "Designsystem",
+   "url": "https://github.com/Forsakringskassan/designsystem",
+   "keyword": "kommunikation",
+   "users": [
+    "Bolagsverket",
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "Designsystem",
+   "url": "https://gitlab.com/arbetsformedlingen/designsystem/digi",
+   "keyword": "kommunikation",
+   "users": [
+    "Arbetsförmedlingen",
+    "Skolverket"
+   ]
+  },
+  {
+   "name": "Diagrams.net",
+   "url": "https://www.diagrams.net",
+   "keyword": "kommunikation",
+   "users": [
+    "Gotland kommun",
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Region Gotland",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Discourse",
+   "url": "https://www.discourse.org",
+   "keyword": "kommunikation",
+   "users": [
+    "Arbetsförmedlingen"
+   ]
+  },
+  {
+   "name": "Diwise",
+   "url": "https://github.com/diwise",
+   "keyword": "iot",
+   "users": [
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "Django",
+   "url": "https://www.djangoproject.com/",
+   "keyword": "cms",
+   "users": [
+    "Kungliga Biblioteket"
+   ]
+  },
+  {
+   "name": "Docker",
+   "url": "https://www.docker.com",
+   "keyword": "devops",
+   "users": [
+    "Motala kommun",
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Region Örebro",
+    "Statskontorets datalabb",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Docling",
+   "url": "https://docling.ai/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Drupal",
+   "url": "https://www.drupal.org",
+   "keyword": "cms",
+   "users": [
+    "Alingsås kommun",
+    "Verksamt",
+    "Göteborgs universitet"
+   ]
+  },
+  {
+   "name": "EJBCA",
+   "url": "https://www.ejbca.org",
+   "keyword": "security",
+   "users": [
+    "Arbetsförmedlingen",
+    "Rikspolisstyrelsen"
+   ]
+  },
+  {
+   "name": "ESSArch",
+   "url": "https://www.essarch.org",
+   "keyword": "arkiv",
+   "users": [
+    "Riksarkivet",
+    "Sydarkivera",
+    "Svenska kyrkan"
+   ]
+  },
+  {
+   "name": "Element",
+   "url": "https://element.io",
+   "keyword": "kommunikation",
+   "users": [
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "EntryScape",
+   "url": "https://bitbucket.org/metasolutions/entryscape/src/develop/",
+   "keyword": "datadelning",
+   "users": [
+    "Uppsala kommun",
+    "Region Blekinge",
+    "Region Västra Götaland",
+    "Digg",
+    "Havs- och Vattenmyndigheten",
+    "Länsstyrelserna",
+    "Naturvårdsverket",
+    "Statistikmyndigheten",
+    "Skatteverket"
+   ]
+  },
+  {
+   "name": "EntryScape Catalog",
+   "url": "https://entryscape.com/catalog",
+   "keyword": "datadelning",
+   "users": [
+    "Gävle kommun",
+    "Helsingborgs kommun",
+    "Huddinge kommun",
+    "Havs- och Vattenmyndigheten"
+   ]
+  },
+  {
+   "name": "Eyevinn Open Intercom Manager",
+   "url": "https://github.com/Eyevinn/intercom-manager/",
+   "keyword": "kommunikation",
+   "users": [
+    "Sveriges Television"
+   ]
+  },
+  {
+   "name": "FastAPI",
+   "url": "https://fastapi.tiangolo.com",
+   "keyword": "ramverk",
+   "users": [
+    "Motala kommun",
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "FastMCP",
+   "url": "https://gofastmcp.com/getting-started/welcome",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "FixMyStreet",
+   "url": "https://github.com/mysociety/fixmystreet",
+   "keyword": "e-service",
+   "users": [
+    "Göteborgs kommun"
+   ]
+  },
+  {
+   "name": "Fyrvaktaren",
+   "url": "https://codeberg.org/jordbruksverket",
+   "keyword": "cms",
+   "users": [
+    "Jordbruksverket"
+   ]
+  },
+  {
+   "name": "Gatus",
+   "url": "https://gatus.io",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Geoserver",
+   "url": "http://geoserver.org/",
+   "keyword": "geodata",
+   "users": [
+    "Sundsvalls kommun",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Gitea",
+   "url": "https://about.gitea.com/",
+   "keyword": "utvecklingsplattform",
+   "users": [
+    "Motala kommun"
+   ]
+  },
+  {
+   "name": "Gitlab",
+   "url": "https://www.gitlab.com",
+   "keyword": "utvecklingsplattform",
+   "users": [
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Region Örebro",
+    "Arbetsförmedlingen",
+    "Försäkringskassan",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Grafana",
+   "url": "https://github.com/grafana/grafana",
+   "keyword": "devops",
+   "users": [
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Gravitee",
+   "url": "https://www.gravitee.io",
+   "keyword": "integration",
+   "users": [
+    "Pensionsmyndigheten"
+   ]
+  },
+  {
+   "name": "HTRflow",
+   "url": "https://github.com/AI-Riksarkivet/htrflow/",
+   "keyword": "ai",
+   "users": [
+    "Riksarkivet"
+   ]
+  },
+  {
+   "name": "Hajk",
+   "url": "https://github.com/hajkmap/Hajk",
+   "keyword": "datadelning",
+   "users": [
+    "Ale kommun",
+    "Askersunds kommun",
+    "Göteborgs kommun",
+    "Halmstad kommun",
+    "Kungsbacka kommun",
+    "Laxå kommun",
+    "Lekebergs kommun",
+    "Nacka kommun",
+    "Uddevalla kommun",
+    "Varbergs kommun",
+    "Örebro kommun",
+    "Post- och telestyrelsen",
+    "Statens geotekniska institut",
+    "Göteborgsregionens kommunalförbund"
+   ]
+  },
+  {
+   "name": "HashiCorp Vault",
+   "url": "https://www.vaultproject.io",
+   "keyword": "security",
+   "users": [
+    "LFV",
+    "Skatteverket"
+   ]
+  },
+  {
+   "name": "Helm",
+   "url": "https://helm.sh",
+   "keyword": "devops",
+   "users": [
+    "Stockholms stadsbibliotek",
+    "Sundsvalls kommun",
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Intric",
+   "url": "https://github.com/inooLabs/intric-release/",
+   "keyword": "ai",
+   "users": [
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "Jenkins",
+   "url": "https://www.jenkins.io",
+   "keyword": "devops",
+   "users": [
+    "Stockholms stadsbibliotek",
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "Jitsi",
+   "url": "https://jitsi.org",
+   "keyword": "kommunikation",
+   "users": [
+    "Arbetsförmedlingen",
+    "Boverket",
+    "Elsäkerhetsverket",
+    "Försäkringskassan",
+    "Havs- och Vattenmyndigheten",
+    "LFV",
+    "Storstockholms brandförsvar"
+   ]
+  },
+  {
+   "name": "Jitsi Outlook-plugin",
+   "url": "https://github.com/Forsakringskassan/jitsi-outlook",
+   "keyword": "kommunikation",
+   "users": [
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "Jupyter",
+   "url": "https://jupyter.org",
+   "keyword": "utvecklarverktyg",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Kafka",
+   "url": "https://kafka.apache.org/",
+   "keyword": "integration",
+   "users": [
+    "Stockholms stadsbibliotek"
+   ]
+  },
+  {
+   "name": "KeePassXC",
+   "url": "https://keepassxc.org/",
+   "keyword": "security",
+   "users": [
+    "Försäkringskassan",
+    "LFV",
+    "Adda"
+   ]
+  },
+  {
+   "name": "Koha",
+   "url": "https://koha-community.org",
+   "keyword": "arkiv",
+   "users": [
+    "Gotland kommun",
+    "Region Gotland"
+   ]
+  },
+  {
+   "name": "Kubernetes",
+   "url": "https://kubernetes.io/",
+   "keyword": "devops",
+   "users": [
+    "Stockholms stadsbibliotek",
+    "Sundsvalls kommun",
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Langchain",
+   "url": "https://www.langchain.com",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Laravel",
+   "url": "https://laravel.com/",
+   "keyword": "ramverk",
+   "users": [
+    "Svedala kommun"
+   ]
+  },
+  {
+   "name": "LibreOffice",
+   "url": "https://www.libreoffice.org",
+   "keyword": "kommunikation",
+   "users": [
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Linux",
+   "url": "Linux",
+   "keyword": "operativsystem",
+   "users": [
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Region Örebro",
+    "Arbetsförmedlingen",
+    "Försäkringskassan",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Liteparse",
+   "url": "https://developers.llamaindex.ai/liteparse/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "LlamaIndex",
+   "url": "https://www.llamaindex.ai",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "MLA",
+   "url": "https://github.com/diggsweden/mla",
+   "keyword": "ai",
+   "users": [
+    "Skatteverket"
+   ]
+  },
+  {
+   "name": "MariaDB",
+   "url": "https://mariadb.org/",
+   "keyword": "database",
+   "users": [
+    "Sundsvalls kommun",
+    "Svedala kommun"
+   ]
+  },
+  {
+   "name": "Matomo",
+   "url": "https://matomo.org",
+   "keyword": "webbanalys",
+   "users": [
+    "Botkyrka kommun",
+    "Sundsvalls kommun",
+    "Arbetsmiljöverket",
+    "Digg",
+    "Försäkringskassan",
+    "Folkhälsomyndigheten",
+    "Kungliga Biblioteket",
+    "Läkemedelsverket",
+    "Konsumentverket",
+    "MSB",
+    "Naturvårdsverket",
+    "Pensionsmyndigheten",
+    "Sveriges geologiska undersökning",
+    "Skatteverket",
+    "Statens kulturråd",
+    "Transportstyrelsen",
+    "Lärarförbundet",
+    "Trygghetsrådet"
+   ]
+  },
+  {
+   "name": "Mattermost",
+   "url": "https://mattermost.com",
+   "keyword": "kommunikation",
+   "users": [
+    "Stockholms stadsbibliotek",
+    "Arbetsförmedlingen",
+    "Lantmäteriet",
+    "LFV",
+    "Pensionsmyndigheten",
+    "Sveriges meteorologiska och hydrologiska institut",
+    "Trafikverket"
+   ]
+  },
+  {
+   "name": "MediaWiki",
+   "url": "https://www.mediawiki.org/wiki/MediaWiki",
+   "keyword": "kommunikation",
+   "users": [
+    "Gotland kommun",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Meilisearch",
+   "url": "https://www.meilisearch.com/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Moodle",
+   "url": "https://moodle.org",
+   "keyword": "e-learning",
+   "users": [
+    "Simrishamn kommun",
+    "Sundsvalls kommun",
+    "Södertälje kommun vuxenutbildning",
+    "Försvarsmakten",
+    "Tullverket",
+    "Linnéuniversitetet"
+   ]
+  },
+  {
+   "name": "MuleSoft Anypoint Platform",
+   "url": "https://www.mulesoft.com",
+   "keyword": "integration",
+   "users": [
+    "Gotland kommun",
+    "Region Gotland",
+    "Region Jönköping",
+    "Storsthlm",
+    "Region Uppsala",
+    "Region Västra Götaland",
+    "Arbetsförmedlingen",
+    "Skatteverket",
+    "Karlstad universitet"
+   ]
+  },
+  {
+   "name": "Municipo",
+   "url": "https://github.com/municipio-se/municipio-deployment/tree/stage",
+   "keyword": "cms",
+   "users": [
+    "Eslövs kommun",
+    "Helsingborgs kommun",
+    "Hörby kommun",
+    "Räddningstjänsten Skånenordväst"
+   ]
+  },
+  {
+   "name": "Nerblackbox",
+   "url": "https://github.com/flxst/nerblackbox",
+   "keyword": "ml",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "NetarchiveSuite",
+   "url": "https://sbforge.org/display/NAS/NetarchiveSuite",
+   "keyword": "arkiv",
+   "users": [
+    "Kungliga Biblioteket"
+   ]
+  },
+  {
+   "name": "Nextcloud",
+   "url": "https://github.com/nextcloud",
+   "keyword": "kommunikation",
+   "users": [
+    "Svedala kommun",
+    "Boverket",
+    "Digg",
+    "Försäkringskassan",
+    "Kemikalieinspektionen",
+    "Riksrevisionen",
+    "Sjöfartsverket",
+    "Sveriges meteorologiska och hydrologiska institut",
+    "Universitetskanslersämbetet",
+    "Trafikverket",
+    "Transportstyrelsen",
+    "Storstockholms brandförsvar",
+    "Sveriges Television"
+   ]
+  },
+  {
+   "name": "Nginx Proxy Manager",
+   "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+   "keyword": "kommunikation",
+   "users": [
+    "Svedala kommun",
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "NodeBB",
+   "url": "https://nodebb.org/",
+   "keyword": "kommunikation",
+   "users": [
+    "Digg"
+   ]
+  },
+  {
+   "name": "NodeJS",
+   "url": "https://nodejs.org/en",
+   "keyword": "ramverk",
+   "users": [
+    "Sundsvalls kommun",
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "OCRmyPDF",
+   "url": "https://ocrmypdf.readthedocs.io",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "ONECore",
+   "url": "https://github.com/Bostads-AB-Mimer/onecore",
+   "keyword": "integration",
+   "users": [
+    "Bostads AB Mimer"
+   ]
+  },
+  {
+   "name": "Odoo",
+   "url": "https://www.odoo.com",
+   "keyword": "crm",
+   "users": [
+    "Arbetsförmedlingen"
+   ]
+  },
+  {
+   "name": "Ollama",
+   "url": "https://ollama.com",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Open ePlatform",
+   "url": "http://www.oeplatform.org",
+   "keyword": "e-service",
+   "users": [
+    "Finspång kommun",
+    "Mjölby kommun",
+    "Norrköping kommun",
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Söderköping kommun",
+    "Vadstena kommun",
+    "Valdermarsvik kommun",
+    "Västervik kommun"
+   ]
+  },
+  {
+   "name": "OpenCV",
+   "url": "https://opencv.org",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "OpenCode",
+   "url": "https://opencode.ai",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "OpenStreetMap",
+   "url": "https://wiki.openstreetmap.org/wiki/API",
+   "keyword": "geodata",
+   "users": [
+    "Gotland kommun",
+    "Region Gotland",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "OpenWebui",
+   "url": "https://openwebui.com",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "OrigoMap",
+   "url": "https://github.com/origo-map/origo",
+   "keyword": "datadelning",
+   "users": [
+    "Enköpings kommun",
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "Pandas",
+   "url": "https://pandas.pydata.org",
+   "keyword": "dataanalys",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Personal Data Gateway",
+   "url": "https://gitlab.com/arbetsformedlingen/personal-data-gateway/api/impl",
+   "keyword": "security",
+   "users": [
+    "Arbetsförmedlingen"
+   ]
+  },
+  {
+   "name": "Podman",
+   "url": "https://github.com/containers/podman",
+   "keyword": "devops",
+   "users": [
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "Polars",
+   "url": "https://pola.rs",
+   "keyword": "dataanalys",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Portainer",
+   "url": "https://www.portainer.io",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Postfix",
+   "url": "https://www.postfix.org/start.html",
+   "keyword": "kommunikation",
+   "users": [
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "PostgreSQL - PostGIS",
+   "url": "https://postgis.net/",
+   "keyword": "geodata",
+   "users": [
+    "Sundsvalls kommun",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "PostgreSQL relationsdatabas",
+   "url": "http://postgresql.org",
+   "keyword": "databas",
+   "users": [
+    "Sundsvalls kommun",
+    "Region Västra Götaland",
+    "Brottsförebyggande rådet",
+    "Domstolsverket",
+    "Statskontorets datalabb",
+    "Försäkringskassan",
+    "Jordbruksverket",
+    "LFV",
+    "Migrationsverket",
+    "Riksantikvarieämbetet",
+    "Sveriges meteorologiska och hydrologiska institut",
+    "Karolinska Institutet"
+   ]
+  },
+  {
+   "name": "Prometheus",
+   "url": "https://prometheus.io",
+   "keyword": "devops",
+   "users": [
+    "Stockholms stadsbibliotek",
+    "Region Örebro",
+    "Försäkringskassan",
+    "LFV"
+   ]
+  },
+  {
+   "name": "PuTTY",
+   "url": "https://www.putty.org/",
+   "keyword": "network",
+   "users": [
+    "Svedala kommun"
+   ]
+  },
+  {
+   "name": "Puppet",
+   "url": "https://puppetlabs.com",
+   "keyword": "devops",
+   "users": [
+    "Arbetsförmedlingen",
+    "Pensionsmyndigheten",
+    "Skatteverket",
+    "Skolverket",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "PxWeb",
+   "url": "https://www.scb.se/vara-tjanster/statistikprogram-for-px-filer/PxWeb/",
+   "keyword": "datadelning",
+   "users": [
+    "Statistikmyndigheten"
+   ]
+  },
+  {
+   "name": "PyMuPDF",
+   "url": "https://pymupdf.readthedocs.io",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Pytorch",
+   "url": "https://pytorch.org",
+   "keyword": "ml",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "QGIS",
+   "url": "https://www.qgis.org",
+   "keyword": "geodata",
+   "users": [
+    "Avesta kommun",
+    "Botkyrka kommun",
+    "Borås stad",
+    "Enköpings kommun",
+    "Göteborgs kommun",
+    "Hallstahammars kommun",
+    "Haninge kommun",
+    "Huddinge kommun",
+    "Hudiksvalls kommun",
+    "Halmstad kommun",
+    "Järfälla kommun",
+    "Karlshamns kommun",
+    "Karlstads kommun",
+    "Kinda kommun",
+    "Kristianstads kommun",
+    "Kungsbacka kommun",
+    "Kungälvs kommun",
+    "Landskrona stad",
+    "Lilla Edets kommun",
+    "Ludvika kommun",
+    "Malmö stad",
+    "Mariestads kommun",
+    "Markaryds kommun",
+    "Munkfors kommun",
+    "Mölndals stad",
+    "Nacka kommun",
+    "Norrköping kommun",
+    "Nyköpings kommun",
+    "Oxelösunds kommun",
+    "Ronneby kommun",
+    "Rättviks kommun",
+    "Salems kommun",
+    "Sigtuna kommun",
+    "Sjöbo kommun",
+    "Solna stad",
+    "Stockholm kommun",
+    "Strängnäs kommun",
+    "Sundsvalls kommun",
+    "Södertälje kommun",
+    "Tomelilla kommun",
+    "Tranås kommun",
+    "Trollhättans stad",
+    "Tyresö kommun",
+    "Täby kommun",
+    "Uddevalla kommun",
+    "Upplands Väsby kommun",
+    "Umeå kommun",
+    "Varbergs kommun",
+    "Värmdö kommun",
+    "Vetlanda kommun",
+    "Ängelholms kommun",
+    "Örebro kommun",
+    "Östersunds kommun",
+    "Östhammars kommun",
+    "Region Dalarna",
+    "Region Skåne",
+    "Region Västerbotten",
+    "Region Västra Götaland",
+    "Västtrafik",
+    "Region Östergötland",
+    "AB Östgötatrafiken",
+    "Havs- och Vattenmyndigheten",
+    "Lantmäteriet",
+    "Post- och telestyrelsen",
+    "Statistikmyndigheten",
+    "Sveriges meteorologiska och hydrologiska institut",
+    "Tillväxtverket",
+    "Göteborgs universitet",
+    "Lunds universitet"
+   ]
+  },
+  {
+   "name": "Quarto",
+   "url": "https://quarto.org/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "R Studio",
+   "url": "https://posit.co/products/open-source/rstudio/",
+   "keyword": "utvecklarverktyg",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "React",
+   "url": "https://react.dev",
+   "keyword": "ramverk",
+   "users": [
+    "Sundsvalls kommun",
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Red Hat Enterprise Linux",
+   "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+   "keyword": "operativsystem",
+   "users": [
+    "Sundsvalls kommun",
+    "Region Örebro",
+    "Arbetsförmedlingen",
+    "Försäkringskassan",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Red Hat Fuse",
+   "url": "https://www.redhat.com/en/products/integration",
+   "keyword": "integration",
+   "users": [
+    "Försäkringskassan",
+    "Pensionsmyndigheten",
+    "Tullverket"
+   ]
+  },
+  {
+   "name": "Redmine",
+   "url": "https://www.redmine.org/",
+   "keyword": "kommunikation",
+   "users": [
+    "Stockholm kommun"
+   ]
+  },
+  {
+   "name": "Requests",
+   "url": "https://requests.readthedocs.io/en/latest/",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Rocket Chat",
+   "url": "https://www.rocket.chat/",
+   "keyword": "kommunikation",
+   "users": [
+    "Boverket",
+    "Elsäkerhetsverket",
+    "Havs- och Vattenmyndigheten",
+    "Kungliga Biblioteket",
+    "Storstockholms brandförsvar"
+   ]
+  },
+  {
+   "name": "Roda",
+   "url": "https://www.roda-community.org",
+   "keyword": "arkiv",
+   "users": [
+    "Försäkringskassan",
+    "LFV",
+    "Sjöfartsverket",
+    "Tullverket"
+   ]
+  },
+  {
+   "name": "Sambuh",
+   "url": "https://github.com/GoteborgsStad/boendeprocessAPP",
+   "keyword": "e-service",
+   "users": [
+    "Göteborgs kommun"
+   ]
+  },
+  {
+   "name": "Scrapy",
+   "url": "https://scrapy.org",
+   "keyword": "dataprocessering",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Smartakartan",
+   "url": "https://github.com/GoteborgsStad/smartakartan3.0",
+   "keyword": "e-service",
+   "users": [
+    "Göteborgs kommun"
+   ]
+  },
+  {
+   "name": "Solr",
+   "url": "https://solr.apache.org/",
+   "keyword": "search",
+   "users": [
+    "Stockholms stadsbibliotek"
+   ]
+  },
+  {
+   "name": "SonarQube",
+   "url": "https://github.com/SonarSource/sonarqube/",
+   "keyword": "devops",
+   "users": [
+    "Sundsvalls kommun"
+   ]
+  },
+  {
+   "name": "Spring Boot",
+   "url": "https://spring.io/projects/spring-boot",
+   "keyword": "ramverk",
+   "users": [
+    "Sundsvalls kommun",
+    "LFV"
+   ]
+  },
+  {
+   "name": "Strapi",
+   "url": "https://strapi.io/",
+   "keyword": "cms",
+   "users": [
+    "Digg",
+    "Stockholms universitet"
+   ]
+  },
+  {
+   "name": "Supabase",
+   "url": "https://supabase.com/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "SuperDoc",
+   "url": "https://www.superdoc.dev/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Taiga",
+   "url": "https://taiga.io/",
+   "keyword": "projekthantering",
+   "users": [
+    "Motala kommun"
+   ]
+  },
+  {
+   "name": "Ubuntu",
+   "url": "https://ubuntu.com/",
+   "keyword": "operativsystem",
+   "users": [
+    "Motala kommun",
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Statskontorets datalabb",
+    "Försäkringskassan",
+    "LFV",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Varnish Cache",
+   "url": "https://github.com/varnishcache/varnish-cache",
+   "keyword": "devops",
+   "users": [
+    "Arbetsförmedlingen",
+    "Sveriges meteorologiska och hydrologiska institut"
+   ]
+  },
+  {
+   "name": "Visual Studio Code",
+   "url": "https://code.visualstudio.com",
+   "keyword": "utvecklarverktyg",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "Vite",
+   "url": "https://vitejs.dev",
+   "keyword": "ramverk",
+   "users": [
+    "Svedala kommun",
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "WSO2 API Manager",
+   "url": "https://wso2.com/api-management",
+   "keyword": "integration",
+   "users": [
+    "Sundsvalls kommun",
+    "Västtrafik",
+    "Bolagsverket",
+    "Centrala studiestödsnämnden",
+    "Försäkringskassan",
+    "Havs- och Vattenmyndigheten",
+    "Kronofogden",
+    "Lantmäteriet",
+    "Länsstyrelserna",
+    "Naturvårdsverket",
+    "Tillväxtverket"
+   ]
+  },
+  {
+   "name": "WeKan",
+   "url": "https://wekan.github.io/",
+   "keyword": "kommunikation",
+   "users": [
+    "Alingsås kommun"
+   ]
+  },
+  {
+   "name": "Wiki.js",
+   "url": "https://js.wiki/",
+   "keyword": "dokumentation",
+   "users": [
+    "Motala kommun"
+   ]
+  },
+  {
+   "name": "WordPress",
+   "url": "https://wordpress.org",
+   "keyword": "cms",
+   "users": [
+    "Eslövs kommun",
+    "Helsingborgs kommun",
+    "Sundsvalls kommun",
+    "Svedala kommun",
+    "Digg"
+   ]
+  },
+  {
+   "name": "Zensical",
+   "url": "https://zensical.org/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "casual",
+   "url": "https://github.com/casualcore/casual",
+   "keyword": "middleware",
+   "users": [
+    "Bolagsverket",
+    "Försäkringskassan"
+   ]
+  },
+  {
+   "name": "clixon-pyapi",
+   "url": "https://github.com/clicon/clixon-pyapi",
+   "keyword": "network",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "cnaas-nac",
+   "url": "https://github.com/sunet/cnaas-nac",
+   "keyword": "network",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "drive-tests",
+   "url": "https://github.com/sunet/drive-tests",
+   "keyword": "e-service",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "eduID Backend",
+   "url": "https://github.com/SUNET/eduid-backend",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "eduID Front",
+   "url": "https://github.com/SUNET/eduid-front",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "edusign",
+   "url": "https://github.com/SUNET/edusign-app",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "goose",
+   "url": "https://goose-docs.ai/",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "hittade-server",
+   "url": "https://github.com/SUNET/hittade-server",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "imap_manager",
+   "url": "https://github.com/SUNET/nextcloud-imap_manager",
+   "keyword": "e-service",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "integration_jupyterhub",
+   "url": "https://github.com/SUNET/nextcloud-integration_jupyterhub",
+   "keyword": "integration",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "integration_oidc",
+   "url": "https://github.com/SUNET/nextcloud-integration_oidc",
+   "keyword": "integration",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "invent",
+   "url": "https://github.com/SUNET/invent",
+   "keyword": "devops",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "knot.nvim",
+   "url": "https://platform.sunet.se/SUNET/knot.nvim",
+   "keyword": "network",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "knotctl",
+   "url": "https://platform.sunet.se/SUNET/knotctl",
+   "keyword": "network",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "llama-swap",
+   "url": "https://github.com/mostlygeek/llama-swap",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "llama.cpp",
+   "url": "https://github.com/ggml-org/llama.cpp",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "mfazones",
+   "url": "https://github.com/SUNET/nextcloud-mfazones",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "multiverse",
+   "url": "https://github.com/SUNET/multiverse.git",
+   "keyword": "devops",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "nglue",
+   "url": "https://github.com/SUNET/nglue",
+   "keyword": "devops",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "oidfed_metadata_policy",
+   "url": "https://github.com/SUNET/oidfed_metadata_policy",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "omp",
+   "url": "https://omp.sh",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "pi",
+   "url": "https://pi.dev",
+   "keyword": null,
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  },
+  {
+   "name": "puppet-sunet",
+   "url": "https://github.com/SUNET/puppet-sunet",
+   "keyword": "devops",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "reqstool",
+   "url": "https://github.com/Luftfartsverket/reqstool-client",
+   "keyword": "krav",
+   "users": [
+    "LFV"
+   ]
+  },
+  {
+   "name": "shib_auth",
+   "url": "https://platform.sunet.se/Drive/shib_auth",
+   "keyword": "integration",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "stepupauth",
+   "url": "https://github.com/SUNET/nextcloud-stepupauth",
+   "keyword": "integration",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "sunet-auth-server",
+   "url": "https://github.com/SUNET/sunet-auth-server",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "tugpgp",
+   "url": "https://github.com/SUNET/tugpgp",
+   "keyword": "security",
+   "users": [
+    "Sunet"
+   ]
+  },
+  {
+   "name": "vLLM",
+   "url": "https://vllm.ai/",
+   "keyword": "sprakmodeller",
+   "users": [
+    "Statskontorets datalabb"
+   ]
+  }
+ ]
+}

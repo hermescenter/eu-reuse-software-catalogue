@@ -1,0 +1,387 @@
+{
+ "model": "deepseek",
+ "date": "2026-12-11",
+ "prompt": "You are helping map public-sector open-source publication in LU. For each entity below (14 items; level in brackets):\n1. Does this body publish software under an open-source licence for reuse (GitHub/GitLab/Codeberg/own forge/national catalogue)? Give official URLs of the organisation/forge account.\n2. Which publicly owned in-house IT company or association (local term: syndicat intercommunal / centre informatique de l'Etat) serves it? Name, legal form, owners, website.\n3. Does that company publish open source? URLs.\nFor [inhouse-candidate] items: confirm what the entity is (legal form, owners, website) and its open-source URLs.\nAfter the list, add up to 10 further publicly owned IT companies of LU (national, regional or big-city) that are not in my list, as extra items with level \"inhouse-extra\".\nRules: give only URLs you are confident exist; use \"unknown\" rather than guess; no e-mail addresses or personal data. Answer ONLY as a JSON array, one object per item: {\"entity\":\"\",\"level\":\"\",\"oss_urls\":[],\"inhouse\":[{\"name\":\"\",\"legal_form\":\"\",\"owners\":\"\",\"url\":\"\",\"oss_urls\":[]}],\"unknown\":[]}.\nEntities:\n- [national] Grand-Duché de Luxembourg (Etat)\n- [city] Luxembourg-Ville\n- [city] Esch-sur-Alzette\n- [city] Differdange\n- [city] Dudelange\n- [city] Pétange\n- [city] Sanem\n- [city] Hesperange\n- [city] Bettembourg\n- [city] Schifflange\n- [city] Kayl\n- [inhouse-candidate] CTIE\n- [inhouse-candidate] SIGI\n- [inhouse-candidate] Syvicol",
+ "answer": [
+  {
+   "entity": "Grand-Duché de Luxembourg (Etat)",
+   "level": "national",
+   "oss_urls": [
+    "https://github.com/Geoportail-Luxembourg",
+    "https://github.com/opendatalu"
+   ],
+   "inhouse": [
+    {
+     "name": "Centre des technologies de l'information de l'État (CTIE)",
+     "legal_form": "Administration publique (État)",
+     "owners": "Grand-Duché de Luxembourg",
+     "url": "https://ctie.gouvernement.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Dépôts OSS spécifiques du CTIE non identifiés avec certitude",
+    "GitHub officiel du gouvernement luxembourgeois (hors Geoportail/opendatalu) non identifié"
+   ]
+  },
+  {
+   "entity": "Luxembourg-Ville",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (dont Luxembourg-Ville selon les statuts historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Compte GitHub/GitLab officiel de la Ville de Luxembourg",
+    "Publication OSS directe par la commune"
+   ]
+  },
+  {
+   "entity": "Esch-sur-Alzette",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Esch-sur-Alzette listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune d'Esch-sur-Alzette"
+   ]
+  },
+  {
+   "entity": "Differdange",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Differdange listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Differdange"
+   ]
+  },
+  {
+   "entity": "Dudelange",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Dudelange",
+    "Confirmation de l'affiliation actuelle à SIGI"
+   ]
+  },
+  {
+   "entity": "Pétange",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Pétange listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Pétange"
+   ]
+  },
+  {
+   "entity": "Sanem",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Sanem listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Sanem"
+   ]
+  },
+  {
+   "entity": "Hesperange",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Hesperange listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Hesperange"
+   ]
+  },
+  {
+   "entity": "Bettembourg",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Bettembourg/Bettenbourg listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Bettembourg"
+   ]
+  },
+  {
+   "entity": "Schifflange",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Schifflange listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Schifflange"
+   ]
+  },
+  {
+   "entity": "Kayl",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "SIGI (Syndicat Intercommunal de Gestion Informatique)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (Kayl listée parmi les affiliées historiques)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par la commune de Kayl"
+   ]
+  },
+  {
+   "entity": "CTIE",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Centre des technologies de l'information de l'État (CTIE)",
+     "legal_form": "Administration publique (État)",
+     "owners": "Grand-Duché de Luxembourg (Ministère de la Digitalisation)",
+     "url": "https://ctie.gouvernement.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Compte GitHub/GitLab officiel du CTIE",
+    "Dépôts OSS publiés directement sous l'égide du CTIE"
+   ]
+  },
+  {
+   "entity": "SIGI",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Syndicat Intercommunal de Gestion Informatique (SIGI)",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "Communes membres (liste historique incluant Esch-sur-Alzette, Pétange, Sanem, Hesperange, Kayl, Schifflange, etc.)",
+     "url": "https://www.sigi.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS par SIGI (GESCOM ou autres)",
+    "Compte forge officiel de SIGI"
+   ]
+  },
+  {
+   "entity": "Syvicol",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Syndicat des Villes et Communes Luxembourgeoises (Syvicol)",
+     "legal_form": "Syndicat intercommunal (association représentative des communes)",
+     "owners": "Toutes les communes du Grand-Duché de Luxembourg",
+     "url": "https://www.syvicol.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS par Syvicol",
+    "Syvicol n'est pas un fournisseur informatique opérationnel mais une association représentative"
+   ]
+  },
+  {
+   "entity": "Centre Informatique de l'État (ancienne dénomination possible)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "CTIE (Centre des technologies de l'information de l'État)",
+     "legal_form": "Administration publique",
+     "owners": "État luxembourgeois",
+     "url": "https://ctie.gouvernement.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Confirmation de l'existence d'une entité distincte sous ce nom",
+    "URLs OSS"
+   ]
+  },
+  {
+   "entity": "CIRCL (Computer Incident Response Center Luxembourg)",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://github.com/misp",
+    "https://github.com/ail-project",
+    "https://github.com/D4-project"
+   ],
+   "inhouse": [
+    {
+     "name": "CIRCL (rattaché au Luxembourg House of Cybersecurity)",
+     "legal_form": "Initiative gouvernementale / CERT",
+     "owners": "État luxembourgeois (via LHC)",
+     "url": "https://circl.lu",
+     "oss_urls": [
+      "https://github.com/misp",
+      "https://github.com/ail-project",
+      "https://github.com/D4-project"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Luxembourg Institute of Science and Technology (LIST)",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://github.com/besser-pearl"
+   ],
+   "inhouse": [
+    {
+     "name": "LIST",
+     "legal_form": "Établissement public de recherche",
+     "owners": "État luxembourgeois",
+     "url": "https://www.list.lu",
+     "oss_urls": [
+      "https://github.com/besser-pearl"
+     ]
+    }
+   ],
+   "unknown": [
+    "Compte GitHub officiel unique pour tous les projets LIST"
+   ]
+  },
+  {
+   "entity": "Administration du Cadastre et de la Topographie (ACT)",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://github.com/Geoportail-Luxembourg"
+   ],
+   "inhouse": [
+    {
+     "name": "ACT",
+     "legal_form": "Administration publique",
+     "owners": "État luxembourgeois",
+     "url": "https://act.public.lu",
+     "oss_urls": [
+      "https://github.com/Geoportail-Luxembourg"
+     ]
+    }
+   ],
+   "unknown": []
+  },
+  {
+   "entity": "Ministère de la Digitalisation",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Ministère de la Digitalisation",
+     "legal_form": "Ministère",
+     "owners": "État luxembourgeois",
+     "url": "https://mindigital.gouvernement.lu",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Publication OSS directe par le ministère"
+   ]
+  },
+  {
+   "entity": "Ville d'Esch-sur-Alzette (service informatique)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Service informatique de la Ville d'Esch-sur-Alzette",
+     "legal_form": "Service communal",
+     "owners": "Commune d'Esch-sur-Alzette",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "URL officielle du service informatique",
+    "Publication OSS"
+   ]
+  },
+  {
+   "entity": "Syndicat Intercommunal pour la Gestion Informatique (variante régionale)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "Syndicat intercommunal",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Existence d'une entité régionale distincte du SIGI non confirmée"
+   ]
+  }
+ ]
+}

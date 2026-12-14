@@ -1,0 +1,1323 @@
+{
+ "source_url": "https://github.com/VNG-Realisatie/GEMMA-Archi-repository",
+ "commit": "9f7b939b521d56964d56f2ce3443ba048822b3e4",
+ "commit_date": "2026-11-10",
+ "fetched": "2026-12-12",
+ "note": "ApplicationComponent elements in folder 'Applicatiecomponenten' of the GEMMA ArchiMate model (coArchi format): GEMMA type 'Referentiecomponent' (164) and 'Buitengemeentelijke voorziening' (53). The Softwarecatalogus (softwarecatalogus.nl) that maps products to these components returned HTTP 403.",
+ "components": [
+  {
+   "name": "GWV - Generieke Woo-voorziening",
+   "folder": "",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Antwoord voor Bedrijven (en berichtenbox)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRI - Basisregistratie Inkomen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRK - Basisregistratie Kadaster",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRK-PB - Basisregistratie Kadaster Publiekrechtelijke Beperkingenbesluiten",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRO - Basisregistratie Ondergrond",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRT - Basisregistratie Topografie",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BRV - Basisregistratie Voertuigen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Beheerportaal BRK-PB",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Centrale Voorziening Geluid Gegevens (CVGG)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In ontwikkeling"
+  },
+  {
+   "name": "Certificering/PKI-overheid",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "DKD - Digitaal Klant Dossier (Suwinet)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "DROP - Decentrale Regelgeving en Officiële Publicaties",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "DigiD",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Digilevering",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Digimelding",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Digipoort",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "E-herkenning voor bedrijven",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "GBA-V (Verstrekkingsvoorziening)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "GGK - Gemeentelijk Gegevensknooppunt",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Innen eigen bijdrage Wmo en Wtcg (CAK)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "JUBES - JUstitie BErichten Service",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "KLIC service - Kabels en Leidingen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "KNOOP- Gegevensknooppunt voor (Basis)registraties",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "LV-BAG - Basisregistratie Adressen en Gebouwen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "LV-BGT - Basisregistratie Grootschalige Topografie",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "LV-WOZ - Basisregistratie Waardering Onroerende Zaken",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "MijnOverheid.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "NHR - Handelsregister",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Nationaal Parkeer Register",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "OLO - OmgevingsLoket Online",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Ondernemersplein.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Ondernemingsdossier",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Overheid.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "PDOK - Publieke Dienstverlening op de Kaart",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "PIVA - Persoonsinformatie-voorziening Nederlandse Antillen en Aruba",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "PLOOI",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Polisadministratie (doorontwikkeling naar BLAU opgeschort)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "RNI - Registratie Niet Ingezetenen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Regelhulp.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Register Externe Veiligheid (REV)",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In ontwikkeling"
+  },
+  {
+   "name": "Risicokaart.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Risicoregister gevaarlijke stoffen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Ruimtelijke plannen",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "SVB-BGT services en portaal",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Samenwerkende Catalogi verwijsregister",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Softwarecatalogus.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "TMV - GBA Terugmeldvoorziening",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "VISH",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Waarstaatjegemeente.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Werkgeversinstrumentgids",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Werkzoekendeninstrumentgids",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "gemmaonline.nl",
+   "folder": "Buitengemeentelijke voorzieningen",
+   "gemma_type": "Buitengemeentelijke voorziening",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Software-ontwikkelcomponent",
+   "folder": "Referentiecomponenten applicatieontwikkeling",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Software-releasecomponent",
+   "folder": "Referentiecomponenten applicatieontwikkeling",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Software-testcomponent",
+   "folder": "Referentiecomponenten applicatieontwikkeling",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Aanwezigheid- en toegangscontrolecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Accommodatiebeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Afvalbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Afvalinzamelingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Agressieregistratie-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Archeologiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Architectuur- en ontwerpcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BAG-beheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BGT-beheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BOR-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Baliecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Belastingencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bestekkencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bestuur- en Raadsinformatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bestuurlijk activiteiten bewakingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Beveiliging- en privacycomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bezwaar- en beroepcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bodembeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Budgetadvies- en schuldhulpverleningcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Burgerzakencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Buurtmarktplaatscomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "CRIB-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Callcentercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Cameratoezichtcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Contractbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Crisismanagementcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Data-analyse criminaliteit component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Data-laad-en-transformatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Digitaal ontwerpencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Erfpachtrechtcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Facilitair reserveer- en uitleencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Financieel component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "GBA-administratiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gebouwinstallatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gemeentelijke eigendommencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Geo-gegevens analysecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Geo-gegevens inwincomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gevonden en verloren voorwerpencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gravenbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Havencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Helpdeskcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "IT-objectencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Ideeëncomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Inkomenscomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Inkoopcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Inningencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Inspectiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Intranetcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "JUBES-component (voorheen CORV)",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Jeugdzorgcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "KLIC-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Kantoorautomatiseringcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Kennisbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Keuringcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Klachten- en meldingencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Klantfeedbackcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Klantgeleidingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Klanttevredenheidcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Kredietverstrekkingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Leerlingenbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Leerlingenvervoercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Mediamonitor- en webcarecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Meldingen openbare ruimtecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Mobiel-toezicht-en-handhavingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Modelbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Monumentencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Narrowcasting component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Parkeerbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Personeelsinformatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Planning en control component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Politieke data-analyse component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Projectmanagementcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Regiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Reïntegratie- en werkzoekendencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Roosterbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Salarisadministratie en -verwerkingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Schadeafhandelcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Schuldenadministratiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Sociale mediacomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Sociale werkvoorzieningcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Subsidiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Terreinexploitatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Tijdregistratiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Toezicht- en handhavingcomponent sociaal domein",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "VOA-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Vacaturematchingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Vastgoedexploitatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Veiligheidsmanagementcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Vergunning- Toezicht- Handhavingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Verkeer- en vervoerinformatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Verkeersregelinstallatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Verkiezingencomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Voorraadbeheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "WOZ-beheercomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "WOZ-taxatiecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "WOZ-voormeldingcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "WRO-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Wmo-component",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Zelfdiagnosecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Zelfredzaamheidontwikkelcomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Zoekmachinecomponent",
+   "folder": "Referentiecomponenten domeinen",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "AI-component",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Afsprakenbeheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Anonimiseringscomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Archiefbeheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Archiefportaalcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Archiefregistratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BI-component",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "BPM-engine component",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bedrijfsproces beheercomponent (BPM)",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bedrijven- en instellingen-registratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Cocreatiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Data-warehousecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Digitale-handtekeningcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Documentbeheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Documentcreatiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Documentregistratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "E-formulieren publicatie-en-beheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gebruikersbeheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gegevensmagazijncomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Generiek zaakafhandelcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Kascomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Ketenpartner-portaalcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Medewerker-registratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Mijngemeentecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Onlinebetalingcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Open-data-portaalcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Openbare informatiebeheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": null,
+   "status": null
+  },
+  {
+   "name": "Openbare informatieportaalcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": null
+  },
+  {
+   "name": "Outputmanagementcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Producten-en-dienstencataloguscomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Relatiebeheercomponent (CRM)",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Samenwerkingscomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Scanning-en-imagingcomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Serviceregistercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Terugmeldingen-registratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Waarmerkingscomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": null,
+   "status": null
+  },
+  {
+   "name": "Webcontentpublicatie- en beheercomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Zaakregistratiecomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Zaaktypecataloguscomponent",
+   "folder": "Referentiecomponenten generiek",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Anti-DDOS-component",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Anti-Malware-component",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Anti-spamcomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Bedrijfscontinuïteitsbeheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Data-back-up-en-herstel-component",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Firewall component",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Forensisch-onderzoekscomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "IDS-IPS-beheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Media-behandelingcomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Mobile-device-managementcomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Netwerkbeheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Preventie-dataverliescomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Risicobeheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "SIEM-beheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Software-licentiebeheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Technische logging component",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In ontwikkeling"
+  },
+  {
+   "name": "VPN-beheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Verwerkingenregistercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Vulnerability-beheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Wachtwoordbeheercomponent",
+   "folder": "Referentiecomponenten informatiebeveiliging",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gegevensdistributiecomponent",
+   "folder": "Referentiecomponenten intermediair",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Gemeentelijke servicebuscomponent",
+   "folder": "Referentiecomponenten intermediair",
+   "gemma_type": "Referentiecomponent",
+   "status": "In gebruik"
+  },
+  {
+   "name": "Notificatierouteringcomponent",
+   "folder": "Referentiecomponenten intermediair",
+   "gemma_type": "Referentiecomponent",
+   "status": "In ontwikkeling"
+  }
+ ]
+}

@@ -1,0 +1,9627 @@
+{
+ "source_url": "https://code.gouv.fr/sill/api/sill.json",
+ "fetched": "2026-12-12",
+ "note": "SILL (Socle interministériel de logiciels libres) API export. 'categories' is the SILL category vocabulary (sparsely filled). 'similar' = similarExternalSoftwares (Wikidata items the SILL declares similar to the free software; isLibreSoftware is the SILL flag, found unreliable: e.g. QGIS, BigBlueButton, SOGo flagged false). Dereferenced entries excluded. Referents/users are not copied (personal data).",
+ "n_software": 615,
+ "categories": {
+  "Web Applications": 29,
+  "Testing & CI/CD": 19,
+  "Other Development Tools": 15,
+  "Desktop Applications": 15,
+  "Project Management & Collaboration": 12,
+  "Miscellaneous": 12,
+  "Security & Privacy": 10,
+  "Virtualization & Containers": 10,
+  "Content Management Systems": 8,
+  "API Management & Networking": 8,
+  "Databases": 7,
+  "IDEs & Text Editors": 7,
+  "GeoSpatial": 7,
+  "Office & Productivity": 6,
+  "Email Clients & Servers": 6,
+  "E-Learning & Education": 6,
+  "Operating Systems": 5,
+  "Web Browsers & Extensions": 5,
+  "Web Frameworks": 5,
+  "Programming Languages": 5,
+  "Web Servers": 4,
+  "Version Control": 2,
+  "Configuration Management": 1,
+  "Monitoring & Logging": 1
+ },
+ "software": [
+  {
+   "id": 1,
+   "name": "7zip",
+   "url": "https://code.gouv.fr/sill/fr/software?id=1",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q242747",
+     "name": "WinRAR",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q291486",
+     "name": "compress",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q29318",
+     "name": "PowerArchiver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q688317",
+     "name": "WinZip",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Additional Alerts",
+   "url": "https://code.gouv.fr/sill/fr/software?id=3",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 4,
+   "name": "Agent OCS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=4",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 7,
+   "name": "Apache Jmeter",
+   "url": "https://code.gouv.fr/sill/fr/software?id=7",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 8,
+   "name": "Apache Maven",
+   "url": "https://code.gouv.fr/sill/fr/software?id=8",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 9,
+   "name": "Apache Solr",
+   "url": "https://code.gouv.fr/sill/fr/software?id=9",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q106497646",
+     "name": "OpenSearch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3050461",
+     "name": "Elasticsearch",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Apache Tomcat",
+   "url": "https://code.gouv.fr/sill/fr/software?id=10",
+   "categories": [
+    "Web Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 11,
+   "name": "ARX Data Anonymization Tool",
+   "url": "https://code.gouv.fr/sill/fr/software?id=11",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 12,
+   "name": "Asqatasun",
+   "url": "https://code.gouv.fr/sill/fr/software?id=12",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 15,
+   "name": "Avidemux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=15",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q769346",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Bareos",
+   "url": "https://code.gouv.fr/sill/fr/software?id=16",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 17,
+   "name": "Behaviors (Comportements)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=17",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 19,
+   "name": "CentOS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=19",
+   "categories": [
+    "Operating Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 21,
+   "name": "Ceph",
+   "url": "https://code.gouv.fr/sill/fr/software?id=21",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q2389927",
+     "name": "IBM General Parallel File System",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q44076893",
+     "name": "DataCore",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q48976942",
+     "name": "Dell EMC Unity",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q5323381",
+     "name": "EMC Isilon",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q727883",
+     "name": "NetApp",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q830550",
+     "name": "GlusterFS",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Chromium",
+   "url": "https://code.gouv.fr/sill/fr/software?id=22",
+   "categories": [
+    "Web Browsers & Extensions"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q698",
+     "name": "Mozilla Firefox",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "name": "ClamAV",
+   "url": "https://code.gouv.fr/sill/fr/software?id=23",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 25,
+   "name": "CodeceptJS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=25",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 27,
+   "name": "Corosync",
+   "url": "https://code.gouv.fr/sill/fr/software?id=27",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 28,
+   "name": "CUPS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=28",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 29,
+   "name": "Data Injection",
+   "url": "https://code.gouv.fr/sill/fr/software?id=29",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 31,
+   "name": "DbFit",
+   "url": "https://code.gouv.fr/sill/fr/software?id=31",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 33,
+   "name": "Discourse",
+   "url": "https://code.gouv.fr/sill/fr/software?id=33",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 34,
+   "name": "Docker",
+   "url": "https://code.gouv.fr/sill/fr/software?id=34",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q100588070",
+     "name": "OpenSVC",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2045329",
+     "name": "Pacemaker",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q22661306",
+     "name": "Kubernetes",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2597211",
+     "name": "LXC",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q5172336",
+     "name": "Corosync",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q66317867",
+     "name": "Docker Compose",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Drupal",
+   "url": "https://code.gouv.fr/sill/fr/software?id=36",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "name": "DVD Styler",
+   "url": "https://code.gouv.fr/sill/fr/software?id=37",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 38,
+   "name": "Eclipse IDE",
+   "url": "https://code.gouv.fr/sill/fr/software?id=38",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q50557308",
+     "name": "PyCharm Community",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Elasticsearch",
+   "url": "https://code.gouv.fr/sill/fr/software?id=39",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q104417945",
+     "name": "Graylog2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q106497646",
+     "name": "OpenSearch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17150241",
+     "name": "Algolia",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1835753",
+     "name": "Splunk Inc.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25000548",
+     "name": "Azure Cognitive Search",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2858103",
+     "name": "Apache Solr",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "name": "EOLE AMON",
+   "url": "https://code.gouv.fr/sill/fr/software?id=40",
+   "categories": [
+    "Operating Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 41,
+   "name": "EOLE (Ubuntu)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=41",
+   "categories": [
+    "Operating Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 42,
+   "name": "Escalation",
+   "url": "https://code.gouv.fr/sill/fr/software?id=42",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 43,
+   "name": "Filezilla",
+   "url": "https://code.gouv.fr/sill/fr/software?id=43",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 44,
+   "name": "Fitnesse",
+   "url": "https://code.gouv.fr/sill/fr/software?id=44",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 46,
+   "name": "Nagios",
+   "url": "https://code.gouv.fr/sill/fr/software?id=46",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 48,
+   "name": "Freeplane",
+   "url": "https://code.gouv.fr/sill/fr/software?id=48",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1780782",
+     "name": "XMind",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Waarp",
+   "url": "https://code.gouv.fr/sill/fr/software?id=50",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 51,
+   "name": "GIMP",
+   "url": "https://code.gouv.fr/sill/fr/software?id=51",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q129793",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q23302620",
+     "name": "Affinity Photo",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "name": "GitLab Community Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=53",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q115962387",
+     "name": "Forgejo",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28714270",
+     "name": "Gitea",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q364",
+     "name": "GitHub",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "name": "GLPI",
+   "url": "https://code.gouv.fr/sill/fr/software?id=54",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q123496398",
+     "name": "ITSM-NG",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1359246",
+     "name": "Jira",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1421571",
+     "name": "Mantis Bug Tracker",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3104570",
+     "name": "GLPi",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q71389626",
+     "name": "Zammad",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q765385",
+     "name": "Trac",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q847559",
+     "name": "Remedy",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Survey (questionnaire)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=55",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 57,
+   "name": "Grammalecte",
+   "url": "https://code.gouv.fr/sill/fr/software?id=57",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 58,
+   "name": "GreenShot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=58",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q17048664",
+     "name": "ShareX",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "name": "H2",
+   "url": "https://code.gouv.fr/sill/fr/software?id=59",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 61,
+   "name": "Inkscape",
+   "url": "https://code.gouv.fr/sill/fr/software?id=61",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q142371",
+     "name": "CorelDRAW",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q215016",
+     "name": "Adobe Illustrator",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Jacoco",
+   "url": "https://code.gouv.fr/sill/fr/software?id=63",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 64,
+   "name": "Jailer",
+   "url": "https://code.gouv.fr/sill/fr/software?id=64",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 65,
+   "name": "Javamelody",
+   "url": "https://code.gouv.fr/sill/fr/software?id=65",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 66,
+   "name": "Jenkins",
+   "url": "https://code.gouv.fr/sill/fr/software?id=66",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 67,
+   "name": "Jitsi Meet",
+   "url": "https://code.gouv.fr/sill/fr/software?id=67",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q4904858",
+     "name": "BigBlueButton",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Roundcube",
+   "url": "https://code.gouv.fr/sill/fr/software?id=68",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1523357",
+     "name": "SOGo",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q203485",
+     "name": "Zimbra",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "name": "JUnit",
+   "url": "https://code.gouv.fr/sill/fr/software?id=69",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q4385601",
+     "name": "TestNG",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "name": "KeeFox",
+   "url": "https://code.gouv.fr/sill/fr/software?id=71",
+   "categories": [
+    "Web Browsers & Extensions"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 75,
+   "name": "Kubernetes",
+   "url": "https://code.gouv.fr/sill/fr/software?id=75",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q15206305",
+     "name": "Docker",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2597211",
+     "name": "LXC",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q66317867",
+     "name": "Docker Compose",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "name": "KVM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=76",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 78,
+   "name": "LibreOffice",
+   "url": "https://code.gouv.fr/sill/fr/software?id=78",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1045778",
+     "name": "Esri",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q107454027",
+     "name": "Baserow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11266",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1204300",
+     "name": "Stata",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123012596",
+     "name": "Mes Adresses",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q123282449",
+     "name": "NocoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123573961",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1329181",
+     "name": "QGIS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136775",
+     "name": "AbiWord",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2003932",
+     "name": "SAS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q206904",
+     "name": "R",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q23016614",
+     "name": "Airtable",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28865",
+     "name": "Python",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q288684",
+     "name": "groff",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30584920",
+     "name": "LibreOffice Online",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q46261310",
+     "name": "Google Sheets",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q80689",
+     "name": "Microsoft Access",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "name": "LibreOffice (Collabora) online",
+   "url": "https://code.gouv.fr/sill/fr/software?id=79",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 80,
+   "name": "Limesurvey",
+   "url": "https://code.gouv.fr/sill/fr/software?id=80",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q47014869",
+     "name": "Google Forms",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Mantis Bug Tracker",
+   "url": "https://code.gouv.fr/sill/fr/software?id=83",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q123496398",
+     "name": "ITSM-NG",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1359246",
+     "name": "Jira",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3104570",
+     "name": "GLPi",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q71389626",
+     "name": "Zammad",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q765385",
+     "name": "Trac",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q847559",
+     "name": "Remedy",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "name": "MariaDB",
+   "url": "https://code.gouv.fr/sill/fr/software?id=84",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 85,
+   "name": "Mastodon",
+   "url": "https://code.gouv.fr/sill/fr/software?id=85",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 86,
+   "name": "MediaWiki",
+   "url": "https://code.gouv.fr/sill/fr/software?id=86",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q526699",
+     "name": "XWiki",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Mozilla Firefox (Extended Support Release)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=89",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q48524",
+     "name": "Chromium",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q777",
+     "name": "Google Chrome",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "name": "MultiDiff",
+   "url": "https://code.gouv.fr/sill/fr/software?id=90",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 91,
+   "name": "MuPDF",
+   "url": "https://code.gouv.fr/sill/fr/software?id=91",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 93,
+   "name": "NextCloud",
+   "url": "https://code.gouv.fr/sill/fr/software?id=93",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q28406404",
+     "name": "Microsoft Teams",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q290284",
+     "name": "ownCloud",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "name": "Nexus",
+   "url": "https://code.gouv.fr/sill/fr/software?id=94",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 95,
+   "name": "Nginx",
+   "url": "https://code.gouv.fr/sill/fr/software?id=95",
+   "categories": [
+    "Web Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 96,
+   "name": "NodeJS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=96",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q65070939",
+     "name": "Deno",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "name": "Notepad++",
+   "url": "https://code.gouv.fr/sill/fr/software?id=97",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3687564",
+     "name": "calepin",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q50557308",
+     "name": "PyCharm Community",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "name": "Npm",
+   "url": "https://code.gouv.fr/sill/fr/software?id=98",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 99,
+   "name": "NVDA",
+   "url": "https://code.gouv.fr/sill/fr/software?id=99",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 101,
+   "name": "OCS Inventory",
+   "url": "https://code.gouv.fr/sill/fr/software?id=101",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 103,
+   "name": "OpenDocument Reader",
+   "url": "https://code.gouv.fr/sill/fr/software?id=103",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 105,
+   "name": "OpenLdap",
+   "url": "https://code.gouv.fr/sill/fr/software?id=105",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 107,
+   "name": "OpenNebula Community Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=107",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111827639",
+     "name": "XCP-ng",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q11278",
+     "name": "Hyper-V",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11407",
+     "name": "VMware",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1470293",
+     "name": "OpenStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q179116",
+     "name": "VMware ESXi",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q344376",
+     "name": "Proxmox Virtual Environment",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7881459",
+     "name": "VMware vSphere",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "OpenStack",
+   "url": "https://code.gouv.fr/sill/fr/software?id=108",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q11407",
+     "name": "VMware",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "name": "Pacemaker",
+   "url": "https://code.gouv.fr/sill/fr/software?id=109",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 110,
+   "name": "Packer",
+   "url": "https://code.gouv.fr/sill/fr/software?id=110",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 111,
+   "name": "PDF (impression de pdf)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=111",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 113,
+   "name": "Pencil Project",
+   "url": "https://code.gouv.fr/sill/fr/software?id=113",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111586053",
+     "name": "Penpot",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "name": "PortraitOrLandscape",
+   "url": "https://code.gouv.fr/sill/fr/software?id=115",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 116,
+   "name": "Postfix",
+   "url": "https://code.gouv.fr/sill/fr/software?id=116",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 118,
+   "name": "PostgreSQL",
+   "url": "https://code.gouv.fr/sill/fr/software?id=118",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1165204",
+     "name": "MongoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q185524",
+     "name": "Oracle Database",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q431195",
+     "name": "IBM Db2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q787177",
+     "name": "MariaDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q850",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "name": "ProjectLibre",
+   "url": "https://code.gouv.fr/sill/fr/software?id=119",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1149365",
+     "name": "Redmine",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q14468709",
+     "name": "OpenProject",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1493695",
+     "name": "GanttProject",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17501773",
+     "name": "ProjeQtOr",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2076540",
+     "name": "Dolibarr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q80336",
+     "name": "Microsoft Project",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "name": "Qgis",
+   "url": "https://code.gouv.fr/sill/fr/software?id=120",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1502779",
+     "name": "GeoServer",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3100999",
+     "name": "GeoConcept",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4784987",
+     "name": "ArcGIS Server",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q513297",
+     "name": "ArcGIS",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Qwant (extension de recherche)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=121",
+   "categories": [
+    "Web Browsers & Extensions"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 122,
+   "name": "Redmine",
+   "url": "https://code.gouv.fr/sill/fr/software?id=122",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q17501773",
+     "name": "ProjeQtOr",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q580985",
+     "name": "ProjectLibre",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "name": "Reports (rapports)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=123",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 124,
+   "name": "Rocketchat",
+   "url": "https://code.gouv.fr/sill/fr/software?id=124",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 127,
+   "name": "Samba",
+   "url": "https://code.gouv.fr/sill/fr/software?id=127",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 129,
+   "name": "Selenium IDE",
+   "url": "https://code.gouv.fr/sill/fr/software?id=129",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 130,
+   "name": "Selenium Server",
+   "url": "https://code.gouv.fr/sill/fr/software?id=130",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 132,
+   "name": "SOAP UI Open Source",
+   "url": "https://code.gouv.fr/sill/fr/software?id=132",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 133,
+   "name": "SonarQube",
+   "url": "https://code.gouv.fr/sill/fr/software?id=133",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 134,
+   "name": "SonarQube Plugins : FindBugs",
+   "url": "https://code.gouv.fr/sill/fr/software?id=134",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 135,
+   "name": "Spring Boot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=135",
+   "categories": [
+    "Web Frameworks"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 137,
+   "name": "Squash TM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=137",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 138,
+   "name": "Squid",
+   "url": "https://code.gouv.fr/sill/fr/software?id=138",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 140,
+   "name": "Swarm",
+   "url": "https://code.gouv.fr/sill/fr/software?id=140",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 141,
+   "name": "Swift (OpenStack)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=141",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 142,
+   "name": "Sympa",
+   "url": "https://code.gouv.fr/sill/fr/software?id=142",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 143,
+   "name": "Syslog-ng",
+   "url": "https://code.gouv.fr/sill/fr/software?id=143",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 145,
+   "name": "Tanaguru",
+   "url": "https://code.gouv.fr/sill/fr/software?id=145",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 146,
+   "name": "Testlink",
+   "url": "https://code.gouv.fr/sill/fr/software?id=146",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 147,
+   "name": "Mozilla Thunderbird",
+   "url": "https://code.gouv.fr/sill/fr/software?id=147",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q80911",
+     "name": "Microsoft Outlook",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "name": "Uninstall",
+   "url": "https://code.gouv.fr/sill/fr/software?id=151",
+   "categories": [
+    "Web Browsers & Extensions"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 152,
+   "name": "Varnish",
+   "url": "https://code.gouv.fr/sill/fr/software?id=152",
+   "categories": [
+    "Web Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 154,
+   "name": "VeraCrypt",
+   "url": "https://code.gouv.fr/sill/fr/software?id=154",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q105853470",
+     "name": "Zed! encrypted container",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q542836",
+     "name": "TrueCrypt",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "name": "VSCodium",
+   "url": "https://code.gouv.fr/sill/fr/software?id=155",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1206660",
+     "name": "IntelliJ IDEA",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16766305",
+     "name": "Atom",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q192324",
+     "name": "Adobe Dreamweaver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q267193",
+     "name": "Sublime Text",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28975246",
+     "name": "Neovim",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q306101",
+     "name": "GNU nano",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4053021",
+     "name": "WebStorm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "name": "VRT network equipment",
+   "url": "https://code.gouv.fr/sill/fr/software?id=157",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 159,
+   "name": "WebAccess",
+   "url": "https://code.gouv.fr/sill/fr/software?id=159",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 160,
+   "name": "WebService",
+   "url": "https://code.gouv.fr/sill/fr/software?id=160",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 161,
+   "name": "Wekan",
+   "url": "https://code.gouv.fr/sill/fr/software?id=161",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 162,
+   "name": "Wordpress",
+   "url": "https://code.gouv.fr/sill/fr/software?id=162",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "name": "Yarn",
+   "url": "https://code.gouv.fr/sill/fr/software?id=163",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 164,
+   "name": "Rudder",
+   "url": "https://code.gouv.fr/sill/fr/software?id=164",
+   "categories": [
+    "Configuration Management"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 165,
+   "name": "SonarQube Plugins : CheckStyle",
+   "url": "https://code.gouv.fr/sill/fr/software?id=165",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 166,
+   "name": "SonarQube Plugins : Pmd",
+   "url": "https://code.gouv.fr/sill/fr/software?id=166",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 171,
+   "name": "SOGo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=171",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1769269",
+     "name": "Roundcube",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q203485",
+     "name": "Zimbra",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "name": "Zammad",
+   "url": "https://code.gouv.fr/sill/fr/software?id=172",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1421571",
+     "name": "Mantis Bug Tracker",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3104570",
+     "name": "GLPi",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "name": "Jekyll",
+   "url": "https://code.gouv.fr/sill/fr/software?id=173",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "name": "GNU Emacs",
+   "url": "https://code.gouv.fr/sill/fr/software?id=174",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111967621",
+     "name": "VSCodium",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1206660",
+     "name": "IntelliJ IDEA",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16766305",
+     "name": "Atom",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q192324",
+     "name": "Adobe Dreamweaver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q214743",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q267193",
+     "name": "Sublime Text",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28975246",
+     "name": "Neovim",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q29482",
+     "name": "WordPad",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q306101",
+     "name": "GNU nano",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4053021",
+     "name": "WebStorm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q50557308",
+     "name": "PyCharm Community",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "name": "Cachet",
+   "url": "https://code.gouv.fr/sill/fr/software?id=175",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q118611125",
+     "name": "Uptime Kuma",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "name": "postfix.admin",
+   "url": "https://code.gouv.fr/sill/fr/software?id=177",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 178,
+   "name": "Proxmox Virtual Environment",
+   "url": "https://code.gouv.fr/sill/fr/software?id=178",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q111827639",
+     "name": "XCP-ng",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q11278",
+     "name": "Hyper-V",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11407",
+     "name": "VMware",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1164484",
+     "name": "OpenNebula",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1470293",
+     "name": "OpenStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q179116",
+     "name": "VMware ESXi",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28957072",
+     "name": "Terraform",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7881459",
+     "name": "VMware vSphere",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "name": "Yunohost",
+   "url": "https://code.gouv.fr/sill/fr/software?id=179",
+   "categories": [
+    "Operating Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 181,
+   "name": "git-crypt",
+   "url": "https://code.gouv.fr/sill/fr/software?id=181",
+   "categories": [
+    "Version Control"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 182,
+   "name": "RStudio",
+   "url": "https://code.gouv.fr/sill/fr/software?id=182",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 183,
+   "name": "SecureFlag Community",
+   "url": "https://code.gouv.fr/sill/fr/software?id=183",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 184,
+   "name": "Redis",
+   "url": "https://code.gouv.fr/sill/fr/software?id=184",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 185,
+   "name": "Archifiltre",
+   "url": "https://code.gouv.fr/sill/fr/software?id=185",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q65130365",
+     "name": "Vitam Program",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "name": "Dia",
+   "url": "https://code.gouv.fr/sill/fr/software?id=186",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 188,
+   "name": "Grafana",
+   "url": "https://code.gouv.fr/sill/fr/software?id=188",
+   "categories": [
+    "Monitoring & Logging"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 190,
+   "name": "Correcteur terminologique fr (FranceTerme)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=190",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 192,
+   "name": "ProjeQtOr",
+   "url": "https://code.gouv.fr/sill/fr/software?id=192",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1149365",
+     "name": "Redmine",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q14468709",
+     "name": "OpenProject",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1493695",
+     "name": "GanttProject",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2076540",
+     "name": "Dolibarr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q580985",
+     "name": "ProjectLibre",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q80336",
+     "name": "Microsoft Project",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "name": "OpenShot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=193",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q106615404",
+     "name": "Clipchamp",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360419",
+     "name": "Adobe Premiere Elements",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360424",
+     "name": "Adobe Premiere Pro",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q790931",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "name": "VITAM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=194",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q3570338",
+     "name": "XAM",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "name": "Opale",
+   "url": "https://code.gouv.fr/sill/fr/software?id=195",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q112062753",
+     "name": "Topaze",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "name": "BigBlueButton",
+   "url": "https://code.gouv.fr/sill/fr/software?id=196",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q87849488",
+     "name": "Jitsi Meet",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "name": "Peertube",
+   "url": "https://code.gouv.fr/sill/fr/software?id=197",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q109851936",
+     "name": "Esup-Pod",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "name": "Rancher",
+   "url": "https://code.gouv.fr/sill/fr/software?id=198",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q22661306",
+     "name": "Kubernetes",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "name": "exodus-privacy (standalone)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=199",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 200,
+   "name": "OpenFisca",
+   "url": "https://code.gouv.fr/sill/fr/software?id=200",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 201,
+   "name": "SDK Géoportail",
+   "url": "https://code.gouv.fr/sill/fr/software?id=201",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 202,
+   "name": "Zimbra Core",
+   "url": "https://code.gouv.fr/sill/fr/software?id=202",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1523357",
+     "name": "SOGo",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1769269",
+     "name": "Roundcube",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "name": "TYPO3",
+   "url": "https://code.gouv.fr/sill/fr/software?id=203",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "name": "Démarches simplifiées",
+   "url": "https://code.gouv.fr/sill/fr/software?id=205",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q110094718",
+     "name": "Publik",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "name": "JOSM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=207",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 208,
+   "name": "Moodle",
+   "url": "https://code.gouv.fr/sill/fr/software?id=208",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q2106448",
+     "name": "edX",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "name": "Open EDX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=209",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q190434",
+     "name": "Moodle",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "name": "Esup-Pod",
+   "url": "https://code.gouv.fr/sill/fr/software?id=210",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q50938515",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "name": "SPIP",
+   "url": "https://code.gouv.fr/sill/fr/software?id=211",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q112595096",
+     "name": "GitLanding",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13167",
+     "name": "Joomla",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20160951",
+     "name": "Webflow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7582097",
+     "name": "Squarespace",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "name": "Tracim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=213",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 214,
+   "name": "XWiki",
+   "url": "https://code.gouv.fr/sill/fr/software?id=214",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q83",
+     "name": "MediaWiki",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "name": "Pycharm Community Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=215",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "name": "Chamilo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=216",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q190434",
+     "name": "Moodle",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2106448",
+     "name": "edX",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "name": "Gravitee Community Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=217",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 218,
+   "name": "OpenSVC",
+   "url": "https://code.gouv.fr/sill/fr/software?id=218",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q2045329",
+     "name": "Pacemaker",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q22661306",
+     "name": "Kubernetes",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q5172336",
+     "name": "Corosync",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "name": "uPortal",
+   "url": "https://code.gouv.fr/sill/fr/software?id=220",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 221,
+   "name": "Tuleap",
+   "url": "https://code.gouv.fr/sill/fr/software?id=221",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 222,
+   "name": "Dash",
+   "url": "https://code.gouv.fr/sill/fr/software?id=222",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 223,
+   "name": "Hedgedoc",
+   "url": "https://code.gouv.fr/sill/fr/software?id=223",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q98731953",
+     "name": "HedgeDoc",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "name": "Lazarus IDE",
+   "url": "https://code.gouv.fr/sill/fr/software?id=224",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 225,
+   "name": "FreePascal",
+   "url": "https://code.gouv.fr/sill/fr/software?id=225",
+   "categories": [
+    "Programming Languages"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 226,
+   "name": "MurExpo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=226",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 227,
+   "name": "Keycloakify",
+   "url": "https://code.gouv.fr/sill/fr/software?id=227",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 229,
+   "name": "fpart",
+   "url": "https://code.gouv.fr/sill/fr/software?id=229",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q283774",
+     "name": "rsync",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "name": "Publik",
+   "url": "https://code.gouv.fr/sill/fr/software?id=230",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q93597458",
+     "name": "Démarches simplifiées",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "name": "PrimTux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=231",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q104102686",
+     "name": "Rocky Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q106601457",
+     "name": "AlmaLinux",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q114097965",
+     "name": "Sugarizer",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1406",
+     "name": "Microsoft Windows",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q14116",
+     "name": "macOS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16691",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q17363870",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q207542",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3285992",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q381",
+     "name": "Ubuntu",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q44316",
+     "name": "GNOME",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q48267",
+     "name": "Fedora Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q485593",
+     "name": "Red Hat",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "name": "SambaÉdu",
+   "url": "https://code.gouv.fr/sill/fr/software?id=232",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 233,
+   "name": "Onyxia",
+   "url": "https://code.gouv.fr/sill/fr/software?id=233",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q131985789",
+     "name": "SAS Viya",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q24940442",
+     "name": "Dataiku",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4798119",
+     "name": "RStudio",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q99439688",
+     "name": "JupyterHub",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "name": "Decidim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=234",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 235,
+   "name": "XCP-ng",
+   "url": "https://code.gouv.fr/sill/fr/software?id=235",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q108039404",
+     "name": "Proxmox",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11278",
+     "name": "Hyper-V",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11407",
+     "name": "VMware",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1164484",
+     "name": "OpenNebula",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1470293",
+     "name": "OpenStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16959629",
+     "name": "Nutanix",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2496860",
+     "name": "Apache CloudStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q344376",
+     "name": "Proxmox Virtual Environment",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q821177",
+     "name": "oVirt",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "name": "Element",
+   "url": "https://code.gouv.fr/sill/fr/software?id=237",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1049511",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q17130715",
+     "name": "Slack",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "name": "Topaze",
+   "url": "https://code.gouv.fr/sill/fr/software?id=239",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q91312803",
+     "name": "Opale",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "name": "FOG",
+   "url": "https://code.gouv.fr/sill/fr/software?id=241",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q45529",
+     "name": "ghost",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "name": "Publicodes",
+   "url": "https://code.gouv.fr/sill/fr/software?id=242",
+   "categories": [
+    "Web Frameworks"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 244,
+   "name": "Dovecot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=244",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 245,
+   "name": "udata",
+   "url": "https://code.gouv.fr/sill/fr/software?id=245",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 248,
+   "name": "Composer",
+   "url": "https://code.gouv.fr/sill/fr/software?id=248",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 249,
+   "name": "PHPUnit",
+   "url": "https://code.gouv.fr/sill/fr/software?id=249",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 250,
+   "name": "Beekeeper Studio",
+   "url": "https://code.gouv.fr/sill/fr/software?id=250",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 251,
+   "name": "ILIAS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=251",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 252,
+   "name": "opendcim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=252",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 253,
+   "name": "XSane",
+   "url": "https://code.gouv.fr/sill/fr/software?id=253",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 254,
+   "name": "MkDocs",
+   "url": "https://code.gouv.fr/sill/fr/software?id=254",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 255,
+   "name": "GNU Data Language",
+   "url": "https://code.gouv.fr/sill/fr/software?id=255",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 256,
+   "name": "dokku",
+   "url": "https://code.gouv.fr/sill/fr/software?id=256",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 257,
+   "name": "SuiteCRM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=257",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 258,
+   "name": "Blender",
+   "url": "https://code.gouv.fr/sill/fr/software?id=258",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q63966",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "name": "KiCad",
+   "url": "https://code.gouv.fr/sill/fr/software?id=259",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 260,
+   "name": "GanttProject",
+   "url": "https://code.gouv.fr/sill/fr/software?id=260",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q65073369",
+     "name": "monday.com",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "name": "sdkman",
+   "url": "https://code.gouv.fr/sill/fr/software?id=261",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 262,
+   "name": "LSC-Project",
+   "url": "https://code.gouv.fr/sill/fr/software?id=262",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 263,
+   "name": "FileSender",
+   "url": "https://code.gouv.fr/sill/fr/software?id=263",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 264,
+   "name": "iTop",
+   "url": "https://code.gouv.fr/sill/fr/software?id=264",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 265,
+   "name": "Vulture Project",
+   "url": "https://code.gouv.fr/sill/fr/software?id=265",
+   "categories": [
+    "Web Servers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 266,
+   "name": "Apache Atlas",
+   "url": "https://code.gouv.fr/sill/fr/software?id=266",
+   "categories": [
+    "Databases"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 268,
+   "name": "podman",
+   "url": "https://code.gouv.fr/sill/fr/software?id=268",
+   "categories": [
+    "Virtualization & Containers"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 270,
+   "name": "ART",
+   "url": "https://code.gouv.fr/sill/fr/software?id=270",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 271,
+   "name": "G'MIC",
+   "url": "https://code.gouv.fr/sill/fr/software?id=271",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 272,
+   "name": "Flask",
+   "url": "https://code.gouv.fr/sill/fr/software?id=272",
+   "categories": [
+    "Web Frameworks"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q118629419",
+     "name": "trpc",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1322933",
+     "name": "Symfony",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q25104949",
+     "name": "GraphQL",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q339829",
+     "name": "CodeIgniter",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q39069667",
+     "name": "Swagger",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q842014",
+     "name": "Django",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "name": "PlantUML",
+   "url": "https://code.gouv.fr/sill/fr/software?id=277",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 278,
+   "name": "R",
+   "url": "https://code.gouv.fr/sill/fr/software?id=278",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1204300",
+     "name": "Stata",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2003932",
+     "name": "SAS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28865",
+     "name": "Python",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "name": "Deno",
+   "url": "https://code.gouv.fr/sill/fr/software?id=280",
+   "categories": [
+    "Programming Languages"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 281,
+   "name": "TDP",
+   "url": "https://code.gouv.fr/sill/fr/software?id=281",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 282,
+   "name": "Taiga",
+   "url": "https://code.gouv.fr/sill/fr/software?id=282",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 283,
+   "name": "Vim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=283",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111967621",
+     "name": "VSCodium",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1206660",
+     "name": "IntelliJ IDEA",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16766305",
+     "name": "Atom",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q192324",
+     "name": "Adobe Dreamweaver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q214743",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q267193",
+     "name": "Sublime Text",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28975246",
+     "name": "Neovim",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q29482",
+     "name": "WordPad",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q306101",
+     "name": "GNU nano",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4053021",
+     "name": "WebStorm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q50557308",
+     "name": "PyCharm Community",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 284,
+   "name": "Lizmap",
+   "url": "https://code.gouv.fr/sill/fr/software?id=284",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 285,
+   "name": "GitLanding",
+   "url": "https://code.gouv.fr/sill/fr/software?id=285",
+   "categories": [
+    "Version Control"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13167",
+     "name": "Joomla",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20160951",
+     "name": "Webflow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7582097",
+     "name": "Squarespace",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "name": "GeoNature",
+   "url": "https://code.gouv.fr/sill/fr/software?id=288",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 289,
+   "name": "Geotrek",
+   "url": "https://code.gouv.fr/sill/fr/software?id=289",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 292,
+   "name": "DigiRisk",
+   "url": "https://code.gouv.fr/sill/fr/software?id=292",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 293,
+   "name": "AtoM - Access to Memory",
+   "url": "https://code.gouv.fr/sill/fr/software?id=293",
+   "categories": [
+    "Content Management Systems"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 294,
+   "name": "Python",
+   "url": "https://code.gouv.fr/sill/fr/software?id=294",
+   "categories": [
+    "Programming Languages"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q10135",
+     "name": "LibreOffice",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11266",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1204300",
+     "name": "Stata",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136775",
+     "name": "AbiWord",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2003932",
+     "name": "SAS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q206904",
+     "name": "R",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q288684",
+     "name": "groff",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30584920",
+     "name": "LibreOffice Online",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 295,
+   "name": "Clojure",
+   "url": "https://code.gouv.fr/sill/fr/software?id=295",
+   "categories": [
+    "Programming Languages"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 297,
+   "name": "Homebrew",
+   "url": "https://code.gouv.fr/sill/fr/software?id=297",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 301,
+   "name": "BrowserSelector",
+   "url": "https://code.gouv.fr/sill/fr/software?id=301",
+   "categories": [
+    "Web Browsers & Extensions"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 302,
+   "name": "Squash AUTOM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=302",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 303,
+   "name": "OpenTestFactory",
+   "url": "https://code.gouv.fr/sill/fr/software?id=303",
+   "categories": [
+    "Testing & CI/CD"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 304,
+   "name": "Kate",
+   "url": "https://code.gouv.fr/sill/fr/software?id=304",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 305,
+   "name": "Okular",
+   "url": "https://code.gouv.fr/sill/fr/software?id=305",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q207902",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "name": "Kdenlive",
+   "url": "https://code.gouv.fr/sill/fr/software?id=306",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q165777",
+     "name": "Windows Movie Maker",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 307,
+   "name": "Spectacle",
+   "url": "https://code.gouv.fr/sill/fr/software?id=307",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 308,
+   "name": "KDE Plasma 5",
+   "url": "https://code.gouv.fr/sill/fr/software?id=308",
+   "categories": [
+    "Operating Systems"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1406",
+     "name": "Microsoft Windows",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q14116",
+     "name": "macOS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q44316",
+     "name": "GNOME",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "name": "Groff",
+   "url": "https://code.gouv.fr/sill/fr/software?id=309",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q10135",
+     "name": "LibreOffice",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11266",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136775",
+     "name": "AbiWord",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30584920",
+     "name": "LibreOffice Online",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 310,
+   "name": "Kleopatra",
+   "url": "https://code.gouv.fr/sill/fr/software?id=310",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 311,
+   "name": "Chocolatey",
+   "url": "https://code.gouv.fr/sill/fr/software?id=311",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1510260",
+     "name": "scoop",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4045355",
+     "name": "Ninite",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q50829216",
+     "name": "WAPT",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q95225611",
+     "name": "Windows Package Manager",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "name": "Joplin",
+   "url": "https://code.gouv.fr/sill/fr/software?id=312",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q430526",
+     "name": "Evernote",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q706480",
+     "name": "Microsoft OneNote",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 314,
+   "name": "LaTeX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=314",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 315,
+   "name": "BlueMind",
+   "url": "https://code.gouv.fr/sill/fr/software?id=315",
+   "categories": [
+    "Email Clients & Servers"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1523357",
+     "name": "SOGo",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q203485",
+     "name": "Zimbra",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q483604",
+     "name": "Mozilla Thunderbird",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "name": "INSECA",
+   "url": "https://code.gouv.fr/sill/fr/software?id=318",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 319,
+   "name": "DBeaver",
+   "url": "https://code.gouv.fr/sill/fr/software?id=319",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1478140",
+     "name": "HeidiSQL",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28975208",
+     "name": "POSTGRES",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q47487587",
+     "name": "DataGrip",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "name": "Angular",
+   "url": "https://code.gouv.fr/sill/fr/software?id=320",
+   "categories": [
+    "Web Frameworks"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q114159171",
+     "name": "SolidJS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16863097",
+     "name": "Svelte",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q19399674",
+     "name": "React",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q24589705",
+     "name": "Vue.js",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "name": "GNU Octave",
+   "url": "https://code.gouv.fr/sill/fr/software?id=321",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q169478",
+     "name": "MATLAB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q828742",
+     "name": "Scilab",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "name": "OCaml",
+   "url": "https://code.gouv.fr/sill/fr/software?id=323",
+   "categories": [
+    "Programming Languages"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 324,
+   "name": "FreeFem++",
+   "url": "https://code.gouv.fr/sill/fr/software?id=324",
+   "categories": [
+    "Other Development Tools"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 327,
+   "name": "ShredOS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=327",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1165893",
+     "name": "Darik's Boot and Nuke",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q769997",
+     "name": "Blancco",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "name": "Trivy",
+   "url": "https://code.gouv.fr/sill/fr/software?id=329",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 330,
+   "name": "Zim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=330",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 332,
+   "name": "Sugarizer",
+   "url": "https://code.gouv.fr/sill/fr/software?id=332",
+   "categories": [
+    "E-Learning & Education"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 333,
+   "name": "Iparapheur",
+   "url": "https://code.gouv.fr/sill/fr/software?id=333",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q154242",
+     "name": "nothing",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 335,
+   "name": "cal.com",
+   "url": "https://code.gouv.fr/sill/fr/software?id=335",
+   "categories": [
+    "Office & Productivity"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111946817",
+     "name": "Calendly",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 336,
+   "name": "osuny",
+   "url": "https://code.gouv.fr/sill/fr/software?id=336",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q18348837",
+     "name": "Contentful",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q24415127",
+     "name": "Hugo",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "name": "FreeCAD",
+   "url": "https://code.gouv.fr/sill/fr/software?id=337",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1457492",
+     "name": "Autodesk Revit",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1465654",
+     "name": "NX",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q751281",
+     "name": "SOLIDWORKS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83570",
+     "name": "AutoCAD",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "name": "Open-Capture",
+   "url": "https://code.gouv.fr/sill/fr/software?id=341",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q131716311",
+     "name": "reciTAL",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2566328",
+     "name": "Tungsten Automation",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q286774",
+     "name": "ABBYY",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "name": "Dolibarr",
+   "url": "https://code.gouv.fr/sill/fr/software?id=342",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q17501773",
+     "name": "ProjeQtOr",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q580985",
+     "name": "ProjectLibre",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "name": "DashLord",
+   "url": "https://code.gouv.fr/sill/fr/software?id=344",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 345,
+   "name": "PacketFence",
+   "url": "https://code.gouv.fr/sill/fr/software?id=345",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [],
+   "similar": []
+  },
+  {
+   "id": 346,
+   "name": "eXo Platform",
+   "url": "https://code.gouv.fr/sill/fr/software?id=346",
+   "categories": [
+    "Project Management & Collaboration"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 347,
+   "name": "LaBoite",
+   "url": "https://code.gouv.fr/sill/fr/software?id=347",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 348,
+   "name": "CodeIgniter",
+   "url": "https://code.gouv.fr/sill/fr/software?id=348",
+   "categories": [
+    "Web Frameworks"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1322933",
+     "name": "Symfony",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "name": "Esup-Signature",
+   "url": "https://code.gouv.fr/sill/fr/software?id=350",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q114244260",
+     "name": "iParapheur",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3033452",
+     "name": "Docaposte",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q5287613",
+     "name": "Docusign",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 351,
+   "name": "OpenProject",
+   "url": "https://code.gouv.fr/sill/fr/software?id=351",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1149365",
+     "name": "Redmine",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1493695",
+     "name": "GanttProject",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17501773",
+     "name": "ProjeQtOr",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2076540",
+     "name": "Dolibarr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q580985",
+     "name": "ProjectLibre",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q80336",
+     "name": "Microsoft Project",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 352,
+   "name": "neovim",
+   "url": "https://code.gouv.fr/sill/fr/software?id=352",
+   "categories": [
+    "IDEs & Text Editors"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q306101",
+     "name": "GNU nano",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 353,
+   "name": "Zabbix",
+   "url": "https://code.gouv.fr/sill/fr/software?id=353",
+   "categories": [
+    "Miscellaneous"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q2946121",
+     "name": "Centreon",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 354,
+   "name": "Traefik Proxy",
+   "url": "https://code.gouv.fr/sill/fr/software?id=354",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q306144",
+     "name": "nginx",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q5628948",
+     "name": "HAProxy",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 355,
+   "name": "GeoRivière",
+   "url": "https://code.gouv.fr/sill/fr/software?id=355",
+   "categories": [
+    "GeoSpatial"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": []
+  },
+  {
+   "id": 356,
+   "name": "Penpot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=356",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q110787969",
+     "name": "InVision",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q152384",
+     "name": "Joan Miró",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q24060074",
+     "name": "Adobe XD",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3374635",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q55760865",
+     "name": "sketch",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q96186334",
+     "name": "Figma",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 357,
+   "name": "Collabora Mobile",
+   "url": "https://code.gouv.fr/sill/fr/software?id=357",
+   "categories": [
+    "Web Applications"
+   ],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 359,
+   "name": "restic",
+   "url": "https://code.gouv.fr/sill/fr/software?id=359",
+   "categories": [
+    "Security & Privacy"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1266534",
+     "name": "Duplicati",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 360,
+   "name": "StackStorm",
+   "url": "https://code.gouv.fr/sill/fr/software?id=360",
+   "categories": [
+    "API Management & Networking"
+   ],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q56317793",
+     "name": "Rundeck",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 361,
+   "name": "Synfig",
+   "url": "https://code.gouv.fr/sill/fr/software?id=361",
+   "categories": [
+    "Desktop Applications"
+   ],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": []
+  },
+  {
+   "id": 363,
+   "name": "Shotcut",
+   "url": "https://code.gouv.fr/sill/fr/software?id=363",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q106615404",
+     "name": "Clipchamp",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360419",
+     "name": "Adobe Premiere Elements",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360424",
+     "name": "Adobe Premiere Pro",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q769346",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q790931",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 365,
+   "name": "Uptime Kuma",
+   "url": "https://code.gouv.fr/sill/fr/software?id=365",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1134360",
+     "name": "Nagios",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2946121",
+     "name": "Centreon",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q98731969",
+     "name": "Cachet",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 367,
+   "name": "BookStack",
+   "url": "https://code.gouv.fr/sill/fr/software?id=367",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q526699",
+     "name": "XWiki",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 368,
+   "name": "AlmaLinux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=368",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q104102686",
+     "name": "Rocky Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q207542",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 369,
+   "name": "Gitea",
+   "url": "https://code.gouv.fr/sill/fr/software?id=369",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q16639197",
+     "name": "GitLab",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q364",
+     "name": "GitHub",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 370,
+   "name": "Ventoy",
+   "url": "https://code.gouv.fr/sill/fr/software?id=370",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q25209781",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30068972",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 371,
+   "name": "RustDesk",
+   "url": "https://code.gouv.fr/sill/fr/software?id=371",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1066769",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q27926810",
+     "name": "AnyDesk",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 372,
+   "name": "React",
+   "url": "https://code.gouv.fr/sill/fr/software?id=372",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q109462071",
+     "name": "htmx",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q114159171",
+     "name": "SolidJS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16863097",
+     "name": "Svelte",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q230036",
+     "name": "jQuery",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q24589705",
+     "name": "Vue.js",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28925578",
+     "name": "Angular",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 373,
+   "name": "tss-react",
+   "url": "https://code.gouv.fr/sill/fr/software?id=373",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q102173844",
+     "name": "Tailwind CSS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q116036073",
+     "name": "emotion",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q118610715",
+     "name": "react-dsfr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q118628169",
+     "name": "MUI",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q893195",
+     "name": "Bootstrap",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q95969528",
+     "name": "styled-components",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 374,
+   "name": "react-dsfr",
+   "url": "https://code.gouv.fr/sill/fr/software?id=374",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q102173844",
+     "name": "Tailwind CSS",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 375,
+   "name": "Passbolt Community Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=375",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q18149120",
+     "name": "Dashlane",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2150861",
+     "name": "1Password",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q22095973",
+     "name": "Enpass",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q762660",
+     "name": "KeePass",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 376,
+   "name": "UpdatEngine-NG",
+   "url": "https://code.gouv.fr/sill/fr/software?id=376",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q50829216",
+     "name": "WAPT",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 377,
+   "name": "MUI",
+   "url": "https://code.gouv.fr/sill/fr/software?id=377",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q102173844",
+     "name": "Tailwind CSS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q118610715",
+     "name": "react-dsfr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q893195",
+     "name": "Bootstrap",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 378,
+   "name": "Next.js",
+   "url": "https://code.gouv.fr/sill/fr/software?id=378",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q111590996",
+     "name": "Vite",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q118629387",
+     "name": "create-react-app",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13634357",
+     "name": "Laravel",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q95972615",
+     "name": "Gatsby",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 379,
+   "name": "ViteJS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=379",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q118629387",
+     "name": "create-react-app",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q56062435",
+     "name": "Next.js",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 380,
+   "name": "create-react-app",
+   "url": "https://code.gouv.fr/sill/fr/software?id=380",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q111590996",
+     "name": "Vite",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q56062435",
+     "name": "Next.js",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 381,
+   "name": "trpc",
+   "url": "https://code.gouv.fr/sill/fr/software?id=381",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q25104949",
+     "name": "GraphQL",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q289281",
+     "name": "Flask",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q39069667",
+     "name": "Swagger",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q842014",
+     "name": "Django",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 382,
+   "name": "emotion",
+   "url": "https://code.gouv.fr/sill/fr/software?id=382",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q118610618",
+     "name": "tss-react",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q95969528",
+     "name": "styled-components",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 384,
+   "name": "Icinga",
+   "url": "https://code.gouv.fr/sill/fr/software?id=384",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1134360",
+     "name": "Nagios",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3482264",
+     "name": "Shinken",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 385,
+   "name": "Rocky Linux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=385",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q106601457",
+     "name": "AlmaLinux",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q207542",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 389,
+   "name": "Remmina",
+   "url": "https://code.gouv.fr/sill/fr/software?id=389",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q2745718",
+     "name": "Remote Desktop Services",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q841685",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q96632015",
+     "name": "MobaXterm",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 390,
+   "name": "BackupPC",
+   "url": "https://code.gouv.fr/sill/fr/software?id=390",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q104882439",
+     "name": "Proxmox Backup Server",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q194274",
+     "name": "backup",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25387280",
+     "name": "Bareos",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q342813",
+     "name": "Acronis",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q591063",
+     "name": "Bacula",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 391,
+   "name": "pfSense",
+   "url": "https://code.gouv.fr/sill/fr/software?id=391",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q112268353",
+     "name": "OpenSense: An open-source toolbox for inertial-measurement-unit-based measurement of lower extremity kinematics over long durations",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1476967",
+     "name": "WatchGuard",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19348696",
+     "name": "OPNsense",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2749364",
+     "name": "Fortinet",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28493630",
+     "name": "Stormshield",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 392,
+   "name": "WinSCP",
+   "url": "https://code.gouv.fr/sill/fr/software?id=392",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q300662",
+     "name": "FileZilla",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 393,
+   "name": "GNOME",
+   "url": "https://code.gouv.fr/sill/fr/software?id=393",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1406",
+     "name": "Microsoft Windows",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q14116",
+     "name": "macOS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q17363870",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q27024590",
+     "name": "PrimTux",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 394,
+   "name": "GNU Nano",
+   "url": "https://code.gouv.fr/sill/fr/software?id=394",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q214743",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 395,
+   "name": "nomacs",
+   "url": "https://code.gouv.fr/sill/fr/software?id=395",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q129793",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q8038",
+     "name": "GIMP",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 396,
+   "name": "LXC",
+   "url": "https://code.gouv.fr/sill/fr/software?id=396",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q15206305",
+     "name": "Docker",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q22661306",
+     "name": "Kubernetes",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 399,
+   "name": "AWX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=399",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107384466",
+     "name": "ansible-tower-cli",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 400,
+   "name": "PuTTY",
+   "url": "https://code.gouv.fr/sill/fr/software?id=400",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q96632015",
+     "name": "MobaXterm",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 401,
+   "name": "Seafile",
+   "url": "https://code.gouv.fr/sill/fr/software?id=401",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q142539",
+     "name": "Dropbox",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25874683",
+     "name": "Nextcloud",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 402,
+   "name": "GParted",
+   "url": "https://code.gouv.fr/sill/fr/software?id=402",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q111939389",
+     "name": "EaseUS Partition Master",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 403,
+   "name": "Goupile",
+   "url": "https://code.gouv.fr/sill/fr/software?id=403",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q7305527",
+     "name": "REDCap",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 406,
+   "name": "DokuWiki",
+   "url": "https://code.gouv.fr/sill/fr/software?id=406",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107122654",
+     "name": "BookStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q526699",
+     "name": "XWiki",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83",
+     "name": "MediaWiki",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 407,
+   "name": "Nginx Proxy Manager",
+   "url": "https://code.gouv.fr/sill/fr/software?id=407",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q841783",
+     "name": "Squid",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 409,
+   "name": "transfer.sh",
+   "url": "https://code.gouv.fr/sill/fr/software?id=409",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107429823",
+     "name": "SwissTransfer",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1135046",
+     "name": "secure copy protocol",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q15142862",
+     "name": "WeTransfer",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 410,
+   "name": "TrueNAS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=410",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q3508871",
+     "name": "Synology Inc.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4352139",
+     "name": "OpenMediaVault",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q56354444",
+     "name": "XigmaNAS",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 413,
+   "name": "vi",
+   "url": "https://code.gouv.fr/sill/fr/software?id=413",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111967621",
+     "name": "VSCodium",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1206660",
+     "name": "IntelliJ IDEA",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1252773",
+     "name": "GNU Emacs",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16766305",
+     "name": "Atom",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q192324",
+     "name": "Adobe Dreamweaver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q267193",
+     "name": "Sublime Text",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28975246",
+     "name": "Neovim",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q306101",
+     "name": "GNU nano",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4053021",
+     "name": "WebStorm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q50557308",
+     "name": "PyCharm Community",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q82268",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 414,
+   "name": "Wazuh",
+   "url": "https://code.gouv.fr/sill/fr/software?id=414",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q104417945",
+     "name": "Graylog2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q106497646",
+     "name": "OpenSearch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1835753",
+     "name": "Splunk Inc.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q22074922",
+     "name": "Elastic",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 415,
+   "name": "Loki (Grafana Loki)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=415",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q104417945",
+     "name": "Graylog2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q106497646",
+     "name": "OpenSearch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1835753",
+     "name": "Splunk Inc.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q22074922",
+     "name": "Elastic",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 419,
+   "name": "Kali Linux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=419",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q20013688",
+     "name": "CAINE Linux",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28402512",
+     "name": "BlackArch Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3106495",
+     "name": "Pentoo",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q96631869",
+     "name": "Linux Kodachi",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 421,
+   "name": "Apache Hop",
+   "url": "https://code.gouv.fr/sill/fr/software?id=421",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q17097860",
+     "name": "Talend Open Studio for Data Integration",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3514463",
+     "name": "Talend",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q644841",
+     "name": "Pentaho",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q98731989",
+     "name": "Talend Open Studio for Data Integration",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 422,
+   "name": "Xournal++",
+   "url": "https://code.gouv.fr/sill/fr/software?id=422",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1165933",
+     "name": "Okular",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q207902",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 423,
+   "name": "CrystalDiskInfo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=423",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q4039829",
+     "name": "HDDScan",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4039963",
+     "name": "HD Tune",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 424,
+   "name": "Ma carte",
+   "url": "https://code.gouv.fr/sill/fr/software?id=424",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q19878511",
+     "name": "Google My Maps",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 425,
+   "name": "Gunicorn",
+   "url": "https://code.gouv.fr/sill/fr/software?id=425",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q107382254",
+     "name": "uvicorn",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 426,
+   "name": "django",
+   "url": "https://code.gouv.fr/sill/fr/software?id=426",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q118629419",
+     "name": "trpc",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1322933",
+     "name": "Symfony",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q25104949",
+     "name": "GraphQL",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q289281",
+     "name": "Flask",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q339829",
+     "name": "CodeIgniter",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q39069667",
+     "name": "Swagger",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q842014",
+     "name": "Django",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 427,
+   "name": "Minetest",
+   "url": "https://code.gouv.fr/sill/fr/software?id=427",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q49740",
+     "name": "Minecraft",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 428,
+   "name": "GNU Grep",
+   "url": "https://code.gouv.fr/sill/fr/software?id=428",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q91665055",
+     "name": "ripgrep",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q96758579",
+     "name": "ugrep",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 429,
+   "name": "ripgrep",
+   "url": "https://code.gouv.fr/sill/fr/software?id=429",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q21282417",
+     "name": "GNU Grep",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q96758579",
+     "name": "ugrep",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 430,
+   "name": "ugrep",
+   "url": "https://code.gouv.fr/sill/fr/software?id=430",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q21282417",
+     "name": "GNU Grep",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q91665055",
+     "name": "ripgrep",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 431,
+   "name": "Galène",
+   "url": "https://code.gouv.fr/sill/fr/software?id=431",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q12072480",
+     "name": "Seafile",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13231451",
+     "name": "Google Hangouts",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q142539",
+     "name": "Dropbox",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25874683",
+     "name": "Nextcloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28406404",
+     "name": "Microsoft Teams",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q290284",
+     "name": "ownCloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4904858",
+     "name": "BigBlueButton",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q58427",
+     "name": "Jitsi",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q87849488",
+     "name": "Jitsi Meet",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q94979732",
+     "name": "Zoom",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 434,
+   "name": "bunkerweb",
+   "url": "https://code.gouv.fr/sill/fr/software?id=434",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q3122672",
+     "name": "ModSecurity",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 435,
+   "name": "joomla!",
+   "url": "https://code.gouv.fr/sill/fr/software?id=435",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q112595096",
+     "name": "GitLanding",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1536426",
+     "name": "SPIP",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q17067385",
+     "name": "Jekyll",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20160951",
+     "name": "Webflow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q618512",
+     "name": "TYPO3",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7582097",
+     "name": "Squarespace",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 437,
+   "name": "Mes Adresses",
+   "url": "https://code.gouv.fr/sill/fr/software?id=437",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1045778",
+     "name": "Esri",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1329181",
+     "name": "QGIS",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 441,
+   "name": "htmx",
+   "url": "https://code.gouv.fr/sill/fr/software?id=441",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q114159171",
+     "name": "SolidJS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16863097",
+     "name": "Svelte",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q19399674",
+     "name": "React",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q24589705",
+     "name": "Vue.js",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28925578",
+     "name": "Angular",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 442,
+   "name": "DuckDB",
+   "url": "https://code.gouv.fr/sill/fr/software?id=442",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q319417",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 443,
+   "name": "Open-Xchange",
+   "url": "https://code.gouv.fr/sill/fr/software?id=443",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1523357",
+     "name": "SOGo",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1769269",
+     "name": "Roundcube",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q203485",
+     "name": "Zimbra",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 446,
+   "name": "Wiki.js",
+   "url": "https://code.gouv.fr/sill/fr/software?id=446",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107122654",
+     "name": "BookStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q526699",
+     "name": "XWiki",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83",
+     "name": "MediaWiki",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q851864",
+     "name": "DokuWiki",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 447,
+   "name": "GeoServer",
+   "url": "https://code.gouv.fr/sill/fr/software?id=447",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1892116",
+     "name": "Internet Map Server",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 448,
+   "name": "ScenariChain",
+   "url": "https://code.gouv.fr/sill/fr/software?id=448",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3475265",
+     "name": "Scenari",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 449,
+   "name": "SCENARIchain-server",
+   "url": "https://code.gouv.fr/sill/fr/software?id=449",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3475265",
+     "name": "Scenari",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 450,
+   "name": "Toucan",
+   "url": "https://code.gouv.fr/sill/fr/software?id=450",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q18150468",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 455,
+   "name": "OptimOffice",
+   "url": "https://code.gouv.fr/sill/fr/software?id=455",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q10135",
+     "name": "LibreOffice",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1045778",
+     "name": "Esri",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11266",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1204300",
+     "name": "Stata",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123012596",
+     "name": "Mes Adresses",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1329181",
+     "name": "QGIS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136775",
+     "name": "AbiWord",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2003932",
+     "name": "SAS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q206904",
+     "name": "R",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28865",
+     "name": "Python",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q288684",
+     "name": "groff",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30584920",
+     "name": "LibreOffice Online",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 457,
+   "name": "GNU Guix",
+   "url": "https://code.gouv.fr/sill/fr/software?id=457",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q22907431",
+     "name": "Conda",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q492650",
+     "name": "RPM Package Manager",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q69952",
+     "name": "Pacman",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q7041957",
+     "name": "Nix",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 458,
+   "name": "Metabase",
+   "url": "https://code.gouv.fr/sill/fr/software?id=458",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q68705831",
+     "name": "Apache Superset",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7673435",
+     "name": "Tableau Software, Inc.",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 459,
+   "name": "Proxmox Offline Mirror",
+   "url": "https://code.gouv.fr/sill/fr/software?id=459",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q62845930",
+     "name": "Apt-Mirror",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 461,
+   "name": "ITSM-NG",
+   "url": "https://code.gouv.fr/sill/fr/software?id=461",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1359246",
+     "name": "Jira",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3104570",
+     "name": "GLPi",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q765385",
+     "name": "Trac",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q847559",
+     "name": "Remedy",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 462,
+   "name": "Insomnium",
+   "url": "https://code.gouv.fr/sill/fr/software?id=462",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q105538901",
+     "name": "Postman",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q39069667",
+     "name": "Swagger",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 465,
+   "name": "Grist",
+   "url": "https://code.gouv.fr/sill/fr/software?id=465",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107454027",
+     "name": "Baserow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123282449",
+     "name": "NocoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q23016614",
+     "name": "Airtable",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q46261310",
+     "name": "Google Sheets",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q80689",
+     "name": "Microsoft Access",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 467,
+   "name": "openSUSE",
+   "url": "https://code.gouv.fr/sill/fr/software?id=467",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1406",
+     "name": "Microsoft Windows",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q207542",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3285992",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q381",
+     "name": "Ubuntu",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q48267",
+     "name": "Fedora Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 469,
+   "name": "Logseq",
+   "url": "https://code.gouv.fr/sill/fr/software?id=469",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q103994532",
+     "name": "Obsidian",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q595523",
+     "name": "notion",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 471,
+   "name": "Apache CouchDB",
+   "url": "https://code.gouv.fr/sill/fr/software?id=471",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1165204",
+     "name": "MongoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2136322",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 473,
+   "name": "Opnsense",
+   "url": "https://code.gouv.fr/sill/fr/software?id=473",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q310946",
+     "name": "pfSense",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 476,
+   "name": "OpenSearch",
+   "url": "https://code.gouv.fr/sill/fr/software?id=476",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q104417945",
+     "name": "Graylog2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q17150241",
+     "name": "Algolia",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1835753",
+     "name": "Splunk Inc.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q22074922",
+     "name": "Elastic",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25000548",
+     "name": "Azure Cognitive Search",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2858103",
+     "name": "Apache Solr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3050461",
+     "name": "Elasticsearch",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 477,
+   "name": "X-PIPE",
+   "url": "https://code.gouv.fr/sill/fr/software?id=477",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q2119343",
+     "name": "Putty",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 478,
+   "name": "Ubuntu",
+   "url": "https://code.gouv.fr/sill/fr/software?id=478",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q16691",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q485593",
+     "name": "Red Hat",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 480,
+   "name": "KNIME Analytics Platform",
+   "url": "https://code.gouv.fr/sill/fr/software?id=480",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q24940442",
+     "name": "Dataiku",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3514463",
+     "name": "Talend",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 483,
+   "name": "Cypress",
+   "url": "https://code.gouv.fr/sill/fr/software?id=483",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q752522",
+     "name": "Selenium",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 484,
+   "name": "Notesnook",
+   "url": "https://code.gouv.fr/sill/fr/software?id=484",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q430526",
+     "name": "Evernote",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q60747998",
+     "name": "Notion",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q706480",
+     "name": "Microsoft OneNote",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q97175797",
+     "name": "Joplin",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 486,
+   "name": "Linphone",
+   "url": "https://code.gouv.fr/sill/fr/software?id=486",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1131287",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q12072480",
+     "name": "Seafile",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q122815546",
+     "name": "Galène",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q13231451",
+     "name": "Google Hangouts",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1416838",
+     "name": "Skype for Business",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q142539",
+     "name": "Dropbox",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25874683",
+     "name": "Nextcloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28406404",
+     "name": "Microsoft Teams",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q290284",
+     "name": "ownCloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q4904858",
+     "name": "BigBlueButton",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q51713",
+     "name": "Google Talk",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q58427",
+     "name": "Jitsi",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q87849488",
+     "name": "Jitsi Meet",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q94979732",
+     "name": "Zoom",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 489,
+   "name": "Laravel",
+   "url": "https://code.gouv.fr/sill/fr/software?id=489",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1322933",
+     "name": "Symfony",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 490,
+   "name": "OpenRefine",
+   "url": "https://code.gouv.fr/sill/fr/software?id=490",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q850",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 492,
+   "name": "Checkmk",
+   "url": "https://code.gouv.fr/sill/fr/software?id=492",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q1134360",
+     "name": "Nagios",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136722",
+     "name": "Zabbix",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2946121",
+     "name": "Centreon",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3482264",
+     "name": "Shinken",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 493,
+   "name": "LibreNMS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=493",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q16688620",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 496,
+   "name": "Scilab",
+   "url": "https://code.gouv.fr/sill/fr/software?id=496",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q169478",
+     "name": "MATLAB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q223679",
+     "name": "GNU Octave",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2613697",
+     "name": "Julia",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q746261",
+     "name": "LabVIEW",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 498,
+   "name": "CollectiveAccess",
+   "url": "https://code.gouv.fr/sill/fr/software?id=498",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q105079558",
+     "name": "DECALOG",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q107404505",
+     "name": "The Museum System",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q110271756",
+     "name": "Axiell Collections",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q110271758",
+     "name": "Axiell",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q45995447",
+     "name": "ICA-AtoM",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q73673993",
+     "name": "AtoM - Access to Memory",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q98732070",
+     "name": "Omeka S",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 500,
+   "name": "mpv",
+   "url": "https://code.gouv.fr/sill/fr/software?id=500",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q131344",
+     "name": "MPlayer",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1545483",
+     "name": "Media Player",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q171477",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 502,
+   "name": "Vue.js",
+   "url": "https://code.gouv.fr/sill/fr/software?id=502",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q109462071",
+     "name": "htmx",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16863097",
+     "name": "Svelte",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q19399674",
+     "name": "React",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q230036",
+     "name": "jQuery",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 503,
+   "name": "Typst",
+   "url": "https://code.gouv.fr/sill/fr/software?id=503",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1193600",
+     "name": "Markdown",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q5310",
+     "name": "LaTeX",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 504,
+   "name": "FFmpeg",
+   "url": "https://code.gouv.fr/sill/fr/software?id=504",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q171477",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q607119",
+     "name": "HandBrake",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q790931",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 506,
+   "name": "Constellation (logiciel)",
+   "url": "https://code.gouv.fr/sill/fr/software?id=506",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q10135",
+     "name": "LibreOffice",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1045778",
+     "name": "Esri",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q107454027",
+     "name": "Baserow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11255",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11266",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q11272",
+     "name": "Microsoft Excel",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1136882",
+     "name": "Apache CouchDB",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1165204",
+     "name": "MongoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1204300",
+     "name": "Stata",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123012596",
+     "name": "Mes Adresses",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q123282449",
+     "name": "NocoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123573961",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1329181",
+     "name": "QGIS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136775",
+     "name": "AbiWord",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q185524",
+     "name": "Oracle Database",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q192490",
+     "name": "PostgreSQL",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2003932",
+     "name": "SAS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q206904",
+     "name": "R",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2136322",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q23016614",
+     "name": "Airtable",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28865",
+     "name": "Python",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q288684",
+     "name": "groff",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30584920",
+     "name": "LibreOffice Online",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q431195",
+     "name": "IBM Db2",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q46261310",
+     "name": "Google Sheets",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q5583871",
+     "name": "OpenRefine",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q787177",
+     "name": "MariaDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q80689",
+     "name": "Microsoft Access",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q850",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 507,
+   "name": "YesWiki",
+   "url": "https://code.gouv.fr/sill/fr/software?id=507",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107122654",
+     "name": "BookStack",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28957083",
+     "name": "Wiki.js",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q526699",
+     "name": "XWiki",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83",
+     "name": "MediaWiki",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q851864",
+     "name": "DokuWiki",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 508,
+   "name": "Caddy",
+   "url": "https://code.gouv.fr/sill/fr/software?id=508",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q11354",
+     "name": "Apache HTTP Server",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q306144",
+     "name": "nginx",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q5628948",
+     "name": "HAProxy",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q96332968",
+     "name": "Traefik Proxy",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 509,
+   "name": "HeidiSQL",
+   "url": "https://code.gouv.fr/sill/fr/software?id=509",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q28956992",
+     "name": "DBeaver",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q47487587",
+     "name": "DataGrip",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 512,
+   "name": "Phobos object store",
+   "url": "https://code.gouv.fr/sill/fr/software?id=512",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q5756108",
+     "name": "High Performance Storage System",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q6553401",
+     "name": "Linear Tape File System",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 517,
+   "name": "Pandoc",
+   "url": "https://code.gouv.fr/sill/fr/software?id=517",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q307228",
+     "name": "Org-mode",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 518,
+   "name": "SNClient+",
+   "url": "https://code.gouv.fr/sill/fr/software?id=518",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q3334562",
+     "name": "NRPE",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 519,
+   "name": "PostgREST",
+   "url": "https://code.gouv.fr/sill/fr/software?id=519",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q25104949",
+     "name": "GraphQL",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 522,
+   "name": "Magrit",
+   "url": "https://code.gouv.fr/sill/fr/software?id=522",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q513297",
+     "name": "ArcGIS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q98732055",
+     "name": "Khartis",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 523,
+   "name": "FreeTube",
+   "url": "https://code.gouv.fr/sill/fr/software?id=523",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q866",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 524,
+   "name": "vaultwarden",
+   "url": "https://code.gouv.fr/sill/fr/software?id=524",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q56319818",
+     "name": "Bitwarden",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 526,
+   "name": "Rclone",
+   "url": "https://code.gouv.fr/sill/fr/software?id=526",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q142539",
+     "name": "Dropbox",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1932245",
+     "name": "Robocopy",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q283774",
+     "name": "rsync",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q9340",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 530,
+   "name": "Omeka",
+   "url": "https://code.gouv.fr/sill/fr/software?id=530",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q2540516",
+     "name": "Greenstone",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 531,
+   "name": "OpenBoard",
+   "url": "https://code.gouv.fr/sill/fr/software?id=531",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q110549385",
+     "name": "Microsoft Whiteboard",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 532,
+   "name": "Apereo CAS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=532",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3229380",
+     "name": "LemonLDAP::NG",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q42916195",
+     "name": "Keycloak",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q458022",
+     "name": "Shibboleth",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 533,
+   "name": "scikit-learn",
+   "url": "https://code.gouv.fr/sill/fr/software?id=533",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q21447895",
+     "name": "TensorFlow",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q47509047",
+     "name": "PyTorch",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 535,
+   "name": "ScoDoc",
+   "url": "https://code.gouv.fr/sill/fr/software?id=535",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3407485",
+     "name": "Pronote",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 540,
+   "name": "Hardensysvol",
+   "url": "https://code.gouv.fr/sill/fr/software?id=540",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q98805769",
+     "name": "Purple Knights",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 542,
+   "name": "Siril",
+   "url": "https://code.gouv.fr/sill/fr/software?id=542",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q17625195",
+     "name": "PixInsight",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 544,
+   "name": "do•doc",
+   "url": "https://code.gouv.fr/sill/fr/software?id=544",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q21977736",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28502462",
+     "name": "uMap",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q769346",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q8295",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 545,
+   "name": "LabPlot",
+   "url": "https://code.gouv.fr/sill/fr/software?id=545",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1355082",
+     "name": "GraphPad Prism",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q169478",
+     "name": "MATLAB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4049465",
+     "name": "SigmaPlot",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 547,
+   "name": "ShareX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=547",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1544791",
+     "name": "Greenshot",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 549,
+   "name": "Maxima",
+   "url": "https://code.gouv.fr/sill/fr/software?id=549",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q139380",
+     "name": "Maple",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 550,
+   "name": "Rufus",
+   "url": "https://code.gouv.fr/sill/fr/software?id=550",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q106129644",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1071107",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q30068972",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 551,
+   "name": "Cassandra",
+   "url": "https://code.gouv.fr/sill/fr/software?id=551",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1136882",
+     "name": "Apache CouchDB",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2538066",
+     "name": "Apache HBase",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 552,
+   "name": "Delta Chat",
+   "url": "https://code.gouv.fr/sill/fr/software?id=552",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1049511",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q116947",
+     "name": "Messenger",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q13512316",
+     "name": "Threema",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19718090",
+     "name": "Signal",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q332707",
+     "name": "Viber",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 556,
+   "name": "Manifest",
+   "url": "https://code.gouv.fr/sill/fr/software?id=556",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q18150728",
+     "name": "Firebase",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 561,
+   "name": "CiviCRM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=561",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q115602131",
+     "name": "Salesforce",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1568337",
+     "name": "Microsoft Dynamics 365 Sales",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2076540",
+     "name": "Dolibarr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20942885",
+     "name": "SugarCRM",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q832300",
+     "name": "Odoo",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 564,
+   "name": "Ubuntu Server Edition",
+   "url": "https://code.gouv.fr/sill/fr/software?id=564",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q207542",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 565,
+   "name": "Apache NiFi",
+   "url": "https://code.gouv.fr/sill/fr/software?id=565",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3514463",
+     "name": "Talend",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q5968866",
+     "name": "IBM InfoSphere DataStage",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q941392",
+     "name": "Informatica",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 567,
+   "name": "OAR",
+   "url": "https://code.gouv.fr/sill/fr/software?id=567",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q2708256",
+     "name": "Oracle Grid Engine",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3459703",
+     "name": "Slurm",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3979682",
+     "name": "TORQUE",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 570,
+   "name": "PHPBoost",
+   "url": "https://code.gouv.fr/sill/fr/software?id=570",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13167",
+     "name": "Joomla",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 573,
+   "name": "Ollama",
+   "url": "https://code.gouv.fr/sill/fr/software?id=573",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q115564437",
+     "name": "ChatGPT",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q132956646",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 574,
+   "name": "Cryptomator",
+   "url": "https://code.gouv.fr/sill/fr/software?id=574",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q19911889",
+     "name": null,
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 577,
+   "name": "Docs",
+   "url": "https://code.gouv.fr/sill/fr/software?id=577",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11261",
+     "name": "Microsoft Word",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q60747998",
+     "name": "Notion",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q9344",
+     "name": "Google Docs",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 578,
+   "name": "qooxdoo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=578",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q19399674",
+     "name": "React",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q24589705",
+     "name": "Vue.js",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q285960",
+     "name": "jQuery UI",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28925578",
+     "name": "Angular",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q515393",
+     "name": "Sencha Ext JS",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 579,
+   "name": "Helix",
+   "url": "https://code.gouv.fr/sill/fr/software?id=579",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q131382",
+     "name": "Vim",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19841877",
+     "name": "Visual Studio Code",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2033",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q267193",
+     "name": "Sublime Text",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28974962",
+     "name": "Kakoune",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 583,
+   "name": "Thonny",
+   "url": "https://code.gouv.fr/sill/fr/software?id=583",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1484375",
+     "name": "PyCharm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19841877",
+     "name": "Visual Studio Code",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q427130",
+     "name": "IDLE",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 584,
+   "name": "Bulk Crap Uninstaller",
+   "url": "https://code.gouv.fr/sill/fr/software?id=584",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3488011",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 585,
+   "name": "Processing",
+   "url": "https://code.gouv.fr/sill/fr/software?id=585",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q10578",
+     "name": "Hydra",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q165658",
+     "name": "Adobe Flash",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2535515",
+     "name": "vvvv",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q275131",
+     "name": "Scratch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q27578833",
+     "name": "TouchDesigner",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q47315",
+     "name": "cavalry",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q59555213",
+     "name": "P5.js",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q63966",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7095789",
+     "name": "openFrameworks",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q83380",
+     "name": "Adobe After Effects",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 586,
+   "name": "P5.js",
+   "url": "https://code.gouv.fr/sill/fr/software?id=586",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1053535",
+     "name": "Processing",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2535515",
+     "name": "vvvv",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q275131",
+     "name": "Scratch",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q27578833",
+     "name": "TouchDesigner",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q63966",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7095789",
+     "name": "openFrameworks",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q83380",
+     "name": "Adobe After Effects",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 587,
+   "name": "Archi",
+   "url": "https://code.gouv.fr/sill/fr/software?id=587",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q16951973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 588,
+   "name": "Forgejo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=588",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q16639197",
+     "name": "GitLab",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q21091728",
+     "name": "Gogs",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28714270",
+     "name": "Gitea",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q364",
+     "name": "GitHub",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 594,
+   "name": "PDF Arranger",
+   "url": "https://code.gouv.fr/sill/fr/software?id=594",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q26162374",
+     "name": "PDF Split and Merge Enhanced",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 596,
+   "name": "Openmodelica",
+   "url": "https://code.gouv.fr/sill/fr/software?id=596",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q169478",
+     "name": "MATLAB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q828742",
+     "name": "Scilab",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 597,
+   "name": "HEIMDALL",
+   "url": "https://code.gouv.fr/sill/fr/software?id=597",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q23821616",
+     "name": "Catmandu",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 598,
+   "name": "Wagtail",
+   "url": "https://code.gouv.fr/sill/fr/software?id=598",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q13166",
+     "name": "WordPress",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q13167",
+     "name": "Joomla",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q170855",
+     "name": "Drupal",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 600,
+   "name": "La Suite Meet",
+   "url": "https://code.gouv.fr/sill/fr/software?id=600",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q28406404",
+     "name": "Microsoft Teams",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q498944",
+     "name": "Webex by Cisco",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q56669074",
+     "name": "Google Meet",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 602,
+   "name": "ESUP-OTP",
+   "url": "https://code.gouv.fr/sill/fr/software?id=602",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q747499",
+     "name": "RADIUS",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7858039",
+     "name": "Twilio",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 604,
+   "name": "Omeka S",
+   "url": "https://code.gouv.fr/sill/fr/software?id=604",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q3524651",
+     "name": "Omeka",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 605,
+   "name": "Hoppscotch",
+   "url": "https://code.gouv.fr/sill/fr/software?id=605",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q105538901",
+     "name": "Postman",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q125531438",
+     "name": "Insomnium",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 607,
+   "name": "Svelte",
+   "url": "https://code.gouv.fr/sill/fr/software?id=607",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q19399674",
+     "name": "React",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q24589705",
+     "name": "Vue.js",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2849803",
+     "name": "AngularJS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q28925578",
+     "name": "Angular",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 608,
+   "name": "Geany",
+   "url": "https://code.gouv.fr/sill/fr/software?id=608",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1484375",
+     "name": "PyCharm",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7581736",
+     "name": "Spyder",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 610,
+   "name": "Stylo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=610",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q69861075",
+     "name": "HackMD",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q98731953",
+     "name": "HedgeDoc",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 612,
+   "name": "MuseScore Studio",
+   "url": "https://code.gouv.fr/sill/fr/software?id=612",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1416101",
+     "name": "Finale",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q240110",
+     "name": "Sibelius",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25931698",
+     "name": "Dorico",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 613,
+   "name": "NixOS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=613",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q104102686",
+     "name": "Rocky Linux",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q1632996",
+     "name": "Ubuntu Server Edition",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4033826",
+     "name": "Alpine Linux",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 614,
+   "name": "Perl",
+   "url": "https://code.gouv.fr/sill/fr/software?id=614",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q189248",
+     "name": "GNU Bash",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q204222",
+     "name": "KornShell",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q213970",
+     "name": "AWK",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q28865",
+     "name": "Python",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q59",
+     "name": "PHP",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q64122515",
+     "name": "GNU sed",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 615,
+   "name": "OpenBSD",
+   "url": "https://code.gouv.fr/sill/fr/software?id=615",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q34225",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q34236",
+     "name": "FreeBSD",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 616,
+   "name": "FreeBSD",
+   "url": "https://code.gouv.fr/sill/fr/software?id=616",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q34215",
+     "name": "OpenBSD",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q34225",
+     "name": null,
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 617,
+   "name": "NetBSD",
+   "url": "https://code.gouv.fr/sill/fr/software?id=617",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q34215",
+     "name": "OpenBSD",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q34236",
+     "name": "FreeBSD",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q7715973",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 618,
+   "name": "C",
+   "url": "https://code.gouv.fr/sill/fr/software?id=618",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q2407",
+     "name": "C++",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q37227",
+     "name": "Go",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q575650",
+     "name": "Rust",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 622,
+   "name": "Clonezilla Live",
+   "url": "https://code.gouv.fr/sill/fr/software?id=622",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q310581",
+     "name": "dd",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 623,
+   "name": "tmux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=623",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q930835",
+     "name": "GNU Screen",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 625,
+   "name": "OpenRsync",
+   "url": "https://code.gouv.fr/sill/fr/software?id=625",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q283774",
+     "name": "rsync",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 626,
+   "name": "WireGuard",
+   "url": "https://code.gouv.fr/sill/fr/software?id=626",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q509075",
+     "name": "OpenVPN",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 627,
+   "name": "GNU Privacy Guard",
+   "url": "https://code.gouv.fr/sill/fr/software?id=627",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q126326772",
+     "name": "signify",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 628,
+   "name": "KeePassXC",
+   "url": "https://code.gouv.fr/sill/fr/software?id=628",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q110662710",
+     "name": "KeePassDX",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q134127225",
+     "name": "KeePassDroid",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q134296023",
+     "name": "Passbolt",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q4042120",
+     "name": "KeePassX",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q762660",
+     "name": "KeePass",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 629,
+   "name": "KeePassDX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=629",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q134127225",
+     "name": "KeePassDroid",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q134296023",
+     "name": "Passbolt",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 630,
+   "name": "Opentheso",
+   "url": "https://code.gouv.fr/sill/fr/software?id=630",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q130281770",
+     "name": "Skosmos",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 631,
+   "name": "Datarchipel",
+   "url": "https://code.gouv.fr/sill/fr/software?id=631",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q137208259",
+     "name": "OneGeo Suite",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q19294525",
+     "name": "FIWARE",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q65007032",
+     "name": "Koumoul",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q99501122",
+     "name": "Opendatasoft",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 633,
+   "name": "OneGeo Suite",
+   "url": "https://code.gouv.fr/sill/fr/software?id=633",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q112611351",
+     "name": "geOrchestra",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q136177617",
+     "name": "Prodige",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 634,
+   "name": "Corteza",
+   "url": "https://code.gouv.fr/sill/fr/software?id=634",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q107454027",
+     "name": "Baserow",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q115602131",
+     "name": "Salesforce",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q123282449",
+     "name": "NocoDB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q15401349",
+     "name": "Zendesk",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16294867",
+     "name": "SuiteCRM",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2076540",
+     "name": "Dolibarr",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20942885",
+     "name": "SugarCRM",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q5926631",
+     "name": "HubSpot",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q8063247",
+     "name": "Zoho Corporation",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q832300",
+     "name": "Odoo",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 636,
+   "name": "Julia",
+   "url": "https://code.gouv.fr/sill/fr/software?id=636",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q15241057",
+     "name": "Wolfram Language",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q169478",
+     "name": "MATLAB",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19803499",
+     "name": "C.",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q206904",
+     "name": "R",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2407",
+     "name": "C++",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q271218",
+     "name": "Python",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83303",
+     "name": "Fortran",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 646,
+   "name": "Sync-in",
+   "url": "https://code.gouv.fr/sill/fr/software?id=646",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q25874683",
+     "name": "Nextcloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q290284",
+     "name": "ownCloud",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 649,
+   "name": "Tiptap",
+   "url": "https://code.gouv.fr/sill/fr/software?id=649",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q136559",
+     "name": "CKEditor",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q96473346",
+     "name": "ProseMirror",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 650,
+   "name": "TXM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=650",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q104878038",
+     "name": "AntConc",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q20746588",
+     "name": "Iramuteq",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q25048081",
+     "name": "Sketch Engine",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2593410",
+     "name": "WordSmith",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 651,
+   "name": "NATINFo",
+   "url": "https://code.gouv.fr/sill/fr/software?id=651",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q653899",
+     "name": "Légifrance",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 652,
+   "name": "Spyder",
+   "url": "https://code.gouv.fr/sill/fr/software?id=652",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q22909401",
+     "name": "Thonny",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 653,
+   "name": "Netdisco",
+   "url": "https://code.gouv.fr/sill/fr/software?id=653",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q125455056",
+     "name": "NETBRAIN LTD",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7555837",
+     "name": "SolarWinds",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 654,
+   "name": "UniGetUi",
+   "url": "https://code.gouv.fr/sill/fr/software?id=654",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q16870001",
+     "name": "Foss",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q16988239",
+     "name": "Chocolatey",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q37123023",
+     "name": "Winget",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q95225611",
+     "name": "Windows Package Manager",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 655,
+   "name": "Handy",
+   "url": "https://code.gouv.fr/sill/fr/software?id=655",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q16978586",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 658,
+   "name": "LyX",
+   "url": "https://code.gouv.fr/sill/fr/software?id=658",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1895103",
+     "name": "TeXnicCenter",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q2398140",
+     "name": "TeXstudio",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 660,
+   "name": "VictoriaMetrics",
+   "url": "https://code.gouv.fr/sill/fr/software?id=660",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1134360",
+     "name": "Nagios",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q136722",
+     "name": "Zabbix",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q2946121",
+     "name": "Centreon",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q52534999",
+     "name": "Prometheus",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 661,
+   "name": "VirtualBox",
+   "url": "https://code.gouv.fr/sill/fr/software?id=661",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q344376",
+     "name": "Proxmox Virtual Environment",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q742347",
+     "name": "VMware Workstation Player",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 662,
+   "name": "digiKam",
+   "url": "https://code.gouv.fr/sill/fr/software?id=662",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11239543",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q121998789",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19599399",
+     "name": "Corel AfterShot Pro",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q19788937",
+     "name": "Photos",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q20007086",
+     "name": "Google Photos",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q24614",
+     "name": "PaintShop Pro",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q288183",
+     "name": "ACDSee",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360357",
+     "name": "Adobe Photoshop Elements",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q360403",
+     "name": "Adobe Photoshop Lightroom",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q472277",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q650922",
+     "name": null,
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q7187677",
+     "name": "Photo Mechanic",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 665,
+   "name": "GrapheneOS",
+   "url": "https://code.gouv.fr/sill/fr/software?id=665",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q94",
+     "name": "Android",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 666,
+   "name": "Zed",
+   "url": "https://code.gouv.fr/sill/fr/software?id=666",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q111967621",
+     "name": "VSCodium",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q16766305",
+     "name": "Atom",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q19841877",
+     "name": "Visual Studio Code",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 667,
+   "name": "Canaille",
+   "url": "https://code.gouv.fr/sill/fr/software?id=667",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q131422056",
+     "name": "Apereo CAS",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q3229380",
+     "name": "LemonLDAP::NG",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q42916195",
+     "name": "Keycloak",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 668,
+   "name": "Colorpicker",
+   "url": "https://code.gouv.fr/sill/fr/software?id=668",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q116241670",
+     "name": "imagecolorpicker.com",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q375580",
+     "name": "color picker",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 669,
+   "name": "Immich",
+   "url": "https://code.gouv.fr/sill/fr/software?id=669",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1511947",
+     "name": "Piwigo",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q20007086",
+     "name": "Google Photos",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q255381",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 670,
+   "name": "word-sys-pdf-editor",
+   "url": "https://code.gouv.fr/sill/fr/software?id=670",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q11463",
+     "name": "Adobe",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 676,
+   "name": "Heurist",
+   "url": "https://code.gouv.fr/sill/fr/software?id=676",
+   "categories": [],
+   "runtimePlatforms": [],
+   "similar": [
+    {
+     "wikidata": "Q21500897",
+     "name": "Grist",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q3524651",
+     "name": "Omeka",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q80689",
+     "name": "Microsoft Access",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q83794466",
+     "name": "FileMaker Pro Database, version 12",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 677,
+   "name": "Ekdosis",
+   "url": "https://code.gouv.fr/sill/fr/software?id=677",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q106650794",
+     "name": "Reledmac. Typesetting technology-independent critical editions with LaTeX",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q116949834",
+     "name": "Classical Text Editor",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q1309503",
+     "name": "TUSTEP",
+     "isLibreSoftware": true
+    }
+   ]
+  },
+  {
+   "id": 678,
+   "name": "Noyau Linux",
+   "url": "https://code.gouv.fr/sill/fr/software?id=678",
+   "categories": [],
+   "runtimePlatforms": [
+    "desktop"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q1406",
+     "name": "Microsoft Windows",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q14116",
+     "name": "macOS",
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 680,
+   "name": "Fichiers",
+   "url": "https://code.gouv.fr/sill/fr/software?id=680",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q18833",
+     "name": "Microsoft SharePoint",
+     "isLibreSoftware": false
+    },
+    {
+     "wikidata": "Q25874683",
+     "name": "Nextcloud",
+     "isLibreSoftware": true
+    },
+    {
+     "wikidata": "Q9340",
+     "name": null,
+     "isLibreSoftware": false
+    }
+   ]
+  },
+  {
+   "id": 681,
+   "name": "OpenGateLLM",
+   "url": "https://code.gouv.fr/sill/fr/software?id=681",
+   "categories": [],
+   "runtimePlatforms": [
+    "cloud"
+   ],
+   "similar": [
+    {
+     "wikidata": "Q115564437",
+     "name": "ChatGPT",
+     "isLibreSoftware": false
+    }
+   ]
+  }
+ ]
+}

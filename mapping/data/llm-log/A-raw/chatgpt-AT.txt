@@ -1,0 +1,423 @@
+[
+{
+"entity": "Republik Österreich (Bund)",
+"level": "national",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Bundesrechenzentrum GmbH (BRZ)",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "Republik Österreich, 100 %, vertreten durch das Bundesministerium für Finanzen",
+"url": "https://www.brz.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official GitHub, GitLab, Codeberg or other public source-code account for the federal administration as a whole.",
+"Individual federal ministries and agencies may publish software independently."
+]
+},
+{
+"entity": "Burgenland",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Burgenland.",
+"No verified dedicated, wholly publicly owned central IT service company identified."
+]
+},
+{
+"entity": "Kärnten",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Kärnten.",
+"A dedicated central publicly owned IT service company could not be verified."
+]
+},
+{
+"entity": "Niederösterreich",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Niederösterreich.",
+"No verified dedicated central IT company with confirmed ownership identified."
+]
+},
+{
+"entity": "Oberösterreich",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Oberösterreich.",
+"The precise identity and legal form of a central Land Oberösterreich IT service company could not be established."
+]
+},
+{
+"entity": "Salzburg",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Salzburg.",
+"No verified dedicated central publicly owned IT service company identified."
+]
+},
+{
+"entity": "Steiermark",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Steiermark.",
+"No verified dedicated central publicly owned IT service company identified."
+]
+},
+{
+"entity": "Tirol",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified central open-source publication account for the Land Tirol.",
+"No verified dedicated central publicly owned IT service company identified."
+]
+},
+{
+"entity": "Vorarlberg",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "VGV Service gGmbH",
+"legal_form": "Gemeinnützige Gesellschaft mit beschränkter Haftung (gGmbH)",
+"owners": "Vorarlberger Gemeindeverband, 100 %",
+"url": "https://www.gemeindeverband.at/",
+"oss_urls": []
+},
+{
+"name": "VTG Vorarlberger Informatik- und TelekommunikationsdienstleistungsgmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "VGV Service gGmbH holds a 5 % participation; complete ownership structure unknown.",
+"url": "unknown",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified central open-source publication account for the Land Vorarlberg.",
+"The former Gemeindeinformatik GmbH was incorporated into the VGV structure; the historical company should not automatically be treated as the current independent IT provider."
+]
+},
+{
+"entity": "Wien",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Magistratsabteilung 01 – Wien Digital",
+"legal_form": "Magistratsabteilung of the municipal administration; not an independent company",
+"owners": "City of Vienna; municipal administrative unit",
+"url": "https://www.wien.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified central official open-source publication account for the City of Vienna administration."
+]
+},
+{
+"entity": "Wien",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Magistratsabteilung 01 – Wien Digital",
+"legal_form": "Magistratsabteilung; internal municipal IT service provider",
+"owners": "City of Vienna",
+"url": "https://www.wien.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official source-code organisation attributable to MA 01."
+]
+},
+{
+"entity": "Graz",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ITG Informationstechnik Graz GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "City of Graz (80 %), Holding Graz – Kommunale Dienstleistungen GmbH (19 %), Gebäude- und Baumanagement Graz GmbH (1 %).",
+"url": "https://www.itg-graz.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication account for the City of Graz."
+]
+},
+{
+"entity": "Linz",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IKT Linz GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "Unternehmensgruppe der Stadt Linz Holding GmbH, 100 %.",
+"url": "https://ikt-linz.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication account for the City of Linz."
+]
+},
+{
+"entity": "Salzburg",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of Salzburg.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "Innsbruck",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of Innsbruck.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "Klagenfurt",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of Klagenfurt.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "Villach",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of Villach.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "Wels",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of Wels.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "St. Pölten",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication account for the City of St. Pölten.",
+"No independently verified dedicated municipal IT company and ownership structure identified."
+]
+},
+{
+"entity": "Dornbirn",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "VGV Service gGmbH",
+"legal_form": "Gemeinnützige Gesellschaft mit beschränkter Haftung (gGmbH)",
+"owners": "Vorarlberger Gemeindeverband, 100 %. Provides services to Vorarlberg municipalities.",
+"url": "https://www.gemeindeverband.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source publication account for the City of Dornbirn.",
+"No evidence established that VGV Service gGmbH is exclusively Dornbirn's IT provider."
+]
+},
+{
+"entity": "Bundesrechenzentrum (BRZ)",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Bundesrechenzentrum GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH), Firmenbuchnummer FN 160573m",
+"owners": "Republik Österreich, 100 %, represented by the Bundesministerium für Finanzen.",
+"url": "https://www.brz.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official BRZ source-code organisation or public repository catalogue found.",
+"Official organisation information: https://www.brz.gv.at/wer-wir-sind/organisation.html",
+"Official legal notice: https://www.brz.gv.at/impressum.html"
+]
+},
+{
+"entity": "Wien Digital / MA 01",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Magistratsabteilung 01 – Wien Digital",
+"legal_form": "Organisational unit of the City of Vienna's municipal administration; not a GmbH or independent legal person.",
+"owners": "City of Vienna",
+"url": "https://www.wien.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official MA 01 GitHub or GitLab account.",
+"The Austrian Court of Audit identifies MA 01 as the central IKT service provider and data centre of the City of Vienna.",
+"Official audit reference: https://www.rechnungshof.gv.at/rh/home/news/Meldungen_2026/Maengel-beim-Risikomanagementsystem-der-Stadt-Wien.html"
+]
+},
+{
+"entity": "Land Oberösterreich IT",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"The exact legal entity referred to as Land Oberösterreich IT could not be reliably established.",
+"No confirmed company name, legal form, ownership structure or official website supplied.",
+"No verified official source-code organisation."
+]
+},
+{
+"entity": "KDZ",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KDZ – Zentrum für Verwaltungsforschung",
+"legal_form": "Gemeinnütziger Verein, ZVR 527465780",
+"owners": "Membership-based association; not established as a company owned by the Bund, a Land or a municipality.",
+"url": "https://www.kdz.eu/",
+"oss_urls": []
+},
+{
+"name": "KDZ Managementberatungs- und Weiterbildungs GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH), FN 184789z",
+"owners": "100 % owned by KDZ – Zentrum für Verwaltungsforschung.",
+"url": "https://www.kdz.eu/",
+"oss_urls": []
+}
+],
+"unknown": [
+"KDZ is a public-sector research, consulting and training organisation, not itself a publicly owned government IT company.",
+"No verified official KDZ source-code publication account.",
+"Official organisational information: https://www.kdz.eu/de/kdz",
+"Official legal information: https://www.kdz.eu/de/impressum"
+]
+},
+{
+"entity": "Gemeindeinformatik",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "VGV Service gGmbH (successor structure incorporating Gemeindeinformatik)",
+"legal_form": "Gemeinnützige Gesellschaft mit beschränkter Haftung (gGmbH)",
+"owners": "Vorarlberger Gemeindeverband, 100 %.",
+"url": "https://www.gemeindeverband.at/",
+"oss_urls": []
+},
+{
+"name": "VTG Vorarlberger Informatik- und TelekommunikationsdienstleistungsgmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "VGV Service gGmbH holds a 5 % participation; other ownership details unknown.",
+"url": "unknown",
+"oss_urls": []
+}
+],
+"unknown": [
+"The former Gemeindeinformatik GmbH was an IT service company for Vorarlberg municipalities.",
+"Its historical shareholders included the Vorarlberger Gemeindeverband and individual municipalities.",
+"The restructuring resulted in the integration of the Gemeindeinformatik structure into VGV Service gGmbH.",
+"Official ownership information: https://www.gemeindeverband.at/Beteiligungen_1",
+"Official restructuring information: https://www.gemeindeverband.at/Ueber_Uns/Der_Gemeindeverband/Strategie_2025_",
+"No verified current public source-code repositories."
+]
+},
+{
+"entity": "IT-Services der Sozialversicherung GmbH (ITSV)",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Services der Sozialversicherung GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "100 % owned collectively by Austrian social insurance institutions and the Dachverband der Sozialversicherungsträger; subject to federal supervision.",
+"url": "https://www.itsv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Central IT service provider for Austrian social insurance institutions.",
+"No verified official public source-code organisation.",
+"Official ownership information: https://www.sozialversicherung.at/cdscontent/?contentid=10007.888039&portal=itsvportal"
+]
+},
+{
+"entity": "LFRZ – Land-, forst- und wasserwirtschaftliches Rechenzentrum GmbH",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Land-, forst- und wasserwirtschaftliches Rechenzentrum GmbH (LFRZ)",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH)",
+"owners": "Subsidiary of Bundesrechenzentrum GmbH since 2016; BRZ is 100 % owned by the Republic of Austria.",
+"url": "https://www.lfrz.gv.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public-sector IT service provider with a focus on agriculture, forestry and water management.",
+"No verified official public source-code organisation.",
+"Official ownership information: https://www.lfrz.gv.at/wer-wir-sind/das-brz.html"
+]
+},
+{
+"entity": "IKT Linz GmbH",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IKT Linz GmbH",
+"legal_form": "Gesellschaft mit beschränkter Haftung (GmbH), FN 321197z",
+"owners": "Unternehmensgruppe der Stadt Linz Holding GmbH, 100 %.",
+"url": "https://ikt-linz.at/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Internal IT service provider for the Magistrat and Unternehmensgruppe der Stadt Linz.",
+"No verified official source-code organisation.",
+"Official legal notice and ownership information: https://ikt-linz.at/impressum/"
+]
+}
+]

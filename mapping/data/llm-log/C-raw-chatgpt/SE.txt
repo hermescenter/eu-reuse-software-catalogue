@@ -1,0 +1,591 @@
+[
+{
+"entity": "Sweden (national; Digg)",
+"oss_urls": [
+"https://github.com/DIGGSweden",
+"https://github.com/DIGGSweden/sweden-connect"
+],
+"inhouse": [],
+"unknown": [
+"No national publicly owned in-house IT company identified as a direct service provider to Digg."
+]
+},
+{
+"entity": "Stockholm (Region Stockholm)",
+"oss_urls": [
+"https://github.com/regionstockholm"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Inera is jointly owned by SKR Företag AB, municipalities and regions; its role is shared digital infrastructure rather than exclusive regional IT operations.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Västra Götaland",
+"oss_urls": [
+"https://github.com/Vastra-Gotalandsregionen",
+"https://github.com/Vastra-Gotalandsregionen/oppna-program-delegationservice",
+"https://github.com/Vastra-Gotalandsregionen/oppna-program-icc"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Dedicated regional IT operating company or association not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Skåne",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Skåne official open-source repository not verified.",
+"Regional IT operating company and ownership not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Östergötland",
+"oss_urls": [
+"https://github.com/regionostergotland"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The Region Östergötland GitHub organisation includes public repositories, but not all repositories have verified reuse licences.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Uppsala (Region Uppsala)",
+"oss_urls": [
+"https://github.com/RegionUppsala-analys"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"RegionUppsala-analys is an official analytical GitHub organisation; licensing of individual repositories requires verification.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Örebro",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Örebro län official open-source repository not verified.",
+"Dedicated regional IT operating company or association not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Västmanland",
+"oss_urls": [
+"https://github.com/Region-Vastmanland/rapporter"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public reporting repository identified; general-purpose software publication and reuse licensing not established.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Jönköping",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Jönköpings län official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Halland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Halland official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Norrbotten",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT Norrbotten AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://itnorrbotten.se/",
+"oss_urls": []
+},
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"IT Norrbotten AB is owned by Region Norrbotten (47%) and the 14 municipalities of Norrbotten. Its principal responsibility is shared regional digital and fibre infrastructure, not necessarily all internal healthcare IT.",
+"IT Norrbotten open-source software publication not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Västerbotten",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Västerbotten official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Dalarna",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Dalarna official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Gävleborg",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Gävleborg official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Värmland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Värmland official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Södermanland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Sörmland official open-source repository not verified.",
+"Region Sörmland has an internal IT organisational unit; a separate publicly owned IT company was not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Kalmar",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Kalmar län official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Kronoberg",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Kronoberg official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Blekinge",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Blekinge official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Gotland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Gotland official open-source software repository not verified.",
+"Region Gotland is both regional and municipal authority; a separate in-house IT company was not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Jämtland Härjedalen",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Jämtland Härjedalen official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Västernorrland",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Region Västernorrland official open-source repository not verified.",
+"Dedicated regional IT operating company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Stockholm (municipality)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Stockholms stad official software repository with verified reuse licences not identified.",
+"Municipal internal IT service organisation is not necessarily a separate legal entity; a dedicated IT company was not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Göteborg",
+"oss_urls": [
+"https://github.com/GoteborgsStad"
+],
+"inhouse": [
+{
+"name": "Intraservice, Göteborgs Stad",
+"legal_form": "Municipal administrative organisation (not a separate company)",
+"url": "https://goteborg.se/",
+"oss_urls": []
+},
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Göteborgs Stad GitHub organisation has public repositories; individual software reuse licences require verification.",
+"Intraservice is an internal municipal service organisation, not an independently owned IT company.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Malmö",
+"oss_urls": [
+"https://github.com/malmostad"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Malmö stad GitHub organisation contains publicly available software, including repositories with MIT and AGPL licences.",
+"Dedicated separately incorporated municipal IT company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Uppsala (municipality)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Uppsala kommun official software repository with verified reuse licences not identified.",
+"Dedicated municipal IT company or association not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Linköping",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Linköpings kommun official open-source repository not verified.",
+"Dedicated municipal IT company or association not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Västerås",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Fibra AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.fibra.se/",
+"oss_urls": []
+},
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Fibra operates the municipal-area open fibre network for Västerås and other municipalities; ownership is shared through network-owning organisations, including Mälarenergi and municipal energy companies.",
+"Fibra is a digital infrastructure provider, not verified as the municipality's complete internal IT operator.",
+"Fibra open-source software publication not verified.",
+"Västerås stad official software repository not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Örebro (municipality)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KumBro Stadsnät",
+"legal_form": "Municipally associated digital infrastructure operation; exact current legal ownership not verified",
+"url": "https://www.kumbro.se/",
+"oss_urls": []
+},
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"KumBro's current ownership and exact legal form require verification before treating it as a directly owned municipal IT company.",
+"Örebro kommun official software repository not verified.",
+"KumBro open-source publication not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Helsingborg",
+"oss_urls": [
+"https://github.com/helsingborg-stad",
+"https://github.com/helsingborg-stad/styleguide"
+],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Helsingborg Stad's public GitHub organisation includes reusable software; the styleguide repository declares an MIT licence.",
+"Dedicated separately incorporated municipal IT company not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Norrköping",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kommunalförbundet Itsam",
+"legal_form": "Kommunalförbund",
+"url": "https://www.itsam.se/",
+"oss_urls": []
+},
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Itsam's current membership and service coverage for Norrköping require verification; it should not be assumed to serve the municipality merely because it operates in Östergötland.",
+"Norrköpings kommun official open-source repository not verified.",
+"Itsam open-source publication not verified.",
+"Inera open-source publication not verified."
+]
+},
+{
+"entity": "Jönköping (municipality)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Inera AB",
+"legal_form": "Aktiebolag (AB)",
+"url": "https://www.inera.se/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Jönköpings kommun official open-source repository not verified.",
+"Dedicated municipal IT company or association not verified.",
+"Inera open-source publication not verified."
+]
+}
+]

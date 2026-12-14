@@ -1,0 +1,264 @@
+[
+{
+"entity": "Poland (national; Ministerstwo Cyfryzacji, COI Centralny Ośrodek Informatyki)",
+"oss_urls": [
+"https://github.com/coi-gov-pl"
+],
+"inhouse": [
+{
+"name": "Centralny Ośrodek Informatyki (COI)",
+"legal_form": "Instytucja gospodarki budżetowej (IGB), posiadająca osobowość prawną; nie jest spółką prawa handlowego",
+"url": "https://www.coi.gov.pl/",
+"oss_urls": [
+"https://github.com/coi-gov-pl"
+]
+}
+],
+"unknown": [
+"Ministerstwo Cyfryzacji ma oficjalne konto https://github.com/Ministerstwo-Cyfryzacji, ale repozytoria nie zawierają potwierdzających licencji plików LICENSE. Nie można jednoznacznie zakwalifikować ich jako oprogramowania open source dopuszczającego ponowne wykorzystanie.",
+"COI jest instytucją państwową utworzoną przez ministra właściwego do spraw informatyzacji. Organem założycielskim jest Ministerstwo Cyfryzacji.",
+"Nie potwierdzono kompletnej listy repozytoriów COI z aktualnie obowiązującymi licencjami."
+]
+},
+{
+"entity": "Mazowieckie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta OSS Urzędu Marszałkowskiego Województwa Mazowieckiego.",
+"Nie zidentyfikowano potwierdzonej, wojewódzkiej spółki informatycznej będącej własnością samorządu województwa.",
+"COI jest jednostką centralną administracji państwowej, a nie przedsiębiorstwem województwa mazowieckiego."
+]
+},
+{
+"entity": "Śląskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium open source Urzędu Marszałkowskiego Województwa Śląskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej należącej do samorządu województwa."
+]
+},
+{
+"entity": "Wielkopolskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Wielkopolskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Małopolskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta GitHub/GitLab ani publicznego repozytorium oprogramowania z licencją OSS Urzędu Marszałkowskiego Województwa Małopolskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej należącej do samorządu województwa."
+]
+},
+{
+"entity": "Dolnośląskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Dolnośląskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Łódzkie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta OSS Urzędu Marszałkowskiego Województwa Łódzkiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej będącej własnością samorządu."
+]
+},
+{
+"entity": "Pomorskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Pomorskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej należącej do samorządu województwa."
+]
+},
+{
+"entity": "Lubelskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta GitHub/GitLab z oprogramowaniem na licencjach open source Urzędu Marszałkowskiego Województwa Lubelskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Podkarpackie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Podkarpackiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej należącej do samorządu."
+]
+},
+{
+"entity": "Kujawsko-Pomorskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta OSS Urzędu Marszałkowskiego Województwa Kujawsko-Pomorskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Zachodniopomorskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium open source Urzędu Marszałkowskiego Województwa Zachodniopomorskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej."
+]
+},
+{
+"entity": "Warmińsko-Mazurskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Warmińsko-Mazurskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Świętokrzyskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta OSS Urzędu Marszałkowskiego Województwa Świętokrzyskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej należącej do samorządu."
+]
+},
+{
+"entity": "Podlaskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Podlaskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Lubuskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta GitHub/GitLab publikującego oprogramowanie OSS Urzędu Marszałkowskiego Województwa Lubuskiego.",
+"Nie zidentyfikowano potwierdzonej wojewódzkiej spółki informatycznej."
+]
+},
+{
+"entity": "Opolskie",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Marszałkowskiego Województwa Opolskiego.",
+"Nie zidentyfikowano potwierdzonej publicznej spółki informatycznej należącej do województwa."
+]
+},
+{
+"entity": "Warszawa",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego miejskiego konta GitHub publikującego oprogramowanie z jednoznaczną licencją OSS.",
+"Nie potwierdzono odrębnej miejskiej spółki informatycznej będącej jednoznacznie wewnętrznym dostawcą IT Urzędu m.st. Warszawy.",
+"Nie należy utożsamiać COI z miejską spółką Warszawy: COI jest jednostką państwową podległą ministrowi właściwemu do spraw informatyzacji."
+]
+},
+{
+"entity": "Kraków",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium open source Urzędu Miasta Krakowa.",
+"Miasto posiada Centrum Obsługi Informatycznej (COI), będące komórką organizacyjną Urzędu Miasta Krakowa, a nie odrębną spółką. Oficjalna informacja: https://www.bip.krakow.pl/struktura/IT",
+"Nie ustalono odrębnej miejskiej spółki informatycznej pełniącej funkcję wewnętrznego dostawcy IT."
+]
+},
+{
+"entity": "Łódź",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego miejskiego repozytorium OSS.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej, której główną funkcją byłaby obsługa IT Urzędu Miasta Łodzi.",
+"Nie należy automatycznie kwalifikować zewnętrznych dostawców systemów miejskich jako spółek komunalnych."
+]
+},
+{
+"entity": "Wrocław",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego konta miejskiego publikującego kod na licencjach OSS.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej pełniącej funkcję wewnętrznego dostawcy IT."
+]
+},
+{
+"entity": "Poznań",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium open source Urzędu Miasta Poznania.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej będącej wewnętrznym dostawcą IT urzędu."
+]
+},
+{
+"entity": "Gdańsk",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Istnieją publicznie dostępne projekty powiązane z inicjatywami miejskimi, ale nie potwierdzono licencji pozwalających zakwalifikować je jednoznacznie jako OSS.",
+"Bank Nasadzeń Drzew: https://github.com/kodujdlapolski/BANDgdansk/",
+"Wyrzuć.to: https://github.com/wyrzucto",
+"Wskazane repozytoria nie stanowią potwierdzonego oficjalnego, miejskiego konta organizacyjnego. Informacje o projektach: https://github.com/gakowalski/foss-in-gov-pl",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej pełniącej funkcję wewnętrznego dostawcy IT."
+]
+},
+{
+"entity": "Szczecin",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Miasta Szczecin.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej będącej wewnętrznym dostawcą IT urzędu."
+]
+},
+{
+"entity": "Bydgoszcz",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego miejskiego repozytorium oprogramowania z licencją open source.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej należącej do miasta i obsługującej urząd."
+]
+},
+{
+"entity": "Lublin",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Miasta Lublin.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej będącej wewnętrznym dostawcą IT urzędu."
+]
+},
+{
+"entity": "Białystok",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Nie potwierdzono oficjalnego repozytorium OSS Urzędu Miejskiego w Białymstoku.",
+"Nie zidentyfikowano potwierdzonej miejskiej spółki informatycznej będącej wewnętrznym dostawcą IT urzędu."
+]
+}
+]

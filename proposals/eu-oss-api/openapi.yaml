@@ -1,0 +1,389 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+# OpenAPI description of the endpoints of the proposed eu_oss_export Drupal
+# module (proposals/eu-oss-api/eu_oss_export). Open Source First, issue #12,
+# 2026-12-14. Nothing here exists on interoperable-europe.ec.europa.eu today.
+openapi: 3.1.0
+info:
+  title: EU OSS Catalogue export API (proposal)
+  version: 1.0.0-proposal
+  summary: Read-only export, change feed and tombstones for EU OSS Catalogue solutions.
+  description: |
+    PROPOSAL — not submitted, not tested against a running Joinup instance.
+
+    Read-only access to the solutions of the EU Open Source Solutions
+    Catalogue. All responses are public and cacheable for anonymous
+    clients. Personal data from publiccode.yml (maintenance.contacts,
+    contractor e-mail addresses) is never returned.
+
+    Harvester guidance: identify yourself in User-Agent with a contact URL;
+    do a full harvest once with `per_page=500` and `cursor` paging, then
+    poll `/changes?since=` (no more often than every `changes_max_age`
+    seconds, 300 by default); honour `Retry-After` on 429/503.
+  license:
+    name: EUPL-1.2
+    identifier: EUPL-1.2
+servers:
+  - url: https://interoperable-europe.ec.europa.eu
+    description: Hypothetical deployment on the Interoperable Europe Portal
+tags:
+  - name: solutions
+  - name: changes
+paths:
+  /api/eu-oss/v1/solutions:
+    get:
+      tags: [solutions]
+      operationId: listSolutions
+      summary: Paged list of solutions, sorted by last change then ID (ascending).
+      parameters:
+        - name: page
+          in: query
+          description: Zero-based page number (Drupal convention). Not combinable with cursor.
+          schema: {type: integer, minimum: 0, default: 0}
+        - name: per_page
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 500, default: 100}
+        - name: cursor
+          in: query
+          description: Keyset cursor from `links.next_cursor` / `meta.next_cursor` ("<changed>:<id>"). Stable while the catalogue changes.
+          schema: {type: string, pattern: '^\d+:\d+$'}
+        - name: updated_since
+          in: query
+          description: ISO 8601 date or date-time (UTC when no offset). Returns solutions whose Drupal `changed` time is at or after it. Note that `changed` also moves on technical saves (validation status, provider removal).
+          schema: {type: string, examples: ['2026-12-01', '2026-12-01T00:00:00Z']}
+        - name: source
+          in: query
+          description: Provider plugin ID, e.g. `developers_italia`, `hosting_platform:open_code`, `custom:other`.
+          schema: {type: string, pattern: '^[a-z0-9_:]+$'}
+        - name: include_archived
+          in: query
+          description: 1 to include archived solutions. Archived solutions are hidden from non-administrators upstream (hook_node_access), so they are returned as stubs.
+          schema: {type: string, enum: ['0', '1'], default: '0'}
+        - name: format
+          in: query
+          schema: {type: string, enum: [json, csv, jsonld], default: json}
+      responses:
+        '200':
+          description: One page of solutions.
+          headers:
+            ETag: {$ref: '#/components/headers/ETag'}
+            Last-Modified: {$ref: '#/components/headers/LastModified'}
+            Cache-Control: {$ref: '#/components/headers/CacheControl'}
+            Link:
+              description: CSV only; RFC 8288 first/prev/next/last.
+              schema: {type: string}
+            X-Total-Count:
+              description: CSV only; total number of matching solutions.
+              schema: {type: integer}
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/SolutionPage'}
+            text/csv:
+              schema:
+                type: string
+                description: RFC 4180, UTF-8, CRLF, header row; lists joined with " | ".
+            application/ld+json:
+              schema: {$ref: '#/components/schemas/JsonLdDocument'}
+        '400': {$ref: '#/components/responses/Problem'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+  /api/eu-oss/v1/solutions/{id}:
+    get:
+      tags: [solutions]
+      operationId: getSolution
+      summary: One solution, with long descriptions, contractors and validation issues.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Drupal node ID (`id` in list records).
+          schema: {type: integer}
+        - name: include
+          in: query
+          description: '`publiccode` adds the stored publiccode.yml as a parsed JSON object, without maintenance.contacts and contractor e-mails.'
+          schema: {type: string, enum: [publiccode]}
+        - name: format
+          in: query
+          schema: {type: string, enum: [json, jsonld], default: json}
+      responses:
+        '200':
+          description: The solution.
+          headers:
+            ETag: {$ref: '#/components/headers/ETag'}
+            Last-Modified: {$ref: '#/components/headers/LastModified'}
+            Cache-Control: {$ref: '#/components/headers/CacheControl'}
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Solution'}
+            application/ld+json:
+              schema: {$ref: '#/components/schemas/JsonLdDocument'}
+        '404': {$ref: '#/components/responses/Problem'}
+        '410':
+          description: Archived (stub) or deleted (tombstone) solution.
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: '#/components/schemas/Stub'
+                  - $ref: '#/components/schemas/Tombstone'
+  /api/eu-oss/v1/changes:
+    get:
+      tags: [changes]
+      operationId: listChanges
+      summary: Change feed (created, updated, archived, unarchived, published, unpublished, deleted).
+      parameters:
+        - name: since
+          in: query
+          required: true
+          schema: {type: string, examples: ['2026-12-01T00:00:00Z']}
+        - name: cursor
+          in: query
+          description: Event ID from `meta.next_cursor`; returns events with a greater ID.
+          schema: {type: integer, minimum: 0}
+        - name: limit
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 1000, default: 1000}
+      responses:
+        '200':
+          description: Events ordered by ID.
+          headers:
+            ETag: {$ref: '#/components/headers/ETag'}
+            Last-Modified: {$ref: '#/components/headers/LastModified'}
+            Cache-Control: {$ref: '#/components/headers/CacheControl'}
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ChangePage'}
+        '400': {$ref: '#/components/responses/Problem'}
+components:
+  headers:
+    ETag:
+      description: SHA-256 of the response body.
+      schema: {type: string}
+    LastModified:
+      description: Latest `changed` time among the returned records or events.
+      schema: {type: string}
+    CacheControl:
+      description: '`public, max-age=3600` (300 for /changes) for anonymous clients; `private` otherwise. Drupal core may override it when page caching is disabled.'
+      schema: {type: string}
+  responses:
+    Problem:
+      description: RFC 9457 problem details.
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/Problem'}
+    Forbidden:
+      description: The role lacks the "access eu oss export" permission.
+  schemas:
+    Problem:
+      type: object
+      properties:
+        type: {type: string}
+        title: {type: string}
+        status: {type: integer}
+        errors:
+          type: object
+          additionalProperties: {type: string}
+    Links:
+      type: object
+      properties:
+        self: {type: string, format: uri}
+        first: {type: [string, 'null'], format: uri}
+        prev: {type: [string, 'null'], format: uri}
+        next: {type: [string, 'null'], format: uri}
+        last: {type: [string, 'null'], format: uri}
+        next_cursor: {type: [string, 'null'], format: uri}
+    SolutionPage:
+      type: object
+      required: [meta, links, data]
+      properties:
+        meta:
+          type: object
+          properties:
+            total: {type: integer, description: Matching solutions (before per-record access filtering).}
+            page: {type: [integer, 'null']}
+            per_page: {type: integer}
+            count: {type: integer}
+            sort: {type: string, const: 'changed,id'}
+            next_cursor: {type: [string, 'null']}
+        links: {$ref: '#/components/schemas/Links'}
+        data:
+          type: array
+          items:
+            oneOf:
+              - $ref: '#/components/schemas/Solution'
+              - $ref: '#/components/schemas/Stub'
+    Source:
+      type: object
+      description: A provider (source catalogue, forge scan or list) the solution comes from.
+      properties:
+        provider: {type: string, examples: [developers_italia]}
+        label: {type: [string, 'null']}
+        type: {type: [string, 'null'], enum: [european, local, municipal, national, regional, null]}
+        country: {type: [string, 'null']}
+        weblinks: {type: array, items: {type: string, format: uri}}
+        page: {type: [string, 'null'], format: uri, description: 'Source page /eu-oss-catalogue/source/{provider}, when the joinup_oss_catalogue route exists.'}
+        entry_id: {type: [string, 'null'], description: Needs the proposed oss_source_ref field.}
+        entry_url: {type: [string, 'null'], format: uri, description: Needs the proposed oss_source_ref field.}
+    Description:
+      type: object
+      properties:
+        short: {type: [string, 'null'], description: Markdown.}
+        long: {type: [string, 'null'], description: Markdown; single-record endpoint only.}
+        features: {type: array, items: {type: string}}
+        origin:
+          type: string
+          enum: [publiccode.yml, portal]
+          description: '`publiccode.yml` when the publisher wrote this language; `portal` otherwise (possibly machine-translated).'
+    Relations:
+      type: [object, 'null']
+      description: Read from the publiccode.yml copy stored by the catalogue (keys the catalogue does not map today).
+      properties:
+        organisation:
+          type: object
+          properties:
+            uri: {type: [string, 'null']}
+            name: {type: [string, 'null']}
+        is_based_on: {type: array, items: {type: string}}
+        depends_on:
+          type: object
+          properties:
+            open: {type: array, items: {$ref: '#/components/schemas/Dependency'}}
+            proprietary: {type: array, items: {$ref: '#/components/schemas/Dependency'}}
+            hardware: {type: array, items: {$ref: '#/components/schemas/Dependency'}}
+        supports: {type: array, items: {type: string}}
+    Dependency:
+      type: object
+      properties:
+        name: {type: string}
+        version: {type: string}
+        versionMin: {type: string}
+        versionMax: {type: string}
+        optional: {type: boolean}
+    Solution:
+      type: object
+      required: [id, uuid, name, url, canonical, repository, archived, changed]
+      properties:
+        id: {type: integer, description: Drupal node ID.}
+        uuid: {type: string, format: uuid}
+        name: {type: string}
+        langcode: {type: string, description: Default language of the node (the publiccode.yml language with most features).}
+        url: {type: string, format: uri, description: Public page (title-based alias; may change on rename).}
+        canonical: {type: string, format: uri, description: 'Unaliased /node/{id} URL; stable.'}
+        api_url: {type: string, format: uri}
+        repository:
+          type: object
+          properties:
+            url: {type: [string, 'null'], format: uri, description: oss_git_url, the catalogue's identity key.}
+            hosting_platform: {type: [string, 'null']}
+            default_branch: {type: [string, 'null']}
+            platform_reference: {type: [string, 'null']}
+        sources: {type: array, items: {$ref: '#/components/schemas/Source'}}
+        landing_url: {type: [string, 'null'], format: uri}
+        logo: {type: [string, 'null'], format: uri}
+        descriptions:
+          type: object
+          additionalProperties: {$ref: '#/components/schemas/Description'}
+        categories: {type: array, items: {type: string}}
+        license: {type: [string, 'null']}
+        development_status: {type: [string, 'null']}
+        software_type: {type: [string, 'null']}
+        platforms: {type: array, items: {type: string}}
+        scope: {type: array, items: {type: string}}
+        maintenance_type: {type: [string, 'null']}
+        main_copyright_owner: {type: [string, 'null']}
+        available_languages: {type: array, items: {type: string}}
+        used_by: {type: array, items: {type: string}}
+        software_version: {type: [string, 'null'], description: Latest forge release tag, else publiccode.yml softwareVersion.}
+        release_date: {type: [string, 'null'], format: date}
+        forge:
+          type: object
+          properties:
+            stars: {type: [integer, 'null']}
+            forks: {type: [integer, 'null']}
+            open_issues: {type: [integer, 'null']}
+            open_pull_requests: {type: [integer, 'null']}
+        publiccode:
+          type: object
+          properties:
+            version: {type: [string, 'null']}
+            validation_status: {type: [string, 'null'], enum: [valid, invalid, null]}
+            validation_issues: {type: array, items: {type: object}}
+            document: {type: object, description: 'With include=publiccode only; sanitised.'}
+            document_note: {type: string}
+        relations: {$ref: '#/components/schemas/Relations'}
+        vitality:
+          type: [object, 'null']
+          properties:
+            index: {type: [number, 'null']}
+            range: {type: [string, 'null']}
+        maintenance_contractors:
+          type: array
+          description: Single-record endpoint only. No e-mail addresses.
+          items:
+            type: object
+            properties:
+              name: {type: string}
+              website: {type: [string, 'null']}
+              until: {type: [string, 'null']}
+        archived: {type: boolean}
+        created: {type: string, format: date-time}
+        changed: {type: string, format: date-time}
+    Stub:
+      type: object
+      properties:
+        id: {type: integer}
+        uuid: {type: string}
+        stub: {type: boolean, const: true}
+        repository:
+          type: object
+          properties:
+            url: {type: [string, 'null']}
+        archived: {type: boolean}
+        changed: {type: string, format: date-time}
+    Tombstone:
+      type: object
+      properties:
+        id: {type: integer}
+        uuid: {type: string}
+        deleted: {type: string, format: date-time}
+        repository:
+          type: object
+          properties:
+            url: {type: [string, 'null']}
+    ChangePage:
+      type: object
+      properties:
+        meta:
+          type: object
+          properties:
+            since: {type: string, format: date-time}
+            log_started: {type: [string, 'null'], format: date-time}
+            complete: {type: boolean, description: false when `since` is before the module was installed.}
+            count: {type: integer}
+            next_cursor: {type: [integer, 'null']}
+        links:
+          type: object
+          properties:
+            self: {type: string, format: uri}
+            next: {type: [string, 'null'], format: uri}
+        data:
+          type: array
+          items:
+            type: object
+            properties:
+              id: {type: integer}
+              at: {type: string, format: date-time}
+              event: {type: string, enum: [created, updated, archived, unarchived, published, unpublished, deleted]}
+              solution:
+                type: object
+                properties:
+                  id: {type: integer}
+                  uuid: {type: string}
+                  repository: {type: [string, 'null']}
+                  api_url: {type: string, format: uri}
+              reason: {type: [string, 'null'], description: Revision log message written by the import.}
+    JsonLdDocument:
+      type: object
+      description: ADMS-AP-style JSON-LD (adms:Asset + dcat:Distribution); mapping is a proposal, not validated against ADMS-AP shapes.
+      properties:
+        '@context': {type: object}
+        '@graph': {type: array, items: {type: object}}
+        meta: {type: object}

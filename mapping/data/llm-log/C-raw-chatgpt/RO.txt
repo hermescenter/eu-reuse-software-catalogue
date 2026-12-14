@@ -1,0 +1,139 @@
+[
+{
+"entity": "Romania (national; ADR Autoritatea pentru Digitalizarea României, STS, CNIR)",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Compania Națională de Investiții Rutiere S.A. (CNIR)",
+"legal_form": "Societate pe acțiuni (S.A.); initially wholly state-owned; national government ownership",
+"url": "https://www.cnir.ro/",
+"oss_urls": []
+}
+],
+"unknown": [
+"ADR: No verified official public software repository or open-source software catalogue identified. Official website: https://www.adr.gov.ro/",
+"ADR is a public authority under the central government, not an in-house IT company.",
+"ADR partnered with Code4Romania to distribute open-source digital products, but these are not evidence of ADR-owned software publication. https://www.adr.gov.ro/articole/autoritatea-pentru-digitalizarea-romaniei-si-code4romania-au-semnat-acordul-de-parteneriat-pentru-digitalizarea-sectorului-public",
+"STS: No verified official open-source software repository identified. Official website: https://www.sts.ro/",
+"STS is a state special telecommunications service, not a publicly owned commercial IT company.",
+"CNIR: No verified open-source software repository identified. Its existence as a state-owned company does not establish that it publishes reusable software.",
+"No separate publicly owned in-house IT company serving ADR, STS or CNIR has been verified."
+]
+},
+{
+"entity": "București",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Compania Municipală Tehnologia Informației București S.A.",
+"legal_form": "Societate pe acțiuni (S.A.); established by the Municipality of Bucharest",
+"url": "",
+"oss_urls": []
+}
+],
+"unknown": [
+"The municipal IT company was approved for dissolution and liquidation in 2021; bankruptcy proceedings followed in December 2021. It should not be treated as an active municipal IT provider.",
+"No verified official open-source software repository belonging to the municipality identified.",
+"Official municipal website: https://www.pmb.ro/",
+"No verified replacement municipal in-house IT company identified."
+]
+},
+{
+"entity": "Cluj-Napoca",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal GitHub, GitLab, Codeberg or software catalogue publishing reusable open-source software identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://primariaclujnapoca.ro/",
+"Municipal IT department or external IT contractors should not be classified as municipally owned IT companies without ownership evidence."
+]
+},
+{
+"entity": "Timișoara",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.primariatm.ro/",
+"The existence of local technology companies does not establish municipal ownership."
+]
+},
+{
+"entity": "Iași",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.primaria-iasi.ro/",
+"Third-party Smart City Iași projects and independent GitHub repositories are not evidence of municipal ownership or official municipal software publication."
+]
+},
+{
+"entity": "Constanța",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://primaria-constanta.ro/",
+"The National Company Mihail Kogălniceanu International Airport Constanța is a separate state-owned transport company, not a verified municipal in-house IT provider."
+]
+},
+{
+"entity": "Craiova",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.primariacraiova.ro/",
+"The existence of Societatea Națională de Informatică S.A. does not establish that it is owned by or serves the Municipality of Craiova. Its ownership relationship requires separate verification."
+]
+},
+{
+"entity": "Brașov",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.brasovcity.ro/",
+"Municipal IT procurement contractors should not be classified as in-house municipal companies."
+]
+},
+{
+"entity": "Galați",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.primariagalati.ro/"
+]
+},
+{
+"entity": "Ploiești",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://www.ploiesti.ro/",
+"The presence of private IT contractors in municipal procurement does not establish municipal ownership."
+]
+},
+{
+"entity": "Oradea",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official municipal open-source software repository identified.",
+"No dedicated publicly owned municipal IT company verified.",
+"Official municipal website: https://oradea.ro/",
+"Municipal public-service companies should not automatically be classified as in-house IT companies."
+]
+}
+]

@@ -1,0 +1,271 @@
+[
+{
+"entity": "Czechia (national; DIA Digitální a informační agentura)",
+"oss_urls": [
+"https://code.gov.cz/",
+"https://github.com/"
+],
+"inhouse": [],
+"unknown": [
+"Whether DIA itself publishes software under open-source licences requires verification.",
+"https://code.gov.cz/ is the national public-sector code-sharing catalogue, not evidence that DIA owns every listed project.",
+"A publicly owned national in-house IT company serving DIA was not established."
+]
+},
+{
+"entity": "Hlavní město Praha",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Operátor ICT, a.s.",
+"legal_form": "Akciová společnost (joint-stock company); sole shareholder is Hlavní město Praha (100%).",
+"url": "https://operatorict.cz/",
+"oss_urls": [
+"https://gitlab.com/operator-ict/golemio",
+"https://golemio.cz/",
+"https://golemio.cz/projects"
+]
+}
+],
+"unknown": [
+"No independently verified official software repository belonging directly to the Prague municipal administration was established."
+]
+},
+{
+"entity": "Středočeský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source publication repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified.",
+"Operátor ICT supports regional transport-related systems, but is owned by Prague, not the region."
+]
+},
+{
+"entity": "Jihomoravský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Moravskoslezský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified.",
+"OVANET a.s. serves Ostrava, not the regional authority."
+]
+},
+{
+"entity": "Ústecký kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Plzeňský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified.",
+"Správa informačních technologií města Plzně serves the city of Plzeň, not the regional authority."
+]
+},
+{
+"entity": "Olomoucký kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Zlínský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Liberecký kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified.",
+"The regional transport ticketing system uses services developed by Operátor ICT, but this does not establish regional ownership of that company."
+]
+},
+{
+"entity": "Královéhradecký kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Pardubický kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Kraj Vysočina",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Jihočeský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Karlovarský kraj",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the regional authority.",
+"No publicly owned regional in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Praha",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Operátor ICT, a.s.",
+"legal_form": "Akciová společnost; 100% owned by Hlavní město Praha.",
+"url": "https://operatorict.cz/",
+"oss_urls": [
+"https://gitlab.com/operator-ict/golemio",
+"https://golemio.cz/"
+]
+}
+],
+"unknown": [
+"Praha and Hlavní město Praha are duplicate geographical/governmental entries in the supplied entity list.",
+"No separately verified open-source repository belonging directly to the municipal administration."
+]
+},
+{
+"entity": "Brno",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company conclusively established.",
+"Brněnské komunikace a.s. is a municipal joint-stock company, but its identification as the city's central in-house IT provider is unverified.",
+"Company ownership and software publication require further verification."
+]
+},
+{
+"entity": "Ostrava",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "OVANET a.s.",
+"legal_form": "Akciová společnost; founded by Statutární město Ostrava and Dopravní podnik Ostrava, a.s.; subsequently documented as 100% owned by Statutární město Ostrava.",
+"url": "https://ovanet.cz/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No verified public open-source repository belonging to OVANET a.s."
+]
+},
+{
+"entity": "Plzeň",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Správa informačních technologií města Plzně (SITMP)",
+"legal_form": "Příspěvková organizace; established by Statutární město Plzeň.",
+"url": "https://www.sitmp.cz/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No verified public open-source software repository belonging to SITMP."
+]
+},
+{
+"entity": "Liberec",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Olomouc",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "České Budějovice",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Hradec Králové",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Ústí nad Labem",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+},
+{
+"entity": "Pardubice",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official open-source software repository belonging directly to the city administration.",
+"No publicly owned in-house IT company or association conclusively identified."
+]
+}
+]

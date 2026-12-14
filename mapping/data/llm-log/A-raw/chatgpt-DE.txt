@@ -1,0 +1,1039 @@
+[
+{
+"entity": "Bundesrepublik Deutschland (Bund)",
+"level": "national",
+"oss_urls": [
+"https://github.com/bundestag",
+"https://www.govdata.de/",
+"https://opencode.de/"
+],
+"inhouse": [
+{
+"name": "ZenDiS GmbH (Zentrum für Digitale Souveränität der Öffentlichen Verwaltung)",
+"legal_form": "GmbH",
+"owners": "Bundesrepublik Deutschland, 100 Prozent",
+"url": "https://www.zendis.de/",
+"oss_urls": [
+"https://github.com/ozg-migration",
+"https://opencode.de/"
+]
+},
+{
+"name": "ITZBund",
+"legal_form": "Bundesoberbehörde",
+"owners": "Bundesrepublik Deutschland; Geschäftsbereich Bundesministerium der Finanzen",
+"url": "https://www.itzbund.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No single GitHub or GitLab account covering the entire federal administration could be confirmed.",
+"The Bundestag account does not represent the entire federal government.",
+"Official source-code publication by individual federal ministries and agencies requires separate investigation."
+]
+},
+{
+"entity": "Baden-Württemberg",
+"level": "region",
+"oss_urls": [
+"https://github.com/komm-one"
+],
+"inhouse": [
+{
+"name": "BITBW",
+"legal_form": "Landesoberbehörde",
+"owners": "Land Baden-Württemberg; Geschäftsbereich des Innenministeriums",
+"url": "https://bitbw.de/",
+"oss_urls": []
+},
+{
+"name": "Komm.ONE AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Kommunen über den Zweckverband 4IT: 88 Prozent; Land Baden-Württemberg: 12 Prozent",
+"url": "https://www.komm.one/",
+"oss_urls": [
+"https://github.com/komm-one"
+]
+}
+],
+"unknown": [
+"No comprehensive official source-code account for the state administration confirmed.",
+"BITBW's own reusable software repositories unknown."
+]
+},
+{
+"entity": "Bayern",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Dienstleistungszentrum (IT-DLZ) Bayern",
+"legal_form": "Organisationseinheit der staatlichen Verwaltung",
+"owners": "Freistaat Bayern",
+"url": "https://www.stmd.bayern.de/",
+"oss_urls": []
+},
+{
+"name": "Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB)",
+"legal_form": "Rechtsfähige Anstalt des öffentlichen Rechts",
+"owners": "Bayerischer Städtetag, Bayerischer Gemeindetag und Bayerischer Landkreistag beziehungsweise kommunale Träger",
+"url": "https://www.akdb.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable software repository of the Bavarian state administration unknown.",
+"Official AKDB source-code account unknown."
+]
+},
+{
+"entity": "Berlin",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Dienstleistungszentrum Berlin (ITDZ Berlin)",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Land Berlin",
+"url": "https://www.itdz-berlin.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The ITDZ operates an Open Source Kompetenzzentrum, but an official reusable-source-code account was not confirmed.",
+"https://www.itdz-berlin.de/dienstleistungen/services/open-source-kompetenzzentrum/"
+]
+},
+{
+"entity": "Brandenburg",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ZIT-BB (Brandenburgischer IT-Dienstleister)",
+"legal_form": "Landesbehörde beziehungsweise Organisationseinheit der Landesverwaltung",
+"owners": "Land Brandenburg",
+"url": "https://zit-bb.brandenburg.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code account for the Brandenburg state administration unknown.",
+"No independently owned IT company confirmed for the central state administration."
+]
+},
+{
+"entity": "Bremen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Trägerländer Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern, Niedersachsen und Sachsen-Anhalt sowie IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport",
+"https://github.com/Dataport/polar"
+]
+}
+],
+"unknown": [
+"No consolidated official GitHub account for the entire Bremen administration confirmed.",
+"Bremen has documented use of and participation in open-source development, including DIPAS and ePayBL."
+]
+},
+{
+"entity": "Hamburg",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Trägerländer Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern, Niedersachsen und Sachsen-Anhalt sowie IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"Official consolidated Hamburg administration source-code account unknown.",
+"Individual Hamburg open-source projects and Dataport-developed applications should not be treated as a single organisational account."
+]
+},
+{
+"entity": "Hessen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Hessische Zentrale für Datenverarbeitung (HZD)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Hessen",
+"url": "https://hzd.hessen.de/",
+"oss_urls": []
+},
+{
+"name": "ekom21",
+"legal_form": "Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale Gebietskörperschaften in Hessen",
+"url": "https://www.ekom21.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code accounts of HZD and ekom21 unknown.",
+"No consolidated state-administration GitHub account confirmed."
+]
+},
+{
+"entity": "Mecklenburg-Vorpommern",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "DVZ Datenverarbeitungszentrum Mecklenburg-Vorpommern GmbH",
+"legal_form": "GmbH",
+"owners": "Land Mecklenburg-Vorpommern",
+"url": "https://www.dvz-mv.de/",
+"oss_urls": []
+},
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Sechs Trägerländer und IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"Official DVZ M-V source-code account unknown.",
+"The state uses Nextcloud under AGPLv3, operated by DVZ M-V; this establishes open-source deployment, not necessarily publication of DVZ-developed software."
+]
+},
+{
+"entity": "Niedersachsen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT.Niedersachsen",
+"legal_form": "Landesbetrieb",
+"owners": "Land Niedersachsen",
+"url": "https://www.it.niedersachsen.de/",
+"oss_urls": []
+},
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Sechs Trägerländer und IT-Verbund Schleswig-Holstein; Niedersachsen ist insbesondere für Steuer-IT beteiligt",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"Official IT.Niedersachsen source-code account unknown.",
+"Dataport's role should be distinguished from the central IT services of IT.Niedersachsen."
+]
+},
+{
+"entity": "Nordrhein-Westfalen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Information und Technik Nordrhein-Westfalen (IT.NRW)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Nordrhein-Westfalen",
+"url": "https://www.it.nrw/",
+"oss_urls": []
+},
+{
+"name": "KDN – Dachverband kommunaler IT-Dienstleister",
+"legal_form": "Zweckverband; Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale IT-Dienstleister und kommunale Mitglieder in Nordrhein-Westfalen",
+"url": "https://www.kdn.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account for IT.NRW unknown.",
+"KDN is a coordinating association and procurement organisation, not a single central state IT operator."
+]
+},
+{
+"entity": "Rheinland-Pfalz",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landesbetrieb Daten und Information (LDI)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Rheinland-Pfalz",
+"url": "https://ldi.rlp.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official LDI source-code account unknown.",
+"No confirmed consolidated open-source repository for the state administration."
+]
+},
+{
+"entity": "Saarland",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landesamt für Zentrale Dienste (LZD), IT-related services",
+"legal_form": "Landesbehörde",
+"owners": "Saarland",
+"url": "https://www.saarland.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Exact organisational designation and current central IT service-provider structure require verification.",
+"Official reusable-source-code account unknown."
+]
+},
+{
+"entity": "Sachsen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Staatsbetrieb Sächsische Informatik Dienste (SID)",
+"legal_form": "Staatsbetrieb",
+"owners": "Freistaat Sachsen",
+"url": "https://www.sid.sachsen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official SID source-code account unknown.",
+"No consolidated state administration source-code account confirmed."
+]
+},
+{
+"entity": "Sachsen-Anhalt",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Länder Bremen, Hamburg, Mecklenburg-Vorpommern, Niedersachsen, Sachsen-Anhalt und Schleswig-Holstein sowie IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"Official consolidated source-code account of the state administration unknown.",
+"Dataport is the central IT service provider for the state administration."
+]
+},
+{
+"entity": "Schleswig-Holstein",
+"level": "region",
+"oss_urls": [
+"https://code.schleswig-holstein.de/ozg-cloud"
+],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Länder Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern, Niedersachsen und Sachsen-Anhalt sowie IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport",
+"https://code.schleswig-holstein.de/ozg-cloud"
+]
+},
+{
+"name": "IT-Verbund Schleswig-Holstein (ITV.SH)",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Kommunen Schleswig-Holsteins",
+"url": "https://itvsh.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The code.schleswig-holstein.de repository is a confirmed open-source publication, but a complete state-wide account inventory is unknown."
+]
+},
+{
+"entity": "Thüringen",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Thüringer Landesrechenzentrum (TLRZ)",
+"legal_form": "Nachgeordnete Landesbehörde",
+"owners": "Freistaat Thüringen",
+"url": "https://landesrechenzentrum.thueringen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official TLRZ source-code publication account unknown.",
+"Use of OpenStack and Ceph does not itself establish publication of software developed by the TLRZ."
+]
+},
+{
+"entity": "Berlin",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Dienstleistungszentrum Berlin (ITDZ Berlin)",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Land Berlin",
+"url": "https://www.itdz-berlin.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The ITDZ Berlin has an Open Source Kompetenzzentrum, but its own public reusable-source-code repositories were not confirmed.",
+"https://www.itdz-berlin.de/dienstleistungen/services/open-source-kompetenzzentrum/"
+]
+},
+{
+"entity": "Hamburg",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Six German Länder and IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"No separate municipal Hamburg IT company identified beyond the shared Dataport structure.",
+"No consolidated official municipal GitHub account confirmed."
+]
+},
+{
+"entity": "München",
+"level": "city",
+"oss_urls": [
+"https://github.com/it-at-m",
+"https://opensource.muenchen.de/"
+],
+"inhouse": [
+{
+"name": "it@M – Dienstleister für Informations- und Telekommunikationstechnik der Stadt München",
+"legal_form": "Eigenbetrieb ohne eigene Rechtspersönlichkeit",
+"owners": "Landeshauptstadt München",
+"url": "https://stadt.muenchen.de/infos/itm-eigenbetrieb-im-it-referat.html",
+"oss_urls": [
+"https://github.com/it-at-m",
+"https://opensource.muenchen.de/"
+]
+}
+],
+"unknown": [
+"The GitHub organisation explicitly describes its repositories as software developed, commissioned or funded by the City of Munich."
+]
+},
+{
+"entity": "Köln",
+"level": "city",
+"oss_urls": [
+"https://github.com/eGovCologne",
+"https://github.com/KoelnAPI"
+],
+"inhouse": [
+{
+"name": "Amt für Digitalisierung und Informationstechnik der Stadt Köln",
+"legal_form": "Amt beziehungsweise Organisationseinheit der Stadtverwaltung",
+"owners": "Stadt Köln",
+"url": "https://www.stadt-koeln.de/artikel/70269/index.html",
+"oss_urls": [
+"https://github.com/eGovCologne"
+]
+},
+{
+"name": "KDN – Dachverband kommunaler IT-Dienstleister",
+"legal_form": "Zweckverband; Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale IT-Dienstleister und Kommunen in Nordrhein-Westfalen",
+"url": "https://www.kdn.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The eGovCologne repository contains the Cologne open-data portal source code.",
+"KDN membership does not establish that KDN operates all of Cologne's municipal IT."
+]
+},
+{
+"entity": "Frankfurt am Main",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Amt für Informations- und Kommunikationstechnik",
+"legal_form": "Städtisches Amt",
+"owners": "Stadt Frankfurt am Main",
+"url": "https://frankfurt.de/service-und-rathaus/verwaltung/aemter-und-institutionen/amt-fuer-informations-und-kommunikationstechnik",
+"oss_urls": []
+},
+{
+"name": "FITKO (Föderale IT-Kooperation)",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Bund und Länder gemeinsam",
+"url": "https://www.fitko.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"FITKO is located in Frankfurt but is not the municipal IT service provider of the City of Frankfurt.",
+"Official reusable-source-code account of the municipal IT department unknown."
+]
+},
+{
+"entity": "Stuttgart",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landeshauptstadt Stuttgart – Amt für Digitalisierung, Organisation und IT",
+"legal_form": "Städtisches Amt",
+"owners": "Landeshauptstadt Stuttgart",
+"url": "https://www.stuttgart.de/",
+"oss_urls": []
+},
+{
+"name": "Komm.ONE AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Kommunen über Zweckverband 4IT: 88 Prozent; Land Baden-Württemberg: 12 Prozent",
+"url": "https://www.komm.one/",
+"oss_urls": [
+"https://github.com/komm-one"
+]
+}
+],
+"unknown": [
+"A separate municipal GitHub account for Stuttgart's central IT department was not confirmed."
+]
+},
+{
+"entity": "Düsseldorf",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ITK Rheinland",
+"legal_form": "Zweckverband; Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale Mitglieder, darunter Landeshauptstadt Düsseldorf und weitere Städte und Gemeinden der Region",
+"url": "https://www.itk-rheinland.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account of ITK Rheinland unknown.",
+"Separate municipal IT repositories not confirmed."
+]
+},
+{
+"entity": "Leipzig",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Lecos GmbH",
+"legal_form": "GmbH",
+"owners": "Kommunale Gesellschafter; exact current shareholder distribution unknown",
+"url": "https://www.lecos.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official organisation-owned source-code account for Lecos unknown.",
+"The existence of open-source projects involving Leipzig-based organisations does not establish municipal ownership."
+]
+},
+{
+"entity": "Dortmund",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dortmunder Systemhaus (dosys)",
+"legal_form": "Fachbereich der Stadtverwaltung",
+"owners": "Stadt Dortmund",
+"url": "https://www.dortmund.de/rathaus/verwaltung/dortmunder-systemhaus/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No independent municipal IT company identified.",
+"Official reusable-source-code account of dosys unknown."
+]
+},
+{
+"entity": "Essen",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Essener Systemhaus (ESH)",
+"legal_form": "Eigenbetriebsähnliche Einrichtung",
+"owners": "Stadt Essen",
+"url": "https://www.esh-essen.de/",
+"oss_urls": []
+},
+{
+"name": "KDN – Dachverband kommunaler IT-Dienstleister",
+"legal_form": "Zweckverband; Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale Mitglieder in Nordrhein-Westfalen",
+"url": "https://www.kdn.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official ESH reusable-source-code account unknown."
+]
+},
+{
+"entity": "Dataport",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/Dataport",
+"https://github.com/Dataport/polar",
+"https://github.com/Dataport/terminfinder-frontend",
+"https://github.com/Dataport/terminfinder-backend",
+"https://github.com/Dataport/MasterportalAddons"
+],
+"inhouse": [
+{
+"name": "Dataport AöR",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Länder Schleswig-Holstein, Hamburg, Bremen, Mecklenburg-Vorpommern, Niedersachsen und Sachsen-Anhalt sowie IT-Verbund Schleswig-Holstein",
+"url": "https://www.dataport.de/",
+"oss_urls": [
+"https://github.com/Dataport"
+]
+}
+],
+"unknown": [
+"The organisation has numerous public repositories with identifiable open-source licences, including EUPL-1.2, MIT and AGPL-3.0."
+]
+},
+{
+"entity": "ITDZ Berlin",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Dienstleistungszentrum Berlin",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Land Berlin",
+"url": "https://www.itdz-berlin.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"An official GitHub, GitLab or Codeberg organisation account publishing reusable ITDZ-developed software was not confirmed.",
+"Official Open Source Kompetenzzentrum: https://www.itdz-berlin.de/dienstleistungen/services/open-source-kompetenzzentrum/"
+]
+},
+{
+"entity": "AKDB",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB)",
+"legal_form": "Rechtsfähige Anstalt des öffentlichen Rechts mit Dienstherrnfähigkeit",
+"owners": "Geschaffen von Bayerischem Städtetag, Bayerischem Gemeindetag und Bayerischem Landkreistag; kommunale Trägerstruktur",
+"url": "https://www.akdb.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official AKDB source-code organisation account confirmed.",
+"The legal form and founding institutional bodies are confirmed by the Bavarian AKDB regulation."
+]
+},
+{
+"entity": "Komm.ONE",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/komm-one"
+],
+"inhouse": [
+{
+"name": "Komm.ONE AöR",
+"legal_form": "Rechtsfähige Anstalt des öffentlichen Rechts",
+"owners": "Kommunen über den Zweckverband 4IT: 88 Prozent; Land Baden-Württemberg: 12 Prozent",
+"url": "https://www.komm.one/",
+"oss_urls": [
+"https://github.com/komm-one"
+]
+}
+],
+"unknown": [
+"The former Datenzentrale Baden-Württemberg and the regional municipal data-processing associations were consolidated into the Komm.ONE structure."
+]
+},
+{
+"entity": "ekom21",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ekom21 – KGRZ Hessen",
+"legal_form": "Körperschaft des öffentlichen Rechts",
+"owners": "Hessische kommunale Gebietskörperschaften",
+"url": "https://www.ekom21.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code organisation account unknown.",
+"Current detailed distribution of institutional membership and governance requires verification."
+]
+},
+{
+"entity": "KDN Dachverband Kommunaler IT-Dienstleister",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "KDN – Dachverband kommunaler IT-Dienstleister",
+"legal_form": "Zweckverband; Körperschaft des öffentlichen Rechts",
+"owners": "Kommunale IT-Dienstleister und kommunale Mitglieder in Nordrhein-Westfalen; 30 members according to the organisation",
+"url": "https://www.kdn.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official KDN-owned source-code repository account confirmed.",
+"KDN coordinates its members and does not necessarily own or publish the software developed by each member."
+]
+},
+{
+"entity": "regio iT",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "regio iT gesellschaft für informationstechnologie mbh",
+"legal_form": "GmbH",
+"owners": "Public and cooperative shareholders, including Energieversorgungs- und Verkehrsgesellschaft mbH Aachen, Zweckverband INFOKOM Gütersloh, StädteRegion Aachen, civitec, Stadt Aachen and additional municipal shareholders",
+"url": "https://www.regioit.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official company-wide reusable-source-code account unknown.",
+"The company is a publicly owned and municipally oriented IT service provider; exact current shareholder percentages require verification."
+]
+},
+{
+"entity": "BITBW",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landesoberbehörde IT Baden-Württemberg (BITBW)",
+"legal_form": "Landesoberbehörde",
+"owners": "Land Baden-Württemberg; organisationally assigned to the Ministry of the Interior",
+"url": "https://bitbw.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official public source-code account confirmed.",
+"BITBW is a state authority, not a separate GmbH or AöR."
+]
+},
+{
+"entity": "HZD Hessen",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Hessische Zentrale für Datenverarbeitung (HZD)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Hessen",
+"url": "https://hzd.hessen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code organisation account unknown.",
+"No independently verified public repository publishing HZD-developed software identified."
+]
+},
+{
+"entity": "IT.NRW",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Information und Technik Nordrhein-Westfalen (IT.NRW)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Nordrhein-Westfalen",
+"url": "https://www.it.nrw/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official IT.NRW-owned public source-code organisation account unknown.",
+"Individual employee GitHub profiles or unrelated projects must not be attributed to IT.NRW as institutional publications."
+]
+},
+{
+"entity": "ZenDiS",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/ozg-migration",
+"https://opencode.de/"
+],
+"inhouse": [
+{
+"name": "ZenDiS GmbH – Zentrum für Digitale Souveränität der Öffentlichen Verwaltung",
+"legal_form": "GmbH",
+"owners": "Bundesrepublik Deutschland, 100 Prozent; Beteiligung der Länder angekündigt beziehungsweise in Vorbereitung",
+"url": "https://www.zendis.de/",
+"oss_urls": [
+"https://github.com/ozg-migration",
+"https://opencode.de/"
+]
+}
+],
+"unknown": [
+"A complete inventory of all ZenDiS-developed projects and their individual repositories requires further verification.",
+"openCode is a hosting and publication platform; not every project hosted there is owned by ZenDiS."
+]
+},
+{
+"entity": "Datenzentrale Baden-Württemberg",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Datenzentrale Baden-Württemberg (historical organisation; successor structure Komm.ONE)",
+"legal_form": "Historically Anstalt des öffentlichen Rechts",
+"owners": "Historically Land Baden-Württemberg and municipal public-sector bodies; consolidated into Komm.ONE",
+"url": "https://www.komm.one/",
+"oss_urls": [
+"https://github.com/komm-one"
+]
+}
+],
+"unknown": [
+"The Datenzentrale Baden-Württemberg is not to be counted as an independent current IT company alongside Komm.ONE.",
+"The historical organisation's independent current repository account is unknown."
+]
+},
+{
+"entity": "Anstalt für Kommunale Datenverarbeitung Bayern",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB)",
+"legal_form": "Rechtsfähige Anstalt des öffentlichen Rechts mit Dienstherrnfähigkeit",
+"owners": "Bayerischer Städtetag, Bayerischer Gemeindetag und Bayerischer Landkreistag beziehungsweise kommunale Träger",
+"url": "https://www.akdb.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"This is the full legal name of AKDB, not a separate additional IT company.",
+"Official source-code account unknown."
+]
+},
+{
+"entity": "FITKO – Föderale IT-Kooperation",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "FITKO",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Bund und Länder gemeinsam",
+"url": "https://www.fitko.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"FITKO is a nationally relevant public-sector IT cooperation organisation, not a conventional municipal IT service company.",
+"Official reusable-source-code account unknown."
+]
+},
+{
+"entity": "IT.Niedersachsen",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landesbetrieb IT.Niedersachsen",
+"legal_form": "Landesbetrieb nach § 26 LHO",
+"owners": "Land Niedersachsen",
+"url": "https://www.it.niedersachsen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code account unknown."
+]
+},
+{
+"entity": "DVZ Mecklenburg-Vorpommern",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "DVZ Datenverarbeitungszentrum Mecklenburg-Vorpommern GmbH",
+"legal_form": "GmbH",
+"owners": "Land Mecklenburg-Vorpommern",
+"url": "https://www.dvz-mv.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account unknown.",
+"The company operates open-source infrastructure and services, including Nextcloud."
+]
+},
+{
+"entity": "ZIT-BB",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Brandenburgischer IT-Dienstleister",
+"legal_form": "Landesbehörde beziehungsweise Organisationseinheit der Landesverwaltung",
+"owners": "Land Brandenburg",
+"url": "https://zit-bb.brandenburg.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account unknown."
+]
+},
+{
+"entity": "Staatsbetrieb Sächsische Informatik Dienste",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Staatsbetrieb Sächsische Informatik Dienste (SID)",
+"legal_form": "Staatsbetrieb",
+"owners": "Freistaat Sachsen",
+"url": "https://www.sid.sachsen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official source-code account unknown."
+]
+},
+{
+"entity": "Landesbetrieb Daten und Information Rheinland-Pfalz",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Landesbetrieb Daten und Information (LDI)",
+"legal_form": "Landesbetrieb",
+"owners": "Land Rheinland-Pfalz",
+"url": "https://ldi.rlp.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account unknown."
+]
+},
+{
+"entity": "IT-Verbund Schleswig-Holstein",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "IT-Verbund Schleswig-Holstein (ITV.SH)",
+"legal_form": "Anstalt des öffentlichen Rechts",
+"owners": "Kommunen Schleswig-Holsteins",
+"url": "https://itvsh.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Official reusable-source-code account unknown.",
+"The organisation is a Dataport public-sector shareholder and municipal IT coordination body."
+]
+},
+{
+"entity": "Essener Systemhaus",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Essener Systemhaus",
+"legal_form": "Eigenbetriebsähnliche Einrichtung",
+"owners": "Stadt Essen",
+"url": "https://www.esh-essen.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Included as a large-city publicly owned IT provider; it is also listed above under Essen.",
+"Official source-code account unknown."
+]
+},
+{
+"entity": "Dortmunder Systemhaus",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Dortmunder Systemhaus (dosys)",
+"legal_form": "Fachbereich der Stadtverwaltung",
+"owners": "Stadt Dortmund",
+"url": "https://www.dortmund.de/rathaus/verwaltung/dortmunder-systemhaus/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Included as a large-city publicly owned IT provider; it is also listed above under Dortmund.",
+"Official source-code account unknown."
+]
+},
+{
+"entity": "govdigital eG",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "govdigital eG",
+"legal_form": "Eingetragene Genossenschaft",
+"owners": "Öffentliche IT-Dienstleister und weitere öffentliche Einrichtungen als Genossenschaftsmitglieder",
+"url": "https://www.govdigital.de/",
+"oss_urls": []
+}
+],
+"unknown": [
+"National public-sector IT cooperation and service organisation.",
+"A complete official source-code repository inventory was not confirmed."
+]
+}
+]

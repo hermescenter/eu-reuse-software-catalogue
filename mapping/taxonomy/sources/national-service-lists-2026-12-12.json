@@ -1,0 +1,115 @@
+{
+ "fetched": "2026-12-12",
+ "dk_digitaliseringskataloget": {
+  "source_url": "https://digitaliseringskataloget.dk/",
+  "infrastrukturloesninger": [
+   "Adgangsstyring for brugere",
+   "Administrationsmodul",
+   "Organisationssystem",
+   "Postkomponent",
+   "Sags- og Dokumentindeks",
+   "Ydelsesindeks",
+   "Adgangsstyring for systemer",
+   "Beskedfordeler",
+   "Filudveksling",
+   "Fordelingskomponent",
+   "Klassifikationssystem",
+   "Organisationssynkronisering",
+   "Personoplysninger",
+   "Økonomiintegrationer"
+  ]
+ },
+ "es_pae_kit_subsecretaria": {
+  "source_url": "https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-funcional",
+  "note": "Navigation list 'Racionaliza y Comparte > Kit Subsecretaría' (servicios declarados como compartidos). The CTT 'Soluciones por área funcional/técnica' lists themselves are rendered client-side and could not be read.",
+  "services": [
+   "Portafirmas – Firma Electrónica del empleado público",
+   "Nedaes – Gestión de las nóminas de los empleados públicos",
+   "Servinómina – Servicio de Visualización de Nóminas en el Portal Funciona",
+   "SIGP - Sistema Integrado de Gestión de Personal",
+   "TRAMA - Tramitación de permisos e incidencias y control de presencia",
+   "RCP y Portal RPT - Registro Central de Personal y Espacio de trabajo para tramitación de las Relaciones de Puestos de Trabajo",
+   "IPS - Incripción en pruebas selectivas",
+   "Funciona - Publicación de puestos en el Portal del empleado",
+   "Almacén – envío y recepción de ficheros de gran tamaño",
+   "Acceda2 - Sede electrónica y tramitación electrónica de procedimientos",
+   "Geiser – Servicio de Registro electrónico",
+   "NOTIFICA · Gestión de notificaciones",
+   "INSIDE · Infraestructura y Sistemas de Documentación Electrónica",
+   "ARCHIVE - Archivo definitivo de expedientes y documentos",
+   "Cliente ligero de la Plataforma de Intermediación de Datos",
+   "Canal de denuncias (Ley 2/2023)",
+   "Cita previa – Gestión de citas presenciales y virtuales",
+   "Correo electrónico multidominio",
+   "WorkSpace One – Gestión de puesto de trabajo",
+   "Reúnete – Servicio común de reuniones virtuales",
+   "Comunicaciones/Red SARA",
+   "Contrato Unificado de Comunicaciones",
+   "Nube SARA",
+   "COCS – Centro de Operaciones de Ciberseguridad",
+   "Canal 060"
+  ]
+ },
+ "be_ict_reuse": {
+  "source_url": "https://www.ict-reuse.be/fr",
+  "areas": {
+   "Communication externe": [
+    "Canaux",
+    "Sécurité"
+   ],
+   "Services métiers des institutions": [
+    "Carrière d'un travailleur",
+    "Cycle de vie d'une entreprise",
+    "Données personnelles légales",
+    "Finances",
+    "Inspection et suivi",
+    "Santé",
+    "Système de référence et terminologie"
+   ],
+   "Services de support": [
+    "Gestion du personnel",
+    "Support aux entreprises",
+    "Gestion de projets"
+   ],
+   "Services IT génériques": [
+    "As a Service",
+    "Software factory - lié à la sécurité",
+    "Software factory - non lié à la sécurité"
+   ]
+  }
+ },
+ "be_imio_apps": {
+  "source_url": "https://www.imio.be/apps-et-services/nos-apps",
+  "apps": {
+   "iA·AES": "Gestion des activités extrascolaires",
+   "iA·Bibliotheca": "Valorisation du patrimoine local",
+   "iA·Citizen": "Lien numérique entre les citoyens et l'administration",
+   "iA·Consult": "Expertise IT au service des Pouvoirs locaux",
+   "iA·Délib & Délibérations.be": "Gestion des délibérations et décisions",
+   "iA·Docs": "Numérisation du courrier entrant et sortant",
+   "iA·Ideabox": "Participation citoyenne",
+   "iA·Quaive": "Intranet collaboratif",
+   "iA·SmartWeb": "Création de sites web publics",
+   "iA·Tech": "Gestion des activités des services techniques",
+   "iA·Téléservices": "Centralisation des demandes administratives des citoyens",
+   "iA·Urban": "Traitement des dossiers urbanistiques et environnementaux",
+   "iA·Vision": "Gestion opérationnelle et stratégique des projets",
+   "Paraphéo": "Signature électronique et signataire intégré",
+   "Omnia": "Intelligence artificielle"
+  }
+ },
+ "nl_dimpact_podiumd": {
+  "source_url": "https://www.dimpact.nl/podiumd",
+  "statement": "PodiumD is een open source dienstverleningsplatform waarmee gemeenten vragen, aanvragen en zaken van inwoners en ondernemers kunnen afhandelen.",
+  "modules": [
+   "PodiumD contact",
+   "PodiumD formulier",
+   "PodiumD portaal",
+   "PodiumD zaak"
+  ]
+ },
+ "fi_avoinkoodi": {
+  "source_url": "https://avoinkoodi.fi/",
+  "note": "Three lists (Valtionhallinto, Kunnat, Opetusala) by government level, no functional categories."
+ }
+}

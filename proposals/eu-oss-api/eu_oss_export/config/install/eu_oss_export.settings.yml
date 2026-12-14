@@ -1,0 +1,17 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+# Largest page a client may request (per_page).
+max_per_page: 500
+# Page size when per_page is omitted.
+default_per_page: 100
+# Cache-Control max-age (seconds) for /solutions and /solutions/{nid}.
+max_age: 3600
+# Cache-Control max-age (seconds) for /changes.
+changes_max_age: 300
+# Largest number of events per /changes response.
+max_changes: 1000
+# Allow ?include=publiccode on /solutions/{nid} (sanitised, without personal
+# contact data).
+expose_publiccode: true
+# With include_archived=1, return archived solutions that the viewer may not
+# see in full as minimal stubs (id, uuid, repository, archived, changed).
+archived_stubs: true

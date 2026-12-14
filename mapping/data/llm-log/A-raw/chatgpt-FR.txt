@@ -1,0 +1,648 @@
+[
+{
+"entity": "République française (État, DINUM)",
+"level": "national",
+"oss_urls": [
+"https://github.com/numerique-gouv",
+"https://github.com/etalab",
+"https://github.com/betagouv",
+"https://github.com/suitenumerique",
+"https://code.gouv.fr/sources",
+"https://code.gouv.fr/fr/ospos/"
+],
+"inhouse": [],
+"unknown": [
+"No separate publicly owned IT company identified as the national in-house IT operator. DINUM is itself a State administration.",
+"DINUM and Etalab publish multiple open-source software projects."
+]
+},
+{
+"entity": "Auvergne-Rhône-Alpes",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Numérian",
+"legal_form": "Syndicat mixte ouvert",
+"owners": "Public local authorities and public establishments, principally municipalities, intercommunal authorities, departments and other public bodies. Its geographical scope is not the whole region.",
+"url": "https://numerian.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No region-wide publicly owned IT company confirmed.",
+"No official regional open-source publishing account confirmed.",
+"Numérian is particularly associated with Ardèche and neighbouring territories."
+]
+},
+{
+"entity": "Bourgogne-Franche-Comté",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ARNia (formerly GIP e-Bourgogne / Territoires Numériques BFC / Ternum)",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public governance. Founding members include Région Bourgogne-Franche-Comté, the French State and the departmental councils of Côte-d'Or, Nièvre, Saône-et-Loire and Yonne. Other public bodies can become members.",
+"url": "https://www.arnia-bfc.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No verified official GitHub/GitLab account publishing reusable software identified for the regional authority.",
+"ARNia explicitly promotes the use of open-source solutions, but a verified public software publishing catalogue was not established."
+]
+},
+{
+"entity": "Bretagne",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Mégalis Bretagne",
+"legal_form": "Syndicat mixte ouvert de coopération territoriale",
+"owners": "Région Bretagne, the four departmental councils and intercommunal authorities in Brittany. 65 members according to its published presentation.",
+"url": "https://www.megalis.bretagne.bzh/",
+"oss_urls": [
+"https://github.com/megalis-bretagne",
+"https://github.com/megalis-bretagne/mviewer-apps"
+]
+}
+],
+"unknown": [
+"No confirmed general-purpose open-source publishing account for the Région Bretagne itself."
+]
+},
+{
+"entity": "Centre-Val de Loire",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "GIP RECIA",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "French State, Région Centre-Val de Loire, six departmental councils, universities of Orléans and Tours, INSA Centre-Val de Loire, municipalities, intercommunal authorities and other public-service organisations.",
+"url": "https://www.recia.fr/",
+"oss_urls": [
+"https://github.com/GIP-RECIA"
+]
+}
+],
+"unknown": [
+"No official regional-authority source-code account confirmed."
+]
+},
+{
+"entity": "Corse",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No regional publicly owned IT company or syndicat mixte numérique confirmed.",
+"No official regional source-code publishing account confirmed."
+]
+},
+{
+"entity": "Grand Est",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No single region-wide publicly owned IT company confirmed.",
+"Potential local and departmental digital operators require separate verification.",
+"No official regional source-code publishing account confirmed."
+]
+},
+{
+"entity": "Hauts-de-France",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No region-wide publicly owned IT company confirmed.",
+"OPEN-ENT-NG is an open-source educational software ecosystem, but its existence does not establish a regional in-house IT company.",
+"https://github.com/OPEN-ENT-NG"
+]
+},
+{
+"entity": "Île-de-France",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "GIP Maximilien",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public-sector members and participating public authorities in Île-de-France. Exact current membership and ownership shares unknown.",
+"url": "https://www.maximilien.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No confirmed region-wide regional IT company with an exclusive DSI-sharing mandate.",
+"No official regional source-code account confirmed."
+]
+},
+{
+"entity": "Normandie",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No region-wide publicly owned IT company confirmed.",
+"Potential departmental and intercommunal operators require further investigation.",
+"No official regional source-code publishing account confirmed."
+]
+},
+{
+"entity": "Nouvelle-Aquitaine",
+"level": "region",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No single region-wide publicly owned IT company confirmed.",
+"Gironde Numérique is a relevant departmental/intercommunal public digital operator, but it should not be represented as the region-wide operator.",
+"https://www.girondenumerique.fr/",
+"https://gitlab.adullact.net/gironde-numerique"
+]
+},
+{
+"entity": "Occitanie",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Ad'Occ",
+"legal_form": "Société publique locale (SPL)",
+"owners": "Public shareholders associated with the regional economic-development strategy, including Région Occitanie. Exact current shareholder list and capital distribution unknown.",
+"url": "https://www.agence-adocc.com/",
+"oss_urls": []
+},
+{
+"name": "MiPih",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public healthcare establishments and hospitals participating in the inter-hospital cooperation group.",
+"url": "https://www.mipih.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Ad'Occ is an economic-development agency, not a confirmed in-house IT operator.",
+"MiPih is a public healthcare IT operator, not the general IT operator for Région Occitanie.",
+"No region-wide general-purpose public digital operator confirmed.",
+"No official regional source-code publishing account confirmed."
+]
+},
+{
+"entity": "Pays de la Loire",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Gigalis",
+"legal_form": "Groupement d'intérêt public (GIP), formerly syndicat mixte",
+"owners": "Région Pays de la Loire, departmental councils, intercommunal authorities and other public-sector members. The organisation reports approximately 30 members.",
+"url": "https://gigalis.org/",
+"oss_urls": []
+},
+{
+"name": "e-Collectivités",
+"legal_form": "Syndicat mixte ouvert",
+"owners": "Vendée public authorities and other participating public bodies. Membership can include municipalities, intercommunal authorities and public establishments.",
+"url": "https://ecollectivites.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official regional source-code publishing account confirmed.",
+"e-Collectivités is based in Vendée; it should not automatically be considered the exclusive IT operator for the entire region."
+]
+},
+{
+"entity": "Provence-Alpes-Côte d'Azur",
+"level": "region",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "SICTIAM",
+"legal_form": "Syndicat intercommunal / public digital-services operator",
+"owners": "Participating municipalities and intercommunal public authorities, principally in the Alpes-Maritimes and surrounding territory. Exact current membership unknown.",
+"url": "https://www.sictiam.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"SICTIAM is not a region-wide operator covering all of Provence-Alpes-Côte d'Azur.",
+"No official regional source-code publishing account confirmed."
+]
+},
+{
+"entity": "Paris",
+"level": "city",
+"oss_urls": [
+"https://github.com/openfisca/openfisca-paris"
+],
+"inhouse": [],
+"unknown": [
+"The City of Paris has an Open Source Programme Office listed in the public-sector OSPO directory.",
+"https://code.gouv.fr/fr/ospos/",
+"The OpenFisca Paris repository is an extension for Paris municipal benefits; the organisation account is not proof of a comprehensive city software catalogue.",
+"No separate publicly owned city IT company confirmed."
+]
+},
+{
+"entity": "Marseille",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No official municipal source-code account confirmed.",
+"No separate publicly owned municipal IT company confirmed."
+]
+},
+{
+"entity": "Lyon",
+"level": "city",
+"oss_urls": [
+"https://github.com/grandlyon"
+],
+"inhouse": [],
+"unknown": [
+"The Grand Lyon GitHub organisation contains publicly accessible repositories, including the Grand Lyon SDK and France Connect proof of concept.",
+"The account is associated with Métropole de Lyon rather than necessarily the City of Lyon municipality.",
+"No separate publicly owned city IT company confirmed."
+]
+},
+{
+"entity": "Toulouse",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "MiPih",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public healthcare establishments and hospitals. MiPih is a public inter-hospital IT cooperation organisation, not the general municipal IT operator of Toulouse.",
+"url": "https://www.mipih.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official City of Toulouse or Toulouse Métropole source-code account confirmed.",
+"No dedicated publicly owned municipal IT company confirmed."
+]
+},
+{
+"entity": "Nice",
+"level": "city",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "SICTIAM",
+"legal_form": "Syndicat intercommunal / public digital-services operator",
+"owners": "Participating public local authorities and intercommunal bodies, principally in the Alpes-Maritimes.",
+"url": "https://www.sictiam.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"SICTIAM is a relevant territorial public digital operator, but its exact service relationship with the City of Nice requires confirmation.",
+"No official municipal source-code publishing account confirmed."
+]
+},
+{
+"entity": "Nantes",
+"level": "city",
+"oss_urls": [
+"https://github.com/nantesmetropole"
+],
+"inhouse": [
+{
+"name": "Gigalis",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Région Pays de la Loire, departmental councils, intercommunal authorities and other public-sector members.",
+"url": "https://gigalis.org/",
+"oss_urls": []
+}
+],
+"unknown": [
+"The GitHub organisation Nantes Métropole has public repositories, including Nantes_delibR and mobility-related projects.",
+"Gigalis is a regional public digital operator, not necessarily the exclusive municipal DSI."
+]
+},
+{
+"entity": "Montpellier",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No official City of Montpellier or Montpellier Méditerranée Métropole source-code account confirmed.",
+"No dedicated publicly owned municipal IT company confirmed."
+]
+},
+{
+"entity": "Strasbourg",
+"level": "city",
+"oss_urls": [
+"https://github.com/Ville-Eurometropole-Strasbourg",
+"https://www.strasbourg.eu/strategie-logiciels-libres"
+],
+"inhouse": [],
+"unknown": [
+"The City and Eurométropole have a documented open-source strategy and an Open Source Programme Office.",
+"No separate publicly owned municipal IT company confirmed."
+]
+},
+{
+"entity": "Bordeaux",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"Gironde Numérique is a relevant public digital operator at departmental level, but it is not established here as the municipal in-house IT company of Bordeaux.",
+"https://www.girondenumerique.fr/",
+"https://gitlab.adullact.net/gironde-numerique",
+"No official Bordeaux Métropole source-code account confirmed."
+]
+},
+{
+"entity": "Lille",
+"level": "city",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No official Ville de Lille or Métropole Européenne de Lille source-code publishing account confirmed.",
+"The Métropole finances and contributes to open-source developments, but this does not establish a comprehensive official publishing account.",
+"No dedicated publicly owned municipal IT company confirmed."
+]
+},
+{
+"entity": "Mégalis Bretagne",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/megalis-bretagne",
+"https://github.com/megalis-bretagne/mviewer-apps"
+],
+"inhouse": [
+{
+"name": "Mégalis Bretagne",
+"legal_form": "Syndicat mixte ouvert de coopération territoriale",
+"owners": "Région Bretagne, four departmental councils and intercommunal authorities. 65 members according to its institutional presentation.",
+"url": "https://www.megalis.bretagne.bzh/",
+"oss_urls": [
+"https://github.com/megalis-bretagne",
+"https://github.com/megalis-bretagne/mviewer-apps"
+]
+}
+],
+"unknown": [
+"Confirmed public territorial operator for shared digital services and regional broadband infrastructure.",
+"Its GitHub account contains reusable software, including GPL-3.0-licensed mviewer-apps."
+]
+},
+{
+"entity": "GIP Recia",
+"level": "inhouse-candidate",
+"oss_urls": [
+"https://github.com/GIP-RECIA"
+],
+"inhouse": [
+{
+"name": "GIP RECIA",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "French State, Région Centre-Val de Loire, six departmental councils, universities of Orléans and Tours, INSA Centre-Val de Loire, municipalities, intercommunal authorities and other public-service bodies.",
+"url": "https://www.recia.fr/",
+"oss_urls": [
+"https://github.com/GIP-RECIA"
+]
+}
+],
+"unknown": [
+"Confirmed public digital-services operator.",
+"The GitHub organisation contains numerous publicly accessible repositories, including Apache-2.0-licensed projects.",
+"Some repositories are forks or locally maintained adaptations rather than original software."
+]
+},
+{
+"entity": "e-Collectivités Var",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "e-Collectivités",
+"legal_form": "Syndicat mixte ouvert",
+"owners": "Public local authorities and public establishments, principally in Vendée and the Pays de la Loire region.",
+"url": "https://ecollectivites.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Important geographical discrepancy: the identified e-Collectivités is the Vendée-based syndicat mixte, not a Var-based organisation.",
+"The official national BANATIC record identifies the syndicat mixte e-Collectivités in Vendée.",
+"https://www.banatic.interieur.gouv.fr/intercommunalite/200043115-sm-e-collectivites",
+"No distinct public operator named e-Collectivités Var confirmed.",
+"No official software publishing account confirmed."
+]
+},
+{
+"entity": "Mipih",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "MiPih",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public hospitals and healthcare establishments participating in the inter-hospital cooperation group. Its members are public healthcare organisations rather than private shareholders.",
+"url": "https://www.mipih.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Confirmed public-sector IT operator specialising in healthcare information systems.",
+"The founding date is 1994.",
+"Its constitutive agreement establishes that software and methodologies developed by the group belong to the GIP and that the board determines their distribution arrangements.",
+"No verified public GitHub or GitLab organisation publishing its own reusable software identified."
+]
+},
+{
+"entity": "Numérian",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat mixte Numérian",
+"legal_form": "Syndicat mixte ouvert",
+"owners": "Municipalities, intercommunal authorities, departmental councils and other participating public bodies. Its membership includes public entities in Ardèche and neighbouring territories.",
+"url": "https://numerian.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Confirmed public digital-services operator.",
+"Its statutes explicitly establish its status as a syndicat mixte ouvert.",
+"https://numerian.fr/a-propos/la-gouvernance/",
+"https://numerian.fr/a-propos/les-adherents/",
+"No verified official public source-code account identified."
+]
+},
+{
+"entity": "Ternum",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ARNia (formerly GIP Territoires Numériques BFC / Ternum)",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Région Bourgogne-Franche-Comté, French State and departmental councils of Côte-d'Or, Nièvre, Saône-et-Loire and Yonne as founding public members, together with other public-sector members.",
+"url": "https://www.arnia-bfc.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Ternum is the former organisational name associated with the GIP Territoires Numériques BFC; the current institutional identity is ARNia.",
+"It is not a separate company to be counted independently from ARNia.",
+"https://www.arnia-bfc.fr/presentation",
+"https://www.ternum-bfc.fr/",
+"No verified public source-code publishing account identified."
+]
+},
+{
+"entity": "Open (Territoires numériques)",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"The exact legal entity denoted by Open (Territoires numériques) could not be established.",
+"It must not be conflated with the OPEN-ENT-NG open-source educational software project.",
+"https://github.com/OPEN-ENT-NG",
+"Legal form, public owners, official website and any relationship with a public digital-services operator unknown."
+]
+},
+{
+"entity": "Ad'Occ",
+"level": "inhouse-candidate",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Agence Ad'Occ",
+"legal_form": "Société publique locale (SPL)",
+"owners": "Public shareholders associated with the economic-development strategy of Région Occitanie. Exact current shareholder composition and capital distribution unknown.",
+"url": "https://www.agence-adocc.com/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Ad'Occ is confirmed as a société publique locale, not a GIP or syndicat mixte.",
+"Its institutional mission is regional economic development, business support and territorial attractiveness.",
+"It is not established as an in-house IT company or public digital-services operator.",
+"No verified official software publishing account identified."
+]
+},
+{
+"entity": "GIP Maximilien",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "GIP Maximilien",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public authorities and public-sector organisations in Île-de-France participating in the shared public procurement and e-administration service.",
+"url": "https://www.maximilien.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public-sector shared digital services and public procurement platform.",
+"Exact current membership and public software repositories unknown."
+]
+},
+{
+"entity": "SICTIAM",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "SICTIAM",
+"legal_form": "Syndicat intercommunal",
+"owners": "Participating municipalities and public intercommunal authorities, principally in the Alpes-Maritimes.",
+"url": "https://www.sictiam.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public-sector digital-services operator.",
+"Exact current membership and reusable open-source repositories unknown."
+]
+},
+{
+"entity": "SIB",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "SIB",
+"legal_form": "Groupement d'intérêt public (GIP)",
+"owners": "Public hospitals, healthcare establishments and other public-sector healthcare organisations.",
+"url": "https://www.sib.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public-sector healthcare IT operator.",
+"Its membership includes public healthcare organisations and other public establishments.",
+"Exact current membership and public software repositories unknown."
+]
+},
+{
+"entity": "SITIV",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "SITIV",
+"legal_form": "Syndicat intercommunal",
+"owners": "Participating municipalities and intercommunal public authorities in the Lyon metropolitan area.",
+"url": "https://www.sitiv.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public-sector shared IT operator serving municipalities in the Lyon area.",
+"Exact current membership and public software repositories unknown."
+]
+},
+{
+"entity": "Syndicat mixte des Inforoutes",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Syndicat mixte des Inforoutes",
+"legal_form": "Syndicat mixte",
+"owners": "Public local authorities and public establishments in its territorial area. Exact current membership unknown.",
+"url": "unknown",
+"oss_urls": []
+}
+],
+"unknown": [
+"Historical and territorial public digital-services operator associated with local authorities in the Auvergne-Rhône-Alpes area.",
+"Current institutional identity, website and exact membership require verification."
+]
+},
+{
+"entity": "Alpi",
+"level": "inhouse-extra",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "ALPI (Agence landaise pour l'informatique)",
+"legal_form": "Public-sector intercommunal organisation; exact current legal form unknown.",
+"owners": "Landes municipalities and participating public authorities.",
+"url": "https://www.alpi40.fr/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Public shared IT services organisation serving local authorities in Landes.",
+"Exact legal form, current membership and open-source publishing account require confirmation."
+]
+}
+]

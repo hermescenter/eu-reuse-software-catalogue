@@ -1,0 +1,111 @@
+[
+{
+"entity": "Estonia (national; RIA)",
+"oss_urls": [
+"https://koodivaramu.eesti.ee/",
+"https://github.com/e-gov",
+"https://github.com/ria-ee",
+"https://github.com/open-eid"
+],
+"inhouse": [],
+"unknown": [
+"RIA (Riigi Infosüsteemi Amet) is a national government agency, not a publicly owned IT company. Its parent ministry is the Ministry of Justice and Digital Affairs (Justiits- ja Digiministeerium). Website: https://www.ria.ee/",
+"No separate publicly owned in-house IT company serving RIA was verified.",
+"Koodivaramu is RIA's GitLab-based government source-code repository. Public visibility does not establish that every published project has an OSI-approved licence.",
+"The Centre of Registers and Information Systems (RIK) is a separate state agency administered by the Ministry of Justice and Digital Affairs, not verified as RIA's in-house IT company. Website: https://www.rik.ee/"
+]
+},
+{
+"entity": "Tallinn",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Tallinn City Government GitHub, GitLab or Codeberg repository publishing reusable software under an open-source licence identified.",
+"Tallinna Strateegiakeskus is a municipal administrative structure, not verified as a separate publicly owned IT company.",
+"No separately incorporated, publicly owned Tallinn municipal IT company with a verified software-publication repository identified."
+]
+},
+{
+"entity": "Tartu",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Tartu City Government open-source software repository identified.",
+"No separately incorporated, publicly owned Tartu municipal IT company or association with a verified open-source publication repository identified.",
+"Tartu-based open-source projects and university research repositories cannot automatically be attributed to Tartu City Government."
+]
+},
+{
+"entity": "Narva",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Narva City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Pärnu",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Pärnu City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Kohtla-Järve",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Kohtla-Järve City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Viljandi",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Viljandi City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Rakvere",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Rakvere City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Maardu",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Maardu City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Sillamäe",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Sillamäe City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified."
+]
+},
+{
+"entity": "Kuressaare",
+"oss_urls": [],
+"inhouse": [],
+"unknown": [
+"No verified official Kuressaare City Government open-source software repository identified.",
+"No publicly owned in-house municipal IT company or association with a verified open-source publication repository identified.",
+"Kuressaare is part of Saaremaa Municipality; municipal IT ownership and publication should also be investigated at the Saaremaa Vallavalitsus level."
+]
+}
+]

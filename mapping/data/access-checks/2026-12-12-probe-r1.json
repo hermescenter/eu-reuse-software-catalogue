@@ -1,0 +1,2849 @@
+[
+ {
+  "url": "https://www.imio.be",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261202232504",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.west-vlaanderen.be",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261117072505",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://git.egov.bg/explore/projects",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261017073507",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://git.egov.bg/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20250528053258",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://git.egov.bg/api/v4/topics",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://midt.gov.bg/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261119040944",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.bait.bg/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260625070827",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.basscom.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "javascript-required",
+  "limit_note": "needs a JS-capable browser; plain HTTP clients are blocked or get no content",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261118093158",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.minfin.bg/bg/1124",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250321020621",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://nen.nipez.cz/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261105110910",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://digitalagentur-brandenburg.de",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (35) openssl/3.0.13: error:0a000410:ssl routines::sslv3 alert handshake failure\n",
+   "curl-res": "curl: (35) openssl/3.0.13: error:0a000410:ssl routines::sslv3 alert handshake failure\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://frankfurt.de",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/raw/main/README.md",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/api/v4/projects",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-429",
+   "curl-res": "ok",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok-empty",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.opencode.de/api/v4/groups?top_level_only=true",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-429",
+   "curl-res": "ok",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.bmi.bund.de",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-400",
+   "curl-res": "http-400",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.hamburg.de/lgv",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-404",
+   "curl-res": "http-404",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.zendis.de/opendesk",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-404",
+   "curl-res": "http-404",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://digst.dk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to digst.dk:443 \n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "unclear",
+  "limit_note": "no-response,route-error,timeout,tls-fail",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261204092306",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://statens-it.dk/media/e0ofnsco/sit-a-rsrapport-2020.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to statens-it.dk:443 \n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "unclear",
+  "limit_note": "no-response,route-error,timeout,tls-fail",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260414055508",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dit.dk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ft.dk/udvalg/udvalgene/forkortelser-tidligere-udvalg/diu/arbejde",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.miljoeportal.dk/om-danmarks-miljoeportal/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ski.dk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261020003321",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.rit.ee/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261207164431",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.tallinn.ee/en/klastrid/ict-cluster",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-funcional",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://administracionelectronica.gob.es/soluciones-ctt/listado-de-todas-las-soluciones/soluciones-por-area-tecnica",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://decide.madrid.es/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "akamai-denied",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261125005859",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://forja.rediris.es",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: forja.rediris.es\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://forxa.mancomun.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: forxa.mancomun.org\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://madrid.es/UnidadWeb/Contenidos/Publicaciones/Ayuntamiento/MemoriaIAM/MemoriaIAM2012.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "akamai-denied",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.isdefe.es/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.madrid.es",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "akamai-denied",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20100618111501",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sandetel.es/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://api.digitalpublicgoods.net/dpgs",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "route-error"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to api.digitalpublicgoods.net:443 \n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "unclear",
+  "limit_note": "no-response,route-error,timeout,tls-fail",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ccre-cemr.org/who-we-are",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://errin.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://eurostack.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://go-living-in.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://joinup.ec.europa.eu/svn/eia/taxonomy/EIRA_SKOS.rdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-404",
+   "curl-res": "http-404",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://matrix.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261211074558",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ngi.eu/about/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ngi.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://okfn.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opensource.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://procuraplus.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://public-buyers-community.ec.europa.eu/about/big-buyers-working-together",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://publiccode.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261209182343",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.digitalpublicgoods.net/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.digitalsme.eu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261210155945",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.norden.org/en/information/nordic-baltic-co-operation-digitalisation",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.oasis-open.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261211090617",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sovereign.tech/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://avoinkoodi.fi/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://julkaisut.valtioneuvosto.fi/bitstreams/694b33b3-98f0-4314-a352-c0e7138ffd0d/download",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kehittajille.suomi.fi/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.hansel.fi/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261117212422",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://atda.fr",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "captcha",
+   "curl-res": "captcha",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20250206162256",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.adica.fr",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi",
+   "curl-res": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi"
+  },
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20260721101619",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.economie.gouv.fr/dae/logiciels-libres-un-levier-strategique-pour-une-administration-numerique-souveraine-et-durable",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250725012632",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.interieur.gouv.fr",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261212040343",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033205068/2026-11-29",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033205535",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250126141052",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.legifrance.gouv.fr/search/all?query=D323-2-2",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250429102913",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.lyon.fr/actualite/action-municipale/la-ville-de-lyon-renforce-sa-souverainete-numerique",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mindigital.gr/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "akamai-denied",
+   "chrome-headless-res": "akamai-denied",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261119081502",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ekt.gr/el/faq/15960",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260712142854",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ekt.gr/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261019170438",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.akd.hr/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40001 milliseconds\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to www.akd.hr:443 \n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "unclear",
+  "limit_note": "no-response,route-error,timeout,tls-fail",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261024121227",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://dku.hu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to dku.hu:443 \n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "unclear",
+  "limit_note": "no-response,route-error,timeout,tls-fail",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://k-monitor.hu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20170120180155",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://kef.gov.hu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261017152641",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://publiccode.directory",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: publiccode.directory\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20220430133007",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://agora.regione.veneto.it/modules/soluzioni_agora/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: agora.regione.veneto.it\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20081012133835",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://crcr.toscana.it/catalogo/list_free_products.php",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (52) empty reply from server\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20161002180709",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://gitlab.com/Provincia-Autonoma-di-Trento",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://innovazione.regione.campania.it/content/il-catalogo-dei-software-riuso",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: innovazione.regione.campania.it\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.arit.it/aree-tematiche/e-government/99-regione-abruzzo-riuso.html",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "curl-res": "curl: (52) empty reply from server\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20171013045255",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cefriel.com/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "captcha",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "captcha",
+   "chrome-real": "route-error",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40001 milliseconds\n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261118133336",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.celva.it/datapagec.asp?id=316&l=1",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "http-404",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20140918035944",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cisis.it/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.cross.regione.fvg.it/index.php",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-503",
+   "curl-res": "http-503",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20240704014441",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.formez.it/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi",
+   "curl-res": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi"
+  },
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261126164627",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.oscat.rete.toscana.it/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: www.oscat.rete.toscana.it\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20231207031347",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "http://www.regionedigitale.net/community-network/approfondimenti/kit-riusolinnovazione-viaggia-in-una-valigetta/view",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: www.regionedigitale.net\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://e-tar.lt/portal/lt/legalActPrint?actualEditionId=cVtHdKbQUs&documentId=b702252048e011efbdaea558de59136c",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://infobalt.lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kvtc.lrv.lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20230602193836",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "route-error"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/en/about-isdc/history-of-the-state-administration-of-information-society-development-in-lithuania/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250623180124",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/lt/veiklos-sritys/duomenu-atverimo-koordinavimas/atviru-duomenu-portalas/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250709195317",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vssa.lrv.lt/lt/veiklos-sritys/interneto-svetainiu-prieinamumas/interneto-svetainiu-atitikimo-prieinamumo-reikalavimams-vertinimo-irankiu-sarasas/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250709180722",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cpo.lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261023174327",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.nksc.lt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261031001022",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.lps.lv/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20151215090119",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.oecd.org/en/publications/social-economy-in-europe_12970cca-en/latvia_0b48e771-en.html",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260201174531",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://contracts.gov.mt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261118114152",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://divizjonitalgvernlokali.gov.mt/en/the-department/monitoringsupport/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250619092816",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://economy.gov.mt/digital-decade-roadmap/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260508060137",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261203021053",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/news/govtech4all-malta-local-councils-ai-pilot/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260507220916",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/services/local-communities-scheme/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250515073724",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/services/ncvdp/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250716203126",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mdia.gov.mt/national-strategies/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260722011017",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0097_Open_Source_Software.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/gmict-awareness-announcements/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/the-european-blockchain-services-infrastructure-ebsi/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261118142904",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mita.gov.mt/wp-content/uploads/2025/10/NationalInteroperabilityFramework_2-1.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://msdi.data.gov.mt/geonetwork",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://nationalarchives.gov.mt/en/ica-atom/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250906132524",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://opm.gov.mt/en/public-bodies/data-governance-unit-dgu/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://portal.data.gov.mt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261204135634",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://portal.data.gov.mt/pdf/Public-Administration-Data-Strategy-2023.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/api/components",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: componentencatalogus.commonground.nl\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vng.nl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261209080824",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vng.nl",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261209080824",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://vng.nl/projecten/signalen",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20260720224512",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.delta10.nl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-429",
+   "curl-res": "http-429",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261004173305",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.delta10.nl/solutions/atlas",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-429",
+   "curl-res": "http-429",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20260814060118",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.delta10.nl/solutions/open-formulieren",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-429",
+   "curl-res": "http-429",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20260814065447",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.kiss-klantcontact.nl",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "conn-refused",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (35) recv failure: connection reset by peer\n",
+   "curl-res": "curl: (35) openssl ssl_connect: ssl_error_syscall in connection to www.kiss-klantcontact.nl:443 \n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260616051140",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.nevi.nl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261206012347",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.softwarecatalogus.nl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "waf-generic",
+   "curl-res": "waf-generic",
+   "chrome-headless-dc": "waf-generic",
+   "chrome-headless-res": "waf-generic",
+   "chrome-real": "waf-generic",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260718091415",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://insse.ro/cms/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi",
+   "curl-res": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi"
+  },
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20250917104820",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://portal.azores.gov.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261015201417",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ekt.gr/en",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261023073546",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.gsis.gr/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "akamai-denied",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261209223806",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://cuwkatowice.bip.gov.pl",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "imperva",
+   "curl-res": "imperva",
+   "chrome-headless-dc": "imperva",
+   "chrome-headless-res": "imperva",
+   "chrome-real": "imperva",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20240816034107",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://mojepanstwo.pl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261125235054",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://dados.cm-lisboa.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260613213655",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://dados.cm-lisboa.pt/dataset/monitorizacao-de-parametros",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://igfej.justica.gov.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-503",
+   "curl-res": "http-503",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261203205754",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.anafre.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20261012183337",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.cm-lisboa.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20191229205201",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.portodigital.pt/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi",
+   "curl-res": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi"
+  },
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261008060927",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://amr.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261119225245",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://api.github.com/users/insse",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-404",
+   "curl-res": "http-404",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "none"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://ceata.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20260812204008",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://insse.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "tls-fail",
+   "curl-res": "tls-fail",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi",
+   "curl-res": "curl: (60) ssl certificate problem: unable to get local issuer certificate\nmore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legi"
+  },
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20070411233648",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://onac.gov.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-503",
+   "curl-res": "http-503",
+   "chrome-headless-dc": "captcha",
+   "chrome-headless-res": "captcha",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20230613214452",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://sgg.gov.ro/1/wp-content/uploads/2024/09/ANEXA-1-13.pdf",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "timeout",
+   "curl-res": "http-503",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "route-error",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (28) connection timed out after 40002 milliseconds\n",
+   "chrome-real": "Connection timed out"
+  },
+  "limit": "server-error",
+  "limit_note": "5xx",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20250416212920",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.acor.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261116065414",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dnsc.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "cloudflare-challenge",
+   "curl-res": "cloudflare-challenge",
+   "chrome-headless-dc": "cloudflare-challenge",
+   "chrome-headless-res": "cloudflare-challenge",
+   "chrome-real": "cloudflare-challenge",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "bot-challenge-all-routes",
+  "limit_note": "anti-bot challenge from every route including real browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20240715052600",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.sts.ro/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-503",
+   "curl-res": "http-503",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "javascript-required",
+  "limit_note": "needs a JS-capable browser; plain HTTP clients are blocked or get no content",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20230114104850",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://codeberg.org/jordbruksverket",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok",
+   "chrome-headless-res": "ok",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20260203164947",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kiberpipa.org/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261204002335",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://metais.slovensko.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261026055458",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://slovensko.digital/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261009083820",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.dcom.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20260502022628",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.eks.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "http-403",
+   "curl-res": "http-403",
+   "chrome-headless-dc": "ok-empty",
+   "chrome-headless-res": "ok-empty",
+   "chrome-real": "ok-empty",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable from residential IP; datacenter blocked",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261025171003",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.soit.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20261004230808",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.uniamiest.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "ok",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "open",
+  "limit_note": "readable with a plain HTTP client",
+  "access_scope": "ok",
+  "wayback_ts": "20260815124135",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.zmos.sk/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "captcha",
+   "curl-res": "ok",
+   "chrome-headless-dc": "captcha",
+   "chrome-headless-res": "ok",
+   "chrome-real": "captcha",
+   "wayback": "ok"
+  },
+  "errors": {},
+  "limit": "datacenter-ip-block",
+  "limit_note": "readable only from a residential IP",
+  "access_scope": "datacenter_blocked",
+  "wayback_ts": "20261106114746",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://catalogue.numerique.gouv.fr/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: catalogue.numerique.gouv.fr\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20240222174854",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://kifu.gov.hu/main-page/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: kifu.gov.hu\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20260127065706",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://componentencatalogus.commonground.nl/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "ok"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: componentencatalogus.commonground.nl\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": "20240719114740",
+  "checked": "2026-12-12"
+ },
+ {
+  "url": "https://www.ctt.gob.es/",
+  "method": "probe-r1",
+  "routes": {
+   "curl-dc": "dns-fail",
+   "curl-res": "no-response",
+   "chrome-headless-dc": "no-response",
+   "chrome-headless-res": "no-response",
+   "chrome-real": "ok",
+   "wayback": "none"
+  },
+  "errors": {
+   "curl-dc": "curl: (6) could not resolve host: www.ctt.gob.es\n",
+   "curl-res": "curl: (97) connection to proxy closed\n"
+  },
+  "limit": "headless-browser-detection",
+  "limit_note": "readable only in a real (headed) browser",
+  "access_scope": "blocked_everywhere",
+  "wayback_ts": null,
+  "checked": "2026-12-12"
+ }
+]

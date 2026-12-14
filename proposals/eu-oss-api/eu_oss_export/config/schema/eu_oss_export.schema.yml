@@ -1,0 +1,26 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+eu_oss_export.settings:
+  type: config_object
+  label: 'EU OSS Catalogue export settings'
+  mapping:
+    max_per_page:
+      type: integer
+      label: 'Largest allowed page size'
+    default_per_page:
+      type: integer
+      label: 'Default page size'
+    max_age:
+      type: integer
+      label: 'Cache-Control max-age for solutions, in seconds'
+    changes_max_age:
+      type: integer
+      label: 'Cache-Control max-age for the change feed, in seconds'
+    max_changes:
+      type: integer
+      label: 'Largest number of events per change feed response'
+    expose_publiccode:
+      type: boolean
+      label: 'Allow the sanitised publiccode.yml to be included on request'
+    archived_stubs:
+      type: boolean
+      label: 'Return minimal stubs for archived solutions the viewer cannot see'

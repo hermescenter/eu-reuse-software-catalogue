@@ -1,0 +1,709 @@
+{
+ "model": "deepseek",
+ "date": "2026-12-11",
+ "prompt": "You are helping map public-sector open-source publication in DE. For each entity below (40 items; level in brackets):\n1. Does this body publish software under an open-source licence for reuse (GitHub/GitLab/Codeberg/own forge/national catalogue)? Give official URLs of the organisation/forge account.\n2. Which publicly owned in-house IT company or association (local term: kommunaler/staatlicher IT-Dienstleister (AöR, Eigenbetrieb, Rechenzentrum)) serves it? Name, legal form, owners, website.\n3. Does that company publish open source? URLs.\nFor [inhouse-candidate] items: confirm what the entity is (legal form, owners, website) and its open-source URLs.\nAfter the list, add up to 10 further publicly owned IT companies of DE (national, regional or big-city) that are not in my list, as extra items with level \"inhouse-extra\".\nRules: give only URLs you are confident exist; use \"unknown\" rather than guess; no e-mail addresses or personal data. Answer ONLY as a JSON array, one object per item: {\"entity\":\"\",\"level\":\"\",\"oss_urls\":[],\"inhouse\":[{\"name\":\"\",\"legal_form\":\"\",\"owners\":\"\",\"url\":\"\",\"oss_urls\":[]}],\"unknown\":[]}.\nEntities:\n- [national] Bundesrepublik Deutschland (Bund)\n- [region] Baden-Württemberg\n- [region] Bayern\n- [region] Berlin\n- [region] Brandenburg\n- [region] Bremen\n- [region] Hamburg\n- [region] Hessen\n- [region] Mecklenburg-Vorpommern\n- [region] Niedersachsen\n- [region] Nordrhein-Westfalen\n- [region] Rheinland-Pfalz\n- [region] Saarland\n- [region] Sachsen\n- [region] Sachsen-Anhalt\n- [region] Schleswig-Holstein\n- [region] Thüringen\n- [city] Berlin\n- [city] Hamburg\n- [city] München\n- [city] Köln\n- [city] Frankfurt am Main\n- [city] Stuttgart\n- [city] Düsseldorf\n- [city] Leipzig\n- [city] Dortmund\n- [city] Essen\n- [inhouse-candidate] Dataport\n- [inhouse-candidate] ITDZ Berlin\n- [inhouse-candidate] AKDB\n- [inhouse-candidate] Komm.ONE\n- [inhouse-candidate] ekom21\n- [inhouse-candidate] KDN Dachverband Kommunaler IT-Dienstleister\n- [inhouse-candidate] regio iT\n- [inhouse-candidate] BITBW\n- [inhouse-candidate] HZD Hessen\n- [inhouse-candidate] IT.NRW\n- [inhouse-candidate] ZenDiS\n- [inhouse-candidate] Datenzentrale Baden-Württemberg\n- [inhouse-candidate] Anstalt für Kommunale Datenverarbeitung Bayern",
+ "answer": [
+  {
+   "entity": "Bundesrepublik Deutschland (Bund)",
+   "level": "national",
+   "oss_urls": [
+    "https://gitlab.opencode.de/bmds/planungs-und-genehmigungsbeschleunigung/spark-workflow"
+   ],
+   "inhouse": [
+    {
+     "name": "ZenDiS GmbH",
+     "legal_form": "GmbH",
+     "owners": "Bund (Mehrheit) und Länder",
+     "url": "https://zendis.de",
+     "oss_urls": [
+      "https://gitlab.opencode.de/zendis"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine zentrale, vollständige Übersicht über alle Open-Source-Veröffentlichungen des Bundes gefunden; nur exemplarische Projekte wie SPARK Workflow identifiziert."
+   ]
+  },
+  {
+   "entity": "Baden-Württemberg",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/KI-Allianz"
+   ],
+   "inhouse": [
+    {
+     "name": "Datenzentrale Baden-Württemberg",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Land Baden-Württemberg",
+     "url": "https://www.datenzentrale.de",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Unklar, ob die Datenzentrale BW selbst Open Source veröffentlicht; die gefundenen GitHub-Repos gehören zur KI-Allianz BW, nicht der Datenzentrale."
+   ]
+  },
+  {
+   "entity": "Bayern",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/mgm-tp/a12"
+   ],
+   "inhouse": [
+    {
+     "name": "Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB)",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Kommunale Gebietskörperschaften in Bayern",
+     "url": "https://www.akdb.de",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "A12-Plattform wird vom Bayerischen Landesamt für Steuern mit mgm technology partners geöffnet, nicht von der AKDB; AKDB Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Berlin",
+   "level": "region",
+   "oss_urls": [
+    "https://github.com/berlin"
+   ],
+   "inhouse": [
+    {
+     "name": "ITDZ Berlin",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Land Berlin",
+     "url": "https://www.itdz-berlin.de",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "ITDZ Berlin betreibt das Open Source Kompetenzzentrum, veröffentlicht aber selbst keine bekannten Open-Source-Repos; BerlinOnline (Tochter) entwickelt Open Source (z.B. ZMS), aber keine direkten ITDZ-OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "Brandenburg",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Brandenburg gefunden; zuständiger IT-Dienstleister unklar."
+   ]
+  },
+  {
+   "entity": "Bremen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Bremen gefunden."
+   ]
+  },
+  {
+   "entity": "Hamburg",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen der Freien und Hansestadt Hamburg (als Region) gefunden."
+   ]
+  },
+  {
+   "entity": "Hessen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "HZD Hessen",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Land Hessen",
+     "url": "https://www.hzd.hessen.de",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Keine Open-Source-URLs für das Land Hessen oder die HZD gefunden."
+   ]
+  },
+  {
+   "entity": "Mecklenburg-Vorpommern",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Mecklenburg-Vorpommern gefunden."
+   ]
+  },
+  {
+   "entity": "Niedersachsen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Niedersachsen gefunden."
+   ]
+  },
+  {
+   "entity": "Nordrhein-Westfalen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "IT.NRW",
+     "legal_form": "Landesbetrieb",
+     "owners": "Land Nordrhein-Westfalen",
+     "url": "https://www.it.nrw",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Keine Open-Source-URLs für das Land NRW oder IT.NRW gefunden."
+   ]
+  },
+  {
+   "entity": "Rheinland-Pfalz",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Saarland",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Sachsen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Sachsen-Anhalt",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Sachsen-Anhalt gefunden."
+   ]
+  },
+  {
+   "entity": "Schleswig-Holstein",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen des Landes Schleswig-Holstein gefunden."
+   ]
+  },
+  {
+   "entity": "Thüringen",
+   "level": "region",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Berlin",
+   "level": "city",
+   "oss_urls": [
+    "https://github.com/berlin"
+   ],
+   "inhouse": [
+    {
+     "name": "ITDZ Berlin",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Land Berlin",
+     "url": "https://www.itdz-berlin.de",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "BerlinOnline (Tochter des ITDZ) entwickelt Open Source (z.B. ZMS), aber direkte OSS-URLs des ITDZ unbekannt."
+   ]
+  },
+  {
+   "entity": "Hamburg",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "Dataport",
+     "legal_form": "Anstalt des öffentlichen Rechts (AöR)",
+     "owners": "Freie und Hansestadt Hamburg, Land Schleswig-Holstein, Land Mecklenburg-Vorpommern, Land Bremen, Land Niedersachsen, Land Sachsen-Anhalt",
+     "url": "https://www.dataport.de",
+     "oss_urls": [
+      "https://github.com/dataport"
+     ]
+    }
+   ],
+   "unknown": [
+    "Keine spezifischen Open-Source-Veröffentlichungen der Stadt Hamburg (als Kommune) gefunden."
+   ]
+  },
+  {
+   "entity": "München",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt; Stadt München ist an ZMS-Entwicklung beteiligt (Quelle: Berlin-Antwort), aber keine offizielle OSS-URL gefunden."
+   ]
+  },
+  {
+   "entity": "Köln",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Frankfurt am Main",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Stuttgart",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Düsseldorf",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Leipzig",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Dortmund",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Essen",
+   "level": "city",
+   "oss_urls": [],
+   "inhouse": [
+    {
+     "name": "unknown",
+     "legal_form": "unknown",
+     "owners": "unknown",
+     "url": "unknown",
+     "oss_urls": []
+    }
+   ],
+   "unknown": [
+    "Zuständiger kommunaler IT-Dienstleister und Open-Source-Aktivitäten unbekannt."
+   ]
+  },
+  {
+   "entity": "Dataport",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://github.com/dataport"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), getragen von Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Bremen, Niedersachsen, Sachsen-Anhalt; Website https://www.dataport.de."
+   ]
+  },
+  {
+   "entity": "ITDZ Berlin",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), Eigentümer Land Berlin, Website https://www.itdz-berlin.de; betreibt Open Source Kompetenzzentrum, aber keine eigenen OSS-Repos gefunden."
+   ]
+  },
+  {
+   "entity": "AKDB",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), Eigentümer kommunale Gebietskörperschaften in Bayern, Website https://www.akdb.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "Komm.ONE",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), gemeinsamer IT-Dienstleister von Land Baden-Württemberg und kommunalen Landesverbänden, Website https://www.komm.one; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "ekom21",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), getragen von hessischen Kommunen und Land Hessen, Website https://www.ekom21.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "KDN Dachverband Kommunaler IT-Dienstleister",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Dachverband (eingetragener Verein), Mitglieder sind kommunale IT-Dienstleister, Website https://www.kdn.de; keine eigenen OSS-Veröffentlichungen als Verband gefunden."
+   ]
+  },
+  {
+   "entity": "regio iT",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Gesellschaft mit beschränkter Haftung (GmbH), Eigentümer Stadt Aachen und weitere Kommunen/StädteRegion Aachen, Website https://www.regioit.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "BITBW",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: IT-Dienstleister des Landes Baden-Württemberg, Rechtsform unbekannt (vermutlich Landesbetrieb), Website https://www.bitbw.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "HZD Hessen",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), Eigentümer Land Hessen, Website https://www.hzd.hessen.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "IT.NRW",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Landesbetrieb, Eigentümer Land Nordrhein-Westfalen, Website https://www.it.nrw; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "ZenDiS",
+   "level": "inhouse-candidate",
+   "oss_urls": [
+    "https://gitlab.opencode.de/zendis"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Gesellschaft mit beschränkter Haftung (GmbH), Eigentümer Bund (Mehrheit) und Länder, Website https://zendis.de; veröffentlicht Open Source (z.B. openDesk) auf OpenCode."
+   ]
+  },
+  {
+   "entity": "Datenzentrale Baden-Württemberg",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), Eigentümer Land Baden-Württemberg, Website https://www.datenzentrale.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "Anstalt für Kommunale Datenverarbeitung Bayern",
+   "level": "inhouse-candidate",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bestätigt: Anstalt des öffentlichen Rechts (AöR), Eigentümer kommunale Gebietskörperschaften in Bayern, Website https://www.akdb.de; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "ZenDiS GmbH (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://gitlab.opencode.de/zendis"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Bundesweiter IT-Dienstleister für digitale Souveränität, GmbH, Bund und Länder; veröffentlicht openDesk und weitere OSS."
+   ]
+  },
+  {
+   "entity": "Dataport AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [
+    "https://github.com/dataport"
+   ],
+   "inhouse": [],
+   "unknown": [
+    "Norddeutscher IT-Dienstleister, AöR, mehrere Bundesländer; veröffentlicht auf GitHub."
+   ]
+  },
+  {
+   "entity": "ITDZ Berlin AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Berliner IT-Dienstleister, AöR, Land Berlin; betreibt Open Source Kompetenzzentrum, eigene OSS-Repos unbekannt."
+   ]
+  },
+  {
+   "entity": "Komm.ONE AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "IT-Dienstleister für Baden-Württemberg, AöR, Land und Kommunen; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "ekom21 AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Hessischer kommunaler IT-Dienstleister, AöR, Kommunen und Land; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "AKDB AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Bayerischer kommunaler IT-Dienstleister, AöR, kommunale Gebietskörperschaften; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "regio iT GmbH (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Kommunaler IT-Dienstleister in der StädteRegion Aachen, GmbH, Kommunen; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "HZD Hessen AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "Hessischer Landes-IT-Dienstleister, AöR, Land Hessen; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "IT.NRW (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "NRW-Landesbetrieb für IT, Land Nordrhein-Westfalen; keine OSS-URLs gefunden."
+   ]
+  },
+  {
+   "entity": "Datenzentrale Baden-Württemberg AöR (extra)",
+   "level": "inhouse-extra",
+   "oss_urls": [],
+   "inhouse": [],
+   "unknown": [
+    "IT-Dienstleister des Landes Baden-Württemberg, AöR; keine OSS-URLs gefunden."
+   ]
+  }
+ ]
+}

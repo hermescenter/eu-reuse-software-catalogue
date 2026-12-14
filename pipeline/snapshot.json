@@ -1,0 +1,13 @@
+{
+  "project": "opensource1st",
+  "code_repo": "hermescenter/opensource1st",
+  "store": "/home/mxmap.it/snapshots/opensource1st",
+  "public_url": "https://visibilita.51-158-36-151.sslip.io/snapshots/opensource1st",
+  "include": ["pubblicazione", "mapping", "catalogues", "countries", "research", "i18n", "analyses", "outreach", "pipeline"],
+  "append_only": [],
+  "exclude": ["*.lock", "*.pid", "*.part", "*.pyc", "*/__pycache__/*", "*/.DS_Store", "mapping/software/raw/*.partial*"],
+  "external": [],
+  "nota_pulizia": "Everything public, evidence included (raw catalogue harvests, LLM logs, access checks). Only cleaning: the exit IP of the residential line used for counter-checks. Not included because not public data: ~/outreach-private (researcher contacts, catalogue contact addresses, private vendor basket).",
+  "nota_indice": "`pubblicazione/git/` holds the full repository as a git bundle (history included), `pubblicazione/sito/` the built site (`_site`); the data folders are also in clear for those who do not use git. How to rebuild everything: pipeline/PIPELINE.md.",
+  "replica_poi": "```\ngit clone ./{project}/pubblicazione/git/opensource1st.bundle code && cd code\ngit checkout {commit}\npython3 pipeline/run.py          # offline stages: validate, indexes, queue, site in _site/\n```\n\nThe bundle is the complete repository (`git clone` works without GitHub); the code is also on https://github.com/{repo}."
+}

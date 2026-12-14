@@ -1,0 +1,104 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the EU OSS export module.
+ *
+ * PROPOSAL — not submitted, not tested against a running Joinup instance.
+ */
+
+declare(strict_types=1);
+
+use Drupal\user\RoleInterface;
+
+/**
+ * Implements hook_schema().
+ */
+function eu_oss_export_schema(): array {
+  $schema['eu_oss_export_change'] = [
+    'description' => 'Change events of oss_solution nodes, including deletions (tombstones).',
+    'fields' => [
+      'id' => [
+        'description' => 'Monotonic event ID; the change feed cursor.',
+        'type' => 'serial',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'nid' => [
+        'description' => 'The node ID of the solution.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'uuid' => [
+        'description' => 'The node UUID of the solution.',
+        'type' => 'varchar_ascii',
+        'length' => 128,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+      'event' => [
+        'description' => 'created, updated, archived, unarchived, published, unpublished or deleted.',
+        'type' => 'varchar_ascii',
+        'length' => 16,
+        'not null' => TRUE,
+      ],
+      'repository' => [
+        'description' => 'The oss_git_url of the solution at the time of the event.',
+        'type' => 'varchar',
+        'length' => 2048,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+      'revision_id' => [
+        'description' => 'The node revision ID saved with the event, if any.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => FALSE,
+      ],
+      'reason' => [
+        'description' => 'The revision log message (written by the import, never by a person).',
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+      'created' => [
+        'description' => 'Unix timestamp of the event.',
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+      'created_id' => ['created', 'id'],
+      'nid' => ['nid'],
+    ],
+  ];
+  return $schema;
+}
+
+/**
+ * Implements hook_install().
+ */
+function eu_oss_export_install(bool $is_syncing): void {
+  // Events are logged from now on; the change feed reports earlier periods as
+  // incomplete.
+  \Drupal::state()->set('eu_oss_export.log_started', \Drupal::time()->getRequestTime());
+
+  if ($is_syncing) {
+    // Role permissions come from the synchronised configuration.
+    return;
+  }
+  // The catalogue is public; so is its export.
+  user_role_grant_permissions(RoleInterface::ANONYMOUS_ID, ['access eu oss export']);
+  user_role_grant_permissions(RoleInterface::AUTHENTICATED_ID, ['access eu oss export']);
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function eu_oss_export_uninstall(bool $is_syncing): void {
+  \Drupal::state()->delete('eu_oss_export.log_started');
+}

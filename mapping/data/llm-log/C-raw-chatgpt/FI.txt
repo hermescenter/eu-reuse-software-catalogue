@@ -1,0 +1,373 @@
+[
+{
+"entity": "Finland (national; Valtori, DVV)",
+"oss_urls": [
+"https://github.com/vrk-kpa",
+"https://avoinkoodi.fi/valtionhallinto.html"
+],
+"inhouse": [],
+"unknown": [
+"Valtori: no verified public software repository or open-source publication catalogue identified.",
+"DVV: open-source publication confirmed. GitHub organisation: https://github.com/vrk-kpa. Examples include opendata, suomifi-ui-components and api-catalog.",
+"No publicly owned national in-house IT company serving both Valtori and DVV identified."
+]
+},
+{
+"entity": "Uusimaa",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No regional-council-specific software repository verified.",
+"Tiera is a national municipal in-house company; ownership by individual regional council not established.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Pirkanmaa",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Istekki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.istekki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No Pirkanmaan liitto-specific software repository verified.",
+"Istekki is a publicly owned customer-owned in-house company. Its customer-owner base includes municipalities, joint municipalities and other public bodies.",
+"Istekki ownership by Pirkanmaan liitto itself not established.",
+"Open-source publication by Istekki and Tiera not verified."
+]
+},
+{
+"entity": "Varsinais-Suomi",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No Varsinais-Suomen liitto-specific software repository verified.",
+"Tiera is a national municipal in-house company; ownership by the regional council not established.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Pohjois-Pohjanmaa",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Joki ICT Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.jict.fi/",
+"oss_urls": []
+},
+{
+"name": "Istekki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.istekki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No Pohjois-Pohjanmaan liitto-specific software repository verified.",
+"Joki ICT owners include municipalities, municipal companies and joint municipal authorities. Its owner list includes several municipalities in the region.",
+"Istekki also operates in the region; ownership by the regional council itself not established.",
+"Open-source publication by Joki ICT, Istekki and Tiera not verified."
+]
+},
+{
+"entity": "Keski-Suomi",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Joki ICT Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.jict.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No Keski-Suomen liitto-specific software repository verified.",
+"Joki ICT's ownership includes municipalities and public-sector organisations. Its owner list includes Kannonkoski, Karstula, Kivijärvi, Kyyjärvi and Viitasaari.",
+"The Keski-Suomen regional council's ownership of Joki ICT has not been established.",
+"Open-source publication by Joki ICT and Tiera not verified."
+]
+},
+{
+"entity": "Pohjois-Savo",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Istekki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.istekki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No Pohjois-Savon liitto-specific software repository verified.",
+"Istekki is a publicly owned customer-owned in-house company with municipal and public-sector owners.",
+"Ownership by Pohjois-Savon liitto itself not established.",
+"Open-source publication by Istekki and Tiera not verified."
+]
+},
+{
+"entity": "Helsinki",
+"oss_urls": [
+"https://github.com/City-of-Helsinki",
+"https://github.com/orgs/City-of-Helsinki/repositories",
+"https://github.com/City-of-Helsinki/tilavarauspalvelu-core",
+"https://github.com/City-of-Helsinki/linkedevents",
+"https://github.com/City-of-Helsinki/hauki",
+"https://github.com/City-of-Helsinki/kerrokantasi",
+"https://github.com/City-of-Helsinki/smbackend"
+],
+"inhouse": [
+{
+"name": "DigiHelsinki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.digihelsinki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"DigiHelsinki Oy was established as a wholly City of Helsinki-owned company to provide the city's basic digital and ICT infrastructure services.",
+"DigiHelsinki open-source publication status unknown.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Espoo",
+"oss_urls": [
+"https://github.com/espoon-voltti/evaka",
+"https://github.com/espoon-voltti"
+],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"eVaka is an open-source early childhood education management system developed and governed by Espoo, Oulu, Tampere and Turku.",
+"The eVaka repository is published under LGPL-2.1-or-later.",
+"The GitHub organisation espoon-voltti is associated with the eVaka project; its legal identity as a separate in-house company has not been established.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Tampere",
+"oss_urls": [
+"https://github.com/Tampere",
+"https://github.com/Tampere/trevaka",
+"https://github.com/espoon-voltti/evaka"
+],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"treVaka is Tampere's adaptation of eVaka and is published under LGPL-2.1-or-later.",
+"Tampere participates in the shared eVaka development with Espoo, Oulu and Turku.",
+"Tampere's ICT service production also includes intermunicipal cooperation with surrounding municipalities.",
+"No separate Tampere-owned ICT in-house company verified.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Vantaa",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official Vantaa city software repository with verified open-source licensing identified.",
+"Vantaa is explicitly listed among Tiera's major municipal owners.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Oulu",
+"oss_urls": [
+"https://github.com/espoon-voltti/evaka",
+"https://github.com/fab-lab-oulu",
+"https://gitlab.com/fab-lab-oulu"
+],
+"inhouse": [
+{
+"name": "Istekki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.istekki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"Oulu participates in the development of eVaka, an open-source system licensed under LGPL-2.1-or-later.",
+"Fab Lab Oulu publishes open-source projects at https://gitlab.com/fab-lab-oulu. The university affiliation means these projects should not automatically be attributed to Oulu city administration.",
+"Oulu transferred part of its ICT service production to Istekki, with the company acting as an in-house provider.",
+"Oulun Digi was a city service organisation, not established here as a separate limited liability company.",
+"Istekki and Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Turku",
+"oss_urls": [
+"https://github.com/City-of-Turku",
+"https://github.com/City-of-Turku/kada",
+"https://github.com/City-of-Turku/decidim",
+"https://github.com/City-of-Turku/kerrokantasi",
+"https://github.com/espoon-voltti/evaka"
+],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"City-of-Turku is an official city GitHub organisation with public repositories.",
+"KADA (Kuntien avoin digialusta) is published at https://github.com/City-of-Turku/kada.",
+"Turku participates in eVaka development with Espoo, Oulu and Tampere.",
+"No separate Turku-owned ICT in-house company verified.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Jyväskylä",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official Jyväskylä city software repository with verified open-source licensing identified.",
+"Jyväskylä is explicitly listed among Tiera's major municipal owners.",
+"Joki ICT's geographical service area extends into northern Central Finland, but ownership by Jyväskylä city has not been established.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Lahti",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official Lahti city software repository with verified open-source licensing identified.",
+"Lahti is explicitly listed among Tiera's major municipal owners.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Kuopio",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Istekki Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://www.istekki.fi/",
+"oss_urls": []
+},
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official Kuopio city software repository with verified open-source licensing identified.",
+"Istekki is headquartered in Kuopio and is a publicly owned in-house ICT company serving municipal and public-sector owners.",
+"Kuopio's individual ownership position in Istekki should be checked against the current shareholder register.",
+"Tiera open-source publication status unknown."
+]
+},
+{
+"entity": "Pori",
+"oss_urls": [],
+"inhouse": [
+{
+"name": "Kuntien Tiera Oy",
+"legal_form": "Osakeyhtiö (limited liability company)",
+"url": "https://tiera.fi/",
+"oss_urls": []
+}
+],
+"unknown": [
+"No official Pori city software repository with verified open-source licensing identified.",
+"Pori is explicitly listed among Tiera's major municipal owners.",
+"Tiera open-source publication status unknown."
+]
+}
+]

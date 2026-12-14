@@ -1,0 +1,455 @@
+json
+Copy
+Download
+[
+  {
+    "entity": "République française (Etat, DINUM)",
+    "level": "national",
+    "oss_urls": [
+      "https://github.com/codegouvfr/",
+      "https://github.com/suitenumerique/"
+    ],
+    "inhouse": [
+      {
+        "name": "DINUM (Pôle Open Source et Communs Numériques)",
+        "legal_form": "Administration centrale (services du Premier ministre)",
+        "owners": "État français",
+        "url": "https://code.gouv.fr",
+        "oss_urls": [
+          "https://github.com/codegouvfr/",
+          "https://github.com/suitenumerique/"
+        ]
+      }
+    ],
+    "unknown": []
+  },
+  {
+    "entity": "Auvergne-Rhône-Alpes",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Bourgogne-Franche-Comté",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Bretagne",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "Mégalis Bretagne",
+        "legal_form": "Syndicat mixte de coopération territoriale",
+        "owners": "Région Bretagne, 4 départements bretons, EPCI bretons",
+        "url": "https://www.megalis.bretagne.bzh",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "No official open-source software repository found for the Region itself"
+    ]
+  },
+  {
+    "entity": "Centre-Val de Loire",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "GIP Recia",
+        "legal_form": "Groupement d'intérêt public (GIP)",
+        "owners": "Région Centre-Val de Loire et partenaires publics régionaux",
+        "url": "https://www.recia.fr",
+        "oss_urls": [
+          "https://github.com/orgs/GIP-RECIA/repositories"
+        ]
+      }
+    ],
+    "unknown": [
+      "No official open-source forge account found for the Region itself"
+    ]
+  },
+  {
+    "entity": "Corse",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Grand Est",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Hauts-de-France",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Île-de-France",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Normandie",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Nouvelle-Aquitaine",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Occitanie",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Pays de la Loire",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Provence-Alpes-Côte d'Azur",
+    "level": "region",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found for the Region itself",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Paris",
+    "level": "city",
+    "oss_urls": [
+      "https://github.com/lutece-platform",
+      "https://opensource.paris.fr"
+    ],
+    "inhouse": [
+      {
+        "name": "Ville de Paris (OSPO)",
+        "legal_form": "Collectivité territoriale",
+        "owners": "Ville de Paris",
+        "url": "https://opensource.paris.fr",
+        "oss_urls": [
+          "https://github.com/lutece-platform"
+        ]
+      }
+    ],
+    "unknown": []
+  },
+  {
+    "entity": "Marseille",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Lyon",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Toulouse",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Nice",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Nantes",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Montpellier",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Strasbourg",
+    "level": "city",
+    "oss_urls": [
+      "https://github.com/Ville-Eurometropole-Strasbourg"
+    ],
+    "inhouse": [
+      {
+        "name": "Ville et Eurométropole de Strasbourg (Stratégie Logiciels Libres)",
+        "legal_form": "Collectivité territoriale / Métropole",
+        "owners": "Ville de Strasbourg, Eurométropole de Strasbourg",
+        "url": "https://www.strasbourg.eu/strategie-logiciels-libres",
+        "oss_urls": [
+          "https://github.com/Ville-Eurometropole-Strasbourg"
+        ]
+      }
+    ],
+    "unknown": []
+  },
+  {
+    "entity": "Bordeaux",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Lille",
+    "level": "city",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "No official open-source forge account found",
+      "In-house IT operator not identified"
+    ]
+  },
+  {
+    "entity": "Mégalis Bretagne",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "Mégalis Bretagne",
+        "legal_form": "Syndicat mixte de coopération territoriale",
+        "owners": "Région Bretagne, départements bretons, EPCI bretons",
+        "url": "https://www.megalis.bretagne.bzh",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "No official open-source software repository found; entity focuses on shared digital services and open data, not confirmed software publication"
+    ]
+  },
+  {
+    "entity": "GIP Recia",
+    "level": "inhouse-candidate",
+    "oss_urls": [
+      "https://github.com/orgs/GIP-RECIA/repositories"
+    ],
+    "inhouse": [
+      {
+        "name": "GIP Recia",
+        "legal_form": "Groupement d'intérêt public (GIP)",
+        "owners": "Région Centre-Val de Loire et partenaires publics régionaux",
+        "url": "https://www.recia.fr",
+        "oss_urls": [
+          "https://github.com/orgs/GIP-RECIA/repositories"
+        ]
+      }
+    ],
+    "unknown": []
+  },
+  {
+    "entity": "e-Collectivités Var",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "Mipih",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "Numérian",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "Ternum",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "Open (Territoires numériques)",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "Ad'Occ",
+    "level": "inhouse-candidate",
+    "oss_urls": [],
+    "inhouse": [],
+    "unknown": [
+      "Legal form, owners, website, and open-source URLs not confidently identified"
+    ]
+  },
+  {
+    "entity": "ANSSI",
+    "level": "inhouse-extra",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "ANSSI",
+        "legal_form": "Service à compétence nationale",
+        "owners": "État français (SGDSN)",
+        "url": "https://cyber.gouv.fr/enjeux-technologiques/open-source/",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Open-source code repository not confidently identified within search results"
+    ]
+  },
+  {
+    "entity": "IGN (Institut national de l'information géographique et forestière)",
+    "level": "inhouse-extra",
+    "oss_urls": [
+      "https://opensource.ign.fr"
+    ],
+    "inhouse": [
+      {
+        "name": "IGN (OSPO)",
+        "legal_form": "Établissement public à caractère administratif",
+        "owners": "État français",
+        "url": "https://www.ign.fr",
+        "oss_urls": [
+          "https://opensource.ign.fr"
+        ]
+      }
+    ],
+    "unknown": []
+  },
+  {
+    "entity": "France Travail",
+    "level": "inhouse-extra",
+    "oss_urls": [],
+    "inhouse": [
+      {
+        "name": "France Travail (OSPO)",
+        "legal_form": "Établissement public",
+        "owners": "État français",
+        "url": "https://francetravail.io/opportunites-innovation/participer-initiatives-open-source",
+        "oss_urls": []
+      }
+    ],
+    "unknown": [
+      "Specific public code repository URL not confidently identified"
+    ]
+  },
+  {
+    "entity": "Pôle de compétences Logiciels Libres de l'Éducation nationale",
+    "level": "inhouse-extra",
+    "oss_urls": [
+      "https://gitlab.mim-libre.fr/PCLL",
+      "https://gitlab.mim-libre.fr/EOLE"
+    ],
+    "inhouse": [
+      {
+        "name": "Pôle de compétences Logiciels Libres (Éducation nationale)",
+        "legal_form": "Service de l'Éducation nationale",
+        "owners": "Ministère de l'Éducation nationale",
+        "url": "https://pcll.ac-dijon.fr",
+        "oss_urls": [
+          "https://gitlab.mim-libre.fr/PCLL",
+          "https://gitlab.mim-libre.fr/EOLE"
+        ]
+      }
+    ],
+    "unknown": []
+  }
+]

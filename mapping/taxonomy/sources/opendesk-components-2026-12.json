@@ -1,0 +1,47 @@
+{
+ "source_url": "https://gitlab.opencode.de/bmi/opendesk/deployment/opendesk/-/blob/develop/README.md",
+ "api_url": "https://gitlab.opencode.de/api/v4/projects/1317/repository/files/README.md/raw?ref=main",
+ "fetched": "2026-12-12",
+ "components": [
+  {
+   "function": "Chat & collaboration",
+   "component": "Element ft. Nordeck widgets"
+  },
+  {
+   "function": "Collaborative notes",
+   "component": "Notes (aka Docs)"
+  },
+  {
+   "function": "Diagram editor",
+   "component": "CryptPad ft. diagrams.net"
+  },
+  {
+   "function": "File management",
+   "component": "Nextcloud"
+  },
+  {
+   "function": "Groupware",
+   "component": "OX App Suite"
+  },
+  {
+   "function": "Knowledge management",
+   "component": "XWiki"
+  },
+  {
+   "function": "Portal & IAM",
+   "component": "Nubus"
+  },
+  {
+   "function": "Project management",
+   "component": "OpenProject"
+  },
+  {
+   "function": "Videoconferencing",
+   "component": "Jitsi"
+  },
+  {
+   "function": "Weboffice",
+   "component": "Collabora"
+  }
+ ]
+}

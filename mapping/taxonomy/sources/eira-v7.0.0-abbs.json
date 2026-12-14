@@ -1,0 +1,1609 @@
+{
+ "source_url": "https://github.com/CarTool-EC/EIRA/blob/main/EIRA%20v7.0.0_SKOS.rdf",
+ "publisher": "EIRA Team [DG DIGIT] (GitHub org CarTool-EC)",
+ "version": "EIRA v7.0.0 (dcterms:modified 2026-02-28)",
+ "fetched": "2026-12-12",
+ "note": "Architecture building blocks (top concepts of http://data.europa.eu/dr8) whose identifier ends in ApplicationComponent, ApplicationService, TechnologyService, Node or SystemSoftware. Labels derived from the CamelCase identifiers.",
+ "abbs": {
+  "source_url": [
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": ":",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "g",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "T",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "R",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "R",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": "%",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": "v",
+    "label": ""
+   },
+   {
+    "id": "7",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": "_",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": "K",
+    "label": ""
+   },
+   {
+    "id": "O",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   }
+  ],
+  "publisher": [
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "R",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "T",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "[",
+    "label": ""
+   },
+   {
+    "id": "D",
+    "label": ""
+   },
+   {
+    "id": "G",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "D",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "G",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "T",
+    "label": ""
+   },
+   {
+    "id": "]",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "(",
+    "label": ""
+   },
+   {
+    "id": "G",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "H",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "g",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "T",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": ")",
+    "label": ""
+   }
+  ],
+  "version": [
+   {
+    "id": "E",
+    "label": ""
+   },
+   {
+    "id": "I",
+    "label": ""
+   },
+   {
+    "id": "R",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "v",
+    "label": ""
+   },
+   {
+    "id": "7",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "(",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": ":",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "6",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "8",
+    "label": ""
+   },
+   {
+    "id": ")",
+    "label": ""
+   }
+  ],
+  "fetched": [
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "0",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "6",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "1",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   },
+   {
+    "id": "-",
+    "label": ""
+   },
+   {
+    "id": "1",
+    "label": ""
+   },
+   {
+    "id": "2",
+    "label": ""
+   }
+  ],
+  "note": [
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "g",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "k",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "(",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": ":",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "u",
+    "label": ""
+   },
+   {
+    "id": "/",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "8",
+    "label": ""
+   },
+   {
+    "id": ")",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "w",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": ",",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "A",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "p",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "v",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": ",",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "T",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "g",
+    "label": ""
+   },
+   {
+    "id": "y",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "v",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "c",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": ",",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "N",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": "y",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "S",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "w",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "L",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "b",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "v",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "o",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "h",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "m",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "l",
+    "label": ""
+   },
+   {
+    "id": "C",
+    "label": ""
+   },
+   {
+    "id": "a",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": " ",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "d",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "n",
+    "label": ""
+   },
+   {
+    "id": "t",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "f",
+    "label": ""
+   },
+   {
+    "id": "i",
+    "label": ""
+   },
+   {
+    "id": "e",
+    "label": ""
+   },
+   {
+    "id": "r",
+    "label": ""
+   },
+   {
+    "id": "s",
+    "label": ""
+   },
+   {
+    "id": ".",
+    "label": ""
+   }
+  ],
+  "abbs": [
+   {
+    "id": "source_url",
+    "label": "source"
+   },
+   {
+    "id": "publisher",
+    "label": "publi"
+   },
+   {
+    "id": "version",
+    "label": "ver"
+   },
+   {
+    "id": "fetched",
+    "label": "fet"
+   },
+   {
+    "id": "note",
+    "label": ""
+   },
+   {
+    "id": "abbs",
+    "label": ""
+   }
+  ]
+ }
+}
