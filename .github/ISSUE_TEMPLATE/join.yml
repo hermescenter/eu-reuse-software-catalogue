@@ -1,0 +1,35 @@
+name: Join / support the project
+description: An organisation joins or supports the EU Reuse Software Catalogue (listed on the join page).
+title: "Join: <organisation name>"
+labels: [join]
+body:
+  - type: markdown
+    attributes:
+      value: "Joining is free and binds you to nothing. We check that the request comes from the organisation, then add name, logo and link to https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/. Organisation-level data only: no personal contacts here."
+  - type: input
+    id: name
+    attributes: {label: Organisation, description: Official name}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Website}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Public administration, In-house IT company, Catalogue / forge owner, Association or network, Free software community, University or research centre, Company, Other]
+    validations: {required: true}
+  - type: input
+    id: country
+    attributes: {label: Country}
+  - type: textarea
+    id: how
+    attributes: {label: How you would like to take part, description: "Data, corrections, catalogue access, dissemination, development, review…"}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am authorised to request this on behalf of the organisation, and it may be listed publicly with its logo.
+          required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Legal rules (Open Source First)
+    url: https://github.com/hermescenter/opensource1st/issues
+    about: Corrections to the country legal analyses go to the companion project.

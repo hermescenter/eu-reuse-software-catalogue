@@ -1,0 +1,20 @@
+name: Report a missing catalogue, software or error
+description: A catalogue or forge we do not cover, a wrong match, an unreadable source, an error on the site.
+labels: [report]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What
+      options: [Missing catalogue or forge, Missing software, Wrong match (duplicate / fork / variant), Source we cannot read, Error on the site, Other]
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: URL, description: Official page, API or repository}
+  - type: textarea
+    id: details
+    attributes: {label: Details, description: "What is wrong or missing, and how you know (source opened, date)."}
+    validations: {required: true}
+  - type: markdown
+    attributes:
+      value: "Legal rules (what a buyer must do before procurement) are researched in Open Source First: report those at https://github.com/hermescenter/opensource1st/issues"

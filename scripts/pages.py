@@ -12,8 +12,14 @@ from common import BASE, CONFIG, LEGAL_SITE, LICENSE, REPO, ROOT, SITE_NAME, e, 
 from seo import graph, head_meta
 
 NAV = [("Explore", "en/software/"), ("Stakeholders", "en/stakeholders/"), ("Catalogues", "en/catalogues/"),
-       ("Mapping", "en/mapping/"), ("Health", "en/health/"), ("Catalogue health", "en/catalogue-health/"),
-       ("EU OSS", "en/eu-oss/")]
+       ("Mapping", "en/mapping/"), ("Legal rules", "en/legal/"), ("Health", "en/health/"),
+       ("Catalogue health", "en/catalogue-health/"), ("EU OSS", "en/eu-oss/"), ("Join", "en/join/")]
+
+
+def stats_snippet() -> str:
+    """Self-hosted, cookieless GoatCounter (#4); empty when site.json has no counter."""
+    gc = CONFIG.get("goatcounter", "")
+    return (f'<script data-goatcounter="{e(gc)}" async src="{e(gc.replace("/count", "/count.js"))}"></script>' if gc else "")
 
 
 def cta(t: dict, up: str = "") -> str:
@@ -33,6 +39,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
     up = "../" * depth
     head = head_meta("en", title, desc, url, avail, ld, md_href, og_lang_alts=False)
     nav = "".join(f'<a href="{up}{h}">{e(n)}</a>' for n, h in NAV)
+    tg = f' · <a href="{e(CONFIG["telegram_url"])}" rel="noopener">Telegram</a>' if CONFIG.get("telegram_url") else ""
     return f"""<!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -40,19 +47,20 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">{head}
-<link rel="icon" href="{up}assets/favicon.svg"><link rel="stylesheet" href="{up}assets/style.css">
+<link rel="icon" href="{up}assets/favicon.svg"><link rel="icon" href="{up}assets/favicon.ico" sizes="32x32"><link rel="stylesheet" href="{up}assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
-<a class="brand" href="{up or './'}"><span class="logo">EU<sup>reuse</sup></span><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav">{nav}<a href="{LEGAL_SITE}/" rel="noopener">Legal rules ↗</a><a href="{up}#contribute">Contribute</a></nav>
+<a class="brand" href="{up or './'}"><img src="{up}assets/symbol.svg" alt="" width="32" height="32"><span>{e(t['site']['title'])}</span></a>
+<nav class="topnav">{nav}</nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
 {cta(t, up)}
 </main>
-<footer class="foot"><div class="wrap">{e(t['site']['footer'])} · <a href="{REPO}">GitHub</a> · <a href="{LEGAL_SITE}/" rel="noopener">Open Source First (legal research)</a></div></footer>
+<footer class="foot"><div class="wrap">{e(t['site']['footer'])} · <a href="{REPO}">GitHub</a>{tg} · <a href="{up}en/join/">Join</a> · <a href="{up}en/stats/">Statistics and privacy</a> · <a href="{LEGAL_SITE}/" rel="noopener">Open Source First (legal research)</a></div></footer>
+{stats_snippet()}
 </body></html>"""
 
 
