@@ -72,7 +72,7 @@ These are compared against a TCO estimate, which covers customisation, maintenan
 | Source code publicly available and reachable | ● | ● | ● | 99 | 100 | 100 | 84 | 100 | 100 | 34 | 100 | 31 | 100 | 100 | 100 | 100 | 99 |
 | Stable identifier and provenance of the record | ◐ | ● | ◐ | – | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 
-Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 37,520. Developers Italia publiccode.yml records: 647 (figures from a previous run).
+Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 37,520. Developers Italia publiccode.yml records: 647.
 Additional Developers Italia key-level figures: dependencies_proprietary 9 %, it_section 86 %, multilingual_description 8 %, owner_identifier 82 %, supports_key 1 %.
 <!-- coverage:end -->
 
