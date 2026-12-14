@@ -2,7 +2,7 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "12c94d74e643e411"
+  "eu-reuse": "48ef8fba63d71426"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Il catalogo diventa un progetto autonomo con un sito proprio",
-    "en": "The catalogue becomes a standalone project with its own website"
+    "it": "Il catalogo diventa un progetto autonomo con sito e pipeline propri",
+    "en": "The catalogue becomes a standalone project with its own site and pipeline"
    },
    "sintesi": {
-    "it": "Il catalogo è stato separato da Open Source First e importato in un repository proprio insieme alla sua storia, con una build indipendente, una home con i numeri principali e la documentazione per chi vuole contribuire. Le segnalazioni sull'EU OSS Catalogue sono state trasferite nel nuovo repository e il codice è ora rilasciato con licenza AGPL-3.0, mentre dati e contenuti restano CC BY 4.0.",
-    "en": "The catalogue has been split from Open Source First and imported into its own repository together with its history, with an independent build, a home page with the headline numbers and documentation for contributors. The issues on the EU OSS Catalogue have been transferred to the new repository, and the code is now released under the AGPL-3.0 licence, while data and content remain CC BY 4.0."
+    "it": "Il catalogo esce da Open Source First e diventa un progetto a sé: la storia del lavoro è stata importata, il sito ha una sua pagina principale con i numeri chiave e una sua procedura di generazione, e i link e i ticket sullo studio dell'EU OSS Catalogue sono stati spostati qui. Il codice è pubblicato con licenza AGPL-3.0, mentre dati e contenuti restano in CC BY 4.0.",
+    "en": "The catalogue leaves Open Source First and becomes a project of its own: the work history was imported, the site has its own home page with the headline numbers and its own build process, and the links and tickets on the EU OSS Catalogue study were moved here. The code is released under the AGPL-3.0 licence, while data and content remain CC BY 4.0."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@472e7c6225",
@@ -26,9 +26,10 @@
     "hermescenter/eu-reuse-software-catalogue@ab64059fc1",
     "hermescenter/eu-reuse-software-catalogue@bd3e0c8854",
     "hermescenter/eu-reuse-software-catalogue@44a779659d",
-    "hermescenter/eu-reuse-software-catalogue@863236863e"
+    "hermescenter/eu-reuse-software-catalogue@863236863e",
+    "hermescenter/eu-reuse-software-catalogue@25e4967944"
    ],
-   "n_commit": 8,
+   "n_commit": 9,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#1",
     "hermescenter/eu-reuse-software-catalogue#2",
@@ -39,6 +40,7 @@
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogues/",
     "https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/"
    ]
   },
@@ -48,21 +50,22 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova identità, pagina per partecipare, registro attività e canali Telegram",
-    "en": "New identity, join page, activity log and Telegram channels"
+    "it": "Nuove pagine per partecipare, registro attività e canali Telegram",
+    "en": "New pages for taking part, activity log and Telegram channels"
    },
    "sintesi": {
-    "it": "Il progetto ha ora nome, logo e materiali grafici propri, una pagina per partecipare con moduli di segnalazione e badge di collaborazione da incorporare, e una pagina su statistiche e privacy con conteggio delle visite senza cookie. Sono attivi un bot e un gruppo Telegram in inglese, alimentati dal nuovo registro attività pubblicato sul sito.",
-    "en": "The project now has its own name, logo and graphic materials, a join page with issue forms and embeddable collaboration badges, and a statistics and privacy page with cookieless visit counting. A Telegram bot and a Telegram group in English are live, fed by the new activity log published on the site."
+    "it": "È online la pagina «Partecipa» con moduli per segnalare cataloghi e software e badge di collaborazione da incorporare nei siti degli enti. Si aggiungono il registro attività, un bot e un gruppo Telegram con aggiornamenti in inglese, una pagina su statistiche e privacy (statistiche di visita senza cookie) e un'identità visiva del progetto con nome, logo e immagini di anteprima.",
+    "en": "The «Join» page is online, with forms for reporting catalogues and software and collaboration badges that bodies can embed in their websites. Also added: the activity log, a Telegram bot and group with updates in English, a statistics and privacy page (cookieless visit statistics) and a visual identity for the project with name, logo and preview images."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@88aca83821",
     "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
     "hermescenter/eu-reuse-software-catalogue@0cbc146369",
     "hermescenter/eu-reuse-software-catalogue@e6447bccf0",
+    "hermescenter/eu-reuse-software-catalogue@5bb32ee320",
     "hermescenter/eu-reuse-software-catalogue@133a388fd7"
    ],
-   "n_commit": 5,
+   "n_commit": 6,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#2",
     "hermescenter/eu-reuse-software-catalogue#4",
@@ -80,12 +83,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Sezione sulle regole per paese prima di acquistare software",
-    "en": "Section on per-country rules before buying software"
+    "it": "Sezione legale: le regole per paese prima di acquistare software",
+    "en": "Legal section: the per-country rules before buying software"
    },
    "sintesi": {
-    "it": "La nuova sezione riporta, per ogni paese, la sintesi delle regole da seguire prima di acquistare software, ripresa da Open Source First, e collega la verifica del riuso ai cataloghi. I collegamenti puntano ora al nuovo indirizzo opensource1st.eu; i dati restano invariati e, finché il nuovo dominio non è raggiungibile, viene mantenuta la copia esistente.",
-    "en": "The new section gives, for each country, the summary of the rules to follow before buying software, taken from Open Source First, and links the reuse check to the catalogues. The links now point to the new opensource1st.eu address; the data are unchanged and, until the new domain is reachable, the existing copy is kept."
+    "it": "La nuova sezione legale riporta, per ogni paese, la sintesi delle regole da seguire prima di acquistare software, ripresa dalla ricerca Open Source First, e collega la verifica del riuso ai cataloghi. Le fonti e i link puntano ora al nuovo indirizzo opensource1st.eu.",
+    "en": "The new legal section sets out, for each country, the summary of the rules to follow before buying software, taken from the Open Source First research, and links the reuse check to the catalogues. Sources and links now point to the new opensource1st.eu address."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@e029700c78",
@@ -109,8 +112,8 @@
     "en": "First weekly data snapshot (2026-W51)"
    },
    "sintesi": {
-    "it": "È stata generata e verificata la prima istantanea settimanale dei dati del catalogo (2026-W51, 42 MB), come deciso da Fabio il 13/12/2026, così da poter citare e confrontare nel tempo una versione stabile dei dati.",
-    "en": "The first weekly snapshot of the catalogue data has been generated and verified (2026-W51, 42 MB), as decided by Fabio on 13/12/2026, so that a stable version of the data can be cited and compared over time."
+    "it": "È stata generata e verificata la prima istantanea settimanale dei dati del catalogo (2026-W51, 42 MB), come deciso da Fabio il 13/12/2026. Le istantanee permettono di citare e confrontare nel tempo una versione stabile dei dati.",
+    "en": "The first weekly snapshot of the catalogue data was generated and verified (2026-W51, 42 MB), as decided by Fabio on 13/12/2026. Snapshots make it possible to cite and compare a stable version of the data over time."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@b325a31a0e",
@@ -120,9 +123,7 @@
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#1"
    ],
-   "link": [
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-14-eu-reuse-5",
@@ -130,74 +131,50 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Ricerca con modelli linguistici: 28 giurisdizioni coperte e 837 nuovi indirizzi verificati",
-    "en": "Language-model search: 28 jurisdictions covered and 837 new verified addresses"
+    "it": "Ricerca assistita da modelli linguistici: 837 nuovi indirizzi verificati",
+    "en": "Language-model-assisted search: 837 new verified addresses"
    },
    "sintesi": {
-    "it": "La ricerca di software pubblico tramite modelli linguistici (ChatGPT, DeepSeek, Qwen, Grok) ora si esegue da questo repository; Qwen ha completato le 18 giurisdizioni mancanti, arrivando a 28 su 28. La nuova verifica degli indirizzi ha esaminato 2.171 candidati: 1.604 risultano verificati, di cui 837 nuovi, ancora da revisionare.",
-    "en": "The search for public software through language models (ChatGPT, DeepSeek, Qwen, Grok) now runs from this repository; Qwen completed the 18 missing jurisdictions, reaching 28 out of 28. The new address verification examined 2,171 candidates: 1,604 are verified, of which 837 are new, still to be reviewed."
+    "it": "La ricerca di software pubblico con modelli linguistici copre ora tutte le 28 giurisdizioni grazie a Qwen, che ha completato le 18 mancanti; la verifica degli indirizzi ha esaminato 2.171 candidati, ne ha confermati 1.604, di cui 837 nuovi, ancora da esaminare nel merito. L'account web di DeepSeek è stato sospeso fino al 21/12/2026 per uso automatizzato: le sue 8 giurisdizioni restano ferme e si proseguirà tramite l'API ufficiale; la ricerca ora si interrompe subito a qualunque avviso dell'account e procede con pause più lunghe.",
+    "en": "The search for public software with language models now covers all 28 jurisdictions thanks to Qwen, which completed the 18 missing ones; address verification examined 2,171 candidates and confirmed 1,604, of which 837 are new and still to be reviewed on their merits. The DeepSeek web account was suspended until 21/12/2026 for automated use: its 8 jurisdictions are on hold and work will continue through the official API; the search now stops at once on any account warning and runs with longer pauses."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@25e4967944",
     "hermescenter/eu-reuse-software-catalogue@cdea127f7c",
+    "hermescenter/eu-reuse-software-catalogue@5ff30d1132",
+    "hermescenter/eu-reuse-software-catalogue@214285be8a",
+    "hermescenter/eu-reuse-software-catalogue@4ad0b78f97",
     "hermescenter/eu-reuse-software-catalogue@f4617fa218"
    ],
-   "n_commit": 3,
+   "n_commit": 5,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#1",
     "hermescenter/eu-reuse-software-catalogue#19"
    ],
-   "link": [
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
-   ]
+   "link": []
   },
   {
-   "id": "2026-12-14-eu-reuse-7",
+   "id": "2026-12-14-eu-reuse-6",
    "contesto": "eu-reuse",
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Revisione automatica degli indirizzi trovati al posto della revisione manuale",
-    "en": "Automated review of found addresses replaces manual review"
+    "it": "Revisione automatica degli indirizzi segnalati, al posto di quella manuale",
+    "en": "Automated review of reported addresses, replacing the manual one"
    },
    "sintesi": {
-    "it": "Gli indirizzi segnalati dalla ricerca vengono ora letti da uno strumento che rispetta robots.txt e limita le richieste a una ogni 5 secondi per sito, e poi analizzati da un modello linguistico con output strutturato; citazioni e indirizzi dei repository sono controllati dal codice prima dell'inserimento nella base dati del software. Questo sostituisce la revisione manuale delle segnalazioni.",
-    "en": "The addresses flagged by the search are now read by a tool that respects robots.txt and limits requests to one every 5 seconds per site, and then analysed by a language model with structured output; quotes and repository addresses are checked in code before being added to the software database. This replaces the manual review of the leads."
+    "it": "Gli indirizzi emersi dalla ricerca sono ora esaminati da una procedura automatica: le pagine vengono scaricate rispettando robots.txt e con pause per ogni sito, poi lette da un modello linguistico con un formato di risposta fisso; citazioni e indirizzi dei repository sono controllati nel codice prima dell'inserimento nella banca dati del software. Questa procedura sostituisce la revisione manuale delle segnalazioni.",
+    "en": "The addresses found by the search are now examined by an automated procedure: pages are downloaded respecting robots.txt and with pauses for each site, then read by a language model with a fixed response format; quotes and repository addresses are checked in code before being added to the software database. This procedure replaces the manual review of the leads."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@7b2f2a6a90"
+    "hermescenter/eu-reuse-software-catalogue@7b2f2a6a90",
+    "hermescenter/eu-reuse-software-catalogue@d7cdac802e"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#21"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
    ]
-  },
-  {
-   "id": "2026-12-14-eu-reuse-6",
-   "contesto": "eu-reuse",
-   "tipo": "metodo",
-   "rilevante": false,
-   "titolo": {
-    "it": "Ricerca con modelli linguistici: ritmo più lento e arresto agli avvisi dell'account",
-    "en": "Language-model search: slower pace and stop on account warnings"
-   },
-   "sintesi": {
-    "it": "La ricerca ora procede a ritmo umano (fino a 5 minuti tra una giurisdizione e l'altra) e si ferma subito davanti a una pagina di accesso o a un avviso sull'account. L'account web DeepSeek è sospeso fino al 21/12/2026 per uso automatizzato: le sue 8 giurisdizioni sono segnate come bloccate e il passo successivo passerà dall'API ufficiale.",
-    "en": "The search now proceeds at a human pace (up to 5 minutes between jurisdictions) and stops at once on a sign-in page or an account warning. The DeepSeek web account is suspended until 21/12/2026 for automated use: its 8 jurisdictions are marked as blocked and the next step will go through the official API."
-   },
-   "commit": [
-    "hermescenter/eu-reuse-software-catalogue@5ff30d1132",
-    "hermescenter/eu-reuse-software-catalogue@214285be8a",
-    "hermescenter/eu-reuse-software-catalogue@4ad0b78f97"
-   ],
-   "n_commit": 3,
-   "issue": [
-    "hermescenter/eu-reuse-software-catalogue#19"
-   ],
-   "link": []
   }
  ],
  "kpi": {
