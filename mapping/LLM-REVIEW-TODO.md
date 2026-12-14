@@ -19,26 +19,36 @@ One identical prompt per jurisdiction (27 states + EU) listing what we already k
 
 | LLM | Jurisdictions answered | Proposed URLs | Verified (reachable + name match) | New verified | Dead (404/no DNS) | Dead rate |
 |---|---|---|---|---|---|---|
-| chatgpt | 7/28 | 134 | 116 | 54 | 8 | 0.06 |
-| gemini | 28/28 | 544 | 434 | 162 | 25 | 0.046 |
-| grok | 15/28 | 242 | 202 | 53 | 9 | 0.037 |
+| chatgpt | 28/28 | 552 | 442 | 169 | 33 | 0.060 |
+| gemini | 28/28 | 544 | 434 | 163 | 25 | 0.046 |
+| grok | 15/28 | 242 | 203 | 55 | 9 | 0.037 |
 | qwen | 10/28 | 295 | 230 | 182 | 40 | 0.136 |
+| deepseek | 20/28 | 203 | 125 | 57 | 33 | 0.163 |
+
+Totals after the 2026-12-14 re-runs: 1,681 candidates (was 1,145), 1,293 verified (was 917), 590 verified and not already known (was 428); 134 URLs proposed by more than one LLM (was 60).
 
 **Not usable in this run (owner action needed):**
 
-- chatgpt: logged out mid-run (redirect to auth/login after 7 jurisdictions); needs Fabio to log in again
+- chatgpt: logged out mid-run on 2026-12-12 after 7 jurisdictions; after the owner's re-login the remaining 21 ran on 2026-12-14 (CZ and IE first stopped after '[' and were re-run successfully)
 - grok: free-tier limit reached after 15 jurisdictions; resume when the quota resets
 - zai (GLM): agent mode answered IT with research notes, no JSON; then 'concurrent conversation limit' and 'daily usage quota exhausted'
 - qwen: works but slow (5-25 min per answer with thinking); stopped after 10 jurisdictions to close the run
-- deepseek: logged out in the shared Chrome (sign-in page); needs Fabio to log in
+- deepseek: after the owner's re-login 20/28 ran on 2026-12-14 (AT–MT); logged out again mid-run (sign-in page asking for account e-mail verification); NL PL PT RO SE SI SK EU still missing, owner action needed
 - mistral: Le Chat redirects to 'Vibe Work' agent mode; no answer captured in 45 s
 - kimi: prompt not sent (editor does not accept Enter/insertText)
 - perplexity: login wall
 - copilot: login wall (Microsoft account)
 
-**Jurisdictions still to run per LLM:** chatgpt: PT PL SE DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU; gemini: none; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU
+**Jurisdictions still to run per LLM:** chatgpt: none; gemini: none; deepseek: NL PL PT RO SE SI SK EU; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU
 
 Verification is automatic (HTTP from datacenter, then residential; GitHub API for forge orgs; name match against page title/text). `verified` candidates still need human review before entering `deep-*.jsonl`.
 
 ## Pending re-runs after re-login (2026-12-14)
-`mapping/llm-sweep/pending.jsonl` lists every model × jurisdiction still to run (ChatGPT: 21, DeepSeek: 28), blocked until the owner logs in again in the shared Chrome. After the runs: `python3 mapping/llm-sweep/sweep_verify.py` then `python3 pipeline/run.py` to reprocess the pipeline.
+`mapping/llm-sweep/pending.jsonl` lists every model × jurisdiction queued after the re-login, with `status` (done/failed) and `reason`; `mapping/llm-sweep/run_pending.py <model>` resumes the rows not done.
+
+| Model | Done | Failed / still pending | Reason |
+|---|---|---|---|
+| chatgpt | 21/21 | none | |
+| deepseek | 20/28 | NL PL PT RO SE SI SK EU | logged out mid-run (sign-in requires e-mail verification): owner must log in again |
+
+Re-run: `python3 mapping/llm-sweep/sweep_verify.py` then `python3 pipeline/run.py` (done on 2026-12-14 for the runs above).
