@@ -33,7 +33,7 @@ Totals after the 2026-12-14 re-runs: 1,681 candidates (was 1,145), 1,293 verifie
 - grok: free-tier limit reached after 15 jurisdictions; resume when the quota resets
 - zai (GLM): agent mode answered IT with research notes, no JSON; then 'concurrent conversation limit' and 'daily usage quota exhausted'
 - qwen: works but slow (5-25 min per answer with thinking); stopped after 10 jurisdictions to close the run
-- deepseek: after the owner's re-login 20/28 ran on 2026-12-14 (AT–MT); logged out again mid-run (sign-in page asking for account e-mail verification); NL PL PT RO SE SI SK EU still missing, owner action needed
+- deepseek: after the owner's re-login 20/28 ran on 2026-12-14 (AT–MT); logged out again mid-run (sign-in page asking for account e-mail verification); NL PL PT RO SE SI SK EU still missing, owner action needed **Update 2026-12-14 (eu-reuse #19): the DeepSeek web account is SUSPENDED until 2026-12-21 09:53 for 'violation of user policies' (automated use of the web UI). Do not automate the DeepSeek web UI again; run the 8 missing jurisdictions through the official API (or an API provider) when a key is available.** Remaining logouts before that were also caused by split routing (chat via home, risk-control service fengkongcloud.com via datacenter), fixed in the shared Chrome PAC.
 - mistral: Le Chat redirects to 'Vibe Work' agent mode; no answer captured in 45 s
 - kimi: prompt not sent (editor does not accept Enter/insertText)
 - perplexity: login wall

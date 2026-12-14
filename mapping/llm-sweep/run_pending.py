@@ -16,7 +16,7 @@ def update(model, cc, **kw):
             for r in rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
         os.replace(PEND + ".tmp", PEND)
 model = sys.argv[1]; only = sys.argv[2].split(",") if len(sys.argv) > 2 else None
-todo = [json.loads(l)["country"] for l in open(PEND) if l.strip() and json.loads(l)["model"] == model and json.loads(l)["status"] != "done"]
+todo = [json.loads(l)["country"] for l in open(PEND) if l.strip() and json.loads(l)["model"] == model and json.loads(l)["status"] not in ("done", "blocked")]  # blocked = never retry automatically (e.g. account suspended)
 if only: todo = [c for c in todo if c in only]
 fails = 0
 for cc in todo:
