@@ -1,0 +1,14 @@
+[
+  {
+    "id": "eu-reuse",
+    "nome": {"it": "EU Reuse Software Catalogue", "en": "EU Reuse Software Catalogue"},
+    "breve": {"it": "EU Reuse", "en": "EU Reuse"},
+    "descrizione": "EU Reuse Software Catalogue (Hermes Center): indice unico del software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali; abbinamento dello stesso software tra cataloghi (duplicati, fork, varianti); enti pubblici, società in-house e associazioni; audit di salute dei cataloghi; studio dell'EU OSS Catalogue; regole prima dell'acquisto di software per paese (sintesi di Open Source First); sito, pipeline riproducibile e comunità.",
+    "repo": ["hermescenter/eu-reuse-software-catalogue"],
+    "pubblico": true,
+    "sito": "https://hermescenter.github.io/eu-reuse-software-catalogue/",
+    "emoji": "🔁",
+    "escludi": ["^Registro attività: aggiornamento automatico", "^Activity log: automatic update", "^Merge (pull request|branch)"],
+    "scansioni": true
+  }
+]

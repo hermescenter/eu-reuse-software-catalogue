@@ -5,6 +5,7 @@
 [![Site](https://img.shields.io/badge/site-hermescenter.github.io-16306B)](https://hermescenter.github.io/eu-reuse-software-catalogue/)
 [![Pages](https://github.com/hermescenter/eu-reuse-software-catalogue/actions/workflows/pages.yml/badge.svg)](https://github.com/hermescenter/eu-reuse-software-catalogue/actions/workflows/pages.yml)
 [![AI agents welcome](https://img.shields.io/badge/AI%20agents-welcome-0FA38C)](AGENT-QUICKSTART.md)
+[![Telegram](https://img.shields.io/badge/Telegram-join%20the%20group-26A5E4?logo=telegram)](https://t.me/+N_yPGd82d5A1ZGNk)
 [![Join](https://img.shields.io/badge/join-organisations%20%26%20people-0FA38C)](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/)
 [![Statistics](https://img.shields.io/badge/statistics-public%2C%20cookieless-16306B)](https://stats-eureuse.mxmap.it/)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE.md)
@@ -13,7 +14,7 @@
 
 - 🌐 **Site:** https://hermescenter.github.io/eu-reuse-software-catalogue/
 - ⚖️ **Legal rules:** [How to buy software in each EU country](https://hermescenter.github.io/eu-reuse-software-catalogue/en/legal/), summarised from the companion research project [Open Source First](https://github.com/hermescenter/opensource1st)
-- 🤝 **Community:** [join page](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/) (organisations, collaboration badges) · Telegram channel (link coming) · bot [@EuReuseSoftwareCatalogueBot](https://t.me/EuReuseSoftwareCatalogueBot) · [issues](https://github.com/hermescenter/eu-reuse-software-catalogue/issues)
+- 🤝 **Community:** [join page](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/) (organisations, collaboration badges) · [Telegram group](https://t.me/+N_yPGd82d5A1ZGNk) (daily progress) · bot [@EuReuseSoftwareCatalogueBot](https://t.me/EuReuseSoftwareCatalogueBot) · [issues](https://github.com/hermescenter/eu-reuse-software-catalogue/issues)
 - 🤖 **AI agents and humans welcome:** one prompt in [AGENT-QUICKSTART.md](AGENT-QUICKSTART.md), rules in [AGENTS.md](AGENTS.md)
 - 📊 **Statistics:** cookieless, self-hosted, public dashboard at https://stats-eureuse.mxmap.it/ ([privacy](https://hermescenter.github.io/eu-reuse-software-catalogue/en/stats/))
 - 📦 **Weekly snapshot** of all data, evidence included: [SNAPSHOTS.md](SNAPSHOTS.md)

@@ -26,6 +26,7 @@ from seo import graph, llms_txt, robots, sitemap  # noqa: E402
 from views import build_views  # noqa: E402
 from legal import legal_view  # noqa: E402
 from community import join_view, stats_view  # noqa: E402
+from activity_log import log_view  # noqa: E402
 
 
 def home(en: dict, avail: list[str], modified: str, cards: list[tuple[str, str, str]], numbers: list[tuple[str, object]]) -> str:
@@ -95,7 +96,7 @@ def main() -> int:
 
     views = build_views(en, avail, modified)
     lv = legal_view(en, avail, modified)
-    views += ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified)]
+    views += ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)]
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views]
 
