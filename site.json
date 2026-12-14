@@ -14,5 +14,6 @@
     "baidu": "",
     "naver": ""
   },
-  "goatcounter": "https://stats-eureuse.mxmap.it/count"
+  "goatcounter": "https://stats-eureuse.mxmap.it/count",
+  "telegram_bot": "https://t.me/EuReuseSoftwareCatalogueBot"
 }

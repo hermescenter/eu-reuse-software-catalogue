@@ -13,7 +13,7 @@
 
 - 🌐 **Site:** https://hermescenter.github.io/eu-reuse-software-catalogue/
 - ⚖️ **Legal rules:** [How to buy software in each EU country](https://hermescenter.github.io/eu-reuse-software-catalogue/en/legal/), summarised from the companion research project [Open Source First](https://github.com/hermescenter/opensource1st)
-- 🤝 **Community:** [join page](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/) (organisations, collaboration badges) · Telegram channel (link coming) · [issues](https://github.com/hermescenter/eu-reuse-software-catalogue/issues)
+- 🤝 **Community:** [join page](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/) (organisations, collaboration badges) · Telegram channel (link coming) · bot [@EuReuseSoftwareCatalogueBot](https://t.me/EuReuseSoftwareCatalogueBot) · [issues](https://github.com/hermescenter/eu-reuse-software-catalogue/issues)
 - 🤖 **AI agents and humans welcome:** one prompt in [AGENT-QUICKSTART.md](AGENT-QUICKSTART.md), rules in [AGENTS.md](AGENTS.md)
 - 📊 **Statistics:** cookieless, self-hosted, public dashboard at https://stats-eureuse.mxmap.it/ ([privacy](https://hermescenter.github.io/eu-reuse-software-catalogue/en/stats/))
 - 📦 **Weekly snapshot** of all data, evidence included: [SNAPSHOTS.md](SNAPSHOTS.md)
