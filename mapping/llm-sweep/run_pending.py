@@ -1,7 +1,8 @@
 """Run pending sweeps for one model, one jurisdiction at a time; update pending.jsonl after each run."""
 import json, os, subprocess, sys, time, fcntl
-PEND = "/home/ubuntu/progetti/opensource-1st/mapping/llm-sweep/pending.jsonl"
-REPO = "/home/ubuntu/progetti/opensource-1st/mapping/data/llm-log"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+PEND = os.path.join(ROOT, "mapping", "llm-sweep", "pending.jsonl")
+REPO = os.path.join(ROOT, "mapping", "data", "llm-log")
 PY = sys.executable
 def update(model, cc, **kw):
     with open("pending.lock", "w") as lk:

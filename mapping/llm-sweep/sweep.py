@@ -2,7 +2,8 @@
 import json, sys, time, os, re
 sys.path.insert(0, ".")
 import cdp
-REPO = "/home/ubuntu/progetti/opensource-1st/mapping/data/llm-log"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+REPO = os.path.join(ROOT, "mapping", "data", "llm-log")
 CFG = {
  "chatgpt": {"url": "https://chatgpt.com/", "input": "div.ProseMirror[contenteditable='true'], textarea#mobile-composer-prompt, textarea",
    "send": None, "busy": "button[data-testid='stop-button'], button[aria-label*='Stop']",

@@ -1,7 +1,8 @@
 """Parse sweep raw answers -> candidates; verify URLs (datacenter, then residential); summary."""
 import json, glob, re, os, subprocess, time, urllib.parse, collections, unicodedata
 from concurrent.futures import ThreadPoolExecutor
-D = "/home/ubuntu/progetti/opensource-1st/mapping/data"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
+D = os.path.join(ROOT, "mapping", "data")
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 TODAY = time.strftime("%Y-%m-%d")
 known = json.load(open("known_by_cc.json"))
@@ -29,7 +30,7 @@ def _walk(o):
     elif isinstance(o, list):
         for v in o: _walk(v)
     elif isinstance(o, str) and o.startswith("http"): KNOWN_URLS.add(ukey(o))
-for f in glob.glob(f"{D}/deep-*.json*") + glob.glob(f"{D}/entities-*.jsonl") + glob.glob(f"{D}/associations-*.jsonl") + ["/home/ubuntu/progetti/opensource-1st/catalogues/catalogues.json"]:
+for f in glob.glob(f"{D}/deep-*.json*") + glob.glob(f"{D}/entities-*.jsonl") + glob.glob(f"{D}/associations-*.jsonl") + [ROOT + "/catalogues/catalogues.json"]:
     txt = open(f).read()
     if f.endswith("l"):
         for l in txt.splitlines():
