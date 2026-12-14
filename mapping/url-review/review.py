@@ -376,7 +376,23 @@ def load_done():
     return done
 
 
+MIN_FREE_GB = float(os.environ.get("URLREVIEW_MIN_FREE_GB", "3"))
+
+
+def wait_memory():
+    """Shared server: wait while available memory is low instead of adding a Chrome/LLM process."""
+    while True:
+        try:
+            kb = int(re.search(r"MemAvailable:\s+(\d+)", open("/proc/meminfo").read()).group(1))
+        except Exception:
+            return
+        if kb / 1048576 >= MIN_FREE_GB: return
+        print(f"{time.strftime('%H:%M:%S')} low memory ({kb / 1048576:.1f} GB available), waiting", flush=True)
+        time.sleep(120)
+
+
 def review(c):
+    wait_memory()
     t0 = time.time()
     g = gather(c)
     key = hashlib.sha1(c["url"].encode()).hexdigest()[:16]
