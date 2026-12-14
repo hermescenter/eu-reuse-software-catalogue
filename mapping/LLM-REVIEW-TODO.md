@@ -39,3 +39,6 @@ One identical prompt per jurisdiction (27 states + EU) listing what we already k
 **Jurisdictions still to run per LLM:** chatgpt: PT PL SE DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU; gemini: none; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU
 
 Verification is automatic (HTTP from datacenter, then residential; GitHub API for forge orgs; name match against page title/text). `verified` candidates still need human review before entering `deep-*.jsonl`.
+
+## Pending re-runs after re-login (2026-12-14)
+`mapping/llm-sweep/pending.jsonl` lists every model × jurisdiction still to run (ChatGPT: 21, DeepSeek: 28), blocked until the owner logs in again in the shared Chrome. After the runs: `python3 mapping/llm-sweep/sweep_verify.py` then `python3 pipeline/run.py` to reprocess the pipeline.
