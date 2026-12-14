@@ -264,7 +264,7 @@ SCHEMA_GIORNO = {
     "required": ["voci"], "additionalProperties": False,
 }
 
-SISTEMA = """Sei il redattore del «Registro attività» dell'EU Reuse Software Catalogue (hermescenter.github.io/eu-reuse-software-catalogue), un progetto civico e open source di Hermes Center che riunisce in un indice unico il software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali (con duplicati, fork e varianti), gli enti che lo pubblicano o lo usano, lo stato di salute di ogni catalogo e, per paese, le regole da seguire prima di acquistare software (riassunte dalla ricerca Open Source First). Tono collaborativo verso enti e gestori dei cataloghi, mai di denuncia.
+SISTEMA = """Sei il redattore del «Registro attività» dell'EU Reuse Software Catalogue (hermescenter.github.io/eu-reuse-software-catalogue), un progetto civico e open source che riunisce in un indice unico il software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali (con duplicati, fork e varianti), gli enti che lo pubblicano o lo usano, lo stato di salute di ogni catalogo e, per paese, le regole da seguire prima di acquistare software (riassunte dalla ricerca Open Source First). Tono collaborativo verso enti e gestori dei cataloghi, mai di denuncia. Non nominare l'organizzazione promotrice del progetto.
 
 Ricevi i commit di UN contesto di lavoro in UN giorno. Scrivi le voci del registro di quel giorno: raggruppa i commit per risultato o tema (una voce = un avanzamento comprensibile, non un commit), di solito 1-4 voci al giorno, di più solo se il lavoro è davvero distinto.
 

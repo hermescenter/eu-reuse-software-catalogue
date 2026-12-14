@@ -68,7 +68,7 @@ def legal_view(en: dict, avail: list[str], modified: str) -> dict | None:
             + "".join(f'<tr><th scope=row><a href="#{c["code"].lower()}">{e(c["name"])}</a> <span class="cc">{c["code"]}</span></th>'
                       f'<td>{tags(c)}</td><td>{e(c["status"])}</td><td>{e(c["last_verified"])}</td></tr>' for c in rows)
             + f'</tbody></table></div><p class="small">{toc}</p><h2>Countries</h2>' + "".join(cards)
-            + f'<p class="small">Data: <a href="{BASE}/api/legal.json">JSON</a> (CC BY 4.0, Open Source First / Hermes Center).</p>')
+            + f'<p class="small">Data: <a href="{BASE}/api/legal.json">JSON</a> (CC BY 4.0, Open Source First).</p>')
     ld = graph("en", title, desc, url, modified, "CollectionPage",
                [("EU Reuse Software Catalogue", f"{BASE}/"), ("Legal rules", url)], avail,
                extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Pre-procurement software rules in the EU (summary)",

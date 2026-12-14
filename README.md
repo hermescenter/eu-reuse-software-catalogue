@@ -47,4 +47,4 @@ The pipeline is documented stage by stage in [pipeline/PIPELINE.md](pipeline/PIP
 
 Split out of [Open Source First](https://github.com/hermescenter/opensource1st) on 14/12/2026 with its history (commits marked `Imported-From:`); see [migration/PLAN.md](migration/PLAN.md). Open Source First keeps the legal research; the two sites are linked by a versioned data contract.
 
-Promoter: [Hermes Center for Transparency and Digital Human Rights](https://www.hermescenter.org/). Licences: [LICENSE.md](LICENSE.md).
+Licences: [LICENSE.md](LICENSE.md).

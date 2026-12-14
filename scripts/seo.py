@@ -53,7 +53,7 @@ def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: 
         ("baidu", "baidu-site-verification"), ("naver", "naver-site-verification")) if ver.get(k))
     md = f'<link rel="alternate" type="text/markdown" href="{md_href}" title="Markdown">' if md_href else ""
     return (f'<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{vmeta}'
-            f'<meta name="theme-color" content="#16306B"><meta name="author" content="Hermes Center">'
+            f'<meta name="theme-color" content="#16306B"><meta name="author" content="EU Reuse Software Catalogue">'
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE_NAME)}">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:url" content="{url}"><meta property="og:locale" content="{LOCALES.get(lang, lang)}">{alt_loc}'
@@ -94,7 +94,7 @@ def llms_txt(en: dict, modified: str, views: list[str]) -> str:
 
 {en['hero']['lead']}
 
-Publisher: Hermes Center for Transparency and Digital Human Rights. Last updated {modified}. Content CC BY 4.0, code AGPL-3.0. Agent-compiled data pending human review; "not found" is a research gap, not proof of absence; every fact is checked against an opened official source.
+Last updated {modified}. Content CC BY 4.0, code AGPL-3.0. Agent-compiled data pending human review; "not found" is a research gap, not proof of absence; every fact is checked against an opened official source.
 
 ## Main content
 
