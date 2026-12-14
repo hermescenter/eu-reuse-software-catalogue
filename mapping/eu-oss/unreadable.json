@@ -1,0 +1,50 @@
+[
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/interoperable-europe/news/eu-open-source-solutions-catalogue-now-live",
+  "reason": "HTTP 429 (WAF 'Sorry' page) from the project server on 2026-12-14; read instead through a third-party fetch service the same day",
+  "wanted": "launch announcement of the EU OSS Catalogue (HOW-IT-WORKS.md)",
+  "country": "EU",
+  "added_by": "manual",
+  "checked": "2026-12-14"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/collection/guidelines-sharing-interoperability-solutions/pathway-6",
+  "reason": "HTTP 429 (WAF 'Sorry' page) from the project server on 2026-12-14; read instead through a third-party fetch service the same day",
+  "wanted": "Interoperable Europe guidelines, pathway 6 (federation requirements)",
+  "country": "EU",
+  "added_by": "manual",
+  "checked": "2026-12-14"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/feed.xml",
+  "reason": "HTTP 429 WAF page (2026-12-13, harvest notes); no machine-readable export of the catalogue found",
+  "wanted": "bulk/incremental export of EU OSS Catalogue solutions",
+  "country": "EU",
+  "added_by": "manual",
+  "checked": "2026-12-13"
+ },
+ {
+  "url": "https://interoperable-europe.ec.europa.eu/node/{nid}?_format=jsonld",
+  "reason": "not tried: Joinup config enables a GET REST resource for nodes in RDF formats (rest.resource.entity.node, cookie auth); anonymous access for oss_solution nodes unverified, and the host rate-limits",
+  "wanted": "per-solution machine-readable record (RDF/JSON-LD)",
+  "country": "EU",
+  "added_by": "manual",
+  "checked": "2026-12-14"
+ },
+ {
+  "url": "https://gitlab.dhs.tech.ec.europa.eu/api/v4/projects/972/search?scope=blobs&search=custom%3Aother",
+  "reason": "HTTP 401: code search needs a login; the 'Other' (custom) provider plugin is not in the public eu_oss_catalogue module",
+  "wanted": "configuration of the EU OSS 'Other' provider",
+  "country": "EU",
+  "added_by": "manual",
+  "checked": "2026-12-14"
+ },
+ {
+  "url": "https://api.developer.overheid.nl/oss-register/v1/repositories?publiccode=true&perPage=100&page=1",
+  "reason": "HTTP 401: API key required",
+  "wanted": "NL OSS register entries with publiccode.yml, as read by the EU OSS Catalogue",
+  "country": "NL",
+  "added_by": "fetch_sources.py",
+  "checked": "2026-12-14"
+ }
+]

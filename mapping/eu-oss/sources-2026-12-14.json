@@ -1,0 +1,3810 @@
+{
+ "generated": "2026-12-14",
+ "method": "read the provider endpoints configured in the EU OSS Catalogue module; >= 6 s per host",
+ "module_source": "https://gitlab.dhs.tech.ec.europa.eu/ec-europa/digit-joinup-reference/-/tree/master/web/modules/custom/eu_oss_catalogue",
+ "sources": {
+  "awesome_code_gouv_fr": {
+   "endpoints": [
+    "https://code.gouv.fr/data/awesome.json"
+   ],
+   "fetched": "2026-12-14",
+   "n": 20,
+   "urls": [
+    {
+     "url": "https://gitlab.huma-num.fr/datasphere/heimdall/python",
+     "repo_key": "gitlab.huma-num.fr/datasphere/heimdall/python"
+    },
+    {
+     "url": "https://github.com/iTowns/itowns.git",
+     "repo_key": "github.com/itowns/itowns"
+    },
+    {
+     "url": "https://github.com/spyrales/shinygouv",
+     "repo_key": "github.com/spyrales/shinygouv"
+    },
+    {
+     "url": "https://github.com/EsupPortail/Esup-Pod",
+     "repo_key": "github.com/esupportail/esup-pod"
+    },
+    {
+     "url": "https://github.com/codegouvfr/react-dsfr",
+     "repo_key": "github.com/codegouvfr/react-dsfr"
+    },
+    {
+     "url": "https://github.com/etalab/decoupage-administratif",
+     "repo_key": "github.com/etalab/decoupage-administratif"
+    },
+    {
+     "url": "https://github.com/mnfst/manifest",
+     "repo_key": "github.com/mnfst/manifest"
+    },
+    {
+     "url": "https://github.com/betagouv/django-magicauth",
+     "repo_key": "github.com/betagouv/django-magicauth"
+    },
+    {
+     "url": "https://github.com/publicodes/publicodes",
+     "repo_key": "github.com/publicodes/publicodes"
+    },
+    {
+     "url": "https://github.com/betagouv/recommandations-collaboratives",
+     "repo_key": "github.com/betagouv/recommandations-collaboratives"
+    },
+    {
+     "url": "https://github.com/InseeFrLab/onyxia",
+     "repo_key": "github.com/inseefrlab/onyxia"
+    },
+    {
+     "url": "https://github.com/CatalaLang/catala",
+     "repo_key": "github.com/catalalang/catala"
+    },
+    {
+     "url": "https://github.com/opendatateam/udata",
+     "repo_key": "github.com/opendatateam/udata"
+    },
+    {
+     "url": "https://github.com/SocialGouv/archifiltre-docs",
+     "repo_key": "github.com/socialgouv/archifiltre-docs"
+    },
+    {
+     "url": "https://github.com/SocialGouv/dashlord",
+     "repo_key": "github.com/socialgouv/dashlord"
+    },
+    {
+     "url": "https://github.com/numerique-gouv/django-dsfr",
+     "repo_key": "github.com/numerique-gouv/django-dsfr"
+    },
+    {
+     "url": "https://github.com/demarches-simplifiees/demarches-simplifiees.fr",
+     "repo_key": "github.com/demarches-simplifiees/demarches-simplifiees.fr"
+    },
+    {
+     "url": "https://github.com/ProgrammeVitam/vitam",
+     "repo_key": "github.com/programmevitam/vitam"
+    },
+    {
+     "url": "https://github.com/numerique-gouv/sites-faciles",
+     "repo_key": "github.com/numerique-gouv/sites-faciles"
+    },
+    {
+     "url": "https://github.com/GouvernementFR/dsfr",
+     "repo_key": "github.com/gouvernementfr/dsfr"
+    }
+   ],
+   "notes": []
+  },
+  "imio": {
+   "endpoints": [
+    "https://raw.githubusercontent.com/Fedict/ospo/refs/heads/main/projects.json"
+   ],
+   "fetched": "2026-12-14",
+   "n": 10,
+   "urls": [
+    {
+     "url": "https://github.com/Fedict/eid-mw",
+     "repo_key": "github.com/fedict/eid-mw"
+    },
+    {
+     "url": "https://github.com/Fedict/shaclvalidator",
+     "repo_key": "github.com/fedict/shaclvalidator"
+    },
+    {
+     "url": "https://github.com/Fedict/etranslation-proxy",
+     "repo_key": "github.com/fedict/etranslation-proxy"
+    },
+    {
+     "url": "https://gitlab.imio.be/odoo/ia.vision",
+     "repo_key": "gitlab.imio.be/odoo/ia.vision"
+    },
+    {
+     "url": "https://github.com/IMIO/buildout.pm.portal",
+     "repo_key": "github.com/imio/buildout.pm.portal"
+    },
+    {
+     "url": "https://github.com/rmibelgium/wowbe",
+     "repo_key": "github.com/rmibelgium/wowbe"
+    },
+    {
+     "url": "https://github.com/comunica/comunica",
+     "repo_key": "github.com/comunica/comunica"
+    },
+    {
+     "url": "https://github.com/UVVIS-BIRA-IASB/qdoas",
+     "repo_key": "github.com/uvvis-bira-iasb/qdoas"
+    },
+    {
+     "url": "https://github.com/naturalsciences/OSERIT-drift",
+     "repo_key": "github.com/naturalsciences/oserit-drift"
+    },
+    {
+     "url": "https://orthanc.uclouvain.be/hg/orthanc/file/tip",
+     "repo_key": "orthanc.uclouvain.be/hg/orthanc/file/tip"
+    }
+   ],
+   "notes": []
+  },
+  "avoinkoodi_fi": {
+   "endpoints": [
+    "http://avoinkoodi.fi/projects.json",
+    "http://avoinkoodi.fi/municipalityprojects.json",
+    "http://avoinkoodi.fi/eduprojects.json"
+   ],
+   "fetched": "2026-12-14",
+   "n": 72,
+   "urls": [
+    {
+     "url": "https://github.com/omahoito",
+     "repo_key": "github.com/omahoito"
+    },
+    {
+     "url": "https://github.com/fmidev/smartmet-server",
+     "repo_key": "github.com/fmidev/smartmet-server"
+    },
+    {
+     "url": "http://www.turku.fi/github",
+     "repo_key": "turku.fi/github"
+    },
+    {
+     "url": "https://github.com/6aika/sixodp",
+     "repo_key": "github.com/6aika/sixodp"
+    },
+    {
+     "url": "https://github.com/NatLibFi/Skosmos",
+     "repo_key": "github.com/natlibfi/skosmos"
+    },
+    {
+     "url": "https://github.com/nlsfi/file-download-service",
+     "repo_key": "github.com/nlsfi/file-download-service"
+    },
+    {
+     "url": "https://github.com/nls-oskari",
+     "repo_key": "github.com/nls-oskari"
+    },
+    {
+     "url": "https://gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite",
+     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite"
+    },
+    {
+     "url": "https://gitlab.vismaconsulting.fi/public-ork/kansalaisaloite",
+     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kansalaisaloite"
+    },
+    {
+     "url": "https://github.com/finnishnetsolutions/otakantaa",
+     "repo_key": "github.com/finnishnetsolutions/otakantaa"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/digiroad2",
+     "repo_key": "github.com/finnishtransportagency/digiroad2"
+    },
+    {
+     "url": "https://github.com/tmfg/digitraffic",
+     "repo_key": "github.com/tmfg/digitraffic"
+    },
+    {
+     "url": "https://github.com/solita/livijuku",
+     "repo_key": "github.com/solita/livijuku"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/opendata",
+     "repo_key": "github.com/vrk-kpa/opendata"
+    },
+    {
+     "url": "https://github.com/nordic-institute/X-Road",
+     "repo_key": "github.com/nordic-institute/x-road"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/api-catalog",
+     "repo_key": "github.com/vrk-kpa/api-catalog"
+    },
+    {
+     "url": "https://github.com/HSLdevcom/digitransit",
+     "repo_key": "github.com/hsldevcom/digitransit"
+    },
+    {
+     "url": "https://github.com/vrk-kpa?utf8=%E2%9C%93&query=e-identification",
+     "repo_key": "github.com/vrk-kpa"
+    },
+    {
+     "url": "https://github.com/City-of-Helsinki/servicemap-ui",
+     "repo_key": "github.com/city-of-helsinki/servicemap-ui"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/harja",
+     "repo_key": "github.com/finnishtransportagency/harja"
+    },
+    {
+     "url": "https://github.com/suomenriistakeskus",
+     "repo_key": "github.com/suomenriistakeskus"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/ptv-releases",
+     "repo_key": "github.com/vrk-kpa/ptv-releases"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle_tf",
+     "repo_key": "github.com/yleisradio/yle_tf"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle-api-template",
+     "repo_key": "github.com/yleisradio/yle-api-template"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle-uutiset",
+     "repo_key": "github.com/yleisradio/yle-uutiset"
+    },
+    {
+     "url": "https://github.com/NatLibFi/NDL-VuFind2",
+     "repo_key": "github.com/natlibfi/ndl-vufind2"
+    },
+    {
+     "url": "https://github.com/karolina-engine",
+     "repo_key": "github.com/karolina-engine"
+    },
+    {
+     "url": "https://github.com/soikea/sitoumus2050-public",
+     "repo_key": "github.com/soikea/sitoumus2050-public"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/mmtis-national-access-point/",
+     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point"
+    },
+    {
+     "url": "https://github.com/aucor/aucor-starter",
+     "repo_key": "github.com/aucor/aucor-starter"
+    },
+    {
+     "url": "https://github.com/aucor/aucor-starter",
+     "repo_key": "github.com/aucor/aucor-starter"
+    },
+    {
+     "url": "https://github.com/aucor/aucor-starter",
+     "repo_key": "github.com/aucor/aucor-starter"
+    },
+    {
+     "url": "https://github.com/sykefi/marinedataportal",
+     "repo_key": "github.com/sykefi/marinedataportal"
+    },
+    {
+     "url": "https://github.com/CSCfi/rems",
+     "repo_key": "github.com/cscfi/rems"
+    },
+    {
+     "url": "https://github.com/KohaSuomi/Koha",
+     "repo_key": "github.com/kohasuomi/koha"
+    },
+    {
+     "url": "https://github.com/digiexpress-io",
+     "repo_key": "github.com/digiexpress-io"
+    },
+    {
+     "url": "https://github.com/KohaSuomi/Koha",
+     "repo_key": "github.com/kohasuomi/koha"
+    },
+    {
+     "url": "https://github.com/6aika/sixodp",
+     "repo_key": "github.com/6aika/sixodp"
+    },
+    {
+     "url": "https://github.com/NatLibFi/Skosmos",
+     "repo_key": "github.com/natlibfi/skosmos"
+    },
+    {
+     "url": "http://www.turku.fi/github",
+     "repo_key": "turku.fi/github"
+    },
+    {
+     "url": "https://github.com/HSLdevcom/digitransit",
+     "repo_key": "github.com/hsldevcom/digitransit"
+    },
+    {
+     "url": "https://github.com/City-of-Helsinki/servicemap-ui",
+     "repo_key": "github.com/city-of-helsinki/servicemap-ui"
+    },
+    {
+     "url": "https://www.turku.fi/github-turkufi",
+     "repo_key": "turku.fi/github-turkufi"
+    },
+    {
+     "url": "https://github.com/NatLibFi/NDL-VuFind2",
+     "repo_key": "github.com/natlibfi/ndl-vufind2"
+    },
+    {
+     "url": "https://github.com/Kuntaliitto/kuntaliitto.fi",
+     "repo_key": "github.com/kuntaliitto/kuntaliitto.fi"
+    },
+    {
+     "url": "https://github.com/karolina-engine",
+     "repo_key": "github.com/karolina-engine"
+    },
+    {
+     "url": "https://github.com/dymesolutions/satakunta-events-ui",
+     "repo_key": "github.com/dymesolutions/satakunta-events-ui"
+    },
+    {
+     "url": "https://github.com/City-of-Pori/pori-events",
+     "repo_key": "github.com/city-of-pori/pori-events"
+    },
+    {
+     "url": "https://github.com/Kuntaliitto/kuntafibase",
+     "repo_key": "github.com/kuntaliitto/kuntafibase"
+    },
+    {
+     "url": "https://github.com/soikea/sitoumus2050-public",
+     "repo_key": "github.com/soikea/sitoumus2050-public"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/mmtis-national-access-point/",
+     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point"
+    },
+    {
+     "url": "https://github.com/hamk-uas/TavastiaEvents",
+     "repo_key": "github.com/hamk-uas/tavastiaevents"
+    },
+    {
+     "url": "https://github.com/espoon-voltti/evaka",
+     "repo_key": "github.com/espoon-voltti/evaka"
+    },
+    {
+     "url": "https://github.com/DiakGit/karttasovellus",
+     "repo_key": "github.com/diakgit/karttasovellus"
+    },
+    {
+     "url": "https://github.com/lupapiste/lupapiste",
+     "repo_key": "github.com/lupapiste/lupapiste"
+    },
+    {
+     "url": "https://github.com/digiexpress-io",
+     "repo_key": "github.com/digiexpress-io"
+    },
+    {
+     "url": "https://github.com/DiakGit/karttasovellus",
+     "repo_key": "github.com/diakgit/karttasovellus"
+    },
+    {
+     "url": "https://github.com/otavanopisto/muikku",
+     "repo_key": "github.com/otavanopisto/muikku"
+    },
+    {
+     "url": "https://github.com/otavanopisto/pyramus",
+     "repo_key": "github.com/otavanopisto/pyramus"
+    },
+    {
+     "url": "https://docs.moodle.org/dev/Main_Page",
+     "repo_key": "docs.moodle.org/dev/main_page"
+    },
+    {
+     "url": "https://github.com/haltu/airo",
+     "repo_key": "github.com/haltu/airo"
+    },
+    {
+     "url": "https://github.com/6aika/sixodp",
+     "repo_key": "github.com/6aika/sixodp"
+    },
+    {
+     "url": "https://github.com/NatLibFi/Skosmos",
+     "repo_key": "github.com/natlibfi/skosmos"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/koski",
+     "repo_key": "github.com/opetushallitus/koski"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/hakurekisteri",
+     "repo_key": "github.com/opetushallitus/hakurekisteri"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/koodisto",
+     "repo_key": "github.com/opetushallitus/koodisto"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/organisaatio",
+     "repo_key": "github.com/opetushallitus/organisaatio"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/eperusteet",
+     "repo_key": "github.com/opetushallitus/eperusteet"
+    },
+    {
+     "url": "https://github.com/Opetushallitus/valtionavustus",
+     "repo_key": "github.com/opetushallitus/valtionavustus"
+    },
+    {
+     "url": "https://github.com/mpassid",
+     "repo_key": "github.com/mpassid"
+    },
+    {
+     "url": "https://github.com/espoon-voltti/evaka",
+     "repo_key": "github.com/espoon-voltti/evaka"
+    },
+    {
+     "url": "https://github.com/NatLibFi/NDL-VuFind2",
+     "repo_key": "github.com/natlibfi/ndl-vufind2"
+    }
+   ],
+   "notes": []
+  },
+  "offentligkod_se": {
+   "endpoints": [
+    "https://offentligkod.se/api/"
+   ],
+   "fetched": "2026-12-14",
+   "n": 166,
+   "urls": [
+    {
+     "url": "https://github.com/mysociety/alaveteli",
+     "repo_key": "github.com/mysociety/alaveteli"
+    },
+    {
+     "url": "https://www.alfresco.com/ecm-software/alfresco-community-editions",
+     "repo_key": "alfresco.com/ecm-software/alfresco-community-editions"
+    },
+    {
+     "url": "https://angular.io",
+     "repo_key": "angular.io"
+    },
+    {
+     "url": "https://github.com/GoteborgsStad/anmalhinder-android",
+     "repo_key": "github.com/goteborgsstad/anmalhinder-android"
+    },
+    {
+     "url": "https://github.com/ansible/ansible",
+     "repo_key": "github.com/ansible/ansible"
+    },
+    {
+     "url": "https://github.com/apache/camel",
+     "repo_key": "github.com/apache/camel"
+    },
+    {
+     "url": "https://github.com/apache/httpd",
+     "repo_key": "github.com/apache/httpd"
+    },
+    {
+     "url": "https://www.archivematica.org/",
+     "repo_key": "archivematica.org"
+    },
+    {
+     "url": "https://argoproj.github.io/cd/",
+     "repo_key": "argoproj.github.io/cd"
+    },
+    {
+     "url": "https://www.accesstomemory.org/",
+     "repo_key": "accesstomemory.org"
+    },
+    {
+     "url": "https://github.com/umea-kommun/BasicUse",
+     "repo_key": "github.com/umea-kommun/basicuse"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)",
+     "repo_key": "en.wikipedia.org"
+    },
+    {
+     "url": "https://bigbluebutton.org",
+     "repo_key": "bigbluebutton.org"
+    },
+    {
+     "url": "https://github.com/SUNET/cnaas-nms",
+     "repo_key": "github.com/sunet/cnaas-nms"
+    },
+    {
+     "url": "https://caddyserver.com",
+     "repo_key": "caddyserver.com"
+    },
+    {
+     "url": "https://camunda.com/",
+     "repo_key": "camunda.com"
+    },
+    {
+     "url": "https://www.centos.org/",
+     "repo_key": "centos.org"
+    },
+    {
+     "url": "https://codeberg.org",
+     "repo_key": "codeberg.org"
+    },
+    {
+     "url": "https://github.com/openai/codex",
+     "repo_key": "github.com/openai/codex"
+    },
+    {
+     "url": "https://www.collaboraoffice.com/",
+     "repo_key": "collaboraoffice.com"
+    },
+    {
+     "url": "https://continue.dev",
+     "repo_key": "continue.dev"
+    },
+    {
+     "url": "https://github.com/DIGGSweden/DCAT-AP-SE-Processor",
+     "repo_key": "github.com/diggsweden/dcat-ap-se-processor"
+    },
+    {
+     "url": "https://github.com/replikativ/datahike",
+     "repo_key": "github.com/replikativ/datahike"
+    },
+    {
+     "url": "https://decidim.org",
+     "repo_key": "decidim.org"
+    },
+    {
+     "url": "https://github.com/Forsakringskassan/designsystem",
+     "repo_key": "github.com/forsakringskassan/designsystem"
+    },
+    {
+     "url": "https://gitlab.com/arbetsformedlingen/designsystem/digi",
+     "repo_key": "gitlab.com/arbetsformedlingen/designsystem/digi"
+    },
+    {
+     "url": "https://www.diagrams.net",
+     "repo_key": "diagrams.net"
+    },
+    {
+     "url": "https://www.discourse.org",
+     "repo_key": "discourse.org"
+    },
+    {
+     "url": "https://github.com/diwise",
+     "repo_key": "github.com/diwise"
+    },
+    {
+     "url": "https://www.djangoproject.com/",
+     "repo_key": "djangoproject.com"
+    },
+    {
+     "url": "https://www.docker.com",
+     "repo_key": "docker.com"
+    },
+    {
+     "url": "https://docling.ai/",
+     "repo_key": "docling.ai"
+    },
+    {
+     "url": "https://www.drupal.org",
+     "repo_key": "drupal.org"
+    },
+    {
+     "url": "https://www.ejbca.org",
+     "repo_key": "ejbca.org"
+    },
+    {
+     "url": "https://www.essarch.org",
+     "repo_key": "essarch.org"
+    },
+    {
+     "url": "https://element.io",
+     "repo_key": "element.io"
+    },
+    {
+     "url": "https://bitbucket.org/metasolutions/entryscape/src/develop/",
+     "repo_key": "bitbucket.org/metasolutions/entryscape"
+    },
+    {
+     "url": "https://entryscape.com/catalog",
+     "repo_key": "entryscape.com/catalog"
+    },
+    {
+     "url": "https://github.com/Eyevinn/intercom-manager/",
+     "repo_key": "github.com/eyevinn/intercom-manager"
+    },
+    {
+     "url": "https://fastapi.tiangolo.com",
+     "repo_key": "fastapi.tiangolo.com"
+    },
+    {
+     "url": "https://gofastmcp.com/getting-started/welcome",
+     "repo_key": "gofastmcp.com/getting-started/welcome"
+    },
+    {
+     "url": "https://github.com/mysociety/fixmystreet",
+     "repo_key": "github.com/mysociety/fixmystreet"
+    },
+    {
+     "url": "https://codeberg.org/jordbruksverket",
+     "repo_key": "codeberg.org/jordbruksverket"
+    },
+    {
+     "url": "https://gatus.io",
+     "repo_key": "gatus.io"
+    },
+    {
+     "url": "http://geoserver.org/",
+     "repo_key": "geoserver.org"
+    },
+    {
+     "url": "https://about.gitea.com/",
+     "repo_key": "about.gitea.com"
+    },
+    {
+     "url": "https://www.gitlab.com",
+     "repo_key": "gitlab.com"
+    },
+    {
+     "url": "https://github.com/grafana/grafana",
+     "repo_key": "github.com/grafana/grafana"
+    },
+    {
+     "url": "https://www.gravitee.io",
+     "repo_key": "gravitee.io"
+    },
+    {
+     "url": "https://github.com/AI-Riksarkivet/htrflow/",
+     "repo_key": "github.com/ai-riksarkivet/htrflow"
+    },
+    {
+     "url": "https://github.com/hajkmap/Hajk",
+     "repo_key": "github.com/hajkmap/hajk"
+    },
+    {
+     "url": "https://www.vaultproject.io",
+     "repo_key": "vaultproject.io"
+    },
+    {
+     "url": "https://helm.sh",
+     "repo_key": "helm.sh"
+    },
+    {
+     "url": "https://github.com/inooLabs/intric-release/",
+     "repo_key": "github.com/inoolabs/intric-release"
+    },
+    {
+     "url": "https://www.jenkins.io",
+     "repo_key": "jenkins.io"
+    },
+    {
+     "url": "https://jitsi.org",
+     "repo_key": "jitsi.org"
+    },
+    {
+     "url": "https://github.com/Forsakringskassan/jitsi-outlook",
+     "repo_key": "github.com/forsakringskassan/jitsi-outlook"
+    },
+    {
+     "url": "https://jupyter.org",
+     "repo_key": "jupyter.org"
+    },
+    {
+     "url": "https://kafka.apache.org/",
+     "repo_key": "kafka.apache.org"
+    },
+    {
+     "url": "https://keepassxc.org/",
+     "repo_key": "keepassxc.org"
+    },
+    {
+     "url": "https://koha-community.org",
+     "repo_key": "koha-community.org"
+    },
+    {
+     "url": "https://kubernetes.io/",
+     "repo_key": "kubernetes.io"
+    },
+    {
+     "url": "https://www.langchain.com",
+     "repo_key": "langchain.com"
+    },
+    {
+     "url": "https://laravel.com/",
+     "repo_key": "laravel.com"
+    },
+    {
+     "url": "https://www.libreoffice.org",
+     "repo_key": "libreoffice.org"
+    },
+    {
+     "url": "Linux",
+     "repo_key": null
+    },
+    {
+     "url": "https://developers.llamaindex.ai/liteparse/",
+     "repo_key": "developers.llamaindex.ai/liteparse"
+    },
+    {
+     "url": "https://www.llamaindex.ai",
+     "repo_key": "llamaindex.ai"
+    },
+    {
+     "url": "https://github.com/diggsweden/mla",
+     "repo_key": "github.com/diggsweden/mla"
+    },
+    {
+     "url": "https://mariadb.org/",
+     "repo_key": "mariadb.org"
+    },
+    {
+     "url": "https://matomo.org",
+     "repo_key": "matomo.org"
+    },
+    {
+     "url": "https://mattermost.com",
+     "repo_key": "mattermost.com"
+    },
+    {
+     "url": "https://www.mediawiki.org/wiki/MediaWiki",
+     "repo_key": "mediawiki.org"
+    },
+    {
+     "url": "https://www.meilisearch.com/",
+     "repo_key": "meilisearch.com"
+    },
+    {
+     "url": "https://moodle.org",
+     "repo_key": "moodle.org"
+    },
+    {
+     "url": "https://www.mulesoft.com",
+     "repo_key": "mulesoft.com"
+    },
+    {
+     "url": "https://github.com/municipio-se/municipio-deployment/tree/stage",
+     "repo_key": "github.com/municipio-se/municipio-deployment"
+    },
+    {
+     "url": "https://github.com/flxst/nerblackbox",
+     "repo_key": "github.com/flxst/nerblackbox"
+    },
+    {
+     "url": "https://sbforge.org/display/NAS/NetarchiveSuite",
+     "repo_key": "sbforge.org/display/nas/netarchivesuite"
+    },
+    {
+     "url": "https://github.com/nextcloud",
+     "repo_key": "github.com/nextcloud"
+    },
+    {
+     "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+     "repo_key": "github.com/nginxproxymanager/nginx-proxy-manager"
+    },
+    {
+     "url": "https://nodebb.org/",
+     "repo_key": "nodebb.org"
+    },
+    {
+     "url": "https://nodejs.org/en",
+     "repo_key": "nodejs.org/en"
+    },
+    {
+     "url": "https://ocrmypdf.readthedocs.io",
+     "repo_key": "ocrmypdf.readthedocs.io"
+    },
+    {
+     "url": "https://github.com/Bostads-AB-Mimer/onecore",
+     "repo_key": "github.com/bostads-ab-mimer/onecore"
+    },
+    {
+     "url": "https://www.odoo.com",
+     "repo_key": "odoo.com"
+    },
+    {
+     "url": "https://ollama.com",
+     "repo_key": "ollama.com"
+    },
+    {
+     "url": "http://www.oeplatform.org",
+     "repo_key": "oeplatform.org"
+    },
+    {
+     "url": "https://opencv.org",
+     "repo_key": "opencv.org"
+    },
+    {
+     "url": "https://opencode.ai",
+     "repo_key": "opencode.ai"
+    },
+    {
+     "url": "https://wiki.openstreetmap.org/wiki/API",
+     "repo_key": "wiki.openstreetmap.org"
+    },
+    {
+     "url": "https://openwebui.com",
+     "repo_key": "openwebui.com"
+    },
+    {
+     "url": "https://github.com/origo-map/origo",
+     "repo_key": "github.com/origo-map/origo"
+    },
+    {
+     "url": "https://pandas.pydata.org",
+     "repo_key": "pandas.pydata.org"
+    },
+    {
+     "url": "https://gitlab.com/arbetsformedlingen/personal-data-gateway/api/impl",
+     "repo_key": "gitlab.com/arbetsformedlingen/personal-data-gateway/api/impl"
+    },
+    {
+     "url": "https://github.com/containers/podman",
+     "repo_key": "github.com/containers/podman"
+    },
+    {
+     "url": "https://pola.rs",
+     "repo_key": "pola.rs"
+    },
+    {
+     "url": "https://www.portainer.io",
+     "repo_key": "portainer.io"
+    },
+    {
+     "url": "https://www.postfix.org/start.html",
+     "repo_key": "postfix.org/start.html"
+    },
+    {
+     "url": "https://postgis.net/",
+     "repo_key": "postgis.net"
+    },
+    {
+     "url": "http://postgresql.org",
+     "repo_key": "postgresql.org"
+    },
+    {
+     "url": "https://prometheus.io",
+     "repo_key": "prometheus.io"
+    },
+    {
+     "url": "https://www.putty.org/",
+     "repo_key": "putty.org"
+    },
+    {
+     "url": "https://puppetlabs.com",
+     "repo_key": "puppetlabs.com"
+    },
+    {
+     "url": "https://www.scb.se/vara-tjanster/statistikprogram-for-px-filer/PxWeb/",
+     "repo_key": "scb.se/vara-tjanster/statistikprogram-for-px-filer/pxweb"
+    },
+    {
+     "url": "https://pymupdf.readthedocs.io",
+     "repo_key": "pymupdf.readthedocs.io"
+    },
+    {
+     "url": "https://pytorch.org",
+     "repo_key": "pytorch.org"
+    },
+    {
+     "url": "https://www.qgis.org",
+     "repo_key": "qgis.org"
+    },
+    {
+     "url": "https://quarto.org/",
+     "repo_key": "quarto.org"
+    },
+    {
+     "url": "https://posit.co/products/open-source/rstudio/",
+     "repo_key": "posit.co/products/open-source/rstudio"
+    },
+    {
+     "url": "https://react.dev",
+     "repo_key": "react.dev"
+    },
+    {
+     "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+     "repo_key": "redhat.com/en/technologies/linux-platforms/enterprise-linux"
+    },
+    {
+     "url": "https://www.redhat.com/en/products/integration",
+     "repo_key": "redhat.com/en/products/integration"
+    },
+    {
+     "url": "https://www.redmine.org/",
+     "repo_key": "redmine.org"
+    },
+    {
+     "url": "https://requests.readthedocs.io/en/latest/",
+     "repo_key": "requests.readthedocs.io/en/latest"
+    },
+    {
+     "url": "https://www.rocket.chat/",
+     "repo_key": "rocket.chat"
+    },
+    {
+     "url": "https://www.roda-community.org",
+     "repo_key": "roda-community.org"
+    },
+    {
+     "url": "https://github.com/GoteborgsStad/boendeprocessAPP",
+     "repo_key": "github.com/goteborgsstad/boendeprocessapp"
+    },
+    {
+     "url": "https://scrapy.org",
+     "repo_key": "scrapy.org"
+    },
+    {
+     "url": "https://github.com/GoteborgsStad/smartakartan3.0",
+     "repo_key": "github.com/goteborgsstad/smartakartan3.0"
+    },
+    {
+     "url": "https://solr.apache.org/",
+     "repo_key": "solr.apache.org"
+    },
+    {
+     "url": "https://github.com/SonarSource/sonarqube/",
+     "repo_key": "github.com/sonarsource/sonarqube"
+    },
+    {
+     "url": "https://spring.io/projects/spring-boot",
+     "repo_key": "spring.io/projects/spring-boot"
+    },
+    {
+     "url": "https://strapi.io/",
+     "repo_key": "strapi.io"
+    },
+    {
+     "url": "https://supabase.com/",
+     "repo_key": "supabase.com"
+    },
+    {
+     "url": "https://www.superdoc.dev/",
+     "repo_key": "superdoc.dev"
+    },
+    {
+     "url": "https://taiga.io/",
+     "repo_key": "taiga.io"
+    },
+    {
+     "url": "https://ubuntu.com/",
+     "repo_key": "ubuntu.com"
+    },
+    {
+     "url": "https://github.com/varnishcache/varnish-cache",
+     "repo_key": "github.com/varnishcache/varnish-cache"
+    },
+    {
+     "url": "https://code.visualstudio.com",
+     "repo_key": "code.visualstudio.com"
+    },
+    {
+     "url": "https://vitejs.dev",
+     "repo_key": "vitejs.dev"
+    },
+    {
+     "url": "https://wso2.com/api-management",
+     "repo_key": "wso2.com/api-management"
+    },
+    {
+     "url": "https://wekan.github.io/",
+     "repo_key": "wekan.github.io"
+    },
+    {
+     "url": "https://js.wiki/",
+     "repo_key": "js.wiki"
+    },
+    {
+     "url": "https://wordpress.org",
+     "repo_key": "wordpress.org"
+    },
+    {
+     "url": "https://zensical.org/",
+     "repo_key": "zensical.org"
+    },
+    {
+     "url": "https://github.com/casualcore/casual",
+     "repo_key": "github.com/casualcore/casual"
+    },
+    {
+     "url": "https://github.com/clicon/clixon-pyapi",
+     "repo_key": "github.com/clicon/clixon-pyapi"
+    },
+    {
+     "url": "https://github.com/sunet/cnaas-nac",
+     "repo_key": "github.com/sunet/cnaas-nac"
+    },
+    {
+     "url": "https://github.com/sunet/drive-tests",
+     "repo_key": "github.com/sunet/drive-tests"
+    },
+    {
+     "url": "https://github.com/SUNET/eduid-backend",
+     "repo_key": "github.com/sunet/eduid-backend"
+    },
+    {
+     "url": "https://github.com/SUNET/eduid-front",
+     "repo_key": "github.com/sunet/eduid-front"
+    },
+    {
+     "url": "https://github.com/SUNET/edusign-app",
+     "repo_key": "github.com/sunet/edusign-app"
+    },
+    {
+     "url": "https://goose-docs.ai/",
+     "repo_key": "goose-docs.ai"
+    },
+    {
+     "url": "https://github.com/SUNET/hittade-server",
+     "repo_key": "github.com/sunet/hittade-server"
+    },
+    {
+     "url": "https://github.com/SUNET/nextcloud-imap_manager",
+     "repo_key": "github.com/sunet/nextcloud-imap_manager"
+    },
+    {
+     "url": "https://github.com/SUNET/nextcloud-integration_jupyterhub",
+     "repo_key": "github.com/sunet/nextcloud-integration_jupyterhub"
+    },
+    {
+     "url": "https://github.com/SUNET/nextcloud-integration_oidc",
+     "repo_key": "github.com/sunet/nextcloud-integration_oidc"
+    },
+    {
+     "url": "https://github.com/SUNET/invent",
+     "repo_key": "github.com/sunet/invent"
+    },
+    {
+     "url": "https://platform.sunet.se/SUNET/knot.nvim",
+     "repo_key": "platform.sunet.se/sunet/knot.nvim"
+    },
+    {
+     "url": "https://platform.sunet.se/SUNET/knotctl",
+     "repo_key": "platform.sunet.se/sunet/knotctl"
+    },
+    {
+     "url": "https://github.com/mostlygeek/llama-swap",
+     "repo_key": "github.com/mostlygeek/llama-swap"
+    },
+    {
+     "url": "https://github.com/ggml-org/llama.cpp",
+     "repo_key": "github.com/ggml-org/llama.cpp"
+    },
+    {
+     "url": "https://github.com/SUNET/nextcloud-mfazones",
+     "repo_key": "github.com/sunet/nextcloud-mfazones"
+    },
+    {
+     "url": "https://github.com/SUNET/multiverse.git",
+     "repo_key": "github.com/sunet/multiverse"
+    },
+    {
+     "url": "https://github.com/SUNET/nglue",
+     "repo_key": "github.com/sunet/nglue"
+    },
+    {
+     "url": "https://github.com/SUNET/oidfed_metadata_policy",
+     "repo_key": "github.com/sunet/oidfed_metadata_policy"
+    },
+    {
+     "url": "https://omp.sh",
+     "repo_key": "omp.sh"
+    },
+    {
+     "url": "https://pi.dev",
+     "repo_key": "pi.dev"
+    },
+    {
+     "url": "https://github.com/SUNET/puppet-sunet",
+     "repo_key": "github.com/sunet/puppet-sunet"
+    },
+    {
+     "url": "https://github.com/Luftfartsverket/reqstool-client",
+     "repo_key": "github.com/luftfartsverket/reqstool-client"
+    },
+    {
+     "url": "https://platform.sunet.se/Drive/shib_auth",
+     "repo_key": "platform.sunet.se/drive/shib_auth"
+    },
+    {
+     "url": "https://github.com/SUNET/nextcloud-stepupauth",
+     "repo_key": "github.com/sunet/nextcloud-stepupauth"
+    },
+    {
+     "url": "https://github.com/SUNET/sunet-auth-server",
+     "repo_key": "github.com/sunet/sunet-auth-server"
+    },
+    {
+     "url": "https://github.com/SUNET/tugpgp",
+     "repo_key": "github.com/sunet/tugpgp"
+    },
+    {
+     "url": "https://vllm.ai/",
+     "repo_key": "vllm.ai"
+    }
+   ],
+   "notes": []
+  },
+  "custom_other": {
+   "endpoints": [
+    "https://code.europa.eu/api/v4/projects/1328/repository/files/projects.json/raw?ref=main"
+   ],
+   "fetched": "2026-12-14",
+   "n": 37,
+   "urls": [
+    {
+     "url": "https://github.com/decidim/decidim",
+     "repo_key": "github.com/decidim/decidim"
+    },
+    {
+     "url": "https://github.com/waldur/waldur-docs",
+     "repo_key": "github.com/waldur/waldur-docs"
+    },
+    {
+     "url": "https://github.com/consuldemocracy/consuldemocracy",
+     "repo_key": "github.com/consuldemocracy/consuldemocracy"
+    },
+    {
+     "url": "https://gitlab.com/pleio/platform",
+     "repo_key": "gitlab.com/pleio/platform"
+    },
+    {
+     "url": "https://github.com/openfisca/openfisca-core",
+     "repo_key": "github.com/openfisca/openfisca-core"
+    },
+    {
+     "url": "https://github.com/markaspot/mark-a-spot",
+     "repo_key": "github.com/markaspot/mark-a-spot"
+    },
+    {
+     "url": "https://github.com/digitalfabrik/integreat-cms",
+     "repo_key": "github.com/digitalfabrik/integreat-cms"
+    },
+    {
+     "url": "https://github.com/buerokratt/Buerokratt-onboarding",
+     "repo_key": "github.com/buerokratt/buerokratt-onboarding"
+    },
+    {
+     "url": "https://github.com/belastingdienst/opr-paas",
+     "repo_key": "github.com/belastingdienst/opr-paas"
+    },
+    {
+     "url": "https://github.com/zabbix/zabbix",
+     "repo_key": "github.com/zabbix/zabbix"
+    },
+    {
+     "url": "https://github.com/CISOfy/lynis",
+     "repo_key": "github.com/cisofy/lynis"
+    },
+    {
+     "url": "https://github.com/bunkerity/bunkerweb",
+     "repo_key": "github.com/bunkerity/bunkerweb"
+    },
+    {
+     "url": "https://github.com/VSSA-AtvirasKodas-LT/LT_AI-NER",
+     "repo_key": "github.com/vssa-atviraskodas-lt/lt_ai-ner"
+    },
+    {
+     "url": "https://github.com/opentripplanner/OpenTripPlanner",
+     "repo_key": "github.com/opentripplanner/opentripplanner"
+    },
+    {
+     "url": "https://github.com/Icinga/icinga2",
+     "repo_key": "github.com/icinga/icinga2"
+    },
+    {
+     "url": "https://github.com/HSLdevcom/digitransit-ui",
+     "repo_key": "github.com/hsldevcom/digitransit-ui"
+    },
+    {
+     "url": "https://github.com/HSLdevcom/digitransit-virtualmonitor",
+     "repo_key": "github.com/hsldevcom/digitransit-virtualmonitor"
+    },
+    {
+     "url": "https://github.com/Evolveum/midpoint",
+     "repo_key": "github.com/evolveum/midpoint"
+    },
+    {
+     "url": "https://github.com/Intermesh/groupoffice",
+     "repo_key": "github.com/intermesh/groupoffice"
+    },
+    {
+     "url": "https://github.com/valtimo-platform/valtimo",
+     "repo_key": "github.com/valtimo-platform/valtimo"
+    },
+    {
+     "url": "https://github.com/ems-project/elasticms",
+     "repo_key": "github.com/ems-project/elasticms"
+    },
+    {
+     "url": "https://github.com/netxms/netxms",
+     "repo_key": "github.com/netxms/netxms"
+    },
+    {
+     "url": "https://github.com/mastodon/mastodon",
+     "repo_key": "github.com/mastodon/mastodon"
+    },
+    {
+     "url": "https://github.com/frankframework/frankframework",
+     "repo_key": "github.com/frankframework/frankframework"
+    },
+    {
+     "url": "https://github.com/librenms/librenms",
+     "repo_key": "github.com/librenms/librenms"
+    },
+    {
+     "url": "https://codeberg.org/LiberaForms/server",
+     "repo_key": "codeberg.org/liberaforms/server"
+    },
+    {
+     "url": "https://github.com/intuitem/ciso-assistant-community",
+     "repo_key": "github.com/intuitem/ciso-assistant-community"
+    },
+    {
+     "url": "https://github.com/letspeppol/letspeppol",
+     "repo_key": "github.com/letspeppol/letspeppol"
+    },
+    {
+     "url": "https://github.com/openbao/openbao",
+     "repo_key": "github.com/openbao/openbao"
+    },
+    {
+     "url": "https://github.com/apache/syncope",
+     "repo_key": "github.com/apache/syncope"
+    },
+    {
+     "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki",
+     "repo_key": "github.com/semanticmediawiki/semanticmediawiki"
+    },
+    {
+     "url": "https://github.com/WrenSecurity/wrenidm",
+     "repo_key": "github.com/wrensecurity/wrenidm"
+    },
+    {
+     "url": "https://github.com/WrenSecurity/wrenam",
+     "repo_key": "github.com/wrensecurity/wrenam"
+    },
+    {
+     "url": "https://github.com/WrenSecurity/wrends",
+     "repo_key": "github.com/wrensecurity/wrends"
+    },
+    {
+     "url": "https://github.com/WrenSecurity/wrenig",
+     "repo_key": "github.com/wrensecurity/wrenig"
+    },
+    {
+     "url": "https://github.com/cBioPortal/cbioportal",
+     "repo_key": "github.com/cbioportal/cbioportal"
+    },
+    {
+     "url": "https://github.com/tauri-apps/tauri",
+     "repo_key": "github.com/tauri-apps/tauri"
+    }
+   ],
+   "notes": []
+  },
+  "developers_italia": {
+   "endpoints": [
+    "https://api.developers.italia.it/v1/software?page[size]=100&all=false"
+   ],
+   "fetched": "2026-12-14",
+   "n": 614,
+   "urls": [
+    {
+     "url": "https://riuso.comune.salerno.it/root/simel_2.git",
+     "repo_key": "riuso.comune.salerno.it/root/simel_2"
+    },
+    {
+     "url": "https://gitlab.fuss.bz.it/fuss/fuss-metadata.git",
+     "repo_key": "gitlab.fuss.bz.it/fuss/fuss-metadata"
+    },
+    {
+     "url": "https://gitlab.consiglio.puglia.it/root/didoc4.git",
+     "repo_key": "gitlab.consiglio.puglia.it/root/didoc4"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/innovapuglia/c4s/C4S.git",
+     "repo_key": "oros-git.regione.puglia.it/innovapuglia/c4s/c4s"
+    },
+    {
+     "url": "https://invent.kde.org/education/gcompris.git",
+     "repo_key": "invent.kde.org/education/gcompris"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/bilancio/corolla.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/bilancio/corolla"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/sportello-paesaggio.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/aet/sportello-paesaggio"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/sportello-ambiente.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/aet/sportello-ambiente"
+    },
+    {
+     "url": "https://gitlab.com/madbob/spunta.git",
+     "repo_key": "gitlab.com/madbob/spunta"
+    },
+    {
+     "url": "https://bitbucket.org/art-uniroma2/semantic-turkey.git",
+     "repo_key": "bitbucket.org/art-uniroma2/semantic-turkey"
+    },
+    {
+     "url": "https://gitlab.paadvice.com/opensource/smartmonit.git",
+     "repo_key": "gitlab.paadvice.com/opensource/smartmonit"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/conam/contenzioso-amministrativo.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/conam/contenzioso-amministrativo"
+    },
+    {
+     "url": "https://gitlab.com/opencontent/openagenda-translate.git",
+     "repo_key": "gitlab.com/opencontent/openagenda-translate"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/area-personale/pitre-soap-proxy.git",
+     "repo_key": "gitlab.com/opencity-labs/area-personale/pitre-soap-proxy"
+    },
+    {
+     "url": "https://bitbucket.org/art-uniroma2/vocbench3.git",
+     "repo_key": "bitbucket.org/art-uniroma2/vocbench3"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/bdi/banca-dati-innovazione.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/bdi/banca-dati-innovazione"
+    },
+    {
+     "url": "https://gitlab.com/comunedicagliari/componentiportale.git",
+     "repo_key": "gitlab.com/comunedicagliari/componentiportale"
+    },
+    {
+     "url": "https://bitbucket.org/Comune_Venezia/w7-documentation.git",
+     "repo_key": "bitbucket.org/comune_venezia/w7-documentation"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/area-personale/core.git",
+     "repo_key": "gitlab.com/opencity-labs/area-personale/core"
+    },
+    {
+     "url": "https://github.com/Truelite/python-a38.git",
+     "repo_key": "github.com/truelite/python-a38"
+    },
+    {
+     "url": "https://github.com/dxc-technology/DXC-Industrialized-AI-Starter.git",
+     "repo_key": "github.com/dxc-technology/dxc-industrialized-ai-starter"
+    },
+    {
+     "url": "https://github.com/biagioT/java-pec-parser.git",
+     "repo_key": "github.com/biagiot/java-pec-parser"
+    },
+    {
+     "url": "https://github.com/openwisp/openwisp-controller.git",
+     "repo_key": "github.com/openwisp/openwisp-controller"
+    },
+    {
+     "url": "https://github.com/kokorin/Jaffree.git",
+     "repo_key": "github.com/kokorin/jaffree"
+    },
+    {
+     "url": "https://github.com/dej611/spid-react-button.git",
+     "repo_key": "github.com/dej611/spid-react-button"
+    },
+    {
+     "url": "https://github.com/italia/design-scuole-wordpress-theme.git",
+     "repo_key": "github.com/italia/design-scuole-wordpress-theme"
+    },
+    {
+     "url": "https://github.com/Amsterdam/signals-frontend.git",
+     "repo_key": "github.com/amsterdam/signals-frontend"
+    },
+    {
+     "url": "https://github.com/seedoo/seedoo-core.git",
+     "repo_key": "github.com/seedoo/seedoo-core"
+    },
+    {
+     "url": "https://github.com/link-it/govpay.git",
+     "repo_key": "github.com/link-it/govpay"
+    },
+    {
+     "url": "https://github.com/EliaPiccoli/HLT-Project.git",
+     "repo_key": "github.com/eliapiccoli/hlt-project"
+    },
+    {
+     "url": "https://github.com/WikiToLearn/WikiToLearn.git",
+     "repo_key": "github.com/wikitolearn/wikitolearn"
+    },
+    {
+     "url": "https://github.com/piersoft/trasportilecceeu.git",
+     "repo_key": "github.com/piersoft/trasportilecceeu"
+    },
+    {
+     "url": "https://github.com/VTECRM/vtenext.git",
+     "repo_key": "github.com/vtecrm/vtenext"
+    },
+    {
+     "url": "https://github.com/pgiacomo69/Xades.NetCore.git",
+     "repo_key": "github.com/pgiacomo69/xades.netcore"
+    },
+    {
+     "url": "https://github.com/stfbk/tlsassistant.git",
+     "repo_key": "github.com/stfbk/tlsassistant"
+    },
+    {
+     "url": "https://github.com/alessiolombardo/RiscossioneConverter.git",
+     "repo_key": "github.com/alessiolombardo/riscossioneconverter"
+    },
+    {
+     "url": "https://github.com/tdf/libreoffice-metadata.git",
+     "repo_key": "github.com/tdf/libreoffice-metadata"
+    },
+    {
+     "url": "https://github.com/globaleaks/globaleaks-whistleblowing-software.git",
+     "repo_key": "github.com/globaleaks/globaleaks-whistleblowing-software"
+    },
+    {
+     "url": "https://github.com/ghtmtt/DataPlotly.git",
+     "repo_key": "github.com/ghtmtt/dataplotly"
+    },
+    {
+     "url": "https://github.com/opengisch/QField.git",
+     "repo_key": "github.com/opengisch/qfield"
+    },
+    {
+     "url": "https://github.com/torakiki/pdfsam.git",
+     "repo_key": "github.com/torakiki/pdfsam"
+    },
+    {
+     "url": "https://github.com/OPSILab/Idra.git",
+     "repo_key": "github.com/opsilab/idra"
+    },
+    {
+     "url": "https://github.com/cmdrc/gasplanet.git",
+     "repo_key": "github.com/cmdrc/gasplanet"
+    },
+    {
+     "url": "https://github.com/Consiglio-Regionale-della-Lombardia/GEA.git",
+     "repo_key": "github.com/consiglio-regionale-della-lombardia/gea"
+    },
+    {
+     "url": "https://github.com/italia/18app.git",
+     "repo_key": "github.com/italia/18app"
+    },
+    {
+     "url": "https://github.com/ComuneDiFerrara/portale-istituzionale.git",
+     "repo_key": "github.com/comunediferrara/portale-istituzionale"
+    },
+    {
+     "url": "https://github.com/KnowageLabs/Knowage-Server.git",
+     "repo_key": "github.com/knowagelabs/knowage-server"
+    },
+    {
+     "url": "https://github.com/ilGhera/wc-18app.git",
+     "repo_key": "github.com/ilghera/wc-18app"
+    },
+    {
+     "url": "https://github.com/RegioneDelVeneto/mystandard.git",
+     "repo_key": "github.com/regionedelveneto/mystandard"
+    },
+    {
+     "url": "https://github.com/ComunediBiella/Pdf-Mapper.git",
+     "repo_key": "github.com/comunedibiella/pdf-mapper"
+    },
+    {
+     "url": "https://github.com/MATTM-VA/PORTALE_VA.git",
+     "repo_key": "github.com/mattm-va/portale_va"
+    },
+    {
+     "url": "https://github.com/ilGhera/wc-carta-docente.git",
+     "repo_key": "github.com/ilghera/wc-carta-docente"
+    },
+    {
+     "url": "https://github.com/UnioneMontanaCatriaNerone/PROMA.git",
+     "repo_key": "github.com/unionemontanacatrianerone/proma"
+    },
+    {
+     "url": "https://github.com/ComuneDiMessina/DiGiPro.git",
+     "repo_key": "github.com/comunedimessina/digipro"
+    },
+    {
+     "url": "https://github.com/ComuneDiRivoli/parlaConIO.git",
+     "repo_key": "github.com/comunedirivoli/parlaconio"
+    },
+    {
+     "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-SICLA.git",
+     "repo_key": "github.com/cittametropolitanavenezia/desk-kitriuso-sicla"
+    },
+    {
+     "url": "https://github.com/consorzioit/io_messaging.git",
+     "repo_key": "github.com/consorzioit/io_messaging"
+    },
+    {
+     "url": "https://github.com/dipartimentofunzionepubblica/partecipa.git",
+     "repo_key": "github.com/dipartimentofunzionepubblica/partecipa"
+    },
+    {
+     "url": "https://github.com/provinciadicremona/AVCP-Xml.git",
+     "repo_key": "github.com/provinciadicremona/avcp-xml"
+    },
+    {
+     "url": "https://github.com/iisgiua/giuaschool.git",
+     "repo_key": "github.com/iisgiua/giuaschool"
+    },
+    {
+     "url": "https://github.com/Libero-Consorzio-Comunale-di-Agrigento/Suite-Integra.git",
+     "repo_key": "github.com/libero-consorzio-comunale-di-agrigento/suite-integra"
+    },
+    {
+     "url": "https://github.com/atsmilano/Controllo-di-gestione.git",
+     "repo_key": "github.com/atsmilano/controllo-di-gestione"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/emergenze-pcge.git",
+     "repo_key": "github.com/comunedigenova/emergenze-pcge"
+    },
+    {
+     "url": "https://github.com/link-it/govway.git",
+     "repo_key": "github.com/link-it/govway"
+    },
+    {
+     "url": "https://github.com/DXC-Technology-Italy/batman.git",
+     "repo_key": "github.com/dxc-technology-italy/batman"
+    },
+    {
+     "url": "https://github.com/ScuolaNormaleSuperiore/wp-pagopa-gateway-cineca.git",
+     "repo_key": "github.com/scuolanormalesuperiore/wp-pagopa-gateway-cineca"
+    },
+    {
+     "url": "https://github.com/RegioneDelVeneto/myextranet.git",
+     "repo_key": "github.com/regionedelveneto/myextranet"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/SistemaInformativoContabile.git",
+     "repo_key": "github.com/regionebasilicata/sistemainformativocontabile"
+    },
+    {
+     "url": "https://github.com/ARPA-VdA/opas.git",
+     "repo_key": "github.com/arpa-vda/opas"
+    },
+    {
+     "url": "https://github.com/Consiglio-Regionale-della-Lombardia/GeCo.git",
+     "repo_key": "github.com/consiglio-regionale-della-lombardia/geco"
+    },
+    {
+     "url": "https://github.com/Liguria-Digitale/Protocollo-e-Documentale.git",
+     "repo_key": "github.com/liguria-digitale/protocollo-e-documentale"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/SistemaInformaticoConsolidamento.git",
+     "repo_key": "github.com/regionebasilicata/sistemainformaticoconsolidamento"
+    },
+    {
+     "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-SIGEO.git",
+     "repo_key": "github.com/cittametropolitanavenezia/desk-kitriuso-sigeo"
+    },
+    {
+     "url": "https://github.com/Nivola/nivola.git",
+     "repo_key": "github.com/nivola/nivola"
+    },
+    {
+     "url": "https://github.com/sissaschool/xmlschema.git",
+     "repo_key": "github.com/sissaschool/xmlschema"
+    },
+    {
+     "url": "https://github.com/comune-torino/iscritto.git",
+     "repo_key": "github.com/comune-torino/iscritto"
+    },
+    {
+     "url": "https://github.com/AgID/pat.git",
+     "repo_key": "github.com/agid/pat"
+    },
+    {
+     "url": "https://github.com/DXC-Technology-Italy/softwareregistry.git",
+     "repo_key": "github.com/dxc-technology-italy/softwareregistry"
+    },
+    {
+     "url": "https://github.com/comunedibari/payflowpa.git",
+     "repo_key": "github.com/comunedibari/payflowpa"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/wgt-frontend.git",
+     "repo_key": "github.com/provinciaautonomatrento/wgt-frontend"
+    },
+    {
+     "url": "https://github.com/comunedibari/ADOC2_AVMTB.git",
+     "repo_key": "github.com/comunedibari/adoc2_avmtb"
+    },
+    {
+     "url": "https://github.com/regione-marche/Intermedia.git",
+     "repo_key": "github.com/regione-marche/intermedia"
+    },
+    {
+     "url": "https://github.com/RegioneLazioPC/websor-riuso.git",
+     "repo_key": "github.com/regionelaziopc/websor-riuso"
+    },
+    {
+     "url": "https://github.com/vvfosprojects/sovvf.git",
+     "repo_key": "github.com/vvfosprojects/sovvf"
+    },
+    {
+     "url": "https://github.com/RegioneER/RerUserDates.git",
+     "repo_key": "github.com/regioneer/reruserdates"
+    },
+    {
+     "url": "https://github.com/RegioneLombardia/LombardiaInforma.git",
+     "repo_key": "github.com/regionelombardia/lombardiainforma"
+    },
+    {
+     "url": "https://github.com/Consiglio-Regionale-della-Lombardia/PEM.git",
+     "repo_key": "github.com/consiglio-regionale-della-lombardia/pem"
+    },
+    {
+     "url": "https://github.com/aziendazero/Siavr.git",
+     "repo_key": "github.com/aziendazero/siavr"
+    },
+    {
+     "url": "https://github.com/CittaMetropolitanaVenezia/DeSK-KitRiuso-APPDSS.git",
+     "repo_key": "github.com/cittametropolitanavenezia/desk-kitriuso-appdss"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.bandi.git",
+     "repo_key": "github.com/regioneer/rer.bandi"
+    },
+    {
+     "url": "https://github.com/ASL2-Liguria/onesys.git",
+     "repo_key": "github.com/asl2-liguria/onesys"
+    },
+    {
+     "url": "https://github.com/sissaschool/elementpath.git",
+     "repo_key": "github.com/sissaschool/elementpath"
+    },
+    {
+     "url": "https://github.com/CittaMetropolitanaVenezia/WebMappVenezia.git",
+     "repo_key": "github.com/cittametropolitanavenezia/webmappvenezia"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/SPRINT-IFE.git",
+     "repo_key": "github.com/comunetrento/sprint-ife"
+    },
+    {
+     "url": "https://github.com/regione-marche/praticheUSR-cittadini.git",
+     "repo_key": "github.com/regione-marche/praticheusr-cittadini"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/ProvvedimentiAmministrativi.git",
+     "repo_key": "github.com/regionebasilicata/provvedimentiamministrativi"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.sitesearch.git",
+     "repo_key": "github.com/regioneer/rer.sitesearch"
+    },
+    {
+     "url": "https://github.com/comunedibari/lamiacitta.git",
+     "repo_key": "github.com/comunedibari/lamiacitta"
+    },
+    {
+     "url": "https://github.com/vvfosprojects/vvfgeofleet.git",
+     "repo_key": "github.com/vvfosprojects/vvfgeofleet"
+    },
+    {
+     "url": "https://github.com/aziendazero/Screening.git",
+     "repo_key": "github.com/aziendazero/screening"
+    },
+    {
+     "url": "https://github.com/SITA-RegionePiemonte/CSIAtlante.git",
+     "repo_key": "github.com/sita-regionepiemonte/csiatlante"
+    },
+    {
+     "url": "https://github.com/MDSLab/s4t-lightning-rod.git",
+     "repo_key": "github.com/mdslab/s4t-lightning-rod"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/SPRINT-aac.git",
+     "repo_key": "github.com/comunetrento/sprint-aac"
+    },
+    {
+     "url": "https://github.com/regione-marche/SIRTE.git",
+     "repo_key": "github.com/regione-marche/sirte"
+    },
+    {
+     "url": "https://github.com/ARPA-SIMC/dballe.git",
+     "repo_key": "github.com/arpa-simc/dballe"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.portlet.advanced_static.git",
+     "repo_key": "github.com/regioneer/rer.portlet.advanced_static"
+    },
+    {
+     "url": "https://github.com/regione-marche/meetpad-public.git",
+     "repo_key": "github.com/regione-marche/meetpad-public"
+    },
+    {
+     "url": "https://github.com/MDSLab/s4t-iotronic-standalone.git",
+     "repo_key": "github.com/mdslab/s4t-iotronic-standalone"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/SPRINT-Strumenti-di-semplificazione.git",
+     "repo_key": "github.com/comunetrento/sprint-strumenti-di-semplificazione"
+    },
+    {
+     "url": "https://github.com/comunedibari/osapulie.git",
+     "repo_key": "github.com/comunedibari/osapulie"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/sepaweb.git",
+     "repo_key": "github.com/comune-milano/sepaweb"
+    },
+    {
+     "url": "https://github.com/SITA-RegionePiemonte/CSIAtlanteWI.git",
+     "repo_key": "github.com/sita-regionepiemonte/csiatlantewi"
+    },
+    {
+     "url": "https://github.com/regione-marche/CURMIT.git",
+     "repo_key": "github.com/regione-marche/curmit"
+    },
+    {
+     "url": "https://github.com/ComuneBologna/MappaLavoriStradali.git",
+     "repo_key": "github.com/comunebologna/mappalavoristradali"
+    },
+    {
+     "url": "https://github.com/ministero-salute/it-dgc-verificaC19-android.git",
+     "repo_key": "github.com/ministero-salute/it-dgc-verificac19-android"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/PITre.git",
+     "repo_key": "github.com/provinciaautonomatrento/pitre"
+    },
+    {
+     "url": "https://github.com/INRIM/api-ugov-persona-fisica.git",
+     "repo_key": "github.com/inrim/api-ugov-persona-fisica"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/geoworks-mi.git",
+     "repo_key": "github.com/comune-milano/geoworks-mi"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/Catalogo-dei-servizi.git",
+     "repo_key": "github.com/comunetrento/catalogo-dei-servizi"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.cookieconsent.git",
+     "repo_key": "github.com/regioneer/rer.cookieconsent"
+    },
+    {
+     "url": "https://github.com/INGV/fdsnws-fetcher.git",
+     "repo_key": "github.com/ingv/fdsnws-fetcher"
+    },
+    {
+     "url": "https://github.com/uniurbit/UniSD.git",
+     "repo_key": "github.com/uniurbit/unisd"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-WSAppalti.git",
+     "repo_key": "github.com/regione-marche/e-procurement-wsappalti"
+    },
+    {
+     "url": "https://github.com/ministero-salute/it-dgc-verificaC19-ios.git",
+     "repo_key": "github.com/ministero-salute/it-dgc-verificac19-ios"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/pyWSArchiPRO.git",
+     "repo_key": "github.com/universitadellacalabria/pywsarchipro"
+    },
+    {
+     "url": "https://github.com/yucca-sdp/yucca-sdp.git",
+     "repo_key": "github.com/yucca-sdp/yucca-sdp"
+    },
+    {
+     "url": "https://github.com/Azienda-USL-di-Bologna/babel.git",
+     "repo_key": "github.com/azienda-usl-di-bologna/babel"
+    },
+    {
+     "url": "https://github.com/INRIM/inrim-forms-demo.git",
+     "repo_key": "github.com/inrim/inrim-forms-demo"
+    },
+    {
+     "url": "https://github.com/comune-torino/alexacert.git",
+     "repo_key": "github.com/comune-torino/alexacert"
+    },
+    {
+     "url": "https://github.com/comunedibari/SIT.git",
+     "repo_key": "github.com/comunedibari/sit"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/CPD-Collaborative-Procedure-Design.git",
+     "repo_key": "github.com/comunetrento/cpd-collaborative-procedure-design"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.news.git",
+     "repo_key": "github.com/regioneer/rer.news"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/ModelloDigitalizzazione.git",
+     "repo_key": "github.com/comune-milano/modellodigitalizzazione"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/PEO.git",
+     "repo_key": "github.com/universitadellacalabria/peo"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/cool-jconon.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-WSBandiEsitiAvvisi.git",
+     "repo_key": "github.com/regione-marche/e-procurement-wsbandiesitiavvisi"
+    },
+    {
+     "url": "https://github.com/comunedibari/cruscotto_geospaziale.git",
+     "repo_key": "github.com/comunedibari/cruscotto_geospaziale"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/Sportello-telematico-Validator-devel.git",
+     "repo_key": "github.com/comunetrento/sportello-telematico-validator-devel"
+    },
+    {
+     "url": "https://github.com/ComuneTrento/Area-personale.git",
+     "repo_key": "github.com/comunetrento/area-personale"
+    },
+    {
+     "url": "https://github.com/ministero-salute/dcc-utils.git",
+     "repo_key": "github.com/ministero-salute/dcc-utils"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-WSDM.git",
+     "repo_key": "github.com/regione-marche/e-procurement-wsdm"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.newsletter.git",
+     "repo_key": "github.com/regioneer/rer.newsletter"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-GeneWeb.git",
+     "repo_key": "github.com/regione-marche/e-procurement-geneweb"
+    },
+    {
+     "url": "https://github.com/ComuneFI/BiCoreTemplate.git",
+     "repo_key": "github.com/comunefi/bicoretemplate"
+    },
+    {
+     "url": "https://github.com/ministero-salute/it-dgc-verificac19-sdk-android.git",
+     "repo_key": "github.com/ministero-salute/it-dgc-verificac19-sdk-android"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.externalnews.git",
+     "repo_key": "github.com/regioneer/rer.externalnews"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/django-ldap-academia-ou-manager.git",
+     "repo_key": "github.com/universitadellacalabria/django-ldap-academia-ou-manager"
+    },
+    {
+     "url": "https://github.com/INGV/hyp2000-ws.git",
+     "repo_key": "github.com/ingv/hyp2000-ws"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.pubblicazioni.git",
+     "repo_key": "github.com/regioneer/rer.pubblicazioni"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-WSCompositore.git",
+     "repo_key": "github.com/regione-marche/e-procurement-wscompositore"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-DBScheduler.git",
+     "repo_key": "github.com/regione-marche/e-procurement-dbscheduler"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/design-django-theme.git",
+     "repo_key": "github.com/universitadellacalabria/design-django-theme"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-Appalti.git",
+     "repo_key": "github.com/regione-marche/e-procurement-appalti"
+    },
+    {
+     "url": "https://github.com/ComuneFI/divo.git",
+     "repo_key": "github.com/comunefi/divo"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.chatbot.client.git",
+     "repo_key": "github.com/regioneer/rer.chatbot.client"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.solrpush.git",
+     "repo_key": "github.com/regioneer/rer.solrpush"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-BANDEU.git",
+     "repo_key": "github.com/regione-marche/e-procurement-bandeu"
+    },
+    {
+     "url": "https://github.com/AgID/wai-portal.git",
+     "repo_key": "github.com/agid/wai-portal"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-VigilanzaComunicazioni.git",
+     "repo_key": "github.com/regione-marche/e-procurement-vigilanzacomunicazioni"
+    },
+    {
+     "url": "https://github.com/INRIM/service-app.git",
+     "repo_key": "github.com/inrim/service-app"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.newsletterdispatcher.flask.git",
+     "repo_key": "github.com/regioneer/rer.newsletterdispatcher.flask"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/uniAuth.git",
+     "repo_key": "github.com/universitadellacalabria/uniauth"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/sigla-main.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/sigla-main"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-WS2Vigilanza.git",
+     "repo_key": "github.com/regione-marche/e-procurement-ws2vigilanza"
+    },
+    {
+     "url": "https://github.com/vvfosprojects/miPiace.git",
+     "repo_key": "github.com/vvfosprojects/mipiace"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/deleghe.git",
+     "repo_key": "github.com/regione-piemonte/deleghe"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.newsletterplugin.flask.git",
+     "repo_key": "github.com/regioneer/rer.newsletterplugin.flask"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/info-manager.git",
+     "repo_key": "github.com/universitadellacalabria/info-manager"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/unicalDiscoveryService.git",
+     "repo_key": "github.com/universitadellacalabria/unicaldiscoveryservice"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-appalti-rest.git",
+     "repo_key": "github.com/regione-marche/e-procurement-appalti-rest"
+    },
+    {
+     "url": "https://github.com/isprambiente/medplan.git",
+     "repo_key": "github.com/isprambiente/medplan"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/tassaauto.git",
+     "repo_key": "github.com/regione-piemonte/tassaauto"
+    },
+    {
+     "url": "https://github.com/RegioneER/RerIntranetSubnetwork.git",
+     "repo_key": "github.com/regioneer/rerintranetsubnetwork"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-BAND.git",
+     "repo_key": "github.com/regione-marche/e-procurement-band"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/decsira.git",
+     "repo_key": "github.com/regione-piemonte/decsira"
+    },
+    {
+     "url": "https://github.com/INGV/qml-validator.git",
+     "repo_key": "github.com/ingv/qml-validator"
+    },
+    {
+     "url": "https://github.com/RegioneER/portodimare-gair.git",
+     "repo_key": "github.com/regioneer/portodimare-gair"
+    },
+    {
+     "url": "https://github.com/INGV/shakemap4-web.git",
+     "repo_key": "github.com/ingv/shakemap4-web"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/sprint-flows.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/sprint-flows"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sigas.git",
+     "repo_key": "github.com/regione-piemonte/sigas"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/gescovid19.git",
+     "repo_key": "github.com/regione-piemonte/gescovid19"
+    },
+    {
+     "url": "https://github.com/vvfosprojects/atb.git",
+     "repo_key": "github.com/vvfosprojects/atb"
+    },
+    {
+     "url": "https://github.com/INGV/seismictools.git",
+     "repo_key": "github.com/ingv/seismictools"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-Pubblicazioni.git",
+     "repo_key": "github.com/regione-marche/e-procurement-pubblicazioni"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/design-shibboleth-idp-theme.git",
+     "repo_key": "github.com/universitadellacalabria/design-shibboleth-idp-theme"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/design-unical-shibboleth-idp-theme.git",
+     "repo_key": "github.com/universitadellacalabria/design-unical-shibboleth-idp-theme"
+    },
+    {
+     "url": "https://github.com/regione-marche/prog-servizi.git",
+     "repo_key": "github.com/regione-marche/prog-servizi"
+    },
+    {
+     "url": "https://github.com/RegioneER/MAppER.git",
+     "repo_key": "github.com/regioneer/mapper"
+    },
+    {
+     "url": "https://github.com/INGV/qml2hypo71phs.git",
+     "repo_key": "github.com/ingv/qml2hypo71phs"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/STI.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/sti"
+    },
+    {
+     "url": "https://github.com/INGV/qml2nllphs.git",
+     "repo_key": "github.com/ingv/qml2nllphs"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/telefonia-mobile.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/telefonia-mobile"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/findom.git",
+     "repo_key": "github.com/regione-piemonte/findom"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/parco-auto.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/parco-auto"
+    },
+    {
+     "url": "https://github.com/INGV/qml2extendedtext.git",
+     "repo_key": "github.com/ingv/qml2extendedtext"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/portrilev.git",
+     "repo_key": "github.com/regione-piemonte/portrilev"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/Django-MDQ.git",
+     "repo_key": "github.com/universitadellacalabria/django-mdq"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/django-freeradius-manager.git",
+     "repo_key": "github.com/universitadellacalabria/django-freeradius-manager"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/django-delivery.git",
+     "repo_key": "github.com/universitadellacalabria/django-delivery"
+    },
+    {
+     "url": "https://github.com/AgID/rndt-joomla-template.git",
+     "repo_key": "github.com/agid/rndt-joomla-template"
+    },
+    {
+     "url": "https://github.com/AgID/rndt-geoviewer.git",
+     "repo_key": "github.com/agid/rndt-geoviewer"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/unicms-template-italia.git",
+     "repo_key": "github.com/universitadellacalabria/unicms-template-italia"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/urlShortener.git",
+     "repo_key": "github.com/universitadellacalabria/urlshortener"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/unicms-template-unical.git",
+     "repo_key": "github.com/universitadellacalabria/unicms-template-unical"
+    },
+    {
+     "url": "https://github.com/AgID/rndt-catalogue.git",
+     "repo_key": "github.com/agid/rndt-catalogue"
+    },
+    {
+     "url": "https://github.com/csipiemonte/machi.git",
+     "repo_key": "github.com/csipiemonte/machi"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/epas.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/epas"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sicee.git",
+     "repo_key": "github.com/regione-piemonte/sicee"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/pyWSTitulus.git",
+     "repo_key": "github.com/universitadellacalabria/pywstitulus"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/unicms-unical-storage-handler.git",
+     "repo_key": "github.com/universitadellacalabria/unicms-unical-storage-handler"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/unicms-editorial-board.git",
+     "repo_key": "github.com/universitadellacalabria/unicms-editorial-board"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/uniCMS.git",
+     "repo_key": "github.com/universitadellacalabria/unicms"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sigit.git",
+     "repo_key": "github.com/regione-piemonte/sigit"
+    },
+    {
+     "url": "https://github.com/csipiemonte/vide.git",
+     "repo_key": "github.com/csipiemonte/vide"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/Satosa-Saml2Spid.git",
+     "repo_key": "github.com/universitadellacalabria/satosa-saml2spid"
+    },
+    {
+     "url": "https://github.com/AgID/rndt-md-converter.git",
+     "repo_key": "github.com/agid/rndt-md-converter"
+    },
+    {
+     "url": "https://github.com/csipiemonte/carpool.git",
+     "repo_key": "github.com/csipiemonte/carpool"
+    },
+    {
+     "url": "https://github.com/ARPA-SIMC/portale-allerta-meteo.git",
+     "repo_key": "github.com/arpa-simc/portale-allerta-meteo"
+    },
+    {
+     "url": "https://github.com/AgID/ccros-valcomp.git",
+     "repo_key": "github.com/agid/ccros-valcomp"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/SATOSA-oidcop.git",
+     "repo_key": "github.com/universitadellacalabria/satosa-oidcop"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/agrichim.git",
+     "repo_key": "github.com/regione-piemonte/agrichim"
+    },
+    {
+     "url": "https://github.com/Arpae-it/get5p.git",
+     "repo_key": "github.com/arpae-it/get5p"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/moti.git",
+     "repo_key": "github.com/regione-piemonte/moti"
+    },
+    {
+     "url": "https://github.com/csipiemonte/notify.git",
+     "repo_key": "github.com/csipiemonte/notify"
+    },
+    {
+     "url": "https://github.com/AgID/rndt-geodcat-ap-api.git",
+     "repo_key": "github.com/agid/rndt-geodcat-ap-api"
+    },
+    {
+     "url": "https://github.com/csipiemonte/unlockpa.git",
+     "repo_key": "github.com/csipiemonte/unlockpa"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/conam.git",
+     "repo_key": "github.com/regione-piemonte/conam"
+    },
+    {
+     "url": "https://github.com/Arpae-it/qrcode.git",
+     "repo_key": "github.com/arpae-it/qrcode"
+    },
+    {
+     "url": "https://github.com/Arpae-it/windrose.git",
+     "repo_key": "github.com/arpae-it/windrose"
+    },
+    {
+     "url": "https://github.com/Arpae-it/Rshortener.git",
+     "repo_key": "github.com/arpae-it/rshortener"
+    },
+    {
+     "url": "https://github.com/Arpae-it/rpdf.git",
+     "repo_key": "github.com/arpae-it/rpdf"
+    },
+    {
+     "url": "https://github.com/Arpae-it/mappatore.git",
+     "repo_key": "github.com/arpae-it/mappatore"
+    },
+    {
+     "url": "https://github.com/csipiemonte/Taylor.git",
+     "repo_key": "github.com/csipiemonte/taylor"
+    },
+    {
+     "url": "https://github.com/Arpae-it/erg5-eraclito.git",
+     "repo_key": "github.com/arpae-it/erg5-eraclito"
+    },
+    {
+     "url": "https://github.com/Arpae-it/Rmdbvis.git",
+     "repo_key": "github.com/arpae-it/rmdbvis"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/pslp.git",
+     "repo_key": "github.com/regione-piemonte/pslp"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-backend.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-backend"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/taif.git",
+     "repo_key": "github.com/regione-piemonte/taif"
+    },
+    {
+     "url": "https://github.com/Arpae-it/groot.git",
+     "repo_key": "github.com/arpae-it/groot"
+    },
+    {
+     "url": "https://github.com/Arpae-it/mapmulti.git",
+     "repo_key": "github.com/arpae-it/mapmulti"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-frontend.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-frontend"
+    },
+    {
+     "url": "https://github.com/Arpae-it/griberg.git",
+     "repo_key": "github.com/arpae-it/griberg"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/botsan.git",
+     "repo_key": "github.com/regione-piemonte/botsan"
+    },
+    {
+     "url": "https://github.com/unica-open/contabilia.git",
+     "repo_key": "github.com/unica-open/contabilia"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/airstation.git",
+     "repo_key": "github.com/regione-piemonte/airstation"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/gfu.git",
+     "repo_key": "github.com/regione-piemonte/gfu"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/apisan.git",
+     "repo_key": "github.com/regione-piemonte/apisan"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/prodis.git",
+     "repo_key": "github.com/regione-piemonte/prodis"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/lcce.git",
+     "repo_key": "github.com/regione-piemonte/lcce"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/imr-fse.git",
+     "repo_key": "github.com/regione-piemonte/imr-fse"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/aircentral.git",
+     "repo_key": "github.com/regione-piemonte/aircentral"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/CABE.git",
+     "repo_key": "github.com/regione-piemonte/cabe"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/fonti-fse.git",
+     "repo_key": "github.com/regione-piemonte/fonti-fse"
+    },
+    {
+     "url": "https://github.com/pagopa/io-app.git",
+     "repo_key": "github.com/pagopa/io-app"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/qgisagri.git",
+     "repo_key": "github.com/regione-piemonte/qgisagri"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sansol.git",
+     "repo_key": "github.com/regione-piemonte/sansol"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/iuffi.git",
+     "repo_key": "github.com/regione-piemonte/iuffi"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/airauth.git",
+     "repo_key": "github.com/regione-piemonte/airauth"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/SOLAssistenzaSalute.git",
+     "repo_key": "github.com/regione-piemonte/solassistenzasalute"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/conspref.git",
+     "repo_key": "github.com/regione-piemonte/conspref"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/scerev.git",
+     "repo_key": "github.com/regione-piemonte/scerev"
+    },
+    {
+     "url": "https://github.com/unica-open/unica-acquisti.git",
+     "repo_key": "github.com/unica-open/unica-acquisti"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/esenzione.git",
+     "repo_key": "github.com/regione-piemonte/esenzione"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sentinel.git",
+     "repo_key": "github.com/regione-piemonte/sentinel"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/rebus.git",
+     "repo_key": "github.com/regione-piemonte/rebus"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/aet/pev.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/aet/pev"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/gio/gio.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/gio/gio"
+    },
+    {
+     "url": "https://github.com/italia/design-wordpress-theme.git",
+     "repo_key": "github.com/italia/design-wordpress-theme"
+    },
+    {
+     "url": "https://github.com/italia/agavecms.git",
+     "repo_key": "github.com/italia/agavecms"
+    },
+    {
+     "url": "https://github.com/italia/publiccode-editor.git",
+     "repo_key": "github.com/italia/publiccode-editor"
+    },
+    {
+     "url": "https://github.com/italia/design-comuni-pagine-statiche.git",
+     "repo_key": "github.com/italia/design-comuni-pagine-statiche"
+    },
+    {
+     "url": "https://github.com/italia/api-oas-checker.git",
+     "repo_key": "github.com/italia/api-oas-checker"
+    },
+    {
+     "url": "https://github.com/italia/form-pa.git",
+     "repo_key": "github.com/italia/form-pa"
+    },
+    {
+     "url": "https://github.com/italia/bootstrap-italia.git",
+     "repo_key": "github.com/italia/bootstrap-italia"
+    },
+    {
+     "url": "https://github.com/immuni-app/.github.git",
+     "repo_key": "github.com/immuni-app/.github"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/notifysan.git",
+     "repo_key": "github.com/regione-piemonte/notifysan"
+    },
+    {
+     "url": "https://github.com/italia-software/gitlab.git",
+     "repo_key": "github.com/italia-software/gitlab"
+    },
+    {
+     "url": "https://github.com/Liguria-Digitale/Geoviewer-LD.git",
+     "repo_key": "github.com/liguria-digitale/geoviewer-ld"
+    },
+    {
+     "url": "https://github.com/RegioneDelVeneto/mypay.git",
+     "repo_key": "github.com/regionedelveneto/mypay"
+    },
+    {
+     "url": "https://github.com/italia-software/FreePBX.git",
+     "repo_key": "github.com/italia-software/freepbx"
+    },
+    {
+     "url": "https://github.com/RegioneDelVeneto/mypivot.git",
+     "repo_key": "github.com/regionedelveneto/mypivot"
+    },
+    {
+     "url": "https://github.com/italia-software/NextCloud.git",
+     "repo_key": "github.com/italia-software/nextcloud"
+    },
+    {
+     "url": "https://github.com/italia-software/openproject.git",
+     "repo_key": "github.com/italia-software/openproject"
+    },
+    {
+     "url": "https://github.com/italia-software/alfresco.git",
+     "repo_key": "github.com/italia-software/alfresco"
+    },
+    {
+     "url": "https://github.com/italia-software/QGIS.git",
+     "repo_key": "github.com/italia-software/qgis"
+    },
+    {
+     "url": "https://github.com/italia-software/Leaflet.git",
+     "repo_key": "github.com/italia-software/leaflet"
+    },
+    {
+     "url": "https://github.com/italia-software/Audacity.git",
+     "repo_key": "github.com/italia-software/audacity"
+    },
+    {
+     "url": "https://github.com/italia-software/matomo.git",
+     "repo_key": "github.com/italia-software/matomo"
+    },
+    {
+     "url": "https://github.com/italia-software/plausible.git",
+     "repo_key": "github.com/italia-software/plausible"
+    },
+    {
+     "url": "https://github.com/zorbaproject/greenpass-turnstile.git",
+     "repo_key": "github.com/zorbaproject/greenpass-turnstile"
+    },
+    {
+     "url": "https://github.com/ERP-OpenSource-Italia/erpos_idempiere.it.git",
+     "repo_key": "github.com/erp-opensource-italia/erpos_idempiere.it"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-lodview.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-lodview"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/gatefire.git",
+     "repo_key": "github.com/regione-piemonte/gatefire"
+    },
+    {
+     "url": "https://bitbucket.org/Comune_Venezia/whistleblowing.git",
+     "repo_key": "bitbucket.org/comune_venezia/whistleblowing"
+    },
+    {
+     "url": "https://github.com/comunedimesagne/ProvvedimentiAmministrativi.git",
+     "repo_key": "github.com/comunedimesagne/provvedimentiamministrativi"
+    },
+    {
+     "url": "https://github.com/isprambiente/SATOSA-oidcop.git",
+     "repo_key": "github.com/isprambiente/satosa-oidcop"
+    },
+    {
+     "url": "https://github.com/AgID/GlobaLeaks.git",
+     "repo_key": "github.com/agid/globaleaks"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-lode.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-lode"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-WebVOWL.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-webvowl"
+    },
+    {
+     "url": "https://github.com/pagopa/daf-nteract.git",
+     "repo_key": "github.com/pagopa/daf-nteract"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/DispatcherUnificato.git",
+     "repo_key": "github.com/comunedigenova/dispatcherunificato"
+    },
+    {
+     "url": "https://github.com/ComuneFI/Attico.git",
+     "repo_key": "github.com/comunefi/attico"
+    },
+    {
+     "url": "https://github.com/ComuneFI/AtticoTrasparenza.git",
+     "repo_key": "github.com/comunefi/atticotrasparenza"
+    },
+    {
+     "url": "https://github.com/csipiemonte/epoll.git",
+     "repo_key": "github.com/csipiemonte/epoll"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/ECT/culturainpuglia.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/ect/culturainpuglia"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/ECT/sigea.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/ect/sigea"
+    },
+    {
+     "url": "https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme.git",
+     "repo_key": "github.com/scuolanormalesuperiore/design-laboratori-wordpress-theme"
+    },
+    {
+     "url": "https://github.com/comunedibari/gestione-autorizzazioni.git",
+     "repo_key": "github.com/comunedibari/gestione-autorizzazioni"
+    },
+    {
+     "url": "https://github.com/provincia-brescia/OPL.git",
+     "repo_key": "github.com/provincia-brescia/opl"
+    },
+    {
+     "url": "https://github.com/Arpapiemonte/openoise-map.git",
+     "repo_key": "github.com/arpapiemonte/openoise-map"
+    },
+    {
+     "url": "https://github.com/AUSL-ReggioEmilia/DocSuitePA.git",
+     "repo_key": "github.com/ausl-reggioemilia/docsuitepa"
+    },
+    {
+     "url": "https://github.com/MAECIDGAI08/IoVoto.git",
+     "repo_key": "github.com/maecidgai08/iovoto"
+    },
+    {
+     "url": "https://github.com/UniCt-Easy/Easy-Uni.Co..git",
+     "repo_key": "github.com/unict-easy/easy-uni.co."
+    },
+    {
+     "url": "https://github.com/ESTAR2021/LOGICAR.git",
+     "repo_key": "github.com/estar2021/logicar"
+    },
+    {
+     "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/Chiedi-al-bibliotecario.git",
+     "repo_key": "github.com/istitutocentralecatalogounicobiblio/chiedi-al-bibliotecario"
+    },
+    {
+     "url": "https://github.com/comunedirimini/GatewayFederaSpid.git",
+     "repo_key": "github.com/comunedirimini/gatewayfederaspid"
+    },
+    {
+     "url": "https://github.com/comunedimerano/GoogleActionComuneDiMerano.git",
+     "repo_key": "github.com/comunedimerano/googleactioncomunedimerano"
+    },
+    {
+     "url": "https://github.com/AUSL-ReggioEmilia/DorsaleInteroperabilePA.git",
+     "repo_key": "github.com/ausl-reggioemilia/dorsaleinteroperabilepa"
+    },
+    {
+     "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/Nuovo-Opac-di-Polo-SBN.git",
+     "repo_key": "github.com/istitutocentralecatalogounicobiblio/nuovo-opac-di-polo-sbn"
+    },
+    {
+     "url": "https://github.com/AUSL-ReggioEmilia/Matilde.git",
+     "repo_key": "github.com/ausl-reggioemilia/matilde"
+    },
+    {
+     "url": "https://github.com/comunedirimini/IstanzeEDichiarazioni.git",
+     "repo_key": "github.com/comunedirimini/istanzeedichiarazioni"
+    },
+    {
+     "url": "https://github.com/IstitutoCentraleCatalogoUnicoBiblio/SBNWeb-Open.git",
+     "repo_key": "github.com/istitutocentralecatalogounicobiblio/sbnweb-open"
+    },
+    {
+     "url": "https://github.com/agenziaentrateriscossione/docway-fca.git",
+     "repo_key": "github.com/agenziaentrateriscossione/docway-fca"
+    },
+    {
+     "url": "https://github.com/agenziaentrateriscossione/docway-fcs.git",
+     "repo_key": "github.com/agenziaentrateriscossione/docway-fcs"
+    },
+    {
+     "url": "https://github.com/agenziaentrateriscossione/docway-msa.git",
+     "repo_key": "github.com/agenziaentrateriscossione/docway-msa"
+    },
+    {
+     "url": "https://github.com/agenziaentrateriscossione/DocWay4.git",
+     "repo_key": "github.com/agenziaentrateriscossione/docway4"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/comonl.git",
+     "repo_key": "github.com/regione-piemonte/comonl"
+    },
+    {
+     "url": "https://github.com/regione-marche/SUAP-SUE-Regione-Marche-CWOL.git",
+     "repo_key": "github.com/regione-marche/suap-sue-regione-marche-cwol"
+    },
+    {
+     "url": "https://github.com/FastReports/FastReport.git",
+     "repo_key": "github.com/fastreports/fastreport"
+    },
+    {
+     "url": "https://github.com/CSTSistemiSUD/GeoCity.git",
+     "repo_key": "github.com/cstsistemisud/geocity"
+    },
+    {
+     "url": "https://gitlab.com/comune-di-ala/comunweb.git",
+     "repo_key": "gitlab.com/comune-di-ala/comunweb"
+    },
+    {
+     "url": "https://bitbucket.org/Comune_Venezia/iris.git",
+     "repo_key": "bitbucket.org/comune_venezia/iris"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/opensegnalazioni.git",
+     "repo_key": "gitlab.com/opencity-labs/opensegnalazioni"
+    },
+    {
+     "url": "https://gitlab.com/comune-di-ala/openagenda.git",
+     "repo_key": "gitlab.com/comune-di-ala/openagenda"
+    },
+    {
+     "url": "https://github.com/CameraCommercioRomagna/JAVA-CMS-Camera-di-Commercio.git",
+     "repo_key": "github.com/cameracommercioromagna/java-cms-camera-di-commercio"
+    },
+    {
+     "url": "https://github.com/ARPA-VdA/phenopix.git",
+     "repo_key": "github.com/arpa-vda/phenopix"
+    },
+    {
+     "url": "https://github.com/Tiledesk/tiledesk.git",
+     "repo_key": "github.com/tiledesk/tiledesk"
+    },
+    {
+     "url": "https://github.com/aziendazero/ecm.git",
+     "repo_key": "github.com/aziendazero/ecm"
+    },
+    {
+     "url": "https://github.com/RegioneLombardia/Open20.git",
+     "repo_key": "github.com/regionelombardia/open20"
+    },
+    {
+     "url": "https://github.com/comunedibari/sue_suap.git",
+     "repo_key": "github.com/comunedibari/sue_suap"
+    },
+    {
+     "url": "https://github.com/aziendazero/area.git",
+     "repo_key": "github.com/aziendazero/area"
+    },
+    {
+     "url": "https://github.com/agenziaentrateriscossione/auditConsole.git",
+     "repo_key": "github.com/agenziaentrateriscossione/auditconsole"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/vetrinaimprese.git",
+     "repo_key": "github.com/comunedigenova/vetrinaimprese"
+    },
+    {
+     "url": "https://github.com/Arpapiemonte/openoise-meter.git",
+     "repo_key": "github.com/arpapiemonte/openoise-meter"
+    },
+    {
+     "url": "https://github.com/isprambiente/Partecipo.git",
+     "repo_key": "github.com/isprambiente/partecipo"
+    },
+    {
+     "url": "https://github.com/comunedimesagne/SEP.git",
+     "repo_key": "github.com/comunedimesagne/sep"
+    },
+    {
+     "url": "https://github.com/uniurbit/UniContr.git",
+     "repo_key": "github.com/uniurbit/unicontr"
+    },
+    {
+     "url": "https://github.com/uniurbit/UniConv.git",
+     "repo_key": "github.com/uniurbit/uniconv"
+    },
+    {
+     "url": "https://github.com/vvfosprojects/pca.git",
+     "repo_key": "github.com/vvfosprojects/pca"
+    },
+    {
+     "url": "https://github.com/Azienda-USL-di-Bologna/DAE-RespondER.git",
+     "repo_key": "github.com/azienda-usl-di-bologna/dae-responder"
+    },
+    {
+     "url": "https://github.com/isprambiente/Domando.git",
+     "repo_key": "github.com/isprambiente/domando"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.subsites.git",
+     "repo_key": "github.com/regioneer/rer.subsites"
+    },
+    {
+     "url": "https://github.com/RegioneER/LsRerAntiphishing.git",
+     "repo_key": "github.com/regioneer/lsrerantiphishing"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/epico.git",
+     "repo_key": "github.com/regione-piemonte/epico"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.customersatisfaction.git",
+     "repo_key": "github.com/regioneer/rer.customersatisfaction"
+    },
+    {
+     "url": "https://github.com/UniversitaDellaCalabria/uniTicket.git",
+     "repo_key": "github.com/universitadellacalabria/uniticket"
+    },
+    {
+     "url": "https://github.com/csipiemonte/urlshrtapi.git",
+     "repo_key": "github.com/csipiemonte/urlshrtapi"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/firmip.git",
+     "repo_key": "github.com/regione-piemonte/firmip"
+    },
+    {
+     "url": "https://github.com/Arpapiemonte/weboll.git",
+     "repo_key": "github.com/arpapiemonte/weboll"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/NOVA.git",
+     "repo_key": "github.com/comunedigenova/nova"
+    },
+    {
+     "url": "https://github.com/comunedibari/sgvp.git",
+     "repo_key": "github.com/comunedibari/sgvp"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/SIA-RB-UMA.git",
+     "repo_key": "github.com/regionebasilicata/sia-rb-uma"
+    },
+    {
+     "url": "https://github.com/ComuneBologna/gestionaleTaxi.git",
+     "repo_key": "github.com/comunebologna/gestionaletaxi"
+    },
+    {
+     "url": "https://github.com/RegioneER/al.verificafirme.git",
+     "repo_key": "github.com/regioneer/al.verificafirme"
+    },
+    {
+     "url": "https://github.com/regione-campania/Gisa_Prevenzione_e_Sicurezza_Lavoro.git",
+     "repo_key": "github.com/regione-campania/gisa_prevenzione_e_sicurezza_lavoro"
+    },
+    {
+     "url": "https://github.com/regione-campania/Gisa_Sicurezza_alimentare_e_veterinaria.git",
+     "repo_key": "github.com/regione-campania/gisa_sicurezza_alimentare_e_veterinaria"
+    },
+    {
+     "url": "https://github.com/regione-campania/Gisa_ambiente.git",
+     "repo_key": "github.com/regione-campania/gisa_ambiente"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/Fabbisogno_Personale.git",
+     "repo_key": "github.com/comunedigenova/fabbisogno_personale"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/SIA-RB-CALAMITA.git",
+     "repo_key": "github.com/regionebasilicata/sia-rb-calamita"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/SIA-RB-ANAGRAFE.git",
+     "repo_key": "github.com/regionebasilicata/sia-rb-anagrafe"
+    },
+    {
+     "url": "https://github.com/alex-sandri/inpa-ios.git",
+     "repo_key": "github.com/alex-sandri/inpa-ios"
+    },
+    {
+     "url": "https://github.com/italia/design-comuni-plone-theme.git",
+     "repo_key": "github.com/italia/design-comuni-plone-theme"
+    },
+    {
+     "url": "https://github.com/latraccia/meo.git",
+     "repo_key": "github.com/latraccia/meo"
+    },
+    {
+     "url": "https://github.com/studioamica/ContributoLocazioni1.0.git",
+     "repo_key": "github.com/studioamica/contributolocazioni1.0"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/sito-istituzionale/cms.git",
+     "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/cms"
+    },
+    {
+     "url": "https://bitbucket.org/mapsgroupID/maps-gzoom.git",
+     "repo_key": "bitbucket.org/mapsgroupid/maps-gzoom"
+    },
+    {
+     "url": "https://gitlab-di.mindicity.it/mindicity/core/ui/mindicity.core.ui.app.git",
+     "repo_key": "gitlab-di.mindicity.it/mindicity/core/ui/mindicity.core.ui.app"
+    },
+    {
+     "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-privacy.git",
+     "repo_key": "github.com/dipartimentofunzionepubblica/decidim-module-privacy"
+    },
+    {
+     "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-spid-cie.git",
+     "repo_key": "github.com/dipartimentofunzionepubblica/decidim-module-spid-cie"
+    },
+    {
+     "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-proposal_moderation.git",
+     "repo_key": "github.com/dipartimentofunzionepubblica/decidim-module-proposal_moderation"
+    },
+    {
+     "url": "https://github.com/dipartimentofunzionepubblica/decidim-module-pua.git",
+     "repo_key": "github.com/dipartimentofunzionepubblica/decidim-module-pua"
+    },
+    {
+     "url": "https://github.com/csipiemonte/moon.git",
+     "repo_key": "github.com/csipiemonte/moon"
+    },
+    {
+     "url": "https://github.com/comunedibari/gestionale-passi-carrabili.git",
+     "repo_key": "github.com/comunedibari/gestionale-passi-carrabili"
+    },
+    {
+     "url": "https://github.com/comunedibari/occupazione-suolo-pubblico.git",
+     "repo_key": "github.com/comunedibari/occupazione-suolo-pubblico"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/airvalidfe.git",
+     "repo_key": "github.com/regione-piemonte/airvalidfe"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/webappmed-fse.git",
+     "repo_key": "github.com/regione-piemonte/webappmed-fse"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/farab-fse.git",
+     "repo_key": "github.com/regione-piemonte/farab-fse"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/tsddr.git",
+     "repo_key": "github.com/regione-piemonte/tsddr"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/cit.git",
+     "repo_key": "github.com/regione-piemonte/cit"
+    },
+    {
+     "url": "https://github.com/csipiemonte/citfac.git",
+     "repo_key": "github.com/csipiemonte/citfac"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-verifica-firma-eidas.git",
+     "repo_key": "github.com/regioneer/parer-verifica-firma-eidas"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-verifica-firma-crypto.git",
+     "repo_key": "github.com/regioneer/parer-verifica-firma-crypto"
+    },
+    {
+     "url": "https://github.com/pagopa/mui-italia.git",
+     "repo_key": "github.com/pagopa/mui-italia"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/stilo.git",
+     "repo_key": "github.com/regione-piemonte/stilo"
+    },
+    {
+     "url": "https://github.com/pagopa/io-app-design-system.git",
+     "repo_key": "github.com/pagopa/io-app-design-system"
+    },
+    {
+     "url": "https://github.com/INGV/apollo.git",
+     "repo_key": "github.com/ingv/apollo"
+    },
+    {
+     "url": "https://github.com/csipiemonte/cosmo.git",
+     "repo_key": "github.com/csipiemonte/cosmo"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/apisansol.git",
+     "repo_key": "github.com/regione-piemonte/apisansol"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/buonodom.git",
+     "repo_key": "github.com/regione-piemonte/buonodom"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/protezione-civile/sinapsi.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/protezione-civile/sinapsi"
+    },
+    {
+     "url": "https://gitlab.com/comunedicagliari/componenti_icare.git",
+     "repo_key": "gitlab.com/comunedicagliari/componenti_icare"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/piemontepay.git",
+     "repo_key": "github.com/regione-piemonte/piemontepay"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/idf.git",
+     "repo_key": "github.com/regione-piemonte/idf"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/wemi.git",
+     "repo_key": "github.com/comune-milano/wemi"
+    },
+    {
+     "url": "https://github.com/comunedibari/notificatoreIO.git",
+     "repo_key": "github.com/comunedibari/notificatoreio"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-xformer-kettle-server.git",
+     "repo_key": "github.com/regioneer/parer-xformer-kettle-server"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-verso.git",
+     "repo_key": "github.com/regioneer/parer-verso"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-sacerws.git",
+     "repo_key": "github.com/regioneer/parer-sacerws"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-sacer.git",
+     "repo_key": "github.com/regioneer/parer-sacer"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-sacer-iam.git",
+     "repo_key": "github.com/regioneer/parer-sacer-iam"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-dpi.git",
+     "repo_key": "github.com/regioneer/parer-dpi"
+    },
+    {
+     "url": "https://gitlab.com/comunedicagliari/componenti-icare-reis.git",
+     "repo_key": "gitlab.com/comunedicagliari/componenti-icare-reis"
+    },
+    {
+     "url": "https://github.com/comunefi/bicorebundle",
+     "repo_key": "github.com/comunefi/bicorebundle"
+    },
+    {
+     "url": "https://gitlab.com/comune-di-misterbianco/sitemanager-3.git",
+     "repo_key": "gitlab.com/comune-di-misterbianco/sitemanager-3"
+    },
+    {
+     "url": "https://gitlab.com/regione-sardegna/sibar-documentale.git",
+     "repo_key": "gitlab.com/regione-sardegna/sibar-documentale"
+    },
+    {
+     "url": "https://github.com/andrea1388/Accert.git",
+     "repo_key": "github.com/andrea1388/accert"
+    },
+    {
+     "url": "https://github.com/profesiait/weModI.git",
+     "repo_key": "github.com/profesiait/wemodi"
+    },
+    {
+     "url": "https://github.com/interfacerproject/interfacer-docs.git",
+     "repo_key": "github.com/interfacerproject/interfacer-docs"
+    },
+    {
+     "url": "https://github.com/italia/developers-italia-api.git",
+     "repo_key": "github.com/italia/developers-italia-api"
+    },
+    {
+     "url": "https://github.com/DGSCU/SistemaUnicoSCU.git",
+     "repo_key": "github.com/dgscu/sistemaunicoscu"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/silap.git",
+     "repo_key": "github.com/regione-piemonte/silap"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-ping.git",
+     "repo_key": "github.com/regioneer/parer-ping"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/pbandi.git",
+     "repo_key": "github.com/regione-piemonte/pbandi"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-sacerdips.git",
+     "repo_key": "github.com/regioneer/parer-sacerdips"
+    },
+    {
+     "url": "https://github.com/Liguria-Digitale/GTFS2NeTEx-converter.git",
+     "repo_key": "github.com/liguria-digitale/gtfs2netex-converter"
+    },
+    {
+     "url": "https://github.com/INGV/hyp2000.git",
+     "repo_key": "github.com/ingv/hyp2000"
+    },
+    {
+     "url": "https://github.com/INGV/pyml.git",
+     "repo_key": "github.com/ingv/pyml"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/sreg.git",
+     "repo_key": "github.com/regione-piemonte/sreg"
+    },
+    {
+     "url": "https://github.com/IZSLER-SI/dizionari_condivisi.git",
+     "repo_key": "github.com/izsler-si/dizionari_condivisi"
+    },
+    {
+     "url": "https://github.com/IZSLER-SI/prenotazione_campioni.git",
+     "repo_key": "github.com/izsler-si/prenotazione_campioni"
+    },
+    {
+     "url": "https://github.com/IZSLER-SI/CAP.git",
+     "repo_key": "github.com/izsler-si/cap"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/buonores.git",
+     "repo_key": "github.com/regione-piemonte/buonores"
+    },
+    {
+     "url": "https://github.com/PCM-DSS/lavoro-agile.git",
+     "repo_key": "github.com/pcm-dss/lavoro-agile"
+    },
+    {
+     "url": "https://github.com/regione-marche/sigef.git",
+     "repo_key": "github.com/regione-marche/sigef"
+    },
+    {
+     "url": "https://github.com/stfbk/mig.git",
+     "repo_key": "github.com/stfbk/mig"
+    },
+    {
+     "url": "https://github.com/regione-marche/mpay.git",
+     "repo_key": "github.com/regione-marche/mpay"
+    },
+    {
+     "url": "https://github.com/INGV/hypoellipse.git",
+     "repo_key": "github.com/ingv/hypoellipse"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/sito-istituzionale/opencityitalia-asl.git",
+     "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/opencityitalia-asl"
+    },
+    {
+     "url": "https://github.com/pagopa/oneidentity.git",
+     "repo_key": "github.com/pagopa/oneidentity"
+    },
+    {
+     "url": "https://github.com/ComuneDiGenova/FascicoloDelCittadino.git",
+     "repo_key": "github.com/comunedigenova/fascicolodelcittadino"
+    },
+    {
+     "url": "https://github.com/pagopa/io-sign.git",
+     "repo_key": "github.com/pagopa/io-sign"
+    },
+    {
+     "url": "https://github.com/unipa/open-dms.git",
+     "repo_key": "github.com/unipa/open-dms"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/Whistleblowing.git",
+     "repo_key": "github.com/comune-milano/whistleblowing"
+    },
+    {
+     "url": "https://github.com/ScuolaNormaleSuperiore/portale-corsi-iniziative-orientamento.git",
+     "repo_key": "github.com/scuolanormalesuperiore/portale-corsi-iniziative-orientamento"
+    },
+    {
+     "url": "https://github.com/ProtezioneCivile-FVG/psap2-ws.git",
+     "repo_key": "github.com/protezionecivile-fvg/psap2-ws"
+    },
+    {
+     "url": "https://github.com/venetoarpa/arpav-cline-backend.git",
+     "repo_key": "github.com/venetoarpa/arpav-cline-backend"
+    },
+    {
+     "url": "https://github.com/venetoarpa/arpav-cline-frontend.git",
+     "repo_key": "github.com/venetoarpa/arpav-cline-frontend"
+    },
+    {
+     "url": "https://github.com/gbetorre/rischi.git",
+     "repo_key": "github.com/gbetorre/rischi"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/vigilsan.git",
+     "repo_key": "github.com/regione-piemonte/vigilsan"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-sicofcontatto-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-sicofcontatto-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-sicofprestgrup-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-sicofprestgrup-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-sicofprestind-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-sicofprestind-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-siaroreprof-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-siaroreprof-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-siarpicvalini-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-siarpicvalini-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-engine-siarriab-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-engine-siarriab-java"
+    },
+    {
+     "url": "https://github.com/MIT-DG-Porti-Logistica-Intermodalita/PCS-Mit.git",
+     "repo_key": "github.com/mit-dg-porti-logistica-intermodalita/pcs-mit"
+    },
+    {
+     "url": "https://github.com/RedTurtle/io-sanita-theme.git",
+     "repo_key": "github.com/redturtle/io-sanita-theme"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-versamento-fascicolo-v3.git",
+     "repo_key": "github.com/regioneer/parer-versamento-fascicolo-v3"
+    },
+    {
+     "url": "https://github.com/ScuolaNormaleSuperiore/design-ictsite-wp-theme.git",
+     "repo_key": "github.com/scuolanormalesuperiore/design-ictsite-wp-theme"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-ricerca-unita-documentarie.git",
+     "repo_key": "github.com/regioneer/parer-ricerca-unita-documentarie"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-sintesi-classi-errore-versamenti-falliti.git",
+     "repo_key": "github.com/regioneer/parer-sintesi-classi-errore-versamenti-falliti"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-migrate-sacer-to-os.git",
+     "repo_key": "github.com/regioneer/parer-migrate-sacer-to-os"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-Programmazione.git",
+     "repo_key": "github.com/regione-marche/e-procurement-programmazione"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-DGUE.git",
+     "repo_key": "github.com/regione-marche/e-procurement-dgue"
+    },
+    {
+     "url": "https://github.com/regione-marche/e-procurement-EFORMS.git",
+     "repo_key": "github.com/regione-marche/e-procurement-eforms"
+    },
+    {
+     "url": "https://github.com/RegioneER/criter.git",
+     "repo_key": "github.com/regioneer/criter"
+    },
+    {
+     "url": "https://github.com/RegioneER/sace.git",
+     "repo_key": "github.com/regioneer/sace"
+    },
+    {
+     "url": "https://github.com/pagopa/interop-be-monorepo.git",
+     "repo_key": "github.com/pagopa/interop-be-monorepo"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/risca.git",
+     "repo_key": "github.com/regione-piemonte/risca"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/monpnrr.git",
+     "repo_key": "github.com/regione-piemonte/monpnrr"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/pgmeas.git",
+     "repo_key": "github.com/regione-piemonte/pgmeas"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/vifo.git",
+     "repo_key": "github.com/regione-piemonte/vifo"
+    },
+    {
+     "url": "https://github.com/RegioneER/ScERPA.git",
+     "repo_key": "github.com/regioneer/scerpa"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/mudeopen.git",
+     "repo_key": "github.com/regione-piemonte/mudeopen"
+    },
+    {
+     "url": "https://github.com/RegioneLombardia/Eventi.git",
+     "repo_key": "github.com/regionelombardia/eventi"
+    },
+    {
+     "url": "https://github.com/ACN-IT/modulo_SBOM.git",
+     "repo_key": "github.com/acn-it/modulo_sbom"
+    },
+    {
+     "url": "https://github.com/ARPALit/SIAPI.git",
+     "repo_key": "github.com/arpalit/siapi"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/Sito-web-Provincia-autonoma-di-Trento.git",
+     "repo_key": "github.com/provinciaautonomatrento/sito-web-provincia-autonoma-di-trento"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/Traduzione-automatica-sito-web.git",
+     "repo_key": "github.com/provinciaautonomatrento/traduzione-automatica-sito-web"
+    },
+    {
+     "url": "https://github.com/CittametropolitanaRomaCapitale/SEP.git",
+     "repo_key": "github.com/cittametropolitanaromacapitale/sep"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/pangea.git",
+     "repo_key": "github.com/regione-piemonte/pangea"
+    },
+    {
+     "url": "https://github.com/ARPALit/SICAMPIONA.git",
+     "repo_key": "github.com/arpalit/sicampiona"
+    },
+    {
+     "url": "https://github.com/ARPALit/SIASS.git",
+     "repo_key": "github.com/arpalit/siass"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/gemip.git",
+     "repo_key": "github.com/regione-piemonte/gemip"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/scriva.git",
+     "repo_key": "github.com/regione-piemonte/scriva"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/pslp-2.3.2.git",
+     "repo_key": "github.com/regione-piemonte/pslp-2.3.2"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/retegnss.git",
+     "repo_key": "github.com/regione-piemonte/retegnss"
+    },
+    {
+     "url": "https://github.com/RegioneUmbria-RCB/VBG.git",
+     "repo_key": "github.com/regioneumbria-rcb/vbg"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-php-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-php-client"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-ruby-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-ruby-client"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-js-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-js-client"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-python-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-python-client"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/serse.git",
+     "repo_key": "github.com/regione-piemonte/serse"
+    },
+    {
+     "url": "https://github.com/ProvinciaDiBrescia/Esame-insegnante-autoscuole.git",
+     "repo_key": "github.com/provinciadibrescia/esame-insegnante-autoscuole"
+    },
+    {
+     "url": "https://github.com/pagopa/interop-infra-public.git",
+     "repo_key": "github.com/pagopa/interop-infra-public"
+    },
+    {
+     "url": "https://github.com/ProvinciaDiBrescia/Esame-NCC.git",
+     "repo_key": "github.com/provinciadibrescia/esame-ncc"
+    },
+    {
+     "url": "https://github.com/aspsr/sara.git",
+     "repo_key": "github.com/aspsr/sara"
+    },
+    {
+     "url": "https://github.com/aspsr/tracking_ps.git",
+     "repo_key": "github.com/aspsr/tracking_ps"
+    },
+    {
+     "url": "https://github.com/lsantalu/OpenMSP.git",
+     "repo_key": "github.com/lsantalu/openmsp"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/ICEF-Core.git",
+     "repo_key": "github.com/provinciaautonomatrento/icef-core"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-consumer-jms-fascicolo-v3.git",
+     "repo_key": "github.com/regioneer/parer-consumer-jms-fascicolo-v3"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-tipidato-abilitati.git",
+     "repo_key": "github.com/regioneer/parer-tipidato-abilitati"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-organizzazioni-abilitate.git",
+     "repo_key": "github.com/regioneer/parer-organizzazioni-abilitate"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dati-semantic-schema-editor.git",
+     "repo_key": "github.com/teamdigitale/dati-semantic-schema-editor"
+    },
+    {
+     "url": "https://github.com/Comune-Milano/gefo.git",
+     "repo_key": "github.com/comune-milano/gefo"
+    },
+    {
+     "url": "https://github.com/RegioneER/parer-cancellazione-logica-ud.git",
+     "repo_key": "github.com/regioneer/parer-cancellazione-logica-ud"
+    },
+    {
+     "url": "https://github.com/RegioneUmbria-RCB/GARI-Umbria.git",
+     "repo_key": "github.com/regioneumbria-rcb/gari-umbria"
+    },
+    {
+     "url": "https://github.com/RegioneUmbria-RCB/SISO.git",
+     "repo_key": "github.com/regioneumbria-rcb/siso"
+    },
+    {
+     "url": "https://github.com/RegioneUmbria-RCB/SISO-BI-ARGO.git",
+     "repo_key": "github.com/regioneumbria-rcb/siso-bi-argo"
+    },
+    {
+     "url": "https://github.com/RegioneUmbria-RCB/design-umbria-prossima-wordpress-theme.git",
+     "repo_key": "github.com/regioneumbria-rcb/design-umbria-prossima-wordpress-theme"
+    },
+    {
+     "url": "https://github.com/italia/api-oas-checker-mcp.git",
+     "repo_key": "github.com/italia/api-oas-checker-mcp"
+    },
+    {
+     "url": "https://github.com/italia/dati-semantic-mcp.git",
+     "repo_key": "github.com/italia/dati-semantic-mcp"
+    },
+    {
+     "url": "https://github.com/ilGhera/wc-carte-cultura.git",
+     "repo_key": "github.com/ilghera/wc-carte-cultura"
+    },
+    {
+     "url": "https://github.com/teamdigitale/devita-ccros-valcomp-software-pa.git",
+     "repo_key": "github.com/teamdigitale/devita-ccros-valcomp-software-pa"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/Partecipo.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/partecipo"
+    },
+    {
+     "url": "https://github.com/regione-marche/DCIMRM.git",
+     "repo_key": "github.com/regione-marche/dcimrm"
+    },
+    {
+     "url": "https://github.com/regione-marche/redmine-password-packer.git",
+     "repo_key": "github.com/regione-marche/redmine-password-packer"
+    },
+    {
+     "url": "https://github.com/ComunediAlessandria/Sito.git",
+     "repo_key": "github.com/comunedialessandria/sito"
+    },
+    {
+     "url": "https://github.com/RegioneER/publiccode-matomo.git",
+     "repo_key": "github.com/regioneer/publiccode-matomo"
+    },
+    {
+     "url": "https://github.com/RegioneER/design-comuni-plone-theme.git",
+     "repo_key": "github.com/regioneer/design-comuni-plone-theme"
+    },
+    {
+     "url": "https://github.com/RegioneLombardia/design-angular-kit.git",
+     "repo_key": "github.com/regionelombardia/design-angular-kit"
+    },
+    {
+     "url": "https://github.com/ComuneDiMessina/dovevoto.git",
+     "repo_key": "github.com/comunedimessina/dovevoto"
+    },
+    {
+     "url": "https://github.com/ComuneDiRivoli/parlaConIO2.git",
+     "repo_key": "github.com/comunedirivoli/parlaconio2"
+    },
+    {
+     "url": "https://github.com/ARPA-VdA/OPAS.git",
+     "repo_key": "github.com/arpa-vda/opas"
+    },
+    {
+     "url": "https://github.com/regione-campania/Gisa_Sicurezza_alimentare_e_veterinaria-nodo.fvg.git",
+     "repo_key": "github.com/regione-campania/gisa_sicurezza_alimentare_e_veterinaria-nodo.fvg"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-connettoremds-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-lib-connettoremds-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-gestoreesiti-java.git",
+     "repo_key": "github.com/ministero-salute/sdk-lib-gestoreesiti-java"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client.git",
+     "repo_key": "github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-components.git",
+     "repo_key": "github.com/ministero-salute/sdk-lib-components"
+    },
+    {
+     "url": "https://github.com/teamdigitale/dss-validation-reports.git",
+     "repo_key": "github.com/teamdigitale/dss-validation-reports"
+    },
+    {
+     "url": "https://gitlab.com/comuneribera/telecare.git",
+     "repo_key": "gitlab.com/comuneribera/telecare"
+    },
+    {
+     "url": "https://github.com/Comune-di-Marebbe/pnrr141.git",
+     "repo_key": "github.com/comune-di-marebbe/pnrr141"
+    },
+    {
+     "url": "https://github.com/UniGe/Reftree.git",
+     "repo_key": "github.com/unige/reftree"
+    },
+    {
+     "url": "https://github.com/prov-fc/glifo.git",
+     "repo_key": "github.com/prov-fc/glifo"
+    },
+    {
+     "url": "https://github.com/comuneditesimo/sitoweb.git",
+     "repo_key": "github.com/comuneditesimo/sitoweb"
+    },
+    {
+     "url": "https://github.com/ComuneMontelupoFiorentino/ANNCSU-PostgreSQL-PDND-sync.git",
+     "repo_key": "github.com/comunemontelupofiorentino/anncsu-postgresql-pdnd-sync"
+    },
+    {
+     "url": "https://github.com/ProvinciaDiBrescia/Raccoglitore.git",
+     "repo_key": "github.com/provinciadibrescia/raccoglitore"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/innovapuglia/c4s/c4s.git",
+     "repo_key": "oros-git.regione.puglia.it/innovapuglia/c4s/c4s"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/ect/sigea.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/ect/sigea"
+    },
+    {
+     "url": "https://oros-git.regione.puglia.it/regione-puglia/ect/culturainpuglia.git",
+     "repo_key": "oros-git.regione.puglia.it/regione-puglia/ect/culturainpuglia"
+    },
+    {
+     "url": "https://github.com/Provincia-di-Pescara/GTE-Abruzzo.git",
+     "repo_key": "github.com/provincia-di-pescara/gte-abruzzo"
+    },
+    {
+     "url": "https://github.com/Provincia-di-Pescara/PNTE.git",
+     "repo_key": "github.com/provincia-di-pescara/pnte"
+    },
+    {
+     "url": "https://github.com/castagnetocarducci/tagliandonline.git",
+     "repo_key": "github.com/castagnetocarducci/tagliandonline"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer.git",
+     "repo_key": "github.com/comune-di-montesilvano/govpay-interaction-layer"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/valori-venali.git",
+     "repo_key": "github.com/comune-di-montesilvano/valori-venali"
+    },
+    {
+     "url": "https://github.com/Provincia-di-Pescara/E-conomato.git",
+     "repo_key": "github.com/provincia-di-pescara/e-conomato"
+    },
+    {
+     "url": "https://github.com/isprambiente/dati-semantic-lodview.git",
+     "repo_key": "github.com/isprambiente/dati-semantic-lodview"
+    },
+    {
+     "url": "https://github.com/pagopa/p4pa-doc.git",
+     "repo_key": "github.com/pagopa/p4pa-doc"
+    },
+    {
+     "url": "https://github.com/INGV/mcp-fdsnws-event.git",
+     "repo_key": "github.com/ingv/mcp-fdsnws-event"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-java-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-java-client"
+    },
+    {
+     "url": "https://github.com/Provincia-di-Pescara/pa-sso-proxy.git",
+     "repo_key": "github.com/provincia-di-pescara/pa-sso-proxy"
+    },
+    {
+     "url": "https://github.com/RegioneER/rer.linkmap.git",
+     "repo_key": "github.com/regioneer/rer.linkmap"
+    },
+    {
+     "url": "https://bitbucket.org/art-uniroma2/showvoc.git",
+     "repo_key": "bitbucket.org/art-uniroma2/showvoc"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
+     "repo_key": "github.com/comune-di-montesilvano/comunicapa"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
+     "repo_key": "github.com/comune-di-montesilvano/utenzepa"
+    },
+    {
+     "url": "https://github.com/regione-marche/temporeale-frontend.git",
+     "repo_key": "github.com/regione-marche/temporeale-frontend"
+    },
+    {
+     "url": "https://github.com/regione-marche/temporeale-backend.git",
+     "repo_key": "github.com/regione-marche/temporeale-backend"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/ProntoPA.git",
+     "repo_key": "github.com/comune-di-montesilvano/prontopa"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-qgis-client.git",
+     "repo_key": "github.com/isprambiente/pdnd-qgis-client"
+    },
+    {
+     "url": "https://github.com/ComuneMontelupoFiorentino/ccros-valcomp.git",
+     "repo_key": "github.com/comunemontelupofiorentino/ccros-valcomp"
+    },
+    {
+     "url": "https://github.com/INGV/mcp-fdsnws-station.git",
+     "repo_key": "github.com/ingv/mcp-fdsnws-station"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/reea.git",
+     "repo_key": "github.com/regione-piemonte/reea"
+    },
+    {
+     "url": "https://github.com/regione-piemonte/auxiliapiemonte.git",
+     "repo_key": "github.com/regione-piemonte/auxiliapiemonte"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/CruscottoPA.git",
+     "repo_key": "github.com/comune-di-montesilvano/cruscottopa"
+    },
+    {
+     "url": "https://github.com/varco-sanita/varco.git",
+     "repo_key": "github.com/varco-sanita/varco"
+    },
+    {
+     "url": "https://github.com/igorsmoleac/design-laravel-kit.git",
+     "repo_key": "github.com/igorsmoleac/design-laravel-kit"
+    },
+    {
+     "url": "https://github.com/italia/design-scuole-pagine-statiche.git",
+     "repo_key": "github.com/italia/design-scuole-pagine-statiche"
+    },
+    {
+     "url": "https://github.com/italia/design-comuni-drupal-theme.git",
+     "repo_key": "github.com/italia/design-comuni-drupal-theme"
+    },
+    {
+     "url": "https://github.com/italia/design-comuni-wordpress-theme.git",
+     "repo_key": "github.com/italia/design-comuni-wordpress-theme"
+    },
+    {
+     "url": "https://github.com/italia/design-react-kit.git",
+     "repo_key": "github.com/italia/design-react-kit"
+    },
+    {
+     "url": "https://github.com/italia/design-angular-kit.git",
+     "repo_key": "github.com/italia/design-angular-kit"
+    },
+    {
+     "url": "https://github.com/italia/graph-italia.git",
+     "repo_key": "github.com/italia/graph-italia"
+    },
+    {
+     "url": "https://github.com/italia/pa-webinar.git",
+     "repo_key": "github.com/italia/pa-webinar"
+    },
+    {
+     "url": "https://github.com/gbetorre/convenzioni.git",
+     "repo_key": "github.com/gbetorre/convenzioni"
+    },
+    {
+     "url": "https://github.com/unica-open/uaccrual.git",
+     "repo_key": "github.com/unica-open/uaccrual"
+    },
+    {
+     "url": "https://github.com/gbetorre/privacy.git",
+     "repo_key": "github.com/gbetorre/privacy"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/PAIAA.git",
+     "repo_key": "github.com/regionebasilicata/paiaa"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics"
+    },
+    {
+     "url": "https://github.com/ProvinciaAutonomaTrento/AIxPA.git",
+     "repo_key": "github.com/provinciaautonomatrento/aixpa"
+    },
+    {
+     "url": "https://github.com/ARPALit/HelpDeskURP.git",
+     "repo_key": "github.com/arpalit/helpdeskurp"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/AttiPA.git",
+     "repo_key": "github.com/comune-di-montesilvano/attipa"
+    },
+    {
+     "url": "https://github.com/5Tsrl/emma-backend.git",
+     "repo_key": "github.com/5tsrl/emma-backend"
+    },
+    {
+     "url": "https://github.com/asit-unive/firma_io.git",
+     "repo_key": "github.com/asit-unive/firma_io"
+    },
+    {
+     "url": "https://github.com/IZSLER-SI/pinfoa.git",
+     "repo_key": "github.com/izsler-si/pinfoa"
+    },
+    {
+     "url": "https://github.com/paki81/fami-integra.git",
+     "repo_key": "github.com/paki81/fami-integra"
+    },
+    {
+     "url": "https://github.com/DevForgeIT/imapOrganizer.git",
+     "repo_key": "github.com/devforgeit/imaporganizer"
+    },
+    {
+     "url": "https://github.com/pwbit/xrmverse.git",
+     "repo_key": "github.com/pwbit/xrmverse"
+    },
+    {
+     "url": "https://github.com/zero419-web/Panzer-Core-Framework.git",
+     "repo_key": "github.com/zero419-web/panzer-core-framework"
+    },
+    {
+     "url": "https://github.com/jobonaf/uni-pdr-125-kpi.git",
+     "repo_key": "github.com/jobonaf/uni-pdr-125-kpi"
+    },
+    {
+     "url": "https://github.com/eullm/eullm.git",
+     "repo_key": "github.com/eullm/eullm"
+    },
+    {
+     "url": "https://github.com/pcrt/albo-pretorio-joomla.git",
+     "repo_key": "github.com/pcrt/albo-pretorio-joomla"
+    },
+    {
+     "url": "https://github.com/pcrt/italia-theme-for-joomla.git",
+     "repo_key": "github.com/pcrt/italia-theme-for-joomla"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/fwi-chain.git",
+     "repo_key": "github.com/agent-engineering-studio/fwi-chain"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/effis-client.git",
+     "repo_key": "github.com/agent-engineering-studio/effis-client"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/rainfall-thresholds.git",
+     "repo_key": "github.com/agent-engineering-studio/rainfall-thresholds"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/copernicus-ems.git",
+     "repo_key": "github.com/agent-engineering-studio/copernicus-ems"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/egms-client.git",
+     "repo_key": "github.com/agent-engineering-studio/egms-client"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/ispra-idrogeo.git",
+     "repo_key": "github.com/agent-engineering-studio/ispra-idrogeo"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/firms-client.git",
+     "repo_key": "github.com/agent-engineering-studio/firms-client"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/ingv-shakemap.git",
+     "repo_key": "github.com/agent-engineering-studio/ingv-shakemap"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/dpc-radar.git",
+     "repo_key": "github.com/agent-engineering-studio/dpc-radar"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/glofas-ewds.git",
+     "repo_key": "github.com/agent-engineering-studio/glofas-ewds"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/spazio-comune.git",
+     "repo_key": "github.com/agent-engineering-studio/spazio-comune"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/limen-core.git",
+     "repo_key": "github.com/agent-engineering-studio/limen-core"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/regional-raingauges.git",
+     "repo_key": "github.com/agent-engineering-studio/regional-raingauges"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/quandopassa.git",
+     "repo_key": "github.com/agent-engineering-studio/quandopassa"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/cell-terrain.git",
+     "repo_key": "github.com/agent-engineering-studio/cell-terrain"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/limen-ml.git",
+     "repo_key": "github.com/agent-engineering-studio/limen-ml"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/limen-agents.git",
+     "repo_key": "github.com/agent-engineering-studio/limen-agents"
+    },
+    {
+     "url": "https://github.com/agent-engineering-studio/icon2i.git",
+     "repo_key": "github.com/agent-engineering-studio/icon2i"
+    },
+    {
+     "url": "https://github.com/consiglionazionaledellericerche/gemodo.git",
+     "repo_key": "github.com/consiglionazionaledellericerche/gemodo"
+    },
+    {
+     "url": "https://github.com/Comune-di-Montesilvano/VarcoPA.git",
+     "repo_key": "github.com/comune-di-montesilvano/varcopa"
+    }
+   ],
+   "notes": []
+  },
+  "developer_overheid": {
+   "endpoints": [
+    "https://api.developer.overheid.nl/oss-register/v1/repositories?publiccode=true&perPage=100&page=1"
+   ],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "HTTP 401 without API key (key required; not requested)"
+   ]
+  },
+  "open_code": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  },
+  "code_europa_eu": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  },
+  "arte": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  },
+  "dmrid_dits": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  },
+  "ogcio": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  },
+  "city_of_ghent": {
+   "endpoints": [],
+   "fetched": "2026-12-14",
+   "n": null,
+   "urls": [],
+   "notes": [
+    "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+   ]
+  }
+ }
+}
