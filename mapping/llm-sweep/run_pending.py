@@ -4,6 +4,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PEND = os.path.join(ROOT, "mapping", "llm-sweep", "pending.jsonl")
 REPO = os.path.join(ROOT, "mapping", "data", "llm-log")
 PY = sys.executable
+PAUSE = {"deepseek": 180, "grok": 60, "qwen": 30}  # seconds between jurisdictions
 def update(model, cc, **kw):
     with open("pending.lock", "w") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
@@ -32,7 +33,7 @@ for cc in todo:
     else:
         reason = msg.split(" ", 2)[-1] if msg.startswith(model) else msg
         update(model, cc, status="failed", reason=reason[:200], date=time.strftime("%Y-%m-%d")); fails += 1
-        if "rate-limited" in reason or "limit reached" in reason.lower() or fails >= 3:
+        if "LOGGED OUT" in reason or "rate-limited" in reason or "limit reached" in reason.lower() or fails >= 3:
             print(model, "STOP after", fails, "failures:", reason, flush=True); break
         time.sleep(90)
-    time.sleep(20)
+    time.sleep(PAUSE.get(model, 20))  # human pace; DeepSeek's risk control reacts to bursts

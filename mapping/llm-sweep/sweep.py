@@ -36,7 +36,10 @@ class Chat:
     def ask(s, prompt, timeout=1200):
         t, c = s.tab, s.c
         t.call("Page.navigate", url=c["url"])
-        if not s.wait(f"!!document.querySelector({json.dumps(c['input'])})", 60): raise RuntimeError("input not found")
+        ok = s.wait(f"!!document.querySelector({json.dumps(c['input'])})", 60)
+        if re.search(r"sign[_-]?in|login|log-in|auth", t.js("location.href") or "", re.I):
+            raise RuntimeError("LOGGED OUT: sign-in page, owner must log in again")  # stop at once, never hammer a login wall
+        if not ok: raise RuntimeError("input not found")
         time.sleep(4)
         t.js("(()=>{const b=[...document.querySelectorAll('[role=dialog] button, dialog button')].find(x=>/^(continue|continua|ok|got it|accept|accetta)$/i.test(x.innerText.trim()));if(b)b.click()})()")
         time.sleep(2)
