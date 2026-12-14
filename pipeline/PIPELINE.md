@@ -10,6 +10,7 @@ sources ──►├─ catalogues ─► software-harvest ─► software-match
            ├─ entities / associations (research agents, track E/A) ──┤          ├─► access-index ─► queue ─► site (/software /stakeholders /health /catalogue-health)
            ├─ taxonomy (vocabularies) ─► offers ─────────────────────┤          │
            └─ llm-sweep ─► llm-verify ───────────────────────────────┘          │
+           └─ llm-sweep ─► llm-verify ─► url-review (scraper + LLM) ─► url-review-export ─► listings-url-review ─► software-match
                          access-probe (multi-route retries) ─────────────────────┘
 software harvest + repo-health + access checks ─► catalogue-audit-probe (light checks) ─► catalogue-audit
         ─► mapping/catalogue-audit/audit.json, outreach/catalogue-recommendations/ ─► site (/catalogue-health)
@@ -51,6 +52,8 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
 | software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
 | taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |
+| url-review | manual | network + LLM, hours, resumable: reads every reachable sweep URL (robots.txt, ≥5 s/host, headless Chrome for JavaScript pages, forge APIs) and lets an LLM say what is there, which open-source software, what it does, who publishes and who reuses it; quotes and repository URLs are checked in code against the fetched material. **Replaces the human review of sweep leads** (maintainers' decision, 14/12/2026, #21); see `mapping/url-review/README.md` |
+| url-review-export | yes | offline: checked items → `mapping/data/url-review-software.jsonl`, `url-review-catalogues.jsonl` (harvest candidates), listings for `software-match` |
 | llm-sweep | manual | needs a browser session with LLM web UIs; see `mapping/llm-sweep/README.md` |
 | entity/association research | agent tasks | not a script: research agents follow `research/tracks/*.md`; one-off scripts used so far are in `mapping/data/*.py` for transparency |
 

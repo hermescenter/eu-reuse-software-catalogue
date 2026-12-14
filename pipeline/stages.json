@@ -162,6 +162,45 @@
       "kind": "check"
     },
     {
+      "id": "url-review",
+      "track": "Q",
+      "cmd": [
+        "python3",
+        "mapping/url-review/review.py"
+      ],
+      "reads": [
+        "mapping/data/llm-sweep-candidates.jsonl",
+        "network: each reachable candidate URL (>=5 s/host, robots.txt), forge APIs",
+        "llm: claude -p (URLREVIEW_MODEL)"
+      ],
+      "writes": [
+        "mapping/data/url-review.jsonl",
+        "mapping/url-review/raw/ (git-ignored)"
+      ],
+      "network": true,
+      "kind": "llm",
+      "manual": "long (hours); resumable; automated review replaces the human step for sweep leads (#21)"
+    },
+    {
+      "id": "url-review-export",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/url-review/export.py"
+      ],
+      "reads": [
+        "mapping/data/url-review.jsonl"
+      ],
+      "writes": [
+        "mapping/data/url-review-software.jsonl",
+        "mapping/data/url-review-catalogues.jsonl",
+        "mapping/data/url-review-summary.json",
+        "mapping/software/listings-url-review-<date>.jsonl"
+      ],
+      "network": false,
+      "kind": "offline"
+    },
+    {
       "id": "access-probe",
       "track": "X",
       "cmd": [
@@ -375,6 +414,7 @@
     }
   ],
   "default_offline": [
+    "url-review-export",
     "access-index",
     "queue",
     "catalogue-audit",

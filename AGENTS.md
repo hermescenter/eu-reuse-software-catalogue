@@ -6,7 +6,7 @@ Companion project: [Open Source First](https://github.com/hermescenter/opensourc
 
 ## Ground rules
 
-1. **Verify, then record.** A fact enters the data only with a URL you opened (or an API response) and the date. LLM answers are leads; log raw answers in `mapping/data/llm-log/`.
+1. **Verify, then record.** A fact enters the data only with a URL you opened (or an API response) and the date. LLM answers are leads; log raw answers in `mapping/data/llm-log/`. Leads are reviewed automatically, not by hand: `mapping/url-review/` reads each URL (scraper + LLM) and keeps an item only if its quote and repository URL are found in the fetched material (#21).
 2. **Never drop a failure.** Unreadable URLs, `n/v` counts and `none-found` results are recorded with what you tried (`mapping/ACCESS-FAILURES.md`); "not found" is a research gap, not proof of absence.
 3. **Organisation level only.** No personal names, e-mail addresses or phone numbers in any file. Private data (contacts) lives outside git and is never published.
 4. **Neutrality.** Do not add private companies to public files; use the `vendor-basket` issue label (track V).
@@ -29,6 +29,7 @@ Companion project: [Open Source First](https://github.com/hermescenter/opensourc
 | `mapping/catalogue-audit/` | Crawlability/freshness audit of every harvested catalogue; dashboard `/en/catalogue-health/` |
 | `mapping/eu-oss/` | EU OSS Catalogue study: how it works, federation, coverage/gaps, pre-market capabilities |
 | `mapping/llm-sweep/` | Multi-LLM sweep (prompts, pending queue, verification) |
+| `mapping/url-review/` | Automated review of every sweep URL: scraper + LLM reading → software, publishers, reusers with evidence |
 | `legal/` | Summary imported from Open Source First (`sync.py` → `countries.json`); never edited by hand |
 | `outreach/` | Catalogue recommendations and upstream tickets (drafts, not sent) |
 | `proposals/`, `docs/` | EU index proposal, EU OSS improvement plan, export API patch proposal |

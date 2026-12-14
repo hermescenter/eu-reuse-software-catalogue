@@ -41,7 +41,7 @@ Totals after the 2026-12-14 re-runs: 2,171 candidates (was 1,145), 1,604 verifie
 
 **Jurisdictions still to run per LLM:** chatgpt: none; gemini: none; deepseek: NL PL PT RO SE SI SK EU; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: none
 
-Verification is automatic (HTTP from datacenter, then residential; GitHub API for forge orgs; name match against page title/text). `verified` candidates still need human review before entering `deep-*.jsonl`.
+Verification is automatic (HTTP from datacenter, then residential; GitHub API for forge orgs; name match against page title/text). **No human review** (maintainers' decision, 2026-12-14): every reachable candidate is then read by `mapping/url-review/review.py` (scraper + LLM, quotes and repository URLs checked in code) and the items that pass go to the software database via `export.py` (#21).
 
 ## Pending re-runs after re-login (2026-12-14)
 `mapping/llm-sweep/pending.jsonl` lists every model × jurisdiction queued after the re-login, with `status` (done/failed) and `reason`; `mapping/llm-sweep/run_pending.py <model>` resumes the rows not done.
