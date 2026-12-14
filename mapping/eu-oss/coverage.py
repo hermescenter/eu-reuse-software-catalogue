@@ -79,6 +79,133 @@ def is_curated(cid, audit):
     return cid != EU and cid not in NOT_CURATED and audit.get(cid, {}).get("kind") in CURATED_KINDS
 
 
+ACTIVE = ("active", "maintained-by-community")
+# forges and GitHub organisations that EU OSS providers scan as a whole (federation.json, mechanism hosting-platform-scan)
+SCANNED = {"gitlab.opencode.de/": "Open Code", "code.europa.eu/": "Code Europa EU", "github.com/gov-cy/": "Dept. of IT Services",
+           "github.com/amagovpt/": "ARTE", "github.com/ogcio/": "OGCIO Building Blocks", "github.com/stadgent/": "City of Ghent"}
+STATUS_DEFS = {
+    "covered": "in the EU OSS Catalogue through a provider that corresponds to one of the catalogues listing it (or listed only by the EU OSS Catalogue)",
+    "indirect": "in the EU OSS Catalogue, but reached through another provider than the catalogues listing it (e.g. a French SILL entry that is in the catalogue only because its repository is in the manual 'Other' list)",
+    "missing": "not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply",
+}
+FLAGS = {"repository archived on the forge": "archived", "inactive in Developers Italia": "di-inactive",
+         "publiccode.yml not shown as valid (entry frozen)": "frozen"}
+REASONS = {  # missing reasons, in the order they are tested
+    "nofed": "not federated (no provider lists it)",
+    "selection": "not in the provider's selection (only part of the source is federated)",
+    "norepo": "no repository URL in any catalogue",
+    "gone": "repository gone or private",
+    "forge": "unsupported forge (no hosting-platform plugin: Forgejo/Gitea/other)",
+    "org": "organisation or web URL, not a repository",
+    "dropped": "dropped by the provider (inactive in the source catalogue)",
+    "nopc": "no publiccode.yml in the repository (checked, or the provider passes only entries with one)",
+    "nopc_scan": "no publiccode.yml on the default branch (inferred: the forge scan takes only repositories with one)",
+    "invalid": "publiccode.yml present but not in the catalogue (invalid file or sync failure)",
+    "unexplained": "unexplained (in a provider's reach; publiccode.yml not checked)",
+}
+
+
+def classify(software, listings, eu_by_sw, eu_sw, prov_of_cat, sources, health, pc_sw, audit):
+    """One row per software record with its EU OSS status and the reason it is missing (see STATUS_DEFS / REASONS)."""
+    src_key = {}                                    # repo_key -> (provider label, publiccode check) from the providers' own lists
+    labels = {}
+    fed = json.load(open(os.path.join(HERE, "federation.json"), encoding="utf-8"))
+    for s in fed["sources"]:
+        labels[s["provider_id"]] = s["label"]
+    for pid, s in sources.get("sources", {}).items():
+        for u in s.get("urls") or []:
+            if u.get("repo_key"):
+                src_key.setdefault(u["repo_key"], (labels.get(pid, pid), u.get("publiccode_yml")))
+    rows = []
+    by_cat = collections.defaultdict(collections.Counter)
+    by_cc = collections.defaultdict(collections.Counter)
+    for x, s in software.items():
+        cats_ = [c for c in (s["catalogues"] or []) if c != EU]
+        lids = s["listing_ids"] or []
+        repo = s["upstream_repo"]
+        key = None
+        for l in lids:
+            k = (listings.get(l) or {}).get("repo_key")
+            if k and l.split(":")[0] != EU:
+                key = key or k
+        if not key and repo:
+            key = repo.split("://")[-1].lower().rstrip("/").removesuffix(".git")
+        own_provs = {p["label"] for c in cats_ for p in prov_of_cat.get(c, [])}
+        eu = eu_by_sw.get(x, [])
+        eu_src = sorted({lab for el in eu for lab in (el.get("extra") or {}).get("source_catalogue") or []})
+        h = health.get(key) or {}
+        flags = []
+        if h.get("archived"):
+            flags.append("repository archived on the forge")
+        if any((listings.get(l) or {}).get("status_as_listed", "").startswith("inactive") for l in lids if l.startswith("it-developers-italia:")):
+            flags.append("inactive in Developers Italia")
+        frozen = any((el.get("extra") or {}).get("publiccode_valid") is False for el in eu)
+        if frozen:
+            flags.append("publiccode.yml not shown as valid (entry frozen)")
+        pc_evidence = "yes" if x in pc_sw or (src_key.get(key) or (None, None))[1] == "present" or eu else (
+            "no" if (src_key.get(key) or (None, None))[1] == "absent" else "unknown")
+        blockers = []
+        if eu:
+            status = "covered" if (own_provs & set(eu_src)) or not cats_ else "indirect"
+            reason = None
+        else:
+            status = "missing"
+            scanned = next((lab for pre, lab in SCANNED.items() if key and key.startswith(pre)), None)
+            in_list = src_key.get(key)
+            reach = []                              # providers that could bring it in
+            for c in cats_:
+                for p in prov_of_cat.get(c, []):
+                    if p["mechanism"] == "url-list" and not in_list:
+                        continue                    # e.g. code.gouv.fr: only the Awesome selection is read
+                    if p["provider_id"] == "developer_overheid" and x not in pc_sw:
+                        blockers.append("nopc")     # the provider asks the register for publiccode=true entries only
+                    reach.append(p["label"])
+            if scanned:
+                reach.append(scanned)
+            if in_list:
+                reach.append(in_list[0])
+            partial = any(p["mechanism"] == "url-list" for c in cats_ for p in prov_of_cat.get(c, []))
+            if not reach:
+                blockers.append("selection" if partial else "nofed")
+            if not repo and not key:
+                blockers.append("norepo")
+            if h.get("scope") in ("gone", "auth-required"):
+                blockers.append("gone")
+            fam = host_family(key) if key else None
+            if key and key.count("/") == 1:
+                blockers.append("org")
+            elif fam and fam.startswith("forge without"):
+                blockers.append("forge")
+            elif fam in ("not a repository URL",):
+                blockers.append("org")
+            if "inactive in Developers Italia" in flags and any(c == "it-developers-italia" for c in cats_):
+                blockers.append("dropped")
+            if pc_evidence == "no":
+                blockers.append("nopc")
+            elif reach and pc_evidence == "unknown" and (scanned or any(p["mechanism"] == "hosting-platform-scan" for c in cats_ for p in prov_of_cat.get(c, []))):
+                blockers.append("nopc_scan")
+            if reach and pc_evidence == "yes":
+                blockers.append("invalid")
+            blockers = list(dict.fromkeys(blockers))
+            order = list(REASONS)
+            blockers.sort(key=order.index)
+            if not blockers:
+                blockers = ["unexplained"]
+            reason = blockers[0]
+        curated = any(is_curated(c, audit) for c in cats_)
+        row = dict(sw=x, n=s["canonical_name"], r=repo, c=s["countries"] or [], k=cats_, status=status, reason=reason,
+                   blockers=blockers if status == "missing" else [], eu=[el.get("catalogue_entry_id") for el in eu], via=eu_src, frozen=frozen,
+                   flags=[FLAGS[f] for f in flags], pc=pc_evidence, curated=curated, active=s["status"] in ACTIVE)
+        rows.append(row)
+        for c in cats_:
+            ps = {p["label"] for p in prov_of_cat.get(c, [])}
+            by_cat[c]["covered" if eu and (ps & set(eu_src)) else "indirect" if eu else "missing"] += 1
+        for cc in s["countries"] or []:
+            by_cc[cc][status] += 1
+    rows.sort(key=lambda r: ({"missing": 0, "indirect": 1, "covered": 2}[r["status"]], not r["curated"], not r["active"], (r["n"] or "").lower()))
+    return rows, {k: dict(v) for k, v in by_cat.items()}, {k: dict(v) for k, v in by_cc.items()}
+
+
 def main():
     files = latest_listing_files()
     fed = json.load(open(os.path.join(HERE, "federation.json"), encoding="utf-8"))
@@ -315,6 +442,26 @@ def main():
     lang_n = collections.Counter(len(l.get("languages") or []) for l in eul)
     lang_v = collections.Counter(v for l in eul for v in (l.get("languages") or []))
 
+    # ---------------- per-software status (issue #9): covered / indirect / missing, with the reason
+    status_rows, by_cat_status, by_country_status = classify(software, listings, eu_by_sw, eu_sw, prov_of_cat, sources, health, pc_sw, audit)
+    with open(os.path.join(HERE, "software-status.jsonl"), "w", encoding="utf-8") as f:
+        for r in status_rows:
+            f.write(json.dumps({k: v for k, v in r.items() if v not in (None, [], False, "")}, ensure_ascii=False, separators=(",", ":")) + "\n")
+    st_summary = dict(
+        definitions=STATUS_DEFS,
+        by_status=dict(collections.Counter(r["status"] for r in status_rows).most_common()),
+        reasons=REASONS, flags={v: k for k, v in FLAGS.items()}, eu_url="https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions/<eu>",
+        missing_by_reason=dict(collections.Counter(r["reason"] for r in status_rows if r["status"] == "missing").most_common()),
+        curated_active=dict(collections.Counter(r["status"] for r in status_rows if r["curated"] and r["active"]).most_common()),
+        curated_active_missing_by_reason=dict(collections.Counter(r["reason"] for r in status_rows if r["curated"] and r["active"] and r["status"] == "missing").most_common()),
+        frozen=sum(1 for r in status_rows if r["frozen"]),
+        archived_on_forge_but_listed=sum(1 for r in status_rows if r["status"] != "missing" and "archived" in r["flags"]),
+        file="mapping/eu-oss/software-status.jsonl")
+    for c in cats:
+        c["status_counts"] = by_cat_status.get(c["id"], {})
+    for c in countries:
+        c["status_counts"] = by_country_status.get(c["country"], {})
+
     summary = dict(eu_oss_listings=len(eu_lids), eu_oss_software=len(eu_sw),
                    eu_oss_software_also_elsewhere=sum(1 for x in eu_sw if software[x]["n_catalogues"] > 1),
                    our_software_total=len(software), our_software_in_eu_oss_pct=pct(len(eu_sw), len(software)),
@@ -329,7 +476,7 @@ def main():
         inputs=dict(listings={k: os.path.relpath(v[1], ROOT) for k, v in files.items() if k in (EU,)}, software="mapping/software/software.jsonl",
                     federation="mapping/eu-oss/federation.json", sources=os.path.relpath(src_files[-1], ROOT) if src_files else None),
         about="Coverage of the EU OSS Catalogue measured on our harvest (51 catalogues/forges + the EU OSS Catalogue). 'Not listed' is a research gap, not proof of absence.",
-        summary=summary, catalogues=sorted(cats, key=lambda c: -c["software"]), countries=countries, sync_loss=sync,
+        summary=summary, software_status=st_summary, catalogues=sorted(cats, key=lambda c: -c["software"]), countries=countries, sync_loss=sync,
         missing_important=dict(rule="active software listed in at least one curated catalogue (kind catalogue/registry/aggregator) and not in the EU OSS Catalogue; ranked by number of curated catalogues, then all catalogues, then publiccode.yml evidence",
                                total=len(cand), with_publiccode_listing=len(pc_missing), top=cand[:100], top_with_publiccode=pc_missing[:60],
                                by_country=dict(collections.Counter(c for r in cand for c in (r["countries"] or ["?"])).most_common())),
@@ -377,6 +524,16 @@ def write_gaps(o):
         if c["software"] < 5 and not c["in_eu_oss"]:
             continue
         L.append(f"| {c['country']} | {c['software']:,} | {c['in_eu_oss']:,} | {c['share_pct']} % | {c['software_in_curated_catalogues']:,} | {c['share_curated_pct'] if c['share_curated_pct'] is not None else '–'} % | {len(c['our_catalogues'])} | {', '.join(c['eu_oss_providers']) or '**none**'} |")
+    ss = o["software_status"]
+    L += ["\n## Status of every software record\n",
+          f"Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/opensource1st/en/eu-oss/). "
+          + " ".join(f"*{k}*: {v}." for k, v in ss["definitions"].items()) + "\n",
+          "| Status | All records | Active records in a curated catalogue |", "|---|---:|---:|"]
+    for k in ("covered", "indirect", "missing"):
+        L.append(f"| {k} | {ss['by_status'].get(k, 0):,} | {ss['curated_active'].get(k, 0):,} |")
+    L += ["\nWhy records are missing (first blocker):\n", "| Reason | All records | Active, curated |", "|---|---:|---:|"]
+    for k, v in ss["missing_by_reason"].items():
+        L.append(f"| {ss['reasons'][k]} | {v:,} | {ss['curated_active_missing_by_reason'].get(k, 0):,} |")
     L += ["\n## Catalogues not federated\n"]
     nf = [c for c in o["catalogues"] if c["federation"] == "not federated" or c["federation"].startswith("indirect")]
     L.append(", ".join(f"`{c['id']}` ({c['software']:,} sw, {c['share_pct']} % reached through other providers)" for c in sorted(nf, key=lambda c: -c["software"])) + ".\n")

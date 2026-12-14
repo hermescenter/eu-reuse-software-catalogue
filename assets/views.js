@@ -67,6 +67,7 @@
   /* ---------------------------------------------------------------- per-view configuration */
   var SW_ST = { active: 'ok', 'maintained-by-community': 'ok', stable: 'ok', unmaintained: 'warn', archived: 'bad', deprecated: 'bad', obsolete: 'bad' };
   var OSS_ST = { publishes: 'ok', 'has-catalogue': 'ok', 'policy-only': 'warn', candidate: 'warn', stance: 'warn', 'unverified-claim': 'warn' };
+  var EU_ST = { covered: 'ok', indirect: 'warn', missing: 'bad' };
   var CFG = {
     software: {
       rows: function (d) { return d.items; },
@@ -120,6 +121,31 @@
       },
       detail: function (r, done) { done(stDetail(r)); }
     },
+    euoss: {
+      rows: function (d) { return d.items; },
+      id: function (r) { return r.i; }, hashKey: 'sw',
+      text: function (r) { return [r.n, r.r, (r.k || []).join(' '), (r.k || []).map(function (k) { return DATA.catalogues[k] || k; }).join(' '), (r.e || []).join(' '), (r.v || []).join(' ')].join(' '); },
+      filters: [
+        { key: 'status', label: 'EU OSS status', get: function (r) { return r.s; } },
+        { key: 'reason', label: 'Reason missing', get: function (r) { return r.w; }, name: function (v) { return DATA.reasons[v] || v; } },
+        { key: 'blocker', label: 'Any blocker', get: function (r) { return r.b || r.w; }, name: function (v) { return DATA.reasons[v] || v; } },
+        { key: 'country', label: 'Country', get: function (r) { return r.c; } },
+        { key: 'catalogue', label: 'Catalogue', get: function (r) { return r.k; }, name: function (v) { return DATA.catalogues[v] || v; } },
+        { key: 'via', label: 'Came through provider', get: function (r) { return r.v; } },
+        { key: 'curated', label: 'Curated', get: function (r) { return r.u ? 'listed in a curated catalogue' : 'forge or repository list only'; } },
+        { key: 'active', label: 'Activity', get: function (r) { return r.a ? 'active' : 'not active / unknown'; } },
+        { key: 'publiccode', label: 'publiccode.yml', get: function (r) { return r.p || 'unknown'; }, name: function (v) { return { yes: 'publiccode.yml: yes', no: 'publiccode.yml: no (checked)', unknown: 'publiccode.yml: unknown' }[v] || v; } },
+        { key: 'flag', label: 'Flags', get: function (r) { return r.f; }, name: function (v) { return DATA.flags[v] || v; } }
+      ],
+      head: ['Software', 'Catalogues', 'Countries', 'EU OSS status', 'Reason / provider'],
+      cells: function (r) {
+        return ['<span class="nm">' + esc(r.n) + '</span>' + (r.r ? '<span class="sub">' + esc(r.r) + '</span>' : ''),
+          pills((r.k || []).map(function (k) { return DATA.catalogues[k] || k; }), 3), esc((r.c || []).join(' ')),
+          stat(r.s, EU_ST) + (r.f && r.f.indexOf('frozen') >= 0 ? ' <span class="pill">frozen</span>' : ''),
+          r.s === 'missing' ? esc(DATA.reasons[r.w] || r.w || '') : 'via ' + esc((r.v || []).join(', '))];
+      },
+      detail: function (r, done) { done(euDetail(r)); }
+    },
     health: {
       rows: function (d) { return d.issues; },
       id: function (r) { return null; }, hashKey: null,
@@ -161,6 +187,19 @@
     h += '<h4>Relations (mirror, fork, variant, distribution, deployment…)</h4>' + objTable(d.relations);
     h += '<h4>Typed differences</h4>' + objTable(d.diffs);
     h += '<h4>Repository health</h4>' + objTable(d.health);
+    return h;
+  }
+  function euDetail(r) {
+    var h = '<h3>' + esc(r.n) + '</h3>';
+    h += dl([['EU OSS status', stat(r.s, EU_ST) + ' <span class="small">' + esc((DATA.definitions || {})[r.s] || '') + '</span>', 1],
+      ['Reason (first blocker)', r.s === 'missing' ? DATA.reasons[r.w] || r.w : null],
+      ['All blockers', (r.b || (r.w ? [r.w] : [])).map(function (b) { return DATA.reasons[b] || b; })],
+      ['EU OSS entry', (r.e || []).map(function (x) { return link(DATA.eu_url + encodeURIComponent(x), x); }).join('<br>'), 1],
+      ['Came through provider', r.v], ['Flags', (r.f || []).map(function (f) { return DATA.flags[f] || f; })],
+      ['publiccode.yml evidence', r.p || 'unknown'], ['Repository', r.r ? link('https://' + r.r, r.r) : null, 1],
+      ['Catalogues', (r.k || []).map(function (k) { return DATA.catalogues[k] || k; })], ['Countries', r.c],
+      ['Curated catalogue', r.u ? 'yes' : 'no'], ['Active', r.a ? 'yes' : 'no / unknown']]);
+    h += '<p><a href="../software/#sw=' + encodeURIComponent(r.i) + '">Full record with every catalogue listing (Explore software) →</a></p>';
     return h;
   }
   function stDetail(r) {

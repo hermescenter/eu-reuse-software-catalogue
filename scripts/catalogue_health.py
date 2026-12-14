@@ -171,6 +171,7 @@ def eu_oss_section() -> str:
             f'<p>How much of what we harvested is in the <a href="https://interoperable-europe.ec.europa.eu/eu-oss-catalogue" rel="noopener">EU Open Source Solutions Catalogue</a>, which sources feed it, and what is lost on the way. '
             f'The catalogue pulls a daily list of repositories from {s["providers"]} providers and reads each repository\'s publiccode.yml (<a href="{doc}HOW-IT-WORKS.md" rel="noopener">how it works</a>, '
             f'<a href="{doc}GAPS.md" rel="noopener">gaps report</a>, data: <a href="{BASE}/api/eu-oss-coverage.json">JSON</a>). Generated {e(cov["generated"])}. Not listed is a research gap, not proof of absence.</p>'
+            '<p><strong>Full view: <a href="../eu-oss/">EU OSS Catalogue coverage</a></strong>: status and reason for every software record, per country and catalogue, frozen entries, lost fields, pre-market capabilities, downloads, and the <a href="../eu-oss/plan/">improvement plan</a>.</p>'
             + tiles([("EU OSS solutions", s["eu_oss_listings"]), ("providers", s["providers"]), ("our catalogues federated", s["catalogues_federated"]),
                      ("reached only indirectly", s["catalogues_indirect"]), ("curated active software missing", s["curated_active_missing"]),
                      ("entries without valid publiccode.yml", f'{st["publiccode_invalid_pct"]} %')])

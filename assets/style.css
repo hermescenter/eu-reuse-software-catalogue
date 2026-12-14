@@ -93,3 +93,8 @@ a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 @media (forced-colors:active){.vb i{background:CanvasText}.hm td{border-color:Canvas}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:640px){.xt thead{display:none}.xt tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}.xt td{display:block;border:0;padding:2px 12px}.xf select{max-width:100%;flex:1 1 140px}.vz li{grid-template-columns:minmax(80px,42%) 1fr auto}}
+/* EU OSS coverage: 100 % stacked bars covered / indirect / missing (one hue, darker = in the catalogue; 2px surface gap) */
+.sb{display:flex;gap:2px;height:12px;background:transparent}.sb i{display:block;height:100%;min-width:2px}.sb i:last-child{border-radius:0 4px 4px 0}
+.s-cov{background:var(--h4)}.s-ind{background:var(--h2)}.s-mis{background:var(--vzt);box-shadow:inset 0 0 0 1px var(--line)}
+.sbl{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut);margin:4px 0}.sbl span{display:inline-flex;align-items:center;gap:5px}.sbl i{display:inline-block;width:12px;height:12px;border-radius:2px}
+.vz3 li{grid-template-columns:minmax(90px,34%) 1fr auto}

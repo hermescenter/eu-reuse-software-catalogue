@@ -99,6 +99,30 @@ Software records by the country of their publisher/catalogue. *Curated* = listed
 | MT | 8 | 0 | 0.0 % | 0 | – % | 1 | **none** |
 | IE | 2 | 2 | 100.0 % | 0 | – % | 0 | OGCIO Building Blocks |
 
+## Status of every software record
+
+Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/opensource1st/en/eu-oss/). *covered*: in the EU OSS Catalogue through a provider that corresponds to one of the catalogues listing it (or listed only by the EU OSS Catalogue). *indirect*: in the EU OSS Catalogue, but reached through another provider than the catalogues listing it (e.g. a French SILL entry that is in the catalogue only because its repository is in the manual 'Other' list). *missing*: not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply.
+
+| Status | All records | Active records in a curated catalogue |
+|---|---:|---:|
+| covered | 1,273 | 406 |
+| indirect | 13 | 11 |
+| missing | 33,534 | 1,713 |
+
+Why records are missing (first blocker):
+
+| Reason | All records | Active, curated |
+|---|---:|---:|
+| not in the provider's selection (only part of the source is federated) | 17,941 | 144 |
+| not federated (no provider lists it) | 6,813 | 1,419 |
+| no publiccode.yml on the default branch (inferred: the forge scan takes only repositories with one) | 5,466 | 0 |
+| no publiccode.yml in the repository (checked, or the provider passes only entries with one) | 3,033 | 97 |
+| publiccode.yml present but not in the catalogue (invalid file or sync failure) | 143 | 40 |
+| unsupported forge (no hosting-platform plugin: Forgejo/Gitea/other) | 104 | 0 |
+| repository gone or private | 22 | 5 |
+| dropped by the provider (inactive in the source catalogue) | 10 | 6 |
+| unexplained (in a provider's reach; publiccode.yml not checked) | 2 | 2 |
+
 ## Catalogues not federated
 
 `nl-opencatalogi` (1,511 sw, 11.9 % reached through other providers), `fr-comptoir` (811 sw, 2.8 % reached through other providers), `fr-sill` (669 sw, 3.3 % reached through other providers), `ee-koodivaramu` (561 sw, 0.0 % reached through other providers), `it-italia-github` (442 sw, 4.5 % reached through other providers), `be-imio` (394 sw, 0.3 % reached through other providers), `fr-adullact-forge` (390 sw, 0.0 % reached through other providers), `se-helsingborg` (382 sw, 0.0 % reached through other providers), `be-vlaanderen` (336 sw, 0.0 % reached through other providers), `dpga` (259 sw, 3.5 % reached through other providers), `nl-code-overheid` (248 sw, 0.4 % reached through other providers), `de-muenchen-opensource` (228 sw, 0.0 % reached through other providers), `gr-eellak` (216 sw, 0.0 % reached through other providers), `gr-grnet` (208 sw, 0.0 % reached through other providers), `bg-egov` (200 sw, 0.0 % reached through other providers), `gr-grnet-gitlab` (139 sw, 0.0 % reached through other providers), `pt-fccn` (125 sw, 0.0 % reached through other providers), `fi-dvv` (117 sw, 0.0 % reached through other providers), `se-digg` (95 sw, 2.1 % reached through other providers), `ee-egov` (92 sw, 0.0 % reached through other providers), `gr-ellak-ma` (87 sw, 0.0 % reached through other providers), `hr-codeforcroatia` (87 sw, 0.0 % reached through other providers), `uk-gchq` (72 sw, 0.0 % reached through other providers), `nl-open-webconcept` (60 sw, 0.0 % reached through other providers), `ch-swiss` (59 sw, 0.0 % reached through other providers), `nl-design-system` (50 sw, 0.0 % reached through other providers), `dk-digst-github` (46 sw, 0.0 % reached through other providers), `es-ctt-github` (46 sw, 0.0 % reached through other providers), `it-bz-fuss-gitlab` (46 sw, 2.2 % reached through other providers), `fr-lasuite` (44 sw, 0.0 % reached through other providers), `be-belgif` (41 sw, 0.0 % reached through other providers), `dk-os2` (36 sw, 0.0 % reached through other providers), `cz-code-gov-cz` (29 sw, 0.0 % reached through other providers), `sk-slovak-egov` (28 sw, 0.0 % reached through other providers), `it-puglia-oros-git` (23 sw, 47.8 % reached through other providers), `pt-dgt` (23 sw, 0.0 % reached through other providers), `it-italia-software` (13 sw, 76.9 % reached through other providers), `pt-azores` (12 sw, 0.0 % reached through other providers), `pt-tml` (10 sw, 0.0 % reached through other providers), `mt-govmt-mita` (8 sw, 0.0 % reached through other providers), `it-umbria-rcb` (4 sw, 100.0 % reached through other providers), `pl-mc-github` (3 sw, 0.0 % reached through other providers), `gr-govgr` (1 sw, 0.0 % reached through other providers).

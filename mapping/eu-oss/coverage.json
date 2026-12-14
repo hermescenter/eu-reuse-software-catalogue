@@ -27,6 +27,65 @@
   "providers": 13,
   "providers_matching_our_catalogues": 8
  },
+ "software_status": {
+  "definitions": {
+   "covered": "in the EU OSS Catalogue through a provider that corresponds to one of the catalogues listing it (or listed only by the EU OSS Catalogue)",
+   "indirect": "in the EU OSS Catalogue, but reached through another provider than the catalogues listing it (e.g. a French SILL entry that is in the catalogue only because its repository is in the manual 'Other' list)",
+   "missing": "not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply"
+  },
+  "by_status": {
+   "missing": 33534,
+   "covered": 1273,
+   "indirect": 13
+  },
+  "reasons": {
+   "nofed": "not federated (no provider lists it)",
+   "selection": "not in the provider's selection (only part of the source is federated)",
+   "norepo": "no repository URL in any catalogue",
+   "gone": "repository gone or private",
+   "forge": "unsupported forge (no hosting-platform plugin: Forgejo/Gitea/other)",
+   "org": "organisation or web URL, not a repository",
+   "dropped": "dropped by the provider (inactive in the source catalogue)",
+   "nopc": "no publiccode.yml in the repository (checked, or the provider passes only entries with one)",
+   "nopc_scan": "no publiccode.yml on the default branch (inferred: the forge scan takes only repositories with one)",
+   "invalid": "publiccode.yml present but not in the catalogue (invalid file or sync failure)",
+   "unexplained": "unexplained (in a provider's reach; publiccode.yml not checked)"
+  },
+  "flags": {
+   "archived": "repository archived on the forge",
+   "di-inactive": "inactive in Developers Italia",
+   "frozen": "publiccode.yml not shown as valid (entry frozen)"
+  },
+  "eu_url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions/<eu>",
+  "missing_by_reason": {
+   "selection": 17941,
+   "nofed": 6813,
+   "nopc_scan": 5466,
+   "nopc": 3033,
+   "invalid": 143,
+   "forge": 104,
+   "gone": 22,
+   "dropped": 10,
+   "unexplained": 2
+  },
+  "curated_active": {
+   "missing": 1713,
+   "covered": 406,
+   "indirect": 11
+  },
+  "curated_active_missing_by_reason": {
+   "nofed": 1419,
+   "selection": 144,
+   "nopc": 97,
+   "invalid": 40,
+   "dropped": 6,
+   "gone": 5,
+   "unexplained": 2
+  },
+  "frozen": 272,
+  "archived_on_forge_but_listed": 5,
+  "file": "mapping/eu-oss/software-status.jsonl"
+ },
  "catalogues": [
   {
    "id": "fr-code-gouv",
@@ -49,6 +108,11 @@
    "reached_via": {
     "Awesome CodeGouvFr": 13,
     "Other": 1
+   },
+   "status_counts": {
+    "missing": 17833,
+    "indirect": 1,
+    "covered": 13
    }
   },
   {
@@ -71,6 +135,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Open Code": 463
+   },
+   "status_counts": {
+    "covered": 463,
+    "missing": 3079
    }
   },
   {
@@ -95,6 +163,11 @@
     "Developer Overheid": 6,
     "Developers Italia": 1,
     "Other": 1
+   },
+   "status_counts": {
+    "covered": 6,
+    "missing": 3228,
+    "indirect": 1
    }
   },
   {
@@ -118,6 +191,10 @@
    "reached_via": {
     "Code Europa EU": 24,
     "Developers Italia": 1
+   },
+   "status_counts": {
+    "covered": 24,
+    "missing": 2281
    }
   },
   {
@@ -140,6 +217,10 @@
     "Developers Italia": 177,
     "Developer Overheid": 3,
     "Awesome CodeGouvFr": 1
+   },
+   "status_counts": {
+    "indirect": 180,
+    "missing": 1331
    }
   },
   {
@@ -162,6 +243,10 @@
     "Developers Italia": 9,
     "Other": 8,
     "Awesome CodeGouvFr": 6
+   },
+   "status_counts": {
+    "indirect": 23,
+    "missing": 788
    }
   },
   {
@@ -184,6 +269,10 @@
     "Other": 8,
     "Awesome CodeGouvFr": 7,
     "Developers Italia": 7
+   },
+   "status_counts": {
+    "indirect": 22,
+    "missing": 647
    }
   },
   {
@@ -208,6 +297,10 @@
     "Developers Italia": 586,
     "Code Europa EU": 1,
     "Developer Overheid": 1
+   },
+   "status_counts": {
+    "covered": 586,
+    "missing": 38
    }
   },
   {
@@ -226,7 +319,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 561
+   }
   },
   {
    "id": "it-italia-github",
@@ -246,6 +342,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Developers Italia": 20
+   },
+   "status_counts": {
+    "indirect": 20,
+    "missing": 422
    }
   },
   {
@@ -266,6 +366,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Open Code Belgium": 1
+   },
+   "status_counts": {
+    "indirect": 1,
+    "missing": 393
    }
   },
   {
@@ -284,7 +388,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 390
+   }
   },
   {
    "id": "se-helsingborg",
@@ -302,7 +409,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 382
+   }
   },
   {
    "id": "be-vlaanderen",
@@ -320,7 +430,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 336
+   }
   },
   {
    "id": "dpga",
@@ -342,6 +455,10 @@
     "Developers Italia": 4,
     "Other": 4,
     "Avoinkoodi.fi": 1
+   },
+   "status_counts": {
+    "indirect": 9,
+    "missing": 250
    }
   },
   {
@@ -363,6 +480,10 @@
    "reached_via": {
     "Developer Overheid": 1,
     "Developers Italia": 1
+   },
+   "status_counts": {
+    "indirect": 1,
+    "missing": 247
    }
   },
   {
@@ -381,7 +502,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 228
+   }
   },
   {
    "id": "gr-eellak",
@@ -399,7 +523,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 216
+   }
   },
   {
    "id": "gr-grnet",
@@ -417,7 +544,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 208
+   }
   },
   {
    "id": "bg-egov",
@@ -435,7 +565,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 200
+   }
   },
   {
    "id": "se-offentligkod",
@@ -457,6 +590,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Offentligkod.se": 29
+   },
+   "status_counts": {
+    "missing": 137,
+    "covered": 29
    }
   },
   {
@@ -475,7 +612,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 139
+   }
   },
   {
    "id": "pt-fccn",
@@ -493,7 +633,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 125
+   }
   },
   {
    "id": "fi-dvv",
@@ -511,7 +654,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 117
+   }
   },
   {
    "id": "se-digg",
@@ -531,6 +677,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Offentligkod.se": 2
+   },
+   "status_counts": {
+    "indirect": 2,
+    "missing": 93
    }
   },
   {
@@ -553,6 +703,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "ARTE": 1
+   },
+   "status_counts": {
+    "covered": 1,
+    "missing": 93
    }
   },
   {
@@ -571,7 +725,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 92
+   }
   },
   {
    "id": "gr-ellak-ma",
@@ -589,7 +746,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 87
+   }
   },
   {
    "id": "hr-codeforcroatia",
@@ -607,7 +767,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 87
+   }
   },
   {
    "id": "uk-gchq",
@@ -625,7 +788,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 72
+   }
   },
   {
    "id": "nl-open-webconcept",
@@ -643,7 +809,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 60
+   }
   },
   {
    "id": "ch-swiss",
@@ -661,7 +830,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 59
+   }
   },
   {
    "id": "nl-design-system",
@@ -679,7 +851,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 50
+   }
   },
   {
    "id": "dk-digst-github",
@@ -697,7 +872,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 46
+   }
   },
   {
    "id": "es-ctt-github",
@@ -715,7 +893,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 46
+   }
   },
   {
    "id": "it-bz-fuss-gitlab",
@@ -735,6 +916,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Developers Italia": 1
+   },
+   "status_counts": {
+    "indirect": 1,
+    "missing": 45
    }
   },
   {
@@ -753,7 +938,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 44
+   }
   },
   {
    "id": "be-belgif",
@@ -771,7 +959,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 41
+   }
   },
   {
    "id": "dk-os2",
@@ -789,7 +980,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 36
+   }
   },
   {
    "id": "cy-gov-cy",
@@ -811,6 +1005,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Dept. of IT Services": 1
+   },
+   "status_counts": {
+    "covered": 1,
+    "missing": 30
    }
   },
   {
@@ -829,7 +1027,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 29
+   }
   },
   {
    "id": "sk-slovak-egov",
@@ -847,7 +1048,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 28
+   }
   },
   {
    "id": "it-puglia-oros-git",
@@ -867,6 +1071,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Developers Italia": 11
+   },
+   "status_counts": {
+    "indirect": 11,
+    "missing": 12
    }
   },
   {
@@ -885,7 +1093,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 23
+   }
   },
   {
    "id": "it-italia-software",
@@ -905,6 +1116,10 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Developers Italia": 10
+   },
+   "status_counts": {
+    "indirect": 10,
+    "missing": 3
    }
   },
   {
@@ -923,7 +1138,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 12
+   }
   },
   {
    "id": "pt-tml",
@@ -941,7 +1159,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 10
+   }
   },
   {
    "id": "mt-govmt-mita",
@@ -959,7 +1180,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 8
+   }
   },
   {
    "id": "it-umbria-rcb",
@@ -979,6 +1203,9 @@
    "publiccode_in_eu_oss": null,
    "reached_via": {
     "Developers Italia": 4
+   },
+   "status_counts": {
+    "indirect": 4
    }
   },
   {
@@ -997,7 +1224,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 3
+   }
   },
   {
    "id": "gr-govgr",
@@ -1015,7 +1245,10 @@
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
-   "reached_via": {}
+   "reached_via": {},
+   "status_counts": {
+    "missing": 1
+   }
   }
  ],
  "countries": [
@@ -1037,7 +1270,12 @@
    ],
    "eu_oss_providers": [
     "Awesome CodeGouvFr"
-   ]
+   ],
+   "status_counts": {
+    "covered": 22,
+    "missing": 19035,
+    "indirect": 10
+   }
   },
   {
    "country": "NL",
@@ -1057,7 +1295,12 @@
    ],
    "eu_oss_providers": [
     "Developer Overheid"
-   ]
+   ],
+   "status_counts": {
+    "covered": 7,
+    "missing": 4453,
+    "indirect": 1
+   }
   },
   {
    "country": "DE",
@@ -1074,7 +1317,11 @@
    ],
    "eu_oss_providers": [
     "Open Code"
-   ]
+   ],
+   "status_counts": {
+    "covered": 572,
+    "missing": 3307
+   }
   },
   {
    "country": "EU",
@@ -1090,7 +1337,11 @@
    ],
    "eu_oss_providers": [
     "Code Europa EU"
-   ]
+   ],
+   "status_counts": {
+    "covered": 54,
+    "missing": 2281
+   }
   },
   {
    "country": "IT",
@@ -1111,7 +1362,11 @@
    ],
    "eu_oss_providers": [
     "Developers Italia"
-   ]
+   ],
+   "status_counts": {
+    "covered": 588,
+    "missing": 519
+   }
   },
   {
    "country": "BE",
@@ -1130,7 +1385,12 @@
    "eu_oss_providers": [
     "City of Ghent",
     "Open Code Belgium"
-   ]
+   ],
+   "status_counts": {
+    "indirect": 1,
+    "missing": 770,
+    "covered": 8
+   }
   },
   {
    "country": "EE",
@@ -1145,7 +1405,10 @@
     "ee-egov",
     "ee-koodivaramu"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 653
+   }
   },
   {
    "country": "GR",
@@ -1163,7 +1426,10 @@
     "gr-grnet",
     "gr-grnet-gitlab"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 651
+   }
   },
   {
    "country": "SE",
@@ -1181,7 +1447,11 @@
    ],
    "eu_oss_providers": [
     "Offentligkod.se"
-   ]
+   ],
+   "status_counts": {
+    "missing": 612,
+    "covered": 29
+   }
   },
   {
    "country": "PT",
@@ -1201,7 +1471,11 @@
    ],
    "eu_oss_providers": [
     "ARTE"
-   ]
+   ],
+   "status_counts": {
+    "covered": 1,
+    "missing": 263
+   }
   },
   {
    "country": "BG",
@@ -1215,7 +1489,10 @@
    "our_catalogues": [
     "bg-egov"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 200
+   }
   },
   {
    "country": "FI",
@@ -1231,7 +1508,11 @@
    ],
    "eu_oss_providers": [
     "Avoinkoodi.fi"
-   ]
+   ],
+   "status_counts": {
+    "indirect": 1,
+    "missing": 117
+   }
   },
   {
    "country": "HR",
@@ -1245,7 +1526,10 @@
    "our_catalogues": [
     "hr-codeforcroatia"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 87
+   }
   },
   {
    "country": "DK",
@@ -1260,7 +1544,10 @@
     "dk-digst-github",
     "dk-os2"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 82
+   }
   },
   {
    "country": "GB",
@@ -1274,7 +1561,10 @@
    "our_catalogues": [
     "uk-gchq"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 72
+   }
   },
   {
    "country": "CH",
@@ -1288,7 +1578,10 @@
    "our_catalogues": [
     "ch-swiss"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 59
+   }
   },
   {
    "country": "ES",
@@ -1302,7 +1595,10 @@
    "our_catalogues": [
     "es-ctt-github"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 46
+   }
   },
   {
    "country": "CY",
@@ -1318,7 +1614,11 @@
    ],
    "eu_oss_providers": [
     "Dept. of IT Services"
-   ]
+   ],
+   "status_counts": {
+    "covered": 1,
+    "missing": 30
+   }
   },
   {
    "country": "CZ",
@@ -1332,7 +1632,10 @@
    "our_catalogues": [
     "cz-code-gov-cz"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 29
+   }
   },
   {
    "country": "SK",
@@ -1346,7 +1649,10 @@
    "our_catalogues": [
     "sk-slovak-egov"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 28
+   }
   },
   {
    "country": "MT",
@@ -1360,7 +1666,10 @@
    "our_catalogues": [
     "mt-govmt-mita"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 8
+   }
   },
   {
    "country": "PL",
@@ -1374,7 +1683,10 @@
    "our_catalogues": [
     "pl-mc-github"
    ],
-   "eu_oss_providers": []
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 3
+   }
   },
   {
    "country": "IE",
@@ -1388,7 +1700,10 @@
    "our_catalogues": [],
    "eu_oss_providers": [
     "OGCIO Building Blocks"
-   ]
+   ],
+   "status_counts": {
+    "covered": 2
+   }
   }
  ],
  "sync_loss": [
