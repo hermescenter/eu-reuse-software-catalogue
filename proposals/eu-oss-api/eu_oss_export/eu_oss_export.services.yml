@@ -1,0 +1,31 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+services:
+
+  _defaults:
+    autowire: true
+
+  eu_oss_export.change_log:
+    class: Drupal\eu_oss_export\ChangeLog
+  Drupal\eu_oss_export\ChangeLogInterface: '@eu_oss_export.change_log'
+
+  eu_oss_export.publiccode_sanitizer:
+    class: Drupal\eu_oss_export\PubliccodeSanitizer
+  Drupal\eu_oss_export\PubliccodeSanitizer: '@eu_oss_export.publiccode_sanitizer'
+
+  eu_oss_export.solution_normalizer:
+    class: Drupal\eu_oss_export\SolutionNormalizer
+  Drupal\eu_oss_export\SolutionNormalizer: '@eu_oss_export.solution_normalizer'
+
+  eu_oss_export.adms_ap:
+    class: Drupal\eu_oss_export\AdmsApJsonLd
+  Drupal\eu_oss_export\AdmsApJsonLd: '@eu_oss_export.adms_ap'
+
+  eu_oss_export.csv:
+    class: Drupal\eu_oss_export\CsvWriter
+  Drupal\eu_oss_export\CsvWriter: '@eu_oss_export.csv'
+
+  # Explicit registration of the hook class, needed on Drupal < 11.1 where
+  # src/Hook classes are not discovered automatically. The procedural
+  # #[LegacyHook] wrappers in eu_oss_export.module call this service.
+  Drupal\eu_oss_export\Hook\EuOssExportEntityHooks:
+    class: Drupal\eu_oss_export\Hook\EuOssExportEntityHooks

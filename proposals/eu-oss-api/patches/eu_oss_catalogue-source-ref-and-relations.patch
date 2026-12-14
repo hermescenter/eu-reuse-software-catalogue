@@ -1,0 +1,930 @@
+PROPOSAL — not submitted, not tested against a running Joinup instance.
+
+Patch against ec-europa/digit-joinup-reference at commit
+592e197317c563a2afa0348878fecda3de6e94b9 (2026-12-11), module
+web/modules/custom/eu_oss_catalogue. Prepared 2026-12-14 for Open Source
+First issue #12 (proposals/eu-oss-api). Checked with `git apply --check`
+against that commit; never run.
+
+What it does:
+1. Keeps the identifier of the source catalogue entry: new multi-value field
+   oss_source_ref (field type eu_oss_source_ref: provider, entry_id,
+   entry_url), carried from the provider to the parser by a new optional
+   Project::$sourceRef property (excluded from Project::getHash(), so existing
+   hashes and multi-provider solutions are unaffected). Filled by
+   DevelopersItalia (software id + API URL) and UrlListCatalogueProviderBase
+   (list URL, plus an entry id when an endpoint declares the new optional
+   'idKeys'). Removed together with the provider in removeProvider().
+2. Keeps publiccode.yml keys that are read but dropped today, with the
+   module's own third_party_settings.eu_oss_catalogue.publiccode_yml.resolvers
+   pattern: oss_is_based_on (isBasedOn), oss_depends_on (dependsOn, new
+   'dependency' resolver), oss_organisation_uri / oss_organisation_name
+   (organisation/uri, organisation/name), oss_supports (supports[].id, new
+   generic 'pluck' resolver).
+3. A deploy hook clears oss_source_hash once so the next fetch re-parses
+   every solution and fills the new fields.
+
+Not included: the same field YAML must also be exported to config/sync
+(the site's active configuration, with UUIDs), and the new fields placed in
+the entity view/form displays if they should be shown.
+
+Apply from the repository root:  git apply eu_oss_catalogue-source-ref-and-relations.patch
+
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_depends_on.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_depends_on.yml
+new file mode 100644
+index 0000000..75d2fa3
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_depends_on.yml
+@@ -0,0 +1,28 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_depends_on
++    - node.type.oss_solution
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings:
++  eu_oss_catalogue:
++    publiccode_yml:
++      resolvers:
++        - plugin: dependency
++          config:
++            path: dependsOn
++id: node.oss_solution.oss_depends_on
++field_name: oss_depends_on
++entity_type: node
++bundle: oss_solution
++label: 'Depends on'
++description: 'publiccode.yml dependsOn (open, proprietary, hardware), one line per dependency.'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings: {  }
++field_type: string
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_is_based_on.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_is_based_on.yml
+new file mode 100644
+index 0000000..d7f8835
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_is_based_on.yml
+@@ -0,0 +1,32 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_is_based_on
++    - node.type.oss_solution
++  module:
++    - link
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings:
++  eu_oss_catalogue:
++    publiccode_yml:
++      resolvers:
++        - plugin: default
++          config:
++            path: isBasedOn
++id: node.oss_solution.oss_is_based_on
++field_name: oss_is_based_on
++entity_type: node
++bundle: oss_solution
++label: 'Is based on'
++description: 'publiccode.yml isBasedOn: repository URL(s) of the project(s) this software is a variant or fork of.'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings:
++  title: 0
++  link_type: 16
++field_type: link
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_name.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_name.yml
+new file mode 100644
+index 0000000..f204a7c
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_name.yml
+@@ -0,0 +1,28 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_organisation_name
++    - node.type.oss_solution
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings:
++  eu_oss_catalogue:
++    publiccode_yml:
++      resolvers:
++        - plugin: default
++          config:
++            path: organisation/name
++id: node.oss_solution.oss_organisation_name
++field_name: oss_organisation_name
++entity_type: node
++bundle: oss_solution
++label: 'Publishing organisation name'
++description: 'publiccode.yml organisation/name.'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings: {  }
++field_type: string
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_uri.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_uri.yml
+new file mode 100644
+index 0000000..5f0f92f
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_organisation_uri.yml
+@@ -0,0 +1,28 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_organisation_uri
++    - node.type.oss_solution
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings:
++  eu_oss_catalogue:
++    publiccode_yml:
++      resolvers:
++        - plugin: default
++          config:
++            path: organisation/uri
++id: node.oss_solution.oss_organisation_uri
++field_name: oss_organisation_uri
++entity_type: node
++bundle: oss_solution
++label: 'Publishing organisation URI'
++description: 'publiccode.yml organisation/uri: the URI identifying the organisation publishing the software (e.g. an IPA code URN).'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings: {  }
++field_type: string
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_source_ref.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_source_ref.yml
+new file mode 100644
+index 0000000..584b0f7
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_source_ref.yml
+@@ -0,0 +1,24 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_source_ref
++    - node.type.oss_solution
++  module:
++    - eu_oss_catalogue
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings: {  }
++id: node.oss_solution.oss_source_ref
++field_name: oss_source_ref
++entity_type: node
++bundle: oss_solution
++label: 'Source catalogue reference'
++description: 'Per provider: identifier and URL of the entry in the source catalogue. Set by the provider plugins, not by publiccode.yml.'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings: {  }
++field_type: eu_oss_source_ref
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_supports.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_supports.yml
+new file mode 100644
+index 0000000..35cbcb7
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.field.node.oss_solution.oss_supports.yml
+@@ -0,0 +1,29 @@
++langcode: en
++status: true
++dependencies:
++  config:
++    - field.storage.node.oss_supports
++    - node.type.oss_solution
++  enforced:
++    module:
++      - eu_oss_catalogue
++third_party_settings:
++  eu_oss_catalogue:
++    publiccode_yml:
++      resolvers:
++        - plugin: pluck
++          config:
++            path: supports
++            key: id
++id: node.oss_solution.oss_supports
++field_name: oss_supports
++entity_type: node
++bundle: oss_solution
++label: 'Supports'
++description: 'publiccode.yml supports[].id: standards, regulations, frameworks or systems the software supports or complies with (alias or URI).'
++required: false
++translatable: false
++default_value: {  }
++default_value_callback: ''
++settings: {  }
++field_type: string
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_depends_on.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_depends_on.yml
+new file mode 100644
+index 0000000..bcc2028
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_depends_on.yml
+@@ -0,0 +1,23 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_depends_on
++field_name: oss_depends_on
++entity_type: node
++type: string
++settings:
++  max_length: 255
++  case_sensitive: false
++  is_ascii: false
++module: core
++locked: false
++cardinality: -1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_is_based_on.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_is_based_on.yml
+new file mode 100644
+index 0000000..233b56d
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_is_based_on.yml
+@@ -0,0 +1,21 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - link
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_is_based_on
++field_name: oss_is_based_on
++entity_type: node
++type: link
++settings: {  }
++module: link
++locked: false
++cardinality: -1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_name.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_name.yml
+new file mode 100644
+index 0000000..8d8c4be
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_name.yml
+@@ -0,0 +1,23 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_organisation_name
++field_name: oss_organisation_name
++entity_type: node
++type: string
++settings:
++  max_length: 255
++  case_sensitive: false
++  is_ascii: false
++module: core
++locked: false
++cardinality: 1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_uri.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_uri.yml
+new file mode 100644
+index 0000000..803e5d5
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_organisation_uri.yml
+@@ -0,0 +1,23 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_organisation_uri
++field_name: oss_organisation_uri
++entity_type: node
++type: string
++settings:
++  max_length: 255
++  case_sensitive: false
++  is_ascii: false
++module: core
++locked: false
++cardinality: 1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_source_ref.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_source_ref.yml
+new file mode 100644
+index 0000000..e8fdf07
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_source_ref.yml
+@@ -0,0 +1,21 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - eu_oss_catalogue
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_source_ref
++field_name: oss_source_ref
++entity_type: node
++type: eu_oss_source_ref
++settings: {  }
++module: eu_oss_catalogue
++locked: false
++cardinality: -1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_supports.yml b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_supports.yml
+new file mode 100644
+index 0000000..2b37bde
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/config/install/field.storage.node.oss_supports.yml
+@@ -0,0 +1,23 @@
++langcode: en
++status: true
++dependencies:
++  module:
++    - node
++  enforced:
++    module:
++      - eu_oss_catalogue
++id: node.oss_supports
++field_name: oss_supports
++entity_type: node
++type: string
++settings:
++  max_length: 255
++  case_sensitive: false
++  is_ascii: false
++module: core
++locked: false
++cardinality: -1
++translatable: false
++indexes: {  }
++persist_with_no_fields: false
++custom_storage: false
+diff --git a/web/modules/custom/eu_oss_catalogue/config/schema/eu_oss_catalogue.schema.yml b/web/modules/custom/eu_oss_catalogue/config/schema/eu_oss_catalogue.schema.yml
+index 8a7e3b3..ec577ec 100644
+--- a/web/modules/custom/eu_oss_catalogue/config/schema/eu_oss_catalogue.schema.yml
++++ b/web/modules/custom/eu_oss_catalogue/config/schema/eu_oss_catalogue.schema.yml
+@@ -77,6 +77,14 @@ eu_oss_catalogue.resolver_schema.contact:
+       type: string
+       label: Node type
+ 
++eu_oss_catalogue.resolver_schema.pluck:
++  type: eu_oss_catalogue.resolver_config_base
++  label: Pluck resolver config
++  mapping:
++    key:
++      type: string
++      label: Key to read from each object of the list
++
+ eu_oss_catalogue.resolver_schema.absolute_url:
+   type: eu_oss_catalogue.resolver_config_base
+   label: Absolute URL resolver config
+diff --git a/web/modules/custom/eu_oss_catalogue/eu_oss_catalogue.deploy.php b/web/modules/custom/eu_oss_catalogue/eu_oss_catalogue.deploy.php
+new file mode 100644
+index 0000000..ad467e0
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/eu_oss_catalogue.deploy.php
+@@ -0,0 +1,27 @@
++<?php
++
++/**
++ * @file
++ * Deploy hooks for EU OSS Catalogue module.
++ */
++
++declare(strict_types=1);
++
++/**
++ * Forces one re-import of every solution to populate the new fields.
++ *
++ * Project::getHash() ignores the source reference, so existing solutions are
++ * only re-parsed when their data changes. Clearing the stored hash makes the
++ * next fetch of each provider re-parse every solution once, which fills
++ * oss_source_ref, oss_is_based_on, oss_depends_on, oss_organisation_uri,
++ * oss_organisation_name and oss_supports. Cost: one new revision and one
++ * validator call per solution, spread over the next cron runs.
++ */
++function eu_oss_catalogue_deploy_source_ref_backfill(): string {
++  $count = \Drupal::database()->update('node__oss_source_hash')
++    ->fields(['oss_source_hash_value' => ''])
++    ->execute();
++  // Persistent entity caches still hold the old hash.
++  \Drupal::entityTypeManager()->getStorage('node')->resetCache();
++  return sprintf('Cleared the source hash of %d solution field rows; the next fetch re-parses all solutions.', (int) $count);
++}
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolution.php b/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolution.php
+index a25f2bd..2533ce2 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolution.php
++++ b/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolution.php
+@@ -5,6 +5,7 @@ declare(strict_types=1);
+ namespace Drupal\eu_oss_catalogue\Entity;
+ 
+ use Drupal\Core\Entity\EntityTypeInterface;
++use Drupal\Core\Field\FieldItemInterface;
+ use Drupal\eu_oss_catalogue\EuOssCatalogueProviderInterface;
+ use Drupal\eu_oss_catalogue\Model\Validation\ValidationIssue;
+ use Drupal\eu_oss_catalogue\Model\Validation\ValidationResponseInterface;
+@@ -49,6 +50,30 @@ class OssSolution extends Node implements OssSolutionInterface {
+     $this->get('oss_source')->filter(function (PluginReferenceItem $value) use ($provider): bool {
+       return $value->plugin_id !== $provider->getPluginId();
+     });
++    if ($this->hasField(static::SOURCE_REF_FIELD)) {
++      $this->get(static::SOURCE_REF_FIELD)->filter(
++        static fn(FieldItemInterface $item): bool => $item->get('provider')->getValue() !== $provider->getPluginId(),
++      );
++    }
++    return $this;
++  }
++
++  /**
++   * {@inheritdoc}
++   */
++  public function setSourceRef(EuOssCatalogueProviderInterface $provider, array $sourceRef): OssSolutionInterface {
++    if (!$this->hasField(static::SOURCE_REF_FIELD)) {
++      return $this;
++    }
++    $field = $this->get(static::SOURCE_REF_FIELD);
++    $field->filter(
++      static fn(FieldItemInterface $item): bool => $item->get('provider')->getValue() !== $provider->getPluginId(),
++    );
++    $field->appendItem([
++      'provider' => $provider->getPluginId(),
++      'entry_id' => $sourceRef['entry_id'] ?? NULL,
++      'entry_url' => $sourceRef['entry_url'] ?? NULL,
++    ]);
+     return $this;
+   }
+ 
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolutionInterface.php b/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolutionInterface.php
+index 0a8d8b5..d46516c 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolutionInterface.php
++++ b/web/modules/custom/eu_oss_catalogue/src/Entity/OssSolutionInterface.php
+@@ -34,6 +34,13 @@ interface OssSolutionInterface extends NodeInterface {
+    */
+   const string PUBLICCODE_VALIDATION_ISSUES_FIELD = 'oss_validation_issues';
+ 
++  /**
++   * Field storing, per provider, the entry identifier in the source catalogue.
++   *
++   * @const string
++   */
++  const string SOURCE_REF_FIELD = 'oss_source_ref';
++
+   /**
+    * Appends a new provider to the source field.
+    *
+@@ -54,6 +61,21 @@ interface OssSolutionInterface extends NodeInterface {
+    */
+   public function removeProvider(EuOssCatalogueProviderInterface $provider): OssSolutionInterface;
+ 
++  /**
++   * Sets the source catalogue reference of the given provider.
++   *
++   * Replaces any previous reference of the same provider. Does nothing when
++   * the field does not exist yet (e.g. configuration not imported).
++   *
++   * @param \Drupal\eu_oss_catalogue\EuOssCatalogueProviderInterface $provider
++   *   The provider plugin instance.
++   * @param array{entry_id?: string, entry_url?: string} $sourceRef
++   *   The reference, as carried by \Drupal\eu_oss_catalogue\Model\Project.
++   *
++   * @return $this
++   */
++  public function setSourceRef(EuOssCatalogueProviderInterface $provider, array $sourceRef): OssSolutionInterface;
++
+   /**
+    * Checks whether the entity is archived.
+    *
+diff --git a/web/modules/custom/eu_oss_catalogue/src/EuOssCatalogueParserPluginBase.php b/web/modules/custom/eu_oss_catalogue/src/EuOssCatalogueParserPluginBase.php
+index 4c785da..3c3e293 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/EuOssCatalogueParserPluginBase.php
++++ b/web/modules/custom/eu_oss_catalogue/src/EuOssCatalogueParserPluginBase.php
+@@ -92,7 +92,8 @@ abstract class EuOssCatalogueParserPluginBase extends PluginBase implements EuOs
+       ])
+       ->set('oss_logo', $project->logo)
+       ->set('oss_git_open_pull_requests', $project->numberOfPullRequests)
+-      ->addProvider($provider);
++      ->addProvider($provider)
++      ->setSourceRef($provider, $project->sourceRef);
+ 
+     return $this->getProcessedSolution($solution, $project, $metadata, $provider);
+   }
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Model/Project.php b/web/modules/custom/eu_oss_catalogue/src/Model/Project.php
+index 1576733..e712a93 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/Model/Project.php
++++ b/web/modules/custom/eu_oss_catalogue/src/Model/Project.php
+@@ -27,6 +27,7 @@ class Project {
+     public readonly ?int $numberOfIssues = NULL,
+     public readonly ?int $numberOfPullRequests = NULL,
+     public readonly array $files = [],
++    public readonly array $sourceRef = [],
+   ) {}
+ 
+   /**
+@@ -66,7 +67,33 @@ class Project {
+    *   A hash from metadata.
+    */
+   public function getHash(): string {
+-    return Crypt::hashBase64(serialize($this->toArray()));
++    $values = $this->toArray();
++    // The source catalogue reference describes where the project was listed,
++    // not the project itself. It is excluded so that (a) hashes computed
++    // before this property existed stay valid and (b) a solution listed by
++    // several providers does not get a different hash from each of them.
++    unset($values['sourceRef']);
++    return Crypt::hashBase64(serialize($values));
++  }
++
++  /**
++   * Returns a copy of this project carrying a source catalogue reference.
++   *
++   * @param string|null $entryId
++   *   The identifier of the entry in the source catalogue, if it has one.
++   * @param string|null $entryUrl
++   *   The URL of the entry, or of the list the entry was read from.
++   *
++   * @return static
++   *   A new project value object.
++   */
++  public function withSourceRef(?string $entryId, ?string $entryUrl): static {
++    $values = $this->toArray();
++    $values['sourceRef'] = array_filter(
++      ['entry_id' => $entryId, 'entry_url' => $entryUrl],
++      static fn(?string $value): bool => $value !== NULL && $value !== '',
++    );
++    return new static(...$values);
+   }
+ 
+   /**
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Plugin/Field/FieldType/SourceRefItem.php b/web/modules/custom/eu_oss_catalogue/src/Plugin/Field/FieldType/SourceRefItem.php
+new file mode 100644
+index 0000000..b5d6c38
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/src/Plugin/Field/FieldType/SourceRefItem.php
+@@ -0,0 +1,86 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Drupal\eu_oss_catalogue\Plugin\Field\FieldType;
++
++use Drupal\Core\Field\Attribute\FieldType;
++use Drupal\Core\Field\FieldItemBase;
++use Drupal\Core\Field\FieldStorageDefinitionInterface;
++use Drupal\Core\StringTranslation\TranslatableMarkup;
++use Drupal\Core\TypedData\DataDefinition;
++
++/**
++ * Reference to the entry of a solution in one source catalogue.
++ *
++ * One item per provider: the provider plugin ID, the identifier of the entry
++ * in that catalogue (when the catalogue has one) and the URL of the entry or
++ * of the list it was read from.
++ */
++#[FieldType(
++  id: 'eu_oss_source_ref',
++  label: new TranslatableMarkup('Source catalogue reference'),
++  description: new TranslatableMarkup('Provider plugin ID with the identifier and URL of the entry in that source catalogue.'),
++  no_ui: TRUE,
++)]
++class SourceRefItem extends FieldItemBase {
++
++  /**
++   * {@inheritdoc}
++   */
++  public static function propertyDefinitions(FieldStorageDefinitionInterface $field_definition): array {
++    return [
++      'provider' => DataDefinition::create('string')
++        ->setLabel(new TranslatableMarkup('Provider plugin ID'))
++        ->setRequired(TRUE),
++      'entry_id' => DataDefinition::create('string')
++        ->setLabel(new TranslatableMarkup('Entry identifier in the source catalogue')),
++      'entry_url' => DataDefinition::create('uri')
++        ->setLabel(new TranslatableMarkup('Entry URL, or URL of the source list')),
++    ];
++  }
++
++  /**
++   * {@inheritdoc}
++   */
++  public static function schema(FieldStorageDefinitionInterface $field_definition): array {
++    return [
++      'columns' => [
++        'provider' => [
++          'description' => 'The EU OSS Catalogue provider plugin ID.',
++          'type' => 'varchar',
++          'length' => 255,
++        ],
++        'entry_id' => [
++          'description' => 'The identifier of the entry in the source catalogue.',
++          'type' => 'varchar',
++          'length' => 255,
++        ],
++        'entry_url' => [
++          'description' => 'The URL of the entry, or of the list it was read from.',
++          'type' => 'varchar',
++          'length' => 2048,
++        ],
++      ],
++      'indexes' => [
++        'provider_entry' => ['provider', 'entry_id'],
++      ],
++    ];
++  }
++
++  /**
++   * {@inheritdoc}
++   */
++  public static function mainPropertyName(): string {
++    return 'provider';
++  }
++
++  /**
++   * {@inheritdoc}
++   */
++  public function isEmpty(): bool {
++    $provider = $this->get('provider')->getValue();
++    return $provider === NULL || $provider === '';
++  }
++
++}
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/DevelopersItalia.php b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/DevelopersItalia.php
+index 1403c98..14015a1 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/DevelopersItalia.php
++++ b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/DevelopersItalia.php
+@@ -72,6 +72,13 @@ class DevelopersItalia extends EuOssCatalogueProviderPluginBase {
+    */
+   protected array $yamlContent = [];
+ 
++  /**
++   * Developers Italia software IDs, keyed by repository URL.
++   *
++   * @var string[]
++   */
++  protected array $entryIds = [];
++
+   /**
+    * Number of solutions provided by API.
+    *
+@@ -135,6 +142,13 @@ class DevelopersItalia extends EuOssCatalogueProviderPluginBase {
+         foreach ($hostingPlatform->getProjects(['publiccodeYml' => 'publiccode.yml']) as $project) {
+           $this->processedUrls[] = $project->url;
+ 
++          if (isset($this->entryIds[$project->url])) {
++            $project = $project->withSourceRef(
++              $this->entryIds[$project->url],
++              static::ENDPOINT . '/' . $this->entryIds[$project->url],
++            );
++          }
++
+           // Try to use publiccodeYml from the Git repository if it is provided.
+           if ($project->getPubliccodeYml() !== NULL || !isset($this->yamlContent[$project->url])) {
+             yield $project;
+@@ -228,6 +242,9 @@ class DevelopersItalia extends EuOssCatalogueProviderPluginBase {
+         $this->fetched[$api->baseUrl]['projects'][$namespace][] = $name;
+         $this->fetchedUrls[] = $url;
+         $this->yamlContent[$url] = $newItem['publiccodeYml'];
++        // Keep the first catalogue entry seen for a repository; duplicates of
++        // the same URL are skipped later (EuOssCatalogue::fetch()).
++        $this->entryIds[$url] ??= (string) $newItem['id'];
+       }
+       $next = $read['links']['next'];
+     } while ($next !== NULL);
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/UrlListCatalogueProviderBase.php b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/UrlListCatalogueProviderBase.php
+index f8652d8..7fd2055 100644
+--- a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/UrlListCatalogueProviderBase.php
++++ b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Provider/UrlListCatalogueProviderBase.php
+@@ -58,6 +58,13 @@ abstract class UrlListCatalogueProviderBase extends EuOssCatalogueProviderPlugin
+    */
+   protected int $numberOfItems = 0;
+ 
++  /**
++   * Source catalogue references, keyed by repository URL.
++   *
++   * @var array<string, array{entry_id: ?string, entry_url: string}>
++   */
++  protected array $sourceRefs = [];
++
+   public function __construct(
+     array $configuration,
+     string $plugin_id,
+@@ -136,7 +143,8 @@ abstract class UrlListCatalogueProviderBase extends EuOssCatalogueProviderPlugin
+           !empty($missing) ||
+           !is_string($endpointConfig['apiUrl']) ||
+           !Inspector::assertAllStrings($endpointConfig['rootKeys']) ||
+-          !Inspector::assertAllStrings($endpointConfig['urlKeys'])
++          !Inspector::assertAllStrings($endpointConfig['urlKeys']) ||
++          (isset($endpointConfig['idKeys']) && !Inspector::assertAllStrings($endpointConfig['idKeys']))
+         ) {
+           $invalidKeys[] = $key;
+         }
+@@ -185,6 +193,9 @@ abstract class UrlListCatalogueProviderBase extends EuOssCatalogueProviderPlugin
+           $this->processedUrls[] = $project->url;
+           $projectPreprocessed = $this->preprocessProject($project);
+           if ($projectPreprocessed) {
++            if ($sourceRef = $this->sourceRefs[$projectPreprocessed->url] ?? NULL) {
++              $projectPreprocessed = $projectPreprocessed->withSourceRef($sourceRef['entry_id'], $sourceRef['entry_url']);
++            }
+             yield $projectPreprocessed;
+           }
+         }
+@@ -285,8 +296,9 @@ abstract class UrlListCatalogueProviderBase extends EuOssCatalogueProviderPlugin
+    *
+    * @param array $responseData
+    *   Response data.
+-   * @param array{apiUrl: string, rootKeys: array<string>, urlKeys: array<string>} $endpointConfig
+-   *   The config of the current endpoint.
++   * @param array{apiUrl: string, rootKeys: array<string>, urlKeys: array<string>, idKeys?: array<string>} $endpointConfig
++   *   The config of the current endpoint. The optional 'idKeys' point to the
++   *   identifier of the entry in the source list, if the list has one.
+    */
+   protected function processResponseData(array $responseData, array $endpointConfig): void {
+     foreach ($responseData as $row) {
+@@ -335,6 +347,12 @@ abstract class UrlListCatalogueProviderBase extends EuOssCatalogueProviderPlugin
+       $this->fetched[$apiGuess->baseUrl]['api'] = $apiGuess;
+       $this->fetched[$apiGuess->baseUrl]['projects'][$namespace][] = $name;
+       $this->fetchedUrls[] = $gitUri->getUri();
++
++      $entryId = isset($endpointConfig['idKeys']) ? NestedArray::getValue($row, $endpointConfig['idKeys']) : NULL;
++      $this->sourceRefs[$gitUri->getUri()] = [
++        'entry_id' => is_scalar($entryId) ? (string) $entryId : NULL,
++        'entry_url' => $endpointConfig['apiUrl'],
++      ];
+     }
+   }
+ 
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/DependencyResolver.php b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/DependencyResolver.php
+new file mode 100644
+index 0000000..10b8fb1
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/DependencyResolver.php
+@@ -0,0 +1,71 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Drupal\eu_oss_catalogue\Plugin\eu_oss_catalogue\Resolver;
++
++use Drupal\Core\Field\FieldItemListInterface;
++use Drupal\Core\StringTranslation\TranslatableMarkup;
++use Drupal\eu_oss_catalogue\Attribute\EuOssCatalogueResolver;
++use Drupal\eu_oss_catalogue\Model\Project;
++
++/**
++ * Flattens publiccode.yml `dependsOn` into one string per dependency.
++ *
++ * Output form: "<kind>: <name> (<constraints>) [optional]", where kind is
++ * open, proprietary or hardware. The structured data stays available in the
++ * stored publiccode.yml (oss_publiccode_yml_content).
++ */
++#[EuOssCatalogueResolver(
++  id: "dependency",
++  label: new TranslatableMarkup("publiccode.yml dependencies")
++)]
++class DependencyResolver extends DefaultResolver {
++
++  /**
++   * The dependency kinds defined by the publiccode.yml standard.
++   */
++  protected const array KINDS = ['open', 'proprietary', 'hardware'];
++
++  /**
++   * {@inheritdoc}
++   */
++  public function resolve(?array &$value, Project $project, array $metadata, FieldItemListInterface $fieldItemList): void {
++    parent::resolve($value, $project, $metadata, $fieldItemList);
++    foreach ($value as $langcode => $kinds) {
++      $flat = [];
++      foreach (static::KINDS as $kind) {
++        $dependencies = $kinds[$kind] ?? [];
++        if (!is_array($dependencies)) {
++          continue;
++        }
++        foreach ($dependencies as $dependency) {
++          if ($line = $this->format($kind, $dependency)) {
++            $flat[] = $line;
++          }
++        }
++      }
++      $value[$langcode] = $flat;
++    }
++  }
++
++  /**
++   * Formats one dependency, or returns NULL if it has no usable name.
++   */
++  protected function format(string $kind, mixed $dependency): ?string {
++    if (!is_array($dependency) || !isset($dependency['name']) || !is_scalar($dependency['name'])) {
++      return NULL;
++    }
++    $constraints = [];
++    foreach (['version' => '=', 'versionMin' => '>=', 'versionMax' => '<='] as $key => $operator) {
++      if (isset($dependency[$key]) && is_scalar($dependency[$key])) {
++        $constraints[] = $operator . $dependency[$key];
++      }
++    }
++    $line = $kind . ': ' . trim((string) $dependency['name'])
++      . ($constraints ? ' (' . implode(', ', $constraints) . ')' : '')
++      . (!empty($dependency['optional']) ? ' [optional]' : '');
++    return mb_substr($line, 0, 255);
++  }
++
++}
+diff --git a/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/PluckResolver.php b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/PluckResolver.php
+new file mode 100644
+index 0000000..cd25bf5
+--- /dev/null
++++ b/web/modules/custom/eu_oss_catalogue/src/Plugin/eu_oss_catalogue/Resolver/PluckResolver.php
+@@ -0,0 +1,47 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Drupal\eu_oss_catalogue\Plugin\eu_oss_catalogue\Resolver;
++
++use Drupal\Core\Field\FieldItemListInterface;
++use Drupal\Core\StringTranslation\TranslatableMarkup;
++use Drupal\eu_oss_catalogue\Attribute\EuOssCatalogueResolver;
++use Drupal\eu_oss_catalogue\Model\Project;
++
++/**
++ * Reads one scalar key from each object of a publiccode.yml list.
++ *
++ * Example: `supports: [{id: alias:gdpr}]` with `key: id` gives `alias:gdpr`.
++ */
++#[EuOssCatalogueResolver(
++  id: "pluck",
++  label: new TranslatableMarkup("Pluck a key from a list of objects")
++)]
++class PluckResolver extends DefaultResolver {
++
++  /**
++   * {@inheritdoc}
++   */
++  public function defaultConfiguration(): array {
++    return ['key' => 'id'] + parent::defaultConfiguration();
++  }
++
++  /**
++   * {@inheritdoc}
++   */
++  public function resolve(?array &$value, Project $project, array $metadata, FieldItemListInterface $fieldItemList): void {
++    parent::resolve($value, $project, $metadata, $fieldItemList);
++    $key = $this->getConfiguration()['key'];
++    foreach ($value as $langcode => $items) {
++      $plucked = [];
++      foreach ($items as $item) {
++        if (is_array($item) && isset($item[$key]) && is_scalar($item[$key]) && (string) $item[$key] !== '') {
++          $plucked[] = mb_substr((string) $item[$key], 0, 255);
++        }
++      }
++      $value[$langcode] = $plucked;
++    }
++  }
++
++}

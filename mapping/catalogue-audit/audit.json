@@ -1847,8 +1847,8 @@
     "repos_checked": 2305,
     "repo_scope": {
      "ok": 2285,
-     "auth-required": 13,
-     "blocked_everywhere": 7
+     "blocked_everywhere": 7,
+     "auth-required": 13
     },
     "repos_archived": 0,
     "repo_ok_pct": 99.1,
@@ -4113,10 +4113,10 @@
     "repos_distinct": 257,
     "repos_checked": 255,
     "repo_scope": {
-     "ok": 171,
      "blocked_everywhere": 37,
-     "gone": 43,
-     "auth-required": 4
+     "ok": 171,
+     "auth-required": 4,
+     "gone": 43
     },
     "repos_archived": 3,
     "repo_ok_pct": 67.1,
@@ -6245,9 +6245,9 @@
     "repo_scope": {
      "ok": 16044,
      "auth-required": 1028,
+     "datacenter_blocked": 35,
      "gone": 455,
      "blocked_everywhere": 284,
-     "datacenter_blocked": 35,
      "unknown": 1
     },
     "repos_archived": 505,
@@ -6612,8 +6612,8 @@
     "repos_checked": 809,
     "repo_scope": {
      "ok": 574,
-     "gone": 126,
      "blocked_everywhere": 90,
+     "gone": 126,
      "auth-required": 19,
      "unknown": 1
     },
@@ -7256,10 +7256,10 @@
     "repos_distinct": 556,
     "repos_checked": 553,
     "repo_scope": {
-     "auth-required": 13,
-     "ok": 431,
      "blocked_everywhere": 56,
-     "gone": 53
+     "ok": 431,
+     "gone": 53,
+     "auth-required": 13
     },
     "repos_archived": 11,
     "repo_ok_pct": 77.9,
@@ -9737,8 +9737,8 @@
     "repos_checked": 644,
     "repo_scope": {
      "ok": 621,
-     "auth-required": 9,
-     "blocked_everywhere": 14
+     "blocked_everywhere": 14,
+     "auth-required": 9
     },
     "repos_archived": 7,
     "repo_ok_pct": 96.4,

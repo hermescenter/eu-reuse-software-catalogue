@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://git.drupalcode.org/project/drupal/-/blob/11.4.14/core/lib/Drupal/Core/EventSubscriber/FinishResponseSubscriber.php",
+    "reason": "Drupal core is a Composer dependency, not part of digit-joinup-reference; not fetched in this session. The README states from general Drupal knowledge that core keeps a controller's own Cache-Control only for cacheable anonymous responses when page max-age > 0; to be verified",
+    "wanted": "whether the Cache-Control/ETag/Last-Modified headers set by the proposed controller survive (proposals/eu-oss-api README, Caching)",
+    "country": "EU",
+    "added_by": "manual",
+    "checked": "2026-12-14"
+  },
+  {
+    "url": "https://git.drupalcode.org/project/drupal/-/blob/11.4.14/core/modules/page_cache/src/StackMiddleware/PageCache.php",
+    "reason": "Drupal core, not part of digit-joinup-reference; not fetched in this session",
+    "wanted": "whether the page cache answers conditional requests (304) itself and whether it would store a 304 produced by a controller (why the proposal does not emit 304)",
+    "country": "EU",
+    "added_by": "manual",
+    "checked": "2026-12-14"
+  },
+  {
+    "url": "https://git.drupalcode.org/project/drupal/-/blob/11.4.14/core/modules/rest/src/Plugin/rest/resource/EntityResource.php",
+    "reason": "Drupal core, not part of digit-joinup-reference; not fetched in this session",
+    "wanted": "whether entity REST resources still require the 'restful get entity:node' permission (no Joinup role has it in config/sync) or rely on entity access only; decides if anonymous GET /node/{nid}?_format=jsonld works for oss_solution",
+    "country": "EU",
+    "added_by": "manual",
+    "checked": "2026-12-14"
+  },
+  {
+    "url": "https://interoperable-europe.ec.europa.eu/node/{nid}?_format=jsonld",
+    "reason": "not tried: the portal WAF throttles our server (HTTP 429, see mapping/eu-oss/unreadable.json) and the task forbids re-crawling it; {nid} is a URL template, no oss_solution node ID was looked up",
+    "wanted": "what the existing REST jsonld serialisation returns for an oss_solution node, anonymously, and which module provides the jsonld format for SQL nodes",
+    "country": "EU",
+    "added_by": "manual",
+    "checked": "2026-12-14"
+  },
+  {
+    "url": "https://semiceu.github.io/ADMS-AP/releases/2.0.1/",
+    "reason": "not opened in this session; the JSON-LD mapping (adms:Asset, dcat:Distribution, adms:status IRIs under http://purl.org/adms/status/) is a proposal written without checking the specification or its SHACL shapes; URL itself not verified",
+    "wanted": "ADMS-AP 2.0.1 classes, properties, controlled vocabularies and SHACL shapes to validate the ?format=jsonld output",
+    "country": "EU",
+    "added_by": "manual",
+    "checked": "2026-12-14"
+  }
+]

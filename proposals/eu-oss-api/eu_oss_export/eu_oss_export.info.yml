@@ -1,0 +1,14 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+# Part of proposals/eu-oss-api (Open Source First, issue #12). See ../README.md.
+name: EU OSS Catalogue export
+type: module
+description: 'Read-only JSON, CSV and JSON-LD export of EU OSS solutions, with a change feed and deletion tombstones (proposal).'
+package: EU OSS Catalogue
+# Hooks are object-oriented (#[Hook], Drupal 11.1+) with #[LegacyHook]
+# procedural wrappers in eu_oss_export.module for Drupal 10.3+.
+core_version_requirement: ^10.3 || ^11
+# Typed class constants, as in the upstream module (Joinup requires PHP 8.5).
+php: 8.3
+dependencies:
+  - drupal:node
+  - eu_oss_catalogue:eu_oss_catalogue

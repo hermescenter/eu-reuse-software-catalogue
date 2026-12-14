@@ -1,0 +1,29 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+# Read-only endpoints. Formats are chosen with ?format= (json, csv, jsonld),
+# not with Drupal's ?_format=, so that one route serves all three and the
+# page cache keys on the full query string.
+
+eu_oss_export.solutions:
+  path: '/api/eu-oss/v1/solutions'
+  defaults:
+    _controller: '\Drupal\eu_oss_export\Controller\ExportController::solutions'
+  methods: [GET]
+  requirements:
+    _permission: 'access eu oss export'
+
+eu_oss_export.solution:
+  path: '/api/eu-oss/v1/solutions/{nid}'
+  defaults:
+    _controller: '\Drupal\eu_oss_export\Controller\ExportController::solution'
+  methods: [GET]
+  requirements:
+    _permission: 'access eu oss export'
+    nid: '\d+'
+
+eu_oss_export.changes:
+  path: '/api/eu-oss/v1/changes'
+  defaults:
+    _controller: '\Drupal\eu_oss_export\Controller\ExportController::changes'
+  methods: [GET]
+  requirements:
+    _permission: 'access eu oss export'

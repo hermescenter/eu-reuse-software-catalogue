@@ -1,0 +1,42 @@
+<?php
+
+/**
+ * @file
+ * Procedural hook wrappers for Drupal versions before 11.1.
+ *
+ * PROPOSAL — not submitted, not tested against a running Joinup instance.
+ *
+ * On Drupal 11.1 and later the #[Hook] methods of
+ * \Drupal\eu_oss_export\Hook\EuOssExportEntityHooks are used and the
+ * functions below, marked #[LegacyHook], are skipped.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Hook\Attribute\LegacyHook;
+use Drupal\eu_oss_export\Hook\EuOssExportEntityHooks;
+use Drupal\node\NodeInterface;
+
+/**
+ * Implements hook_ENTITY_TYPE_insert() for node entities.
+ */
+#[LegacyHook]
+function eu_oss_export_node_insert(NodeInterface $node): void {
+  \Drupal::service(EuOssExportEntityHooks::class)->nodeInsert($node);
+}
+
+/**
+ * Implements hook_ENTITY_TYPE_update() for node entities.
+ */
+#[LegacyHook]
+function eu_oss_export_node_update(NodeInterface $node): void {
+  \Drupal::service(EuOssExportEntityHooks::class)->nodeUpdate($node);
+}
+
+/**
+ * Implements hook_ENTITY_TYPE_delete() for node entities.
+ */
+#[LegacyHook]
+function eu_oss_export_node_delete(NodeInterface $node): void {
+  \Drupal::service(EuOssExportEntityHooks::class)->nodeDelete($node);
+}

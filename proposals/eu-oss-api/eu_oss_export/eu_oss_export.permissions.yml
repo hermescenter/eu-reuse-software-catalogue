@@ -1,0 +1,8 @@
+# PROPOSAL — not submitted, not tested against a running Joinup instance.
+# Granted to the anonymous and authenticated roles by eu_oss_export_install().
+# On a site deployed with configuration management (Joinup: config/sync), the
+# grant must also be added to config/sync/user.role.anonymous.yml and
+# user.role.authenticated.yml, otherwise the next config import revokes it.
+access eu oss export:
+  title: 'Access the EU OSS Catalogue export API'
+  description: 'Read published EU OSS solutions as JSON, CSV or JSON-LD, and the change feed. Record-level node access still applies.'
