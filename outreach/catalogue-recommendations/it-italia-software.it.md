@@ -8,7 +8,7 @@
 | Destinatario | Dipartimento per la trasformazione digitale (Developers Italia) (organizzazione) |
 | Pagina di contatto pubblica | https://developers.italia.it/it |
 | Catalogo | https://github.com/italia-software |
-| Voce dell'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-italia-software |
+| Voce dell'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-italia-software |
 | Lingua | it (bozza tradotta automaticamente, da far rivedere a un madrelingua) |
 | Data dell'audit | 2026-12-13 |
 
@@ -43,7 +43,7 @@ I nostri suggerimenti, in ordine di priorità:
    *Perché:* Nessuna pagina di contatto trovata (nessun link di contatto nella homepage); alternativa: https://github.com/italia-software.
    *Beneficio:* Utenti e harvester possono segnalare errori, contribuendo a mantenere accurato il catalogo.
 
-Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-italia-software. Dati: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-italia-software. Dati: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Saremo lieti di offrire il nostro supporto, se utile: possiamo condividere il nostro codice di raccolta (EUPL-1.2), testare un nuovo export o feed prima della pubblicazione, oppure rivedere un modello di publiccode.yml. Se quanto abbiamo scritto contenesse errori o non fosse aggiornato, saremo grati di una segnalazione: provvederemo a correggerlo pubblicamente.
 

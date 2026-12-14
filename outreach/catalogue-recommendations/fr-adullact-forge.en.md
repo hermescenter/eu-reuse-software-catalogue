@@ -7,7 +7,7 @@
 | Addressee | ADULLACT (organisation) |
 | Public contact page | https://adullact.org/contact |
 | Catalogue | https://gitlab.adullact.net |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-adullact-forge |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-adullact-forge |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -45,7 +45,7 @@ Our suggestions, in order of priority:
    *Why:* No export; the full project list needs the paged API.
    *Benefit:* One download replaces thousands of requests: easier mirroring, archiving, analysis and federation, and less load on the catalogue.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-adullact-forge. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-adullact-forge. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

@@ -1,6 +1,6 @@
 # PROPOSAL — not submitted, not tested against a running Joinup instance.
 # OpenAPI description of the endpoints of the proposed eu_oss_export Drupal
-# module (proposals/eu-oss-api/eu_oss_export). Open Source First, issue #12,
+# module (proposals/eu-oss-api/eu_oss_export). EU Reuse Software Catalogue, issue #16,
 # 2026-12-14. Nothing here exists on interoperable-europe.ec.europa.eu today.
 openapi: 3.1.0
 info:

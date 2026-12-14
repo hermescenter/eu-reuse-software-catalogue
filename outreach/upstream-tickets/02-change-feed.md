@@ -8,8 +8,8 @@ The catalogue re-reads every provider once a day and saves a new revision of a s
 
 ## Evidence
 
-- 0 % of EU OSS entries carry a last-update date. Audit criterion *incremental updates* = 0: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue
-- Stale entries we can see only by comparing with other catalogues: 7 repositories archived on the forge but still listed, 22 entries inactive in Developers Italia but still listed, and 87 versions older than another catalogue's: https://hermescenter.github.io/opensource1st/en/eu-oss/#stale
+- 0 % of EU OSS entries carry a last-update date. Audit criterion *incremental updates* = 0: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue
+- Stale entries we can see only by comparing with other catalogues: 7 repositories archived on the forge but still listed, 22 entries inactive in Developers Italia but still listed, and 87 versions older than another catalogue's: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#stale
 
 ## Proposal
 
@@ -23,9 +23,9 @@ The catalogue re-reads every provider once a day and saves a new revision of a s
 - [ ] A client can fetch only the solutions changed since a given time.
 - [ ] Archiving and deletion are visible as events, not only as disappearance.
 - [ ] Each solution shows and exports its last-update time.
-- [ ] On our next audit, criterion *incremental updates* scores 2 (tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets).
+- [ ] On our next audit, criterion *incremental updates* scores 2 (tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets).
 
 ## Links
 
-- Improvement plan, change 1.2: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
-- Patch design (change feed and tombstones): https://github.com/hermescenter/opensource1st/tree/main/proposals/eu-oss-api
+- Improvement plan, change 1.2: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/
+- Patch design (change feed and tombstones): https://github.com/hermescenter/eu-reuse-software-catalogue/tree/main/proposals/eu-oss-api

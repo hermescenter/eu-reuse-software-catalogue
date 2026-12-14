@@ -8,7 +8,7 @@
 | Destinatario | Autonomous Province of Bolzano (Provincia autonoma di Bolzano), progetto FUSS (organizzazione) |
 | Pagina di contatto pubblica | https://fuss.bz.it/page/contact/ |
 | Catalogo | https://gitlab.fuss.bz.it |
-| Voce dell'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-bz-fuss-gitlab |
+| Voce dell'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-bz-fuss-gitlab |
 | Lingua | it (bozza tradotta automaticamente, da far rivedere a un madrelingua) |
 | Data dell'audit | 2026-12-13 |
 
@@ -46,7 +46,7 @@ I nostri suggerimenti, in ordine di priorità:
    *Perché:* Nessun export; per l'elenco completo dei progetti occorre l'API paginata.
    *Beneficio:* Un solo download sostituisce migliaia di richieste: mirroring, archiviazione, analisi e federazione più semplici e minor carico sul catalogo.
 
-Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-bz-fuss-gitlab. Dati: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-bz-fuss-gitlab. Dati: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Saremo lieti di offrire il nostro supporto, se utile: possiamo condividere il nostro codice di raccolta (EUPL-1.2), testare un nuovo export o feed prima della pubblicazione, oppure rivedere un modello di publiccode.yml. Se quanto abbiamo scritto contenesse errori o non fosse aggiornato, saremo grati di una segnalazione: provvederemo a correggerlo pubblicamente.
 

@@ -101,7 +101,7 @@ Software records by the country of their publisher/catalogue. *Curated* = listed
 
 ## Status of every software record
 
-Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/opensource1st/en/eu-oss/). *covered*: in the EU OSS Catalogue through a provider that corresponds to one of the catalogues listing it (or listed only by the EU OSS Catalogue). *indirect*: in the EU OSS Catalogue, but reached through another provider than the catalogues listing it (e.g. a French SILL entry that is in the catalogue only because its repository is in the manual 'Other' list). *missing*: not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply.
+Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/). *covered*: in the EU OSS Catalogue through a provider that corresponds to one of the catalogues listing it (or listed only by the EU OSS Catalogue). *indirect*: in the EU OSS Catalogue, but reached through another provider than the catalogues listing it (e.g. a French SILL entry that is in the catalogue only because its repository is in the manual 'Other' list). *missing*: not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply.
 
 | Status | All records | Active records in a curated catalogue |
 |---|---:|---:|

@@ -8,7 +8,7 @@
 | Modtager | Danish Agency for Digital Government (Digitaliseringsstyrelsen) (organisation) |
 | Offentlig kontaktside | https://digst.dk |
 | Katalog | https://github.com/digst |
-| Post i gennemgangen | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-digst-github |
+| Post i gennemgangen | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-digst-github |
 | Sprog | da (maskinoversat, skal gennemgås af en person med dansk som modersmål) |
 | Dato for gennemgang | 2026-12-13 |
 
@@ -42,7 +42,7 @@ Vores forslag i prioriteret rækkefølge:
    *Hvorfor:* Ingen kontaktside fundet (forsiden svarede ikke på vores forespørgsel (timeout eller forbindelsesfejl)); alternativ: https://github.com/digst.
    *Fordel:* Brugere og høstere kan indberette fejl, hvilket holder kataloget korrekt.
 
-Al dokumentation (datoer, kilder, den forespørgsel vi foretog, og det svar vi fik) er offentlig: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-digst-github. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Al dokumentation (datoer, kilder, den forespørgsel vi foretog, og det svar vi fik) er offentlig: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-digst-github. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Vi hjælper gerne, hvis det kan være nyttigt: vi kan dele vores høstningskode (EUPL-1.2), teste en ny eksport eller et nyt feed, før I offentliggør det, eller gennemgå en publiccode.yml-skabelon. Hvis noget af det, vi har skrevet, er forkert eller forældet, så giv os besked, og vi retter det offentligt.
 

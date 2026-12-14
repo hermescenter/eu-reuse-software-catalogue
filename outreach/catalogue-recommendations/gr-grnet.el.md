@@ -8,7 +8,7 @@
 | Παραλήπτης | GRNET - National Infrastructures for Research and Technology (ΕΔΥΤΕ - Εθνικές Υποδομές Έρευνας και Τεχνολογίας) (οργανισμός) |
 | Δημόσια σελίδα επικοινωνίας | https://grnet.gr/contact-us/ |
 | Κατάλογος | https://github.com/grnet |
-| Καταχώριση στον έλεγχο | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-gr-grnet |
+| Καταχώριση στον έλεγχο | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-gr-grnet |
 | Γλώσσα | el (μηχανική μετάφραση, απαιτείται αναθεώρηση από φυσικό ομιλητή) |
 | Ημερομηνία ελέγχου | 2026-12-13 |
 
@@ -39,7 +39,7 @@
    *Γιατί:* Δεν συγκαταλέγεται στους καταλόγους-πηγές του EU OSS Catalogue (facet της 2026-12-12)· το 0 % των καταχωρίσεών του περιλαμβάνεται επίσης σε ομοσπονδοποιημένο κατάλογο.
    *Όφελος:* Το λογισμικό σας φτάνει σε διοικήσεις σε όλη την ΕΕ χωρίς επιπλέον εργασία.
 
-Όλα τα τεκμήρια (ημερομηνίες, πηγές, το αίτημα που υποβάλαμε και η απάντηση που λάβαμε) είναι δημόσια: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-gr-grnet. Δεδομένα: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Μεθοδολογία: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Όλα τα τεκμήρια (ημερομηνίες, πηγές, το αίτημα που υποβάλαμε και η απάντηση που λάβαμε) είναι δημόσια: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-gr-grnet. Δεδομένα: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Μεθοδολογία: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Θα χαρούμε να βοηθήσουμε, εφόσον σας είναι χρήσιμο: μπορούμε να μοιραστούμε τον κώδικα συλλογής δεδομένων μας (EUPL-1.2), να δοκιμάσουμε μια νέα εξαγωγή ή ροή δεδομένων πριν τη δημοσιεύσετε, ή να ελέγξουμε ένα πρότυπο publiccode.yml. Αν κάτι από όσα γράψαμε είναι λανθασμένο ή παρωχημένο, παρακαλούμε ενημερώστε μας και θα το διορθώσουμε δημόσια.
 

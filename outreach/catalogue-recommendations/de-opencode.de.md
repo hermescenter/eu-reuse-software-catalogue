@@ -8,7 +8,7 @@
 | Empfänger | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder (Organisation) |
 | Öffentliche Kontaktseite | https://opencode.de/de/kontakt |
 | Katalog | https://gitlab.opencode.de |
-| Audit-Eintrag | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-de-opencode |
+| Audit-Eintrag | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-de-opencode |
 | Sprache | de (maschinell erstellte Übersetzung, muss muttersprachlich geprüft werden) |
 | Audit-Datum | 2026-12-13 |
 
@@ -46,7 +46,7 @@ Unsere Vorschläge, nach Priorität geordnet:
    *Warum:* Herausgeber = Name der obersten Gruppe bei 100 % der Projekte; keine Organisationskennung.
    *Nutzen:* Nachnutzende wissen, an wen sie sich wenden können, und Kataloge lassen sich über die Organisation verknüpfen.
 
-Alle Belege (Daten, Quellen, die von uns gestellte Anfrage und die erhaltene Antwort) sind öffentlich: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-de-opencode. Daten: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Methode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Alle Belege (Daten, Quellen, die von uns gestellte Anfrage und die erhaltene Antwort) sind öffentlich: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-de-opencode. Daten: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Methode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Gerne unterstützen wir Sie, wenn es hilfreich ist: Wir können unseren Harvesting-Code (EUPL-1.2) teilen, einen neuen Export oder Feed vor der Veröffentlichung testen oder eine publiccode.yml-Vorlage prüfen. Sollte etwas, das wir geschrieben haben, falsch oder veraltet sein, teilen Sie es uns bitte mit; wir werden es öffentlich korrigieren.
 

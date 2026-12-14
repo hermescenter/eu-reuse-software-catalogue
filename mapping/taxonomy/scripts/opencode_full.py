@@ -4,7 +4,7 @@ import json, sys, time, urllib.request, urllib.error
 from pathlib import Path
 OUT = Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
 API = "https://gitlab.opencode.de/api/v4"
-UA = {"User-Agent": "opensource1st-research (public-sector software mapping)"}
+UA = {"User-Agent": "eu-reuse-software-catalogue (public-sector software mapping; +https://github.com/hermescenter/eu-reuse-software-catalogue)"}
 
 def get(url, tries=12):
     for a in range(tries):

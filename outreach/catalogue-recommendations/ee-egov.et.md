@@ -8,7 +8,7 @@
 | Adressaat | Information System Authority (RIA) (Riigi Infosüsteemi Amet) (organisatsioon) |
 | Avalik kontaktleht | https://www.ria.ee/kontakt |
 | Kataloog | https://github.com/e-gov |
-| Auditi kirje | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-ee-egov |
+| Auditi kirje | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-ee-egov |
 | Keel | et (masintõlgitud, vajab emakeelse kõneleja ülevaatust) |
 | Auditi kuupäev | 2026-12-13 |
 
@@ -39,7 +39,7 @@ Meie ettepanekud prioriteedi järjekorras:
    *Miks:* Ei kuulu EU OSS Catalogue'i lähtekataloogide hulka (faseti seis 2026-12-12); 0 % selle kirjetest on loetletud ka mõnes föderatsiooni kuuluvas kataloogis.
    *Kasu:* Teie tarkvara jõuab asutusteni kogu ELis ilma lisatööta.
 
-Kõik tõendid (kuupäevad, allikad, meie tehtud päring ja saadud vastus) on avalikud: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-ee-egov. Andmed: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metoodika: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Kõik tõendid (kuupäevad, allikad, meie tehtud päring ja saadud vastus) on avalikud: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-ee-egov. Andmed: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metoodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Aitame hea meelega, kui sellest on kasu: saame jagada oma andmekogumiskoodi (EUPL-1.2), testida uut eksporti või voogu enne selle avaldamist või vaadata üle publiccode.yml-i malli. Kui midagi meie kirjutatust on vale või aegunud, andke meile palun teada ja me parandame selle avalikult.
 

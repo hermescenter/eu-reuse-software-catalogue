@@ -526,7 +526,7 @@ def write_gaps(o):
         L.append(f"| {c['country']} | {c['software']:,} | {c['in_eu_oss']:,} | {c['share_pct']} % | {c['software_in_curated_catalogues']:,} | {c['share_curated_pct'] if c['share_curated_pct'] is not None else '–'} % | {len(c['our_catalogues'])} | {', '.join(c['eu_oss_providers']) or '**none**'} |")
     ss = o["software_status"]
     L += ["\n## Status of every software record\n",
-          f"Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/opensource1st/en/eu-oss/). "
+          f"Per record in [`software-status.jsonl`](software-status.jsonl) (one line per software; browsable at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/). "
           + " ".join(f"*{k}*: {v}." for k, v in ss["definitions"].items()) + "\n",
           "| Status | All records | Active records in a curated catalogue |", "|---|---:|---:|"]
     for k in ("covered", "indirect", "missing"):

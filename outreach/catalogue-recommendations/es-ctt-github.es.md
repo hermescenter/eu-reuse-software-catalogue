@@ -8,7 +8,7 @@
 | Destinatario | Secretaría General de Administración Digital (CTT) (organización) |
 | Página de contacto pública | https://administracionelectronica.gob.es/contacto |
 | Catálogo | https://github.com/ctt-gob-es |
-| Ficha de auditoría | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-es-ctt-github |
+| Ficha de auditoría | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-es-ctt-github |
 | Idioma | es (borrador traducido automáticamente, requiere revisión por un hablante nativo) |
 | Fecha de la auditoría | 2026-12-13 |
 
@@ -39,7 +39,7 @@ Nuestras sugerencias, por orden de prioridad:
    *Por qué:* No figura entre los catálogos de origen del EU OSS Catalogue (faceta del 2026-12-12); el 0 % de sus entradas figura también en un catálogo federado.
    *Beneficio:* Su software llega a las administraciones de toda la UE sin trabajo adicional.
 
-Todas las pruebas (fechas, fuentes, la solicitud que realizamos y la respuesta obtenida) son públicas: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-es-ctt-github. Datos: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Método: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Todas las pruebas (fechas, fuentes, la solicitud que realizamos y la respuesta obtenida) son públicas: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-es-ctt-github. Datos: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Método: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Estaremos encantados de ayudarles si les resulta útil: podemos compartir nuestro código de recolección (EUPL-1.2), probar una nueva exportación o un nuevo canal de datos antes de que lo publiquen, o revisar una plantilla de publiccode.yml. Si algo de lo que hemos escrito es incorrecto o está desactualizado, les rogamos que nos lo indiquen y lo corregiremos públicamente.
 

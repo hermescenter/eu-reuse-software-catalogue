@@ -8,7 +8,7 @@
 | Destinataire | ADULLACT (organisation) |
 | Page de contact publique | https://adullact.org/contact |
 | Catalogue | https://gitlab.adullact.net |
-| Fiche d'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-adullact-forge |
+| Fiche d'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-adullact-forge |
 | Langue | fr (brouillon traduit automatiquement, à faire relire par un locuteur natif) |
 | Date de l'audit | 2026-12-13 |
 
@@ -46,7 +46,7 @@ Nos suggestions, par ordre de priorité :
    *Pourquoi :* Aucun export ; la liste complète des projets nécessite l'API paginée.
    *Bénéfice :* Un seul téléchargement remplace des milliers de requêtes : mise en miroir, archivage, analyse et fédération facilités, et charge réduite sur le catalogue.
 
-L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-adullact-forge. Données : https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-adullact-forge. Données : https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Nous serions heureux de vous aider si cela vous est utile : nous pouvons partager notre code de moissonnage (EUPL-1.2), tester un nouvel export ou un nouveau flux avant sa publication, ou relire un modèle de publiccode.yml. Si un élément de ce message est inexact ou obsolète, faites-le-nous savoir et nous le corrigerons publiquement.
 

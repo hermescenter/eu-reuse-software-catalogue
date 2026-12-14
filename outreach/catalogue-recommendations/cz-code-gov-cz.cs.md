@@ -8,7 +8,7 @@
 | Adresát | Digital and Information Agency (DIA) (Digitální a informační agentura) (organizace) |
 | Veřejná kontaktní stránka | https://www.dia.gov.cz/cs/kontakty |
 | Katalog | https://code.gov.cz |
-| Záznam v auditu | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-cz-code-gov-cz |
+| Záznam v auditu | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-cz-code-gov-cz |
 | Jazyk | cs (strojový překlad, vyžaduje kontrolu rodilým mluvčím) |
 | Datum auditu | 2026-12-13 |
 
@@ -46,7 +46,7 @@ Naše doporučení podle priority:
    *Proč:* https://code.gov.cz/robots.txt: 200; sitemap https://code.gov.cz/sitemap.xml: 404, 0 URL, 0 lastmod; zakazuje /*/-/raw/*, /*/-/blob/*, /*/-/tree/*, /*/-/commit/*.
    *Přínos:* Vyhledávací roboti (crawlery) objeví nové a změněné záznamy, aniž by museli procházet celý katalog.
 
-Veškeré podklady (data zjištění, zdroje, námi odeslaný požadavek a obdržená odpověď) jsou veřejné: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-cz-code-gov-cz. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Veškeré podklady (data zjištění, zdroje, námi odeslaný požadavek a obdržená odpověď) jsou veřejné: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-cz-code-gov-cz. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Rádi pomůžeme, bude-li to užitečné: můžeme poskytnout náš kód pro sběr dat (EUPL-1.2), otestovat nový export nebo feed před jeho zveřejněním nebo zkontrolovat šablonu publiccode.yml. Pokud je cokoli z toho, co jsme uvedli, chybné nebo zastaralé, dejte nám prosím vědět a veřejně to opravíme.
 

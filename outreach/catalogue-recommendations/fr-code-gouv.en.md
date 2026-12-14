@@ -7,7 +7,7 @@
 | Addressee | DINUM (Pôle Open Source et Communs Numériques) (organisation) |
 | Public contact page | https://code.gouv.fr/fr/contact/ |
 | Catalogue | https://code.gouv.fr/sources/ |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-code-gouv |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-code-gouv |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -44,7 +44,7 @@ Our suggestions, in order of priority:
    *Why:* 100 % of 17,851 entries link a repository; of 17,846 distinct repositories checked, 90 % are publicly reachable (1028 require a login (not public), 455 gone (not found or no DNS), 284 not readable as a git repository from any route (not a git URL, TLS, timeout or refused), 35 refused from datacenter IPs only); 505 archived; 1 not checked yet.
    *Benefit:* Users and public buyers can always inspect the code; broken links undermine trust in the catalogue.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fr-code-gouv. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fr-code-gouv. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

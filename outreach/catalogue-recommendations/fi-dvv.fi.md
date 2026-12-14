@@ -8,7 +8,7 @@
 | Vastaanottaja | Digital and Population Data Services Agency (DVV) (Digi- ja väestötietovirasto) (organisaatio) |
 | Julkinen yhteystietosivu | https://dvv.fi/en/ |
 | Luettelo | https://github.com/vrk-kpa |
-| Arviointimerkintä | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fi-dvv |
+| Arviointimerkintä | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fi-dvv |
 | Kieli | fi (konekäännetty, äidinkielisen henkilön tarkistettava) |
 | Arviointipäivä | 2026-12-13 |
 
@@ -42,7 +42,7 @@ Ehdotuksemme tärkeysjärjestyksessä:
    *Miksi:* Yhteystietosivua ei löytynyt (etusivu vastasi pyyntöömme HTTP 403); varavaihtoehto: https://github.com/vrk-kpa.
    *Hyöty:* Käyttäjät ja tietojen kerääjät voivat ilmoittaa virheistä, mikä pitää luettelon tiedot oikeina.
 
-Kaikki todisteet (päivämäärät, lähteet, tekemämme pyyntö ja saamamme vastaus) ovat julkisia: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-fi-dvv. Tiedot: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Menetelmä: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Kaikki todisteet (päivämäärät, lähteet, tekemämme pyyntö ja saamamme vastaus) ovat julkisia: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fi-dvv. Tiedot: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Menetelmä: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Autamme mielellämme, jos siitä on hyötyä: voimme jakaa tiedonkeruukoodimme (EUPL-1.2), testata uuden viennin tai syötteen ennen kuin julkaisette sen tai tarkistaa publiccode.yml-mallipohjan. Jos jokin kirjoittamamme on virheellistä tai vanhentunutta, kertokaa siitä meille, niin korjaamme sen julkisesti.
 

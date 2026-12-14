@@ -13,8 +13,8 @@ A solution is keyed on its git URL (`oss_git_url`), and `oss_source` stores only
 ## Evidence
 
 - Field configuration of the module (`MOD/config/install/field.field.node.oss_solution.*.yml`, consulted 2026-12-14): no field for a source entry id or URL. Only `oss_platform_reference` exists, and it is the forge-side reference.
-- Our matching of 34,820 software records found that 1,134 of the 1,286 EU OSS entries are also listed in another catalogue we read. All of these links had to be rebuilt from repository URLs: https://hermescenter.github.io/opensource1st/en/eu-oss/
-- Sync loss per provider, which source IDs would make checkable by the providers themselves: https://hermescenter.github.io/opensource1st/en/eu-oss/#sync
+- Our matching of 34,820 software records found that 1,134 of the 1,286 EU OSS entries are also listed in another catalogue we read. All of these links had to be rebuilt from repository URLs: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/
+- Sync loss per provider, which source IDs would make checkable by the providers themselves: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#sync
 
 ## Proposal
 
@@ -30,6 +30,6 @@ A solution is keyed on its git URL (`oss_git_url`), and `oss_source` stores only
 
 ## Links
 
-- Improvement plan, change 1.3: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
-- Patch design (field and provider change): https://github.com/hermescenter/opensource1st/tree/main/proposals/eu-oss-api
-- Our identity model: https://github.com/hermescenter/opensource1st/blob/main/mapping/SOFTWARE-IDENTITY.md
+- Improvement plan, change 1.3: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/
+- Patch design (field and provider change): https://github.com/hermescenter/eu-reuse-software-catalogue/tree/main/proposals/eu-oss-api
+- Our identity model: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/SOFTWARE-IDENTITY.md

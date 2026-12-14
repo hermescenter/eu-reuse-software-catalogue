@@ -15,7 +15,7 @@ The raw file is stored in `oss_publiccode_yml_content` but is neither shown nor 
 
 ## Evidence
 
-Measured on the 610 Developers Italia records that are also in the EU catalogue (stage `eu-oss-coverage`, 2026-12-14): https://hermescenter.github.io/opensource1st/en/eu-oss/#fields
+Measured on the 610 Developers Italia records that are also in the EU catalogue (stage `eu-oss-coverage`, 2026-12-14): https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#fields
 
 | Key | Records whose source has it | Missing in EU OSS |
 |---|---:|---:|
@@ -23,7 +23,7 @@ Measured on the 610 Developers Italia records that are also in the EU catalogue 
 | `dependsOn` | 267 | 267 (100 %) |
 | `isBasedOn` | 38 | 38 (100 %) |
 
-Of 23 capabilities needed for a pre-market comparative evaluation, the EU OSS fields fully show 7: https://hermescenter.github.io/opensource1st/en/eu-oss/#premarket
+Of 23 capabilities needed for a pre-market comparative evaluation, the EU OSS fields fully show 7: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#premarket
 
 ## Proposal
 
@@ -34,10 +34,10 @@ Of 23 capabilities needed for a pre-market comparative evaluation, the EU OSS fi
 ## Acceptance criteria
 
 - [ ] The four keys are stored and shown when present in the source file.
-- [ ] On our next measurement, the loss for these keys is 0 % (tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets, metrics "Loss of the organisation identifier" and "Loss of isBasedOn and dependsOn").
+- [ ] On our next measurement, the loss for these keys is 0 % (tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets, metrics "Loss of the organisation identifier" and "Loss of isBasedOn and dependsOn").
 
 ## Links
 
-- Improvement plan, change 1.4: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
-- Field configuration and resolver proposal: https://github.com/hermescenter/opensource1st/tree/main/proposals/eu-oss-api
-- Pre-market capability schema: https://github.com/hermescenter/opensource1st/blob/main/mapping/eu-oss/PREMARKET-CAPABILITIES.md
+- Improvement plan, change 1.4: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/
+- Field configuration and resolver proposal: https://github.com/hermescenter/eu-reuse-software-catalogue/tree/main/proposals/eu-oss-api
+- Pre-market capability schema: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/eu-oss/PREMARKET-CAPABILITIES.md

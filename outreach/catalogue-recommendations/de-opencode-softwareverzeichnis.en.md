@@ -7,7 +7,7 @@
 | Addressee | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder (organisation) |
 | Public contact page | https://opencode.de/de/kontakt |
 | Catalogue | https://software.opencode.de/de/verzeichnis |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-de-opencode-softwareverzeichnis |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-de-opencode-softwareverzeichnis |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -45,7 +45,7 @@ Our suggestions, in order of priority:
    *Why:* Licence declared for 84 % of 442 entries; 77 % of declared values are valid SPDX identifiers/expressions (86 use deprecated SPDX ids); 0 of 20 comparable entries differ from the licence detected in the repository.
    *Benefit:* Buyers and reusers can check licence compatibility automatically; mismatches are found early.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-de-opencode-softwareverzeichnis. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-de-opencode-softwareverzeichnis. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

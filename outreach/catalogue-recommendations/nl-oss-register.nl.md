@@ -8,7 +8,7 @@
 | Geadresseerde | Developer Overheid (Dutch government, Ministry of the Interior / Logius) (organisatie) |
 | Openbare contactpagina | https://developer.overheid.nl/contact |
 | Catalogus | https://oss.developer.overheid.nl/ |
-| Auditvermelding | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-oss-register |
+| Auditvermelding | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-oss-register |
 | Taal | nl (automatisch vertaald concept, moet door een moedertaalspreker worden nagekeken) |
 | Auditdatum | 2026-12-13 |
 
@@ -45,7 +45,7 @@ Onze suggesties, in volgorde van prioriteit:
    *Waarom:* Het register toont of een repository een publiccode.yml heeft (130 van 3,238 vermeldingen) en een volledigheidsscore; organisaties hebben TOOI-identifiers.
    *Voordeel:* De EU OSS Catalogue en andere nationale catalogi kunnen uw vermeldingen oogsten zonder speciaal ontwikkelde parsers.
 
-Al het bewijsmateriaal (data, bronnen, het verzoek dat wij hebben gedaan en het antwoord dat wij kregen) is openbaar: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-oss-register. Gegevens: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Methode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Al het bewijsmateriaal (data, bronnen, het verzoek dat wij hebben gedaan en het antwoord dat wij kregen) is openbaar: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-oss-register. Gegevens: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Methode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Wij helpen graag als dat nuttig is: wij kunnen onze harvestingcode (EUPL-1.2) delen, een nieuwe export of feed testen voordat u die publiceert, of een publiccode.yml-sjabloon nakijken. Als iets wat wij hebben geschreven onjuist of verouderd is, laat het ons dan weten; wij zullen het openbaar corrigeren.
 

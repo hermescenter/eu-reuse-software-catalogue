@@ -8,7 +8,7 @@
 | Παραλήπτης | Hellenic Republic Digital Service (gov.gr) (οργανισμός) |
 | Δημόσια σελίδα επικοινωνίας | https://www.gov.gr |
 | Κατάλογος | https://github.com/govgr |
-| Καταχώριση στον έλεγχο | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-gr-govgr |
+| Καταχώριση στον έλεγχο | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-gr-govgr |
 | Γλώσσα | el (μηχανική μετάφραση, απαιτείται αναθεώρηση από φυσικό ομιλητή) |
 | Ημερομηνία ελέγχου | 2026-12-13 |
 
@@ -40,7 +40,7 @@
    *Γιατί:* Δεν βρέθηκε σελίδα επικοινωνίας (η αρχική σελίδα απάντησε HTTP 403 στο αίτημά μας)· εναλλακτικά: https://github.com/govgr.
    *Όφελος:* Οι χρήστες και τα εργαλεία συλλογής δεδομένων (harvesters) μπορούν να αναφέρουν σφάλματα, γεγονός που διατηρεί τον κατάλογο ακριβή.
 
-Όλα τα τεκμήρια (ημερομηνίες, πηγές, το αίτημα που υποβάλαμε και η απάντηση που λάβαμε) είναι δημόσια: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-gr-govgr. Δεδομένα: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Μεθοδολογία: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Όλα τα τεκμήρια (ημερομηνίες, πηγές, το αίτημα που υποβάλαμε και η απάντηση που λάβαμε) είναι δημόσια: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-gr-govgr. Δεδομένα: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Μεθοδολογία: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Θα χαρούμε να βοηθήσουμε, εφόσον σας είναι χρήσιμο: μπορούμε να μοιραστούμε τον κώδικα συλλογής δεδομένων μας (EUPL-1.2), να δοκιμάσουμε μια νέα εξαγωγή ή ροή δεδομένων πριν τη δημοσιεύσετε, ή να ελέγξουμε ένα πρότυπο publiccode.yml. Αν κάτι από όσα γράψαμε είναι λανθασμένο ή παρωχημένο, παρακαλούμε ενημερώστε μας και θα το διορθώσουμε δημόσια.
 

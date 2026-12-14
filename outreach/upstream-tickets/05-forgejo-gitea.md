@@ -8,7 +8,7 @@ Hosting-platform plugins exist only for GitHub, gitlab.com, self-hosted GitLab a
 
 ## Evidence
 
-- **104** software records are in a provider's reach but blocked only by their forge. All are on `code.overheid.nl`: https://hermescenter.github.io/opensource1st/en/eu-oss/#reasons. The list is at https://hermescenter.github.io/opensource1st/en/eu-oss/#reason=forge&status=missing
+- **104** software records are in a provider's reach but blocked only by their forge. All are on `code.overheid.nl`: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#reasons. The list is at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#reason=forge&status=missing
 - `https://codeberg.org/LiberaForms/server` was accepted into the "Other" list (`code.europa.eu/eu-oss-catalogue/conf`, merge request of 2026-04-16) but is not in the catalogue (2026-12-13).
 
 ## Proposal
@@ -19,9 +19,9 @@ Add a Forgejo/Gitea hosting-platform plugin using the Gitea-compatible REST API 
 
 - [ ] A repository on a Forgejo/Gitea instance with a valid publiccode.yml, listed by a provider, becomes a solution.
 - [ ] `codeberg.org/LiberaForms/server` appears in the catalogue.
-- [ ] On our next measurement, the count of records blocked only by their forge is 0 (tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets).
+- [ ] On our next measurement, the count of records blocked only by their forge is 0 (tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets).
 
 ## Links
 
-- Improvement plan, change 2.1: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
-- How the catalogue reads forges: https://github.com/hermescenter/opensource1st/blob/main/mapping/eu-oss/HOW-IT-WORKS.md#6-federation-and-synchronisation-issue-4
+- Improvement plan, change 2.1: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/
+- How the catalogue reads forges: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/eu-oss/HOW-IT-WORKS.md#6-federation-and-synchronisation-issue-4

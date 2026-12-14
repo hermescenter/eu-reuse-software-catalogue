@@ -8,7 +8,7 @@
 | Destinataire | iMio (intercommunale for Walloon local authorities) (organisation) |
 | Page de contact publique | https://www.imio.be/contact |
 | Catalogue | https://github.com/IMIO |
-| Fiche d'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-be-imio |
+| Fiche d'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-be-imio |
 | Langue | fr (brouillon traduit automatiquement, à faire relire par un locuteur natif) |
 | Date de l'audit | 2026-12-13 |
 
@@ -39,7 +39,7 @@ Nos suggestions, par ordre de priorité :
    *Pourquoi :* Ne figure pas parmi les catalogues sources de l'EU OSS Catalogue (facette du 2026-12-12) ; 0 % de ses entrées figurent également dans un catalogue fédéré.
    *Bénéfice :* Vos logiciels atteignent les administrations de toute l'UE sans travail supplémentaire.
 
-L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-be-imio. Données : https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-be-imio. Données : https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Nous serions heureux de vous aider si cela vous est utile : nous pouvons partager notre code de moissonnage (EUPL-1.2), tester un nouvel export ou un nouveau flux avant sa publication, ou relire un modèle de publiccode.yml. Si un élément de ce message est inexact ou obsolète, faites-le-nous savoir et nous le corrigerons publiquement.
 

@@ -7,7 +7,7 @@
 | Addressee | European Commission (DG DIGIT, Interoperable Europe / OSOR) (organisation) |
 | Public contact page | https://interoperable-europe.ec.europa.eu/contact |
 | Catalogue | https://interoperable-europe.ec.europa.eu/eu-oss-catalogue |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -44,7 +44,7 @@ Our suggestions, in order of priority:
    *Why:* Pages are server-rendered, but the JavaScript challenge in front of them means only a browser can read them.
    *Benefit:* Search engines, archives, accessibility tools and harvesters can read every entry.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

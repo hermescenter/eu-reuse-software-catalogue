@@ -13,8 +13,8 @@ Publishers are not told. The validation issues are stored (`oss_validation_issue
 
 ## Evidence
 
-- **272 EU OSS entries (21.2 %)** do not show "publiccode.yml is valid", so their data are frozen. By provider: Open Code 218, Developers Italia 32, Offentligkod.se 10, Awesome CodeGouvFr 6, others 6. List: https://hermescenter.github.io/opensource1st/en/eu-oss/#flag=frozen
-- **143** records in a provider's reach have a publiccode.yml but are not in the catalogue (invalid file or sync failure). 40 of them are active software in curated catalogues, for example *Gateway Federa SPID*, *Istanze Digitali*, *INGV HYP2000-WS*, *IRIS* (Comune di Venezia) and *MijnZaakNotificaties*: https://hermescenter.github.io/opensource1st/en/eu-oss/#reason=invalid&status=missing
+- **272 EU OSS entries (21.2 %)** do not show "publiccode.yml is valid", so their data are frozen. By provider: Open Code 218, Developers Italia 32, Offentligkod.se 10, Awesome CodeGouvFr 6, others 6. List: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#flag=frozen
+- **143** records in a provider's reach have a publiccode.yml but are not in the catalogue (invalid file or sync failure). 40 of them are active software in curated catalogues, for example *Gateway Federa SPID*, *Istanze Digitali*, *INGV HYP2000-WS*, *IRIS* (Comune di Venezia) and *MijnZaakNotificaties*: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#reason=invalid&status=missing
 - Note: for Developer Overheid (NL) we could not read the provider list (API key required), so for 117 Dutch register records "invalid" may also mean "not passed by the provider".
 
 ## Proposal
@@ -28,9 +28,9 @@ Publishers are not told. The validation issues are stored (`oss_validation_issue
 
 - [ ] Each frozen or rejected repository is listed publicly with the validator messages.
 - [ ] Providers receive or can download the report.
-- [ ] On our next measurement, frozen entries are ≤ 15 % (phase 1) and the records in reach with a publiccode.yml that are still missing are ≤ 100 (tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets).
+- [ ] On our next measurement, frozen entries are ≤ 15 % (phase 1) and the records in reach with a publiccode.yml that are still missing are ≤ 100 (tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets).
 
 ## Links
 
-- Improvement plan, changes 1.5 and 1.8: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
-- Gaps report: https://github.com/hermescenter/opensource1st/blob/main/mapping/eu-oss/GAPS.md
+- Improvement plan, changes 1.5 and 1.8: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/
+- Gaps report: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/eu-oss/GAPS.md

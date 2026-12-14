@@ -1,6 +1,6 @@
 # Upstream tickets: EU OSS Catalogue and publiccode.yml
 
-Ready-to-file issue texts from the Open Source First study of the EU Open Source Solutions Catalogue (issue [#11](https://github.com/hermescenter/opensource1st/issues/11), epic [#2](https://github.com/hermescenter/opensource1st/issues/2)). **Nothing has been filed.** Filing needs an account on the target tracker and the maintainers' agreement (see `docs/OUTREACH-PLAN.md`). Each ticket gives the context, evidence numbers from our pipeline (harvest of 2026-12-13/14), a proposal, acceptance criteria tied to the targets tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets, and links to our pages.
+Ready-to-file issue texts from the Open Source First study of the EU Open Source Solutions Catalogue (issue [#15](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/15), epic [#6](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/6)). **Nothing has been filed.** Filing needs an account on the target tracker and the maintainers' agreement (see `docs/OUTREACH-PLAN.md`). Each ticket gives the context, evidence numbers from our pipeline (harvest of 2026-12-13/14), a proposal, acceptance criteria tied to the targets tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets, and links to our pages.
 
 Agent-drafted (Claude Opus 5.5, Claude Code) on 2026-12-14; a human must review each text before filing. Numbers come from `mapping/eu-oss/coverage.json`. If they change, update the ticket before filing.
 
@@ -27,6 +27,6 @@ Agent-drafted (Claude Opus 5.5, Claude Code) on 2026-12-14; a human must review 
 | [08](08-rate-limits-harvesters.md) | Document rate limits and let polite harvesters through | Interoperable Europe Portal | draft — not filed |
 | [09](09-publiccode-procurement-section.md) | publiccode.yml: optional keys for pre-market evaluation (`procurement`) and wider use of `supports` | publiccode.yml standard | draft — not filed |
 
-Related: the [improvement plan](https://hermescenter.github.io/opensource1st/en/eu-oss/plan/), the [coverage page](https://hermescenter.github.io/opensource1st/en/eu-oss/), the patch proposal in [`proposals/eu-oss-api/`](../../proposals/eu-oss-api/), and per-catalogue recommendations in [`../catalogue-recommendations/`](../catalogue-recommendations/INDEX.md).
+Related: the [improvement plan](https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/), the [coverage page](https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/), the patch proposal in [`proposals/eu-oss-api/`](../../proposals/eu-oss-api/), and per-catalogue recommendations in [`../catalogue-recommendations/`](../catalogue-recommendations/INDEX.md).
 
 When a ticket is filed, replace its status with the issue URL and date, here and in the ticket header.

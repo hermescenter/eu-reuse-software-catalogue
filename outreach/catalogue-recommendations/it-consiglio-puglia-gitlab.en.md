@@ -7,7 +7,7 @@
 | Addressee | Consiglio regionale della Puglia (organisation) |
 | Public contact page | https://www.consiglio.puglia.it |
 | Catalogue | https://gitlab.consiglio.puglia.it |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-consiglio-puglia-gitlab |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-consiglio-puglia-gitlab |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -44,7 +44,7 @@ Our suggestions, in order of priority:
    *Why:* https://gitlab.consiglio.puglia.it/robots.txt: 200; sitemap https://gitlab.consiglio.puglia.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.
    *Benefit:* Crawlers discover new and changed entries without walking the whole catalogue.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-consiglio-puglia-gitlab. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-consiglio-puglia-gitlab. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

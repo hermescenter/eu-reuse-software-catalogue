@@ -8,7 +8,7 @@
 | Geadresseerde | OpenCatalogi (Gemeente Rotterdam and participating municipalities; built by Conduction) (organisatie) |
 | Openbare contactpagina | https://opencatalogi.nl |
 | Catalogus | https://opencatalogi.nl/ |
-| Auditvermelding | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-opencatalogi |
+| Auditvermelding | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-opencatalogi |
 | Taal | nl (automatisch vertaald concept, moet door een moedertaalspreker worden nagekeken) |
 | Auditdatum | 2026-12-13 |
 
@@ -46,7 +46,7 @@ Onze suggesties, in volgorde van prioriteit:
    *Waarom:* Geen licentie voor de catalogusmetadata gevonden (onze registratie: 'EUPL-1.2 (software)', geraadpleegd op 2026-12-12).
    *Voordeel:* Anderen mogen de catalogusgegevens rechtmatig kopiëren, federeren en opnieuw publiceren.
 
-Al het bewijsmateriaal (data, bronnen, het verzoek dat wij hebben gedaan en het antwoord dat wij kregen) is openbaar: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-opencatalogi. Gegevens: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Methode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Al het bewijsmateriaal (data, bronnen, het verzoek dat wij hebben gedaan en het antwoord dat wij kregen) is openbaar: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-opencatalogi. Gegevens: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Methode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Wij helpen graag als dat nuttig is: wij kunnen onze harvestingcode (EUPL-1.2) delen, een nieuwe export of feed testen voordat u die publiceert, of een publiccode.yml-sjabloon nakijken. Als iets wat wij hebben geschreven onjuist of verouderd is, laat het ons dan weten; wij zullen het openbaar corrigeren.
 

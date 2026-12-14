@@ -8,7 +8,7 @@
 | Destinatario | Comune di Salerno (organizzazione) |
 | Pagina di contatto pubblica | https://www.comune.salerno.it |
 | Catalogo | https://riuso.comune.salerno.it |
-| Voce dell'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-salerno-riuso |
+| Voce dell'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-salerno-riuso |
 | Lingua | it (bozza tradotta automaticamente, da far rivedere a un madrelingua) |
 | Data dell'audit | 2026-12-13 |
 
@@ -45,7 +45,7 @@ I nostri suggerimenti, in ordine di priorità:
    *Perché:* https://riuso.comune.salerno.it/robots.txt: 200; sitemap https://riuso.comune.salerno.it/sitemap.xml: 404, 0 URL, 0 lastmod; esclude /autocomplete/users, /autocomplete/projects, /search, /admin.
    *Beneficio:* I crawler individuano le voci nuove e modificate senza dover percorrere l'intero catalogo.
 
-Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-it-salerno-riuso. Dati: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Tutte le evidenze (date, fonti, la richiesta effettuata e la risposta ricevuta) sono pubbliche: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-it-salerno-riuso. Dati: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodo: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Saremo lieti di offrire il nostro supporto, se utile: possiamo condividere il nostro codice di raccolta (EUPL-1.2), testare un nuovo export o feed prima della pubblicazione, oppure rivedere un modello di publiccode.yml. Se quanto abbiamo scritto contenesse errori o non fosse aggiornato, saremo grati di una segnalazione: provvederemo a correggerlo pubblicamente.
 

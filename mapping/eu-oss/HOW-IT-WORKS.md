@@ -1,6 +1,6 @@
 # How the EU OSS Catalogue works
 
-*Issue [#3](https://github.com/hermescenter/opensource1st/issues/3) (and federation section for [#4](https://github.com/hermescenter/opensource1st/issues/4)). Researched 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Every claim cites a source and the date it was consulted. "Inferred" marks conclusions drawn from code or data rather than stated by the operator.*
+*Issue [#7](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/7) (and federation section for [#8](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/8)). Researched 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Every claim cites a source and the date it was consulted. "Inferred" marks conclusions drawn from code or data rather than stated by the operator.*
 
 The **EU Open Source Solutions Catalogue** (EU OSS Catalogue, <https://interoperable-europe.ec.europa.eu/eu-oss-catalogue>) is a section of the European Commission's Interoperable Europe Portal. It does not hold code and it does not accept direct submissions. Once a day it pulls lists of repositories from national catalogues, a few forges and GitHub organisations, and one manual list. It then reads each repository's **publiccode.yml**, validates it, and stores one Drupal page ("node") per repository.
 
@@ -74,7 +74,7 @@ A solution is a Drupal node of type `oss_solution` with fields prefixed `oss_`. 
 
 The catalogue therefore **consumes** public APIs but **offers none**. Our [catalogue audit](../catalogue-audit/README.md) scores it 41/100 (audit of 2026-12-14 on the complete harvest; 44 on the partial one), mainly for this reason.
 
-## 6. Federation and synchronisation (issue #4)
+## 6. Federation and synchronisation (issue #12)
 
 Machine-readable: [`federation.json`](federation.json) (each provider with endpoint, mechanism, our matching catalogue and evidence links). Source lists as read by us on 2026-12-14: [`sources-2026-12-14.json`](sources-2026-12-14.json) (`fetch_sources.py`, stage `eu-oss-sources`).
 
@@ -133,7 +133,7 @@ Provider plugins: `MOD/src/Plugin/eu_oss_catalogue/Provider/*.php`; hosting-plat
 
 - Is anonymous `GET /node/{nid}?_format=jsonld` allowed for `oss_solution`? (Not tried: rate limits.)
 - ~~How is the "Other" (`custom:other`) provider configured?~~ Answered 2026-12-14: it reads the conf repository's `projects.json` (`CustomOther.php` in the `joinup_oss_catalogue` module, see §6).
-- Additional facts found while drafting the export proposal (issue #12, [`proposals/eu-oss-api/README.md`](../../proposals/eu-oss-api/README.md), all at commit `592e1973`, consulted 2026-12-14): archived solutions are hidden from everyone without `administer eu oss catalogue` ([`MOD/src/Hook/EuOssCatalogueAccessHooks.php`](https://gitlab.dhs.tech.ec.europa.eu/ec-europa/digit-joinup-reference/-/blob/592e197317c563a2afa0348878fecda3de6e94b9/web/modules/custom/eu_oss_catalogue/src/Hook/EuOssCatalogueAccessHooks.php)); no role in `CFG/user.role.*.yml` has `restful get entity:node` (anonymous and authenticated have only `restful get assessment_report`), so the REST resource for nodes is probably not open to the public (Drupal core behaviour not verified); when the language with the most features changes, the parser deletes and re-creates the node (`MOD/src/Plugin/eu_oss_catalogue/Parser/PublicCodeYml.php`, as read by the drafting agent), losing its revision history; `joinup_oss_catalogue` flags translations for re-translation by TMGMT jobs with eTranslation enabled, which suggests machine translation of descriptions (job configuration not verified).
+- Additional facts found while drafting the export proposal (issue #16, [`proposals/eu-oss-api/README.md`](../../proposals/eu-oss-api/README.md), all at commit `592e1973`, consulted 2026-12-14): archived solutions are hidden from everyone without `administer eu oss catalogue` ([`MOD/src/Hook/EuOssCatalogueAccessHooks.php`](https://gitlab.dhs.tech.ec.europa.eu/ec-europa/digit-joinup-reference/-/blob/592e197317c563a2afa0348878fecda3de6e94b9/web/modules/custom/eu_oss_catalogue/src/Hook/EuOssCatalogueAccessHooks.php)); no role in `CFG/user.role.*.yml` has `restful get entity:node` (anonymous and authenticated have only `restful get assessment_report`), so the REST resource for nodes is probably not open to the public (Drupal core behaviour not verified); when the language with the most features changes, the parser deletes and re-creates the node (`MOD/src/Plugin/eu_oss_catalogue/Parser/PublicCodeYml.php`, as read by the drafting agent), losing its revision history; `joinup_oss_catalogue` flags translations for re-translation by TMGMT jobs with eTranslation enabled, which suggests machine translation of descriptions (job configuration not verified).
 - Are solution descriptions machine-translated by eTranslation, and are the translations marked?
 - Does a title change create a new URL alias (pathauto update action), breaking links?
 - Who decides which catalogues become providers, and is there a written onboarding procedure beyond the About page?

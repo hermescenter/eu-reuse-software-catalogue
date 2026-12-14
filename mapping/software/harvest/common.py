@@ -12,7 +12,7 @@ REPO = os.path.dirname(os.path.dirname(SW))      # repo root
 RAW = os.path.join(SW, "raw")
 TAX = os.path.join(REPO, "mapping", "taxonomy")
 DATE = os.environ.get("HARVEST_DATE", "2026-12-13")
-UA = "Mozilla/5.0 (X11; Linux x86_64) opensource1st-research/0.1 (+https://github.com/hermescenter/opensource1st)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) eu-reuse-software-catalogue/0.1 (+https://github.com/hermescenter/eu-reuse-software-catalogue)"
 PACE = float(os.environ.get("PACE", "5"))
 SOCKS = "socks5h://127.0.0.1:1080"
 _last = {}
@@ -34,7 +34,7 @@ def wait(host, pace=None):
     if t > 0: time.sleep(t)
     _last[host] = time.time()
 
-BOT_UA = "opensource1st-research/0.1 (+https://github.com/hermescenter/opensource1st)"   # for hosts whose anti-bot wall serves HTML to browser UAs
+BOT_UA = "eu-reuse-software-catalogue/0.1 (+https://github.com/hermescenter/eu-reuse-software-catalogue)"   # for hosts whose anti-bot wall serves HTML to browser UAs
 UA_BY_HOST = {"gitlab.adullact.net": BOT_UA}
 
 def fetch(url, residential=False, accept="application/json", timeout=60, pace=None, retries=3, data=None, headers=None):

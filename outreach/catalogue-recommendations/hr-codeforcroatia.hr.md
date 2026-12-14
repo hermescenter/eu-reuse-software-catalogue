@@ -8,7 +8,7 @@
 | Primatelj | Code for Croatia (civic tech association) (organizacija) |
 | Javna stranica za kontakt | https://codeforcroatia.org |
 | Katalog | https://github.com/codeforcroatia |
-| Zapis o provjeri | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-hr-codeforcroatia |
+| Zapis o provjeri | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-hr-codeforcroatia |
 | Jezik | hr (strojni prijevod, potrebna je provjera izvornog govornika) |
 | Datum provjere | 2026-12-13 |
 
@@ -42,7 +42,7 @@ Naši prijedlozi, prema redoslijedu prioriteta:
    *Zašto:* Nije pronađena stranica za kontakt (na početnoj stranici nije pronađena poveznica za kontakt); zamjenski: https://github.com/codeforcroatia.
    *Korist:* Korisnici i alati za prikupljanje podataka (harvesteri) mogu prijaviti pogreške, čime katalog ostaje točan.
 
-Svi dokazi (datumi, izvori, zahtjev koji smo uputili i odgovor koji smo primili) javno su dostupni: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-hr-codeforcroatia. Podaci: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodologija: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Svi dokazi (datumi, izvori, zahtjev koji smo uputili i odgovor koji smo primili) javno su dostupni: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-hr-codeforcroatia. Podaci: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodologija: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Rado ćemo pomoći ako Vam je to korisno: možemo podijeliti naš kod za prikupljanje podataka (EUPL-1.2), testirati novi izvoz ili feed prije nego što ga objavite ili pregledati predložak datoteke publiccode.yml. Ako je nešto što smo napisali netočno ili zastarjelo, molimo da nam javite i javno ćemo to ispraviti.
 

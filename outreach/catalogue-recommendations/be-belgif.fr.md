@@ -8,7 +8,7 @@
 | Destinataire | FPS BOSA (Belgian Interoperability Framework) (organisation) |
 | Page de contact publique | https://www.belgif.be |
 | Catalogue | https://github.com/belgif |
-| Fiche d'audit | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-be-belgif |
+| Fiche d'audit | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-be-belgif |
 | Langue | fr (brouillon traduit automatiquement, à faire relire par un locuteur natif) |
 | Date de l'audit | 2026-12-13 |
 
@@ -42,7 +42,7 @@ Nos suggestions, par ordre de priorité :
    *Pourquoi :* Aucune page de contact trouvée (aucun lien de contact sur la page d'accueil) ; solution de repli : https://github.com/belgif.
    *Bénéfice :* Les utilisateurs et les moissonneurs peuvent signaler des erreurs, ce qui garantit l'exactitude du catalogue.
 
-L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-be-belgif. Données : https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+L'ensemble des éléments probants (dates, sources, la requête que nous avons effectuée et la réponse obtenue) est public : https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-be-belgif. Données : https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Méthode : https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Nous serions heureux de vous aider si cela vous est utile : nous pouvons partager notre code de moissonnage (EUPL-1.2), tester un nouvel export ou un nouveau flux avant sa publication, ou relire un modèle de publiccode.yml. Si un élément de ce message est inexact ou obsolète, faites-le-nous savoir et nous le corrigerons publiquement.
 

@@ -8,7 +8,7 @@
 | Destinatário | Governo Regional dos Açores (organização) |
 | Página pública de contacto | https://portal.azores.gov.pt |
 | Catálogo | https://github.com/GovernoRegionalAcores |
-| Entrada na auditoria | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pt-azores |
+| Entrada na auditoria | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pt-azores |
 | Língua | pt (tradução automática, a rever por um falante nativo) |
 | Data da auditoria | 2026-12-13 |
 
@@ -42,7 +42,7 @@ As nossas sugestões, por ordem de prioridade:
    *Porquê:* Nenhuma página de contacto encontrada (a página inicial respondeu HTTP 403 ao nosso pedido); alternativa: https://github.com/GovernoRegionalAcores.
    *Benefício:* Os utilizadores e os sistemas de recolha automática (harvesters) podem comunicar erros, o que mantém o catálogo exato.
 
-Todas as provas (datas, fontes, o pedido que fizemos e a resposta que obtivemos) são públicas: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pt-azores. Dados: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Método: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Todas as provas (datas, fontes, o pedido que fizemos e a resposta que obtivemos) são públicas: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pt-azores. Dados: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Método: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Teremos todo o gosto em ajudar, se for útil: podemos partilhar o nosso código de recolha (EUPL-1.2), testar uma nova exportação ou feed antes da sua publicação, ou rever um modelo de publiccode.yml. Se algo do que escrevemos estiver incorreto ou desatualizado, agradecemos que nos informem e corrigi-lo-emos publicamente.
 

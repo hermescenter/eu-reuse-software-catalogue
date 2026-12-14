@@ -8,7 +8,7 @@
 | Адресат | Ministry of e-Government (BG) / IAIEU (Министерство на електронното управление / Изпълнителна агенция „Инфраструктура на електронното управление“) (организация) |
 | Публична страница за контакт | https://midt.gov.bg/bg/contacts |
 | Каталог | https://git.egov.bg |
-| Запис в одита | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-bg-git-egov |
+| Запис в одита | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-bg-git-egov |
 | Език | bg (машинен превод, необходим е преглед от носител на езика) |
 | Дата на одита | 2026-12-13 |
 
@@ -44,7 +44,7 @@
    *Защо:* https://git.egov.bg/robots.txt: 403; sitemap https://git.egov.bg/sitemap.xml: 403, 0 URL адреса, 0 lastmod.
    *Полза:* Обхождащите програми откриват новите и променените записи, без да обхождат целия каталог.
 
-Всички доказателства (дати, източници, отправената от нас заявка и полученият отговор) са публични: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-bg-git-egov. Данни: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Методология: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Всички доказателства (дати, източници, отправената от нас заявка и полученият отговор) са публични: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-bg-git-egov. Данни: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Методология: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 С удоволствие ще помогнем, ако това е полезно за Вас: можем да споделим нашия код за събиране на данни (EUPL-1.2), да тестваме нов експорт или нова емисия (feed), преди да ги публикувате, или да прегледаме шаблон за publiccode.yml. Ако нещо от написаното от нас е неточно или остаряло, моля, уведомете ни и ще го коригираме публично.
 

@@ -7,7 +7,7 @@
 | Addressee | OS2 - Offentligt digitaliseringsfællesskab (organisation) |
 | Public contact page | https://www.os2.eu/kontakt |
 | Catalogue | https://www.os2.eu/os2-it-loesninger |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-os2 |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-os2 |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -43,7 +43,7 @@ Our suggestions, in order of priority:
    *Why:* 31 % of 36 entries link a repository; of 11 distinct repositories checked, 91 % are publicly reachable (1 require a login (not public)).
    *Benefit:* Users and public buyers can always inspect the code; broken links undermine trust in the catalogue.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-os2. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-os2. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

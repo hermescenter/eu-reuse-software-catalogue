@@ -1,6 +1,6 @@
 # Pre-market evaluation capabilities per software
 
-*Issue [#7](https://github.com/hermescenter/opensource1st/issues/7). Drafted 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Not legal advice: this lists the **information** an officer needs. It does not say how to weigh it.*
+*Issue [#11](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/11). Drafted 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Not legal advice: this lists the **information** an officer needs. It does not say how to weigh it.*
 
 Machine-readable: [`premarket-schema.json`](premarket-schema.json) holds the capabilities, their legal basis, their mapping to publiccode.yml, ADMS-AP and the EU OSS Catalogue, and a proposed publiccode.yml extension. Measured coverage is in [`premarket-coverage.json`](premarket-coverage.json), produced by `premarket.py` (pipeline stage `eu-oss-premarket`).
 

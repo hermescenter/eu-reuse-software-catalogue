@@ -1,6 +1,6 @@
 # EU OSS Catalogue: limitations and a phased improvement plan
 
-*Issue [#10](https://github.com/hermescenter/opensource1st/issues/10), epic [#2](https://github.com/hermescenter/opensource1st/issues/2). Draft for review, written 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code) from the evidence in [`mapping/eu-oss/`](../mapping/eu-oss/). Rendered at https://hermescenter.github.io/opensource1st/en/eu-oss/plan/. Targets and their current values are tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets (definitions: [`mapping/eu-oss/targets.json`](../mapping/eu-oss/targets.json)). No vendor endorsement; not legal advice.*
+*Issue [#14](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/14), epic [#6](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/6). Draft for review, written 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code) from the evidence in [`mapping/eu-oss/`](../mapping/eu-oss/). Rendered at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/. Targets and their current values are tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets (definitions: [`mapping/eu-oss/targets.json`](../mapping/eu-oss/targets.json)). No vendor endorsement; not legal advice.*
 
 ## Purpose and framing
 
@@ -13,31 +13,31 @@ Every limitation below cites a measurement from our harvest (51 catalogues and f
 ### L1. No machine access: no API, no bulk export, no change feed
 
 - The module consumes public APIs but exposes none: its routes are admin-only (`eu_oss_catalogue.routing.yml`); `/eu-oss-catalogue/feed.xml` and `/jsonapi` answer 429/404 ([unreadable.json](../mapping/eu-oss/unreadable.json)).
-- Our crawlability audit scores the catalogue **41/100** ("needs work"); criteria *API*, *bulk export* and *incremental updates* all score 0: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue
+- Our crawlability audit scores the catalogue **41/100** ("needs work"); criteria *API*, *bulk export* and *incremental updates* all score 0: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue
 - Consequence: national catalogues, data.europa.eu, researchers and procurement tools can reuse the catalogue only by scraping 1,286 HTML pages, which the web application firewall throttles to about one page per minute (L8).
 
 ### L2. Federation covers few sources, and some only in part
 
-- 13 providers; **8 of the 51** catalogues and forges we read are providers, **12** are reached only indirectly, **31** not at all: https://hermescenter.github.io/opensource1st/en/eu-oss/#catalogue
-- 17 of the 27 Member States have no provider among the sources we read; none of the Greek, Bulgarian, Czech, Slovak, Croatian, Polish, Maltese, Spanish, Estonian or Danish sources is federated: https://hermescenter.github.io/opensource1st/en/eu-oss/#country
+- 13 providers; **8 of the 51** catalogues and forges we read are providers, **12** are reached only indirectly, **31** not at all: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#catalogue
+- 17 of the 27 Member States have no provider among the sources we read; none of the Greek, Bulgarian, Czech, Slovak, Croatian, Polish, Maltese, Spanish, Estonian or Danish sources is federated: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#country
 - France is federated only through the 20-project *Awesome* list of code.gouv.fr; the SILL (669 software) and Comptoir du Libre (811) are not providers. 17,941 records are missing because they are "not in the provider's selection".
-- Of the **2,130 active software records listed in a curated catalogue**, **19.6 %** are in the EU catalogue; **1,713** are missing, 1,419 of them because no provider lists them: https://hermescenter.github.io/opensource1st/en/eu-oss/#reasons
+- Of the **2,130 active software records listed in a curated catalogue**, **19.6 %** are in the EU catalogue; **1,713** are missing, 1,419 of them because no provider lists them: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#reasons
 
 ### L3. The unit is a repository with a valid publiccode.yml; product catalogues cannot join
 
 - The admission rule (public git repository on GitHub, GitLab or Bitbucket with a valid publiccode.yml, reached through a provider's public API) fits Developers Italia (93.9 % of its software is in the EU catalogue) but excludes catalogues whose unit is a product (SILL, Comptoir du Libre, OS2) and most software outside Italy, where publiccode.yml adoption is low.
-- avoinkoodi.fi: 1 of 54 listed URLs reaches the catalogue (43 have no publiccode.yml); offentligkod.se: 30 of 166 (104 entries are web pages, not repositories): https://hermescenter.github.io/opensource1st/en/eu-oss/#sync
+- avoinkoodi.fi: 1 of 54 listed URLs reaches the catalogue (43 have no publiccode.yml); offentligkod.se: 30 of 166 (104 entries are web pages, not repositories): https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#sync
 - Whole-forge scans list build repositories, Helm charts and mirrors as separate "solutions" (e.g. `zammad`, `zammad-opencode-build`, `zammad-upstream-chart`).
 
 ### L4. Data read but dropped: identifiers and relations
 
 - No identifier of the source catalogue entry is kept (no Developers Italia UUID, no openCoDE project id); deduplication relies on the exact git URL only.
-- `organisation.uri` (and the Italian IPA code) is lost for **100 %** of the 615 records that carry it; `dependsOn` for 100 % of 267; `isBasedOn` for 100 % of 38; `supports`, `intendedAudience.countries`, `fundedBy` and the country sections (Italian accessibility, interoperability, SPID/CIE/pagoPA declarations) are not mapped: https://hermescenter.github.io/opensource1st/en/eu-oss/#fields
+- `organisation.uri` (and the Italian IPA code) is lost for **100 %** of the 615 records that carry it; `dependsOn` for 100 % of 267; `isBasedOn` for 100 % of 38; `supports`, `intendedAudience.countries`, `fundedBy` and the country sections (Italian accessibility, interoperability, SPID/CIE/pagoPA declarations) are not mapped: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#fields
 - The raw publiccode.yml is stored (`oss_publiccode_yml_content`) but neither shown nor exported.
 
 ### L5. Invalid publiccode.yml freezes entries, silently
 
-- Per `MOD/README.md`, an invalid file blocks a new solution and freezes an existing one. **272 entries (21.2 %)** do not show "publiccode.yml is valid"; their data are no longer updated: https://hermescenter.github.io/opensource1st/en/eu-oss/#stale
+- Per `MOD/README.md`, an invalid file blocks a new solution and freezes an existing one. **272 entries (21.2 %)** do not show "publiccode.yml is valid"; their data are no longer updated: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#stale
 - **143** records in a provider's reach have a publiccode.yml but are not in the catalogue (invalid file or sync failure); 40 of them are active software in curated catalogues.
 - There is no notification to publishers and no public validation report, so a broken file stays broken.
 
@@ -55,7 +55,7 @@ Every limitation below cites a measurement from our harvest (51 catalogues and f
 
 ### L9. Pre-market evaluation needs are not carried
 
-- Of 23 capabilities a public officer needs for a comparative evaluation (CAD art. 68 and equivalents), the EU OSS fields fully show **7**; interoperability, open formats, security, data protection, accessibility, dependencies, TCO and exit/portability are missing: https://hermescenter.github.io/opensource1st/en/eu-oss/#premarket
+- Of 23 capabilities a public officer needs for a comparative evaluation (CAD art. 68 and equivalents), the EU OSS fields fully show **7**; interoperability, open formats, security, data protection, accessibility, dependencies, TCO and exit/portability are missing: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#premarket
 - Even in Developers Italia, where publiccode.yml is mandatory, only 22.7 % of files declare interoperability and 0.9 % use `supports`.
 
 ### L10. Governance and feedback
@@ -64,7 +64,7 @@ Every limitation below cites a measurement from our harvest (51 catalogues and f
 
 ## 2. Plan: iterative changes in three phases
 
-Each change names who acts: **(a)** the EU OSS portal, **(b)** national and regional catalogues, **(c)** publishers of publiccode.yml, **(d)** the publiccode.yml standard. Each phase ends with measurable targets that we recompute on every build and show at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets.
+Each change names who acts: **(a)** the EU OSS portal, **(b)** national and regional catalogues, **(c)** publishers of publiccode.yml, **(d)** the publiccode.yml standard. Each phase ends with measurable targets that we recompute on every build and show at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets.
 
 ### Phase 1: quick wins (by 2027-06-30)
 
@@ -93,7 +93,7 @@ Low cost, no change to the admission rule.
 | 2.3 | (a)(d) | Accept **product-level records** from catalogues without publiccode.yml through a mapping (SILL/Comptoir JSON, ADMS-AP, DCAT-AP), marked as "from catalogue X", with a path to a full publiccode.yml later | L3 | product catalogues excluded |
 | 2.4 | (a) | Group build repos, charts and mirrors of one product under the product (use `isBasedOn`, `applicationSuite`, source IDs) | L3, L4 | whole-forge scans |
 | 2.5 | (a) | Optional **ADMS-AP / DCAT-AP output** of the export, so data.europa.eu and Joinup can harvest it | L1 | not ADMS-AP today |
-| 2.6 | (b) | Catalogues publish their own export with stable IDs and an updated-since filter (per-catalogue recommendations: https://hermescenter.github.io/opensource1st/en/catalogue-health/) | L1, L2 | median audit score 50/100 |
+| 2.6 | (b) | Catalogues publish their own export with stable IDs and an updated-since filter (per-catalogue recommendations: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/) | L1, L2 | median audit score 50/100 |
 | 2.7 | (c) | Publishers in federated sources add publiccode.yml (openCoDE, code.europa.eu, offentligkod.se, avoinkoodi.fi) and declare `organisation.uri`, `supports`, `dependsOn` | L3, L9 | sync loss per provider |
 
 **Targets, phase 2**: API + bulk + change feed = 6 of 6; audit score ≥ 75; providers ≥ 20; our catalogues federated ≥ 18; member states with a provider ≥ 17; active curated software in the EU catalogue ≥ 40 %; unsupported-forge blocks = 0; frozen ≤ 8 %; offentligkod.se list share ≥ 50 %; avoinkoodi.fi ≥ 35 %; EU OSS shows ≥ 13 of 23 pre-market capabilities.
@@ -111,7 +111,7 @@ Low cost, no change to the admission rule.
 
 ## 3. How progress is measured
 
-- The metrics are computed by `scripts/eu_oss.py` (function `metrics()`) from the outputs of the pipeline stages `eu-oss-sources`, `eu-oss-coverage`, `eu-oss-premarket` and `catalogue-audit`; they are published at https://hermescenter.github.io/opensource1st/api/eu-oss-targets.json and shown at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets.
+- The metrics are computed by `scripts/eu_oss.py` (function `metrics()`) from the outputs of the pipeline stages `eu-oss-sources`, `eu-oss-coverage`, `eu-oss-premarket` and `catalogue-audit`; they are published at https://hermescenter.github.io/eu-reuse-software-catalogue/api/eu-oss-targets.json and shown at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets.
 - A new measurement needs a new EU OSS harvest. The site rate-limits crawlers (L8), so until an export exists we re-harvest at most monthly, at about one page per minute.
 - Targets are proposals for discussion with the EU OSS team, catalogue owners and the Steering Committee. They become commitments only if those bodies adopt them.
 

@@ -7,7 +7,7 @@
 | Addressee | Open Webconcept (municipal community) (organisation) |
 | Public contact page | https://openwebconcept.nl/ |
 | Catalogue | https://github.com/OpenWebconcept |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-open-webconcept |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-open-webconcept |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -41,7 +41,7 @@ Our suggestions, in order of priority:
    *Why:* No contact page found (no contact link found on the homepage); fallback: https://github.com/OpenWebconcept.
    *Benefit:* Users and harvesters can report errors, which keeps the catalogue accurate.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-open-webconcept. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-open-webconcept. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

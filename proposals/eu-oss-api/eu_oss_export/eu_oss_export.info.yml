@@ -1,5 +1,5 @@
 # PROPOSAL — not submitted, not tested against a running Joinup instance.
-# Part of proposals/eu-oss-api (Open Source First, issue #12). See ../README.md.
+# Part of proposals/eu-oss-api (EU Reuse Software Catalogue, issue #16). See ../README.md.
 name: EU OSS Catalogue export
 type: module
 description: 'Read-only JSON, CSV and JSON-LD export of EU OSS solutions, with a change feed and deletion tombstones (proposal).'

@@ -8,7 +8,7 @@
 | Destinatário | FCCN - digital services of FCT (organização) |
 | Página pública de contacto | https://www.fccn.pt/a-fccn/contactos/ |
 | Catálogo | https://github.com/fccn |
-| Entrada na auditoria | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pt-fccn |
+| Entrada na auditoria | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pt-fccn |
 | Língua | pt (tradução automática, a rever por um falante nativo) |
 | Data da auditoria | 2026-12-13 |
 
@@ -39,7 +39,7 @@ As nossas sugestões, por ordem de prioridade:
    *Porquê:* Não consta entre os catálogos de origem do EU OSS Catalogue (faceta de 2026-12-12); 0 % das suas entradas constam também de um catálogo federado.
    *Benefício:* O software chega a administrações de toda a UE sem trabalho adicional.
 
-Todas as provas (datas, fontes, o pedido que fizemos e a resposta que obtivemos) são públicas: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pt-fccn. Dados: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Método: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Todas as provas (datas, fontes, o pedido que fizemos e a resposta que obtivemos) são públicas: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pt-fccn. Dados: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Método: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Teremos todo o gosto em ajudar, se for útil: podemos partilhar o nosso código de recolha (EUPL-1.2), testar uma nova exportação ou feed antes da sua publicação, ou rever um modelo de publiccode.yml. Se algo do que escrevemos estiver incorreto ou desatualizado, agradecemos que nos informem e corrigi-lo-emos publicamente.
 

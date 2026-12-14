@@ -1,7 +1,7 @@
 # EU OSS Catalogue: export API, change feed and source identifiers (patch proposal)
 
 > **PROPOSAL — not submitted, not tested against a running Joinup instance.**
-> Issue [#12](https://github.com/hermescenter/opensource1st/issues/12). Drafted 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Nothing here exists on the Interoperable Europe Portal. Upstream code was read at commit `592e197317c563a2afa0348878fecda3de6e94b9` (2026-12-11) of `ec-europa/digit-joinup-reference` on 2026-12-14. The code was not run; see [Checks done](#9-checks-done-and-limits).
+> Issue [#16](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/16). Drafted 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code); pending human review. Nothing here exists on the Interoperable Europe Portal. Upstream code was read at commit `592e197317c563a2afa0348878fecda3de6e94b9` (2026-12-11) of `ec-europa/digit-joinup-reference` on 2026-12-14. The code was not run; see [Checks done](#9-checks-done-and-limits).
 
 ## 1. Problem
 

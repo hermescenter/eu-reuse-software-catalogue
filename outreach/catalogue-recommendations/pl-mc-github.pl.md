@@ -8,7 +8,7 @@
 | Adresat | Ministry of Digital Affairs (PL) (Ministerstwo Cyfryzacji) (organizacja) |
 | Publiczna strona kontaktowa | https://mc.gov.pl |
 | Katalog | https://github.com/Ministerstwo-Cyfryzacji |
-| Wpis w audycie | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pl-mc-github |
+| Wpis w audycie | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pl-mc-github |
 | Język | pl (tłumaczenie maszynowe, wymaga weryfikacji przez rodzimego użytkownika języka) |
 | Data audytu | 2026-12-13 |
 
@@ -42,7 +42,7 @@ Nasze sugestie, w kolejności priorytetu:
    *Dlaczego:* Nie znaleziono strony kontaktowej (strona główna nie odpowiedziała na nasze zapytanie – przekroczenie limitu czasu lub błąd połączenia); rozwiązanie zastępcze: https://github.com/Ministerstwo-Cyfryzacji.
    *Korzyść:* Użytkownicy i systemy automatycznie pobierające dane (harvestery) mogą zgłaszać błędy, co pozwala utrzymać dokładność katalogu.
 
-Wszystkie dowody (daty, źródła, wysłane przez nas zapytanie i otrzymana odpowiedź) są publiczne: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-pl-mc-github. Dane: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metoda: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Wszystkie dowody (daty, źródła, wysłane przez nas zapytanie i otrzymana odpowiedź) są publiczne: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pl-mc-github. Dane: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metoda: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Chętnie pomożemy, jeśli będzie to przydatne: możemy udostępnić nasz kod do pobierania danych (EUPL-1.2), przetestować nowy eksport lub feed przed jego publikacją albo przejrzeć szablon publiccode.yml. Jeżeli cokolwiek z tego, co napisaliśmy, jest błędne lub nieaktualne, prosimy o informację – poprawimy to publicznie.
 

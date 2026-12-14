@@ -10,9 +10,9 @@ Anyone who wants to reuse the catalogue, such as a national catalogue, data.euro
 
 ## Evidence
 
-- Our crawlability audit scores the EU OSS Catalogue **41/100**. The criteria *API*, *bulk export* and *incremental updates* all score 0: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue
+- Our crawlability audit scores the EU OSS Catalogue **41/100**. The criteria *API*, *bulk export* and *incremental updates* all score 0: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue
 - Of the 51 catalogues and forges we audited, many smaller ones offer an API or a dump (Developers Italia, openCoDE, offentligkod.se, code.gouv.fr, OpenCatalogi).
-- How the catalogue works, from its code: https://github.com/hermescenter/opensource1st/blob/main/mapping/eu-oss/HOW-IT-WORKS.md
+- How the catalogue works, from its code: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/eu-oss/HOW-IT-WORKS.md
 
 ## Proposal
 
@@ -21,7 +21,7 @@ Anyone who wants to reuse the catalogue, such as a national catalogue, data.euro
 3. A complete nightly dump (JSON Lines and CSV) at a stable URL, under an open licence for the metadata (for example CC BY 4.0 or CC0).
 4. No key, cache headers (`ETag`, `Last-Modified`) and documented limits.
 
-A patch design for a Drupal submodule is in https://github.com/hermescenter/opensource1st/tree/main/proposals/eu-oss-api. It is a proposal and has not been tested on a running portal.
+A patch design for a Drupal submodule is in https://github.com/hermescenter/eu-reuse-software-catalogue/tree/main/proposals/eu-oss-api. It is a proposal and has not been tested on a running portal.
 
 ## Acceptance criteria
 
@@ -29,9 +29,9 @@ A patch design for a Drupal submodule is in https://github.com/hermescenter/open
 - [ ] A full dump is downloadable in one request and updated at least daily.
 - [ ] The metadata licence is stated.
 - [ ] The endpoint answers polite automated clients (≥ 1 request/second) without a JavaScript challenge.
-- [ ] On our next audit, criteria *API* and *bulk export* score 2 (tracked at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets, metric "API + bulk export + change feed").
+- [ ] On our next audit, criteria *API* and *bulk export* score 2 (tracked at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets, metric "API + bulk export + change feed").
 
 ## Links
 
-- Coverage page: https://hermescenter.github.io/opensource1st/en/eu-oss/
-- Improvement plan, change 1.1: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
+- Coverage page: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/
+- Improvement plan, change 1.1: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/

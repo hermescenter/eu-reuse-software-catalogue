@@ -8,7 +8,7 @@
 | Mottagare | NOSAD network (Swedish public-sector open-source community) (organisation) |
 | Offentlig kontaktsida | https://offentligkod.se |
 | Katalog | https://offentligkod.se |
-| Post i granskningen | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-se-offentligkod |
+| Post i granskningen | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-se-offentligkod |
 | Språk | sv (maskinöversatt, behöver granskas av en modersmålstalare) |
 | Granskningsdatum | 2026-12-13 |
 
@@ -46,7 +46,7 @@ Våra förslag, i prioritetsordning:
    *Varför:* Ingen licens för katalogens metadata hittades (vår notering: 'n/v', konsulterad 2026-12-12).
    *Nytta:* Andra får lagligen kopiera, federera och återpublicera katalogens data.
 
-All dokumentation (datum, källor, den förfrågan vi gjorde och det svar vi fick) är offentlig: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-se-offentligkod. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metod: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All dokumentation (datum, källor, den förfrågan vi gjorde och det svar vi fick) är offentlig: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-se-offentligkod. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metod: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Vi hjälper gärna till om det är till nytta: vi kan dela vår insamlingskod (EUPL-1.2), testa en ny export eller ett nytt flöde innan ni publicerar det, eller granska en publiccode.yml-mall. Om något vi har skrivit är felaktigt eller inaktuellt, meddela oss så rättar vi det offentligt.
 

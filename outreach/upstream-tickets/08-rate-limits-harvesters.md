@@ -8,8 +8,8 @@ The portal's web application firewall answers automated requests with HTTP 429 a
 
 ## Evidence
 
-- Our harvest of the 1,286 solution pages (2026-12-12/13) needed a real browser, 10 s between requests and 45–60 s back-offs: about one page per minute. Audit criteria *rate limits* = 0 and *bot access* = 0: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-eu-oss-catalogue
-- Official news pages on the same host also answered 429 to our server (2026-12-14), so we had to read them through a third-party fetch service: https://github.com/hermescenter/opensource1st/blob/main/mapping/eu-oss/unreadable.json
+- Our harvest of the 1,286 solution pages (2026-12-12/13) needed a real browser, 10 s between requests and 45–60 s back-offs: about one page per minute. Audit criteria *rate limits* = 0 and *bot access* = 0: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-eu-oss-catalogue
+- Official news pages on the same host also answered 429 to our server (2026-12-14), so we had to read them through a third-party fetch service: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/eu-oss/unreadable.json
 - Under the Interoperable Europe Act (Reg. (EU) 2024/903, Art. 8), the portal is meant to make interoperability solutions available for reuse.
 
 ## Proposal
@@ -22,8 +22,8 @@ The portal's web application firewall answers automated requests with HTTP 429 a
 
 - [ ] Limits are documented and 429 responses carry `Retry-After`.
 - [ ] A polite, identified client can read the catalogue (or its export) without a browser.
-- [ ] On our next audit, criteria *rate limits* and *bot access* score at least 1 (tracked through the audit score at https://hermescenter.github.io/opensource1st/en/eu-oss/#targets).
+- [ ] On our next audit, criteria *rate limits* and *bot access* score at least 1 (tracked through the audit score at https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#targets).
 
 ## Links
 
-- Improvement plan, change 1.6: https://hermescenter.github.io/opensource1st/en/eu-oss/plan/
+- Improvement plan, change 1.6: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/plan/

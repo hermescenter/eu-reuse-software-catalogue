@@ -1,6 +1,6 @@
 # One EU-wide multilingual index of public-sector software catalogues: a proposal
 
-*Issue [#6](https://github.com/hermescenter/opensource1st/issues/6), epic [#2](https://github.com/hermescenter/opensource1st/issues/2). Draft for maintainers' review, written 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code). It builds on the evidence in [`mapping/eu-oss/`](../mapping/eu-oss/): [how the EU OSS Catalogue works](../mapping/eu-oss/HOW-IT-WORKS.md), [its federation](../mapping/eu-oss/federation.json), [coverage and gaps](../mapping/eu-oss/GAPS.md), [pre-market capabilities](../mapping/eu-oss/PREMARKET-CAPABILITIES.md). No vendor endorsement; not legal advice.*
+*Issue [#10](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/10), epic [#6](https://github.com/hermescenter/eu-reuse-software-catalogue/issues/6). Draft for maintainers' review, written 2026-12-14 by an AI agent (Claude Opus 5.5, Claude Code). It builds on the evidence in [`mapping/eu-oss/`](../mapping/eu-oss/): [how the EU OSS Catalogue works](../mapping/eu-oss/HOW-IT-WORKS.md), [its federation](../mapping/eu-oss/federation.json), [coverage and gaps](../mapping/eu-oss/GAPS.md), [pre-market capabilities](../mapping/eu-oss/PREMARKET-CAPABILITIES.md). No vendor endorsement; not legal advice.*
 
 ## 1. The problem in numbers (our harvest, 2026-12-13/14)
 

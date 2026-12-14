@@ -27,8 +27,8 @@ sys.path.insert(0, HERE)
 from profiles import CATALOGUES, GITHUB_ORGS, GITLAB_FORGES, FORGE_NOTES  # noqa: E402
 
 TODAY = os.environ.get("AUDIT_DATE") or datetime.date.today().isoformat()
-UA = "Mozilla/5.0 (X11; Linux x86_64) opensource1st-research/0.1 (+https://github.com/hermescenter/opensource1st)"
-BOT_UA = "opensource1st-research/0.1 (+https://github.com/hermescenter/opensource1st)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) eu-reuse-software-catalogue/0.1 (+https://github.com/hermescenter/eu-reuse-software-catalogue)"
+BOT_UA = "eu-reuse-software-catalogue/0.1 (+https://github.com/hermescenter/eu-reuse-software-catalogue)"
 UA_BY_HOST = {"gitlab.adullact.net": BOT_UA}
 PACE = 5.0
 PRIVATE = "/home/ubuntu/outreach-private/catalogue-contacts.jsonl"

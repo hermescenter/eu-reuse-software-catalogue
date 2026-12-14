@@ -7,7 +7,7 @@
 | Addressee | Developer Overheid (Dutch government, Ministry of the Interior / Logius) (organisation) |
 | Public contact page | https://developer.overheid.nl/contact |
 | Catalogue | https://oss.developer.overheid.nl/ |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-oss-register |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-oss-register |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -44,7 +44,7 @@ Our suggestions, in order of priority:
    *Why:* The register shows whether a repository has a publiccode.yml (130 of 3,238 listings) and a completeness score; organisations carry TOOI identifiers.
    *Benefit:* The EU OSS Catalogue and other national catalogues can harvest your entries without custom parsers.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-nl-oss-register. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-oss-register. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

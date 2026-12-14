@@ -8,7 +8,7 @@
 | Adresát | Ministry of Investments, Regional Development and Informatisation (MIRRI) (Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky) (organizácia) |
 | Verejná kontaktná stránka | https://mirri.gov.sk/kontakt/ |
 | Katalóg | https://github.com/slovak-egov |
-| Záznam v audite | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-sk-slovak-egov |
+| Záznam v audite | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-sk-slovak-egov |
 | Jazyk | sk (strojový preklad, vyžaduje kontrolu rodeným hovoriacim) |
 | Dátum auditu | 2026-12-13 |
 
@@ -39,7 +39,7 @@ Naše odporúčania podľa priority:
    *Prečo:* Nie je medzi zdrojovými katalógmi EU OSS Catalogue (prehľad zdrojov k 2026-12-12); 0 % jej záznamov je uvedených aj vo federovanom katalógu.
    *Prínos:* Softvér sa bez ďalšej práce dostane k úradom v celej EÚ.
 
-Všetky podklady (dátumy, zdroje, nami odoslaná požiadavka a prijatá odpoveď) sú verejné: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-sk-slovak-egov. Dáta: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Všetky podklady (dátumy, zdroje, nami odoslaná požiadavka a prijatá odpoveď) sú verejné: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-sk-slovak-egov. Dáta: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Radi pomôžeme, ak to bude užitočné: môžeme poskytnúť náš kód na zber dát (EUPL-1.2), otestovať nový export alebo feed pred jeho zverejnením alebo skontrolovať šablónu publiccode.yml. Ak je čokoľvek z toho, čo sme uviedli, nesprávne alebo neaktuálne, dajte nám, prosím, vedieť a verejne to opravíme.
 

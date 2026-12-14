@@ -7,7 +7,7 @@
 | Addressee | Digital and Information Agency (DIA) (organisation) |
 | Public contact page | https://www.dia.gov.cz/cs/kontakty |
 | Catalogue | https://code.gov.cz |
-| Audit entry | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-cz-code-gov-cz |
+| Audit entry | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-cz-code-gov-cz |
 | Language | en (reference version) |
 | Audit date | 2026-12-14 |
 
@@ -45,7 +45,7 @@ Our suggestions, in order of priority:
    *Why:* https://code.gov.cz/robots.txt: 200; sitemap https://code.gov.cz/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /*/-/raw/*, /*/-/blob/*, /*/-/tree/*, /*/-/commit/*.
    *Benefit:* Crawlers discover new and changed entries without walking the whole catalogue.
 
-All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-cz-code-gov-cz. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Method: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+All evidence (dates, sources, the request we made and the answer we got) is public: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-cz-code-gov-cz. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Method: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 We would be glad to help if useful: we can share our harvesting code (EUPL-1.2), test a new export or feed before you publish it, or review a publiccode.yml template. If anything we wrote is wrong or out of date, tell us and we will correct it publicly.
 

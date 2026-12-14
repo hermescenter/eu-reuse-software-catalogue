@@ -8,7 +8,7 @@
 | Empfänger | Swiss Federal Chancellery (Schweizerische Bundeskanzlei) (Organisation) |
 | Öffentliche Kontaktseite | https://www.bk.admin.ch/de/kontakt-bundeskanzlei |
 | Katalog | https://github.com/swiss |
-| Audit-Eintrag | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-ch-swiss |
+| Audit-Eintrag | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-ch-swiss |
 | Sprache | de (maschinell erstellte Übersetzung, muss muttersprachlich geprüft werden) |
 | Audit-Datum | 2026-12-13 |
 
@@ -39,7 +39,7 @@ Unsere Vorschläge, nach Priorität geordnet:
    *Warum:* Nicht unter den Quellkatalogen des EU OSS Catalogue (Facette vom 2026-12-12); 0 % der Einträge sind auch in einem föderierten Katalog verzeichnet.
    *Nutzen:* Ihre Software erreicht ohne Zusatzaufwand Verwaltungen in der gesamten EU.
 
-Alle Belege (Daten, Quellen, die von uns gestellte Anfrage und die erhaltene Antwort) sind öffentlich: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-ch-swiss. Daten: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Methode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Alle Belege (Daten, Quellen, die von uns gestellte Anfrage und die erhaltene Antwort) sind öffentlich: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-ch-swiss. Daten: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Methode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Gerne unterstützen wir Sie, wenn es hilfreich ist: Wir können unseren Harvesting-Code (EUPL-1.2) teilen, einen neuen Export oder Feed vor der Veröffentlichung testen oder eine publiccode.yml-Vorlage prüfen. Sollte etwas, das wir geschrieben haben, falsch oder veraltet sein, teilen Sie es uns bitte mit; wir werden es öffentlich korrigieren.
 

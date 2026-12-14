@@ -8,7 +8,7 @@
 | Modtager | OS2 - Offentligt digitaliseringsfællesskab (organisation) |
 | Offentlig kontaktside | https://www.os2.eu/kontakt |
 | Katalog | https://www.os2.eu/os2-it-loesninger |
-| Post i gennemgangen | https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-os2 |
+| Post i gennemgangen | https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-os2 |
 | Sprog | da (maskinoversat, skal gennemgås af en person med dansk som modersmål) |
 | Dato for gennemgang | 2026-12-13 |
 
@@ -44,7 +44,7 @@ Vores forslag i prioriteret rækkefølge:
    *Hvorfor:* 31 % af 36 poster linker til et repositorium; af 11 forskellige kontrollerede repositorier er 91 % offentligt tilgængelige (1 forsvundet (ikke fundet eller ingen DNS)).
    *Fordel:* Brugere og offentlige indkøbere kan altid se koden; døde links undergraver tilliden til kataloget.
 
-Al dokumentation (datoer, kilder, den forespørgsel vi foretog, og det svar vi fik) er offentlig: https://hermescenter.github.io/opensource1st/en/catalogue-health/#c-dk-os2. Data: https://hermescenter.github.io/opensource1st/api/catalogue-audit.json. Metode: https://github.com/hermescenter/opensource1st/blob/main/mapping/catalogue-audit/README.md.
+Al dokumentation (datoer, kilder, den forespørgsel vi foretog, og det svar vi fik) er offentlig: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-os2. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
 Vi hjælper gerne, hvis det kan være nyttigt: vi kan dele vores høstningskode (EUPL-1.2), teste en ny eksport eller et nyt feed, før I offentliggør det, eller gennemgå en publiccode.yml-skabelon. Hvis noget af det, vi har skrevet, er forkert eller forældet, så giv os besked, og vi retter det offentligt.
 

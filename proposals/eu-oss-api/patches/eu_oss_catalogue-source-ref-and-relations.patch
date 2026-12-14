@@ -3,7 +3,7 @@ PROPOSAL — not submitted, not tested against a running Joinup instance.
 Patch against ec-europa/digit-joinup-reference at commit
 592e197317c563a2afa0348878fecda3de6e94b9 (2026-12-11), module
 web/modules/custom/eu_oss_catalogue. Prepared 2026-12-14 for Open Source
-First issue #12 (proposals/eu-oss-api). Checked with `git apply --check`
+First issue #12 (now hermescenter/eu-reuse-software-catalogue#16) (proposals/eu-oss-api). Checked with `git apply --check`
 against that commit; never run.
 
 What it does:
