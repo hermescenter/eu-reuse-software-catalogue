@@ -2,7 +2,7 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "2b6628b105239b0d"
+  "eu-reuse": "b13ec06f067325cc"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Il catalogo diventa un progetto autonomo: EU Reuse Software Catalogue",
-    "en": "The catalogue becomes a standalone project: EU Reuse Software Catalogue"
+    "it": "Il catalogo diventa un progetto autonomo, con sito proprio e storia completa",
+    "en": "The catalogue becomes a standalone project, with its own site and full history"
    },
    "sintesi": {
-    "it": "Il catalogo del software pubblico riusabile è stato separato da Open Source First e importato, con tutta la sua storia, in un repository e un sito propri, con nome, logo e home con i numeri principali. Pagine, file e issue sull'EU OSS Catalogue sono stati trasferiti qui e i vecchi indirizzi rimandano al nuovo sito; la pipeline dei dati gira in modo autonomo e riproducibile.",
-    "en": "The catalogue of reusable public software has been split out of Open Source First and imported, with its full history, into its own repository and website, with its own name, logo and a home page showing the headline numbers. Pages, files and issues about the EU OSS Catalogue have been moved here and the old addresses redirect to the new site; the data pipeline runs on its own and is reproducible."
+    "it": "Il catalogo del software pubblico riusabile è stato separato da Open Source First e importato in un repository dedicato con tutta la sua storia, una costruzione del sito propria e una home con i numeri principali. Le segnalazioni sullo studio dell'EU OSS Catalogue, le pagine e i link sono stati trasferiti qui, e i vecchi indirizzi rimandano al nuovo sito.",
+    "en": "The reusable public software catalogue has been split out of Open Source First and imported into a dedicated repository with its full history, its own site build and a home page with the headline numbers. Issues on the EU OSS Catalogue study, pages and links have been moved here, and the old addresses redirect to the new site."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@472e7c6225",
@@ -24,11 +24,10 @@
     "hermescenter/eu-reuse-software-catalogue@411e5ef6c1",
     "hermescenter/eu-reuse-software-catalogue@87e8c4dcd2",
     "hermescenter/eu-reuse-software-catalogue@ab64059fc1",
-    "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
     "hermescenter/eu-reuse-software-catalogue@bd3e0c8854",
     "hermescenter/eu-reuse-software-catalogue@44a779659d"
    ],
-   "n_commit": 8,
+   "n_commit": 7,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#1",
     "hermescenter/eu-reuse-software-catalogue#2",
@@ -38,7 +37,8 @@
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/",
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogues/"
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogues/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/"
    ]
   },
   {
@@ -51,8 +51,8 @@
     "en": "New section on per-country rules before buying software"
    },
    "sintesi": {
-    "it": "La sezione /en/legal/ riporta per ogni paese la sintesi delle regole da seguire prima di acquistare software, importata e mantenuta sincronizzata dalla ricerca Open Source First. La verifica del riuso è collegata direttamente ai cataloghi censiti.",
-    "en": "The /en/legal/ section gives, for each country, a summary of the rules to follow before buying software, imported from and kept in sync with the Open Source First research. The reuse check links directly to the catalogues covered."
+    "it": "La sezione /en/legal/ riporta, paese per paese, la sintesi delle regole da seguire prima di acquistare software, ripresa dalla ricerca Open Source First e aggiornata automaticamente. La verifica del riuso è collegata ai cataloghi, così chi valuta un acquisto può controllare se esiste già una soluzione pubblica riusabile.",
+    "en": "The /en/legal/ section gives, country by country, the summary of the rules to follow before buying software, taken from the Open Source First research and updated automatically. The reuse check is linked to the catalogues, so anyone assessing a purchase can see whether a reusable public solution already exists."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@e029700c78"
@@ -68,15 +68,15 @@
   {
    "id": "2026-12-14-eu-reuse-3",
    "contesto": "eu-reuse",
-   "tipo": "sviluppo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Come partecipare: pagina di adesione, gruppo Telegram, bot e registro attività",
-    "en": "How to take part: join page, Telegram group, bot and activity log"
+    "it": "Pagina per partecipare, canali Telegram e registro attività pubblico",
+    "en": "Join page, Telegram channels and public activity log"
    },
    "sintesi": {
-    "it": "Una nuova pagina permette a enti e gestori di cataloghi di proporre contributi tramite moduli e di esporre badge di collaborazione. Nascono il registro attività (/en/log/), un gruppo Telegram con aggiornamenti in inglese (in tempo reale, ogni giorno alle 8:30 e ogni lunedì) e il bot @EuReuseSoftwareCatalogueBot; le statistiche di visita sono raccolte senza cookie, con una pagina dedicata a statistiche e privacy.",
-    "en": "A new page lets public bodies and catalogue maintainers propose contributions through forms and display collaboration badges. The activity log (/en/log/) is launched, together with a Telegram group posting updates in English (live, daily at 8:30 and every Monday) and the bot @EuReuseSoftwareCatalogueBot; visit statistics are collected without cookies, with a dedicated statistics and privacy page."
+    "it": "Una nuova pagina spiega come contribuire tramite moduli di segnalazione e offre badge di collaborazione da incorporare nei siti degli enti. Sono attivi un bot e un gruppo Telegram, il registro attività è pubblicato in /en/log/ con aggiornamenti in diretta, giornalieri e settimanali; le statistiche di visita usano un contatore senza cookie, descritto in una pagina sulla privacy.",
+    "en": "A new page explains how to contribute through issue forms and offers collaboration badges that bodies can embed on their sites. A Telegram bot and group are now active, and the activity log is published at /en/log/ with live, daily and weekly updates; visit statistics use a cookieless counter, described on a privacy page."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@88aca83821",
@@ -99,23 +99,76 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Il codice del progetto adotta la licenza AGPL-3.0",
-    "en": "The project's code adopts the AGPL-3.0 licence"
+    "it": "Nome, identità visiva e licenze: codice AGPL-3.0, dati e contenuti CC BY 4.0",
+    "en": "Name, visual identity and licences: code AGPL-3.0, data and content CC BY 4.0"
    },
    "sintesi": {
-    "it": "Il codice è ora rilasciato con licenza AGPL-3.0, indicata nel repository, nel sito e nei materiali di contatto. Dati e contenuti restano sotto CC BY 4.0 e le licenze di terzi citate nei dati non cambiano.",
-    "en": "The code is now released under the AGPL-3.0 licence, stated in the repository, on the site and in the outreach materials. Data and content remain under CC BY 4.0, and the third-party licences quoted in the data are unchanged."
+    "it": "Il progetto adotta il nome EU Reuse Software Catalogue con simbolo, logo, copertine, anteprime e badge, e uno strumento che pubblica descrizioni e testi coerenti su GitHub e Telegram a partire da un unico file di configurazione. Il codice è rilasciato sotto licenza AGPL-3.0, mentre dati e contenuti restano CC BY 4.0.",
+    "en": "The project adopts the name EU Reuse Software Catalogue with a symbol, logo, covers, previews and badges, plus a tool that publishes consistent descriptions and texts on GitHub and Telegram from a single configuration file. The code is released under the AGPL-3.0 licence, while data and content remain CC BY 4.0."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@863236863e"
+    "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
+    "hermescenter/eu-reuse-software-catalogue@863236863e",
+    "hermescenter/eu-reuse-software-catalogue@133a388fd7"
    ],
-   "n_commit": 1,
+   "n_commit": 3,
    "issue": [
+    "hermescenter/eu-reuse-software-catalogue#2",
+    "hermescenter/eu-reuse-software-catalogue#17",
     "hermescenter/eu-reuse-software-catalogue#18"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-6",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Prima istantanea settimanale dei dati (2026-W51)",
+    "en": "First weekly data snapshot (2026-W51)"
+   },
+   "sintesi": {
+    "it": "È stata generata e verificata la prima istantanea settimanale del catalogo, 2026-W51, di 42 MB, come deciso da Fabio il 13/12/2026. Le istantanee permettono di citare e confrontare nel tempo una versione stabile dei dati.",
+    "en": "The first weekly snapshot of the catalogue, 2026-W51, 42 MB, has been generated and verified, as decided by Fabio on 13/12/2026. Snapshots make it possible to cite a stable version of the data and compare it over time."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@b325a31a0e",
+    "hermescenter/eu-reuse-software-catalogue@772444897a"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#1"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Rilevazione con modelli linguistici: ChatGPT e DeepSeek importati, Qwen avviato",
+    "en": "Language-model sweep: ChatGPT and DeepSeek imported, Qwen started"
+   },
+   "sintesi": {
+    "it": "Sono stati importati i risultati della rilevazione con ChatGPT e DeepSeek e la relativa verifica, e la rilevazione ora gira da questo repository. In coda sono state aggiunte le voci per Qwen (18) e Grok (13); l'esecuzione con Qwen è in corso.",
+    "en": "The results of the sweep with ChatGPT and DeepSeek and the related verification have been imported, and the sweep now runs from this repository. Items for Qwen (18) and Grok (13) have been added to the queue; the Qwen run is in progress."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@25e4967944",
+    "hermescenter/eu-reuse-software-catalogue@cdea127f7c"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#1",
+    "hermescenter/eu-reuse-software-catalogue#19"
+   ],
+   "link": []
   }
  ],
  "kpi": {
