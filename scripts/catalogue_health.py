@@ -125,6 +125,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
             + tiles([("catalogues audited", len(rows)), ("median score", f"{sc[len(sc) // 2]}/100"), ("good (≥ 75)", bands.get("good", 0)), ("fair (50–74)", bands.get("fair", 0)),
                      ("needs work (< 50)", bands.get("needs work", 0)), ("recommendations", nrec), ("high priority", nhigh)])
             + f'<p>Highest score: <a href="#c-{e(best["id"])}">{e(best["name"])}</a> ({best["score"]}). Lowest: <a href="#c-{e(worst["id"])}">{e(worst["name"])}</a> ({worst["score"]}).</p>'
+            + eu_oss_section()
             + '<section id="areas"><h2>Most common improvement areas</h2><div class="grid2">'
             f'<div class="card"><h3>Recommended to how many catalogues</h3>{areas}</div><div class="card"><h3>High-priority recommendations</h3>{high}</div></div>'
             '<div class="tw"><table class="sortable"><thead><tr><th scope=col>Criterion</th><th scope=col>Group</th><th scope=col>Measured</th><th scope=col>Good</th><th scope=col>Partial</th><th scope=col>Missing</th><th scope=col>Mean score</th></tr></thead>'
@@ -142,3 +143,42 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
                        "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/catalogue-audit.json"}]}])
     return write("catalogue-health", title, desc, url, body, en, avail, ld, "0.5",
                  f"- [Catalogue health]({url}) · [Markdown]({url}index.md) · [JSON]({BASE}/api/catalogue-audit.json): crawlability and freshness audit of {len(rows)} software catalogues, scores, evidence and recommendations")
+
+
+def eu_oss_section() -> str:
+    """Coverage of the EU OSS Catalogue (stage eu-oss-coverage); empty string when not generated."""
+    cov = load(MAP / "eu-oss" / "coverage.json", None)
+    if not cov:
+        return ""
+    dump("api/eu-oss-coverage.json", cov)
+    s = cov["summary"]
+    doc = f"{REPO}/blob/main/mapping/eu-oss/"
+    ctry = [c for c in cov["countries"] if c["software"] >= 25]
+    by_country = bars([(c["country"], round(c["share_pct"] or 0)) for c in sorted(ctry, key=lambda c: -(c["share_pct"] or 0))],
+                      "Share of software records present in the EU OSS Catalogue, per country (percent)", unit=" %")
+    cur = [c for c in cov["catalogues"] if c["kind"] in ("catalogue", "registry", "aggregator") or c["federation"].startswith("federated")]
+    by_cat = bars([(c["name"], round(c["share_pct"] or 0)) for c in sorted(cur, key=lambda c: -(c["share_pct"] or 0))],
+                  "Share of each catalogue's software present in the EU OSS Catalogue (percent)", unit=" %")
+    sync = "".join(f'<tr><th scope=row>{e(r["label"])}</th><td>{r["unique_urls"]}</td><td>{r["in_eu_oss"]}</td><td style="white-space:nowrap">{r["share_pct"]} %</td>'
+                   f'<td class="small">{e("; ".join(f"{k}: {v}" for k, v in r["missing_reasons"].items()))}</td></tr>'
+                   for r in cov["sync_loss"] if r.get("unique_urls"))
+    cats = "".join(f'<tr><th scope=row data-v="{e(c["name"])}">{e(c["name"])}</th><td>{e(c["country"] or "")}</td><td>{e(c["federation"])}</td>'
+                   f'<td data-v="{c["software"]}">{c["software"]:,}</td><td data-v="{c["in_eu_oss"]}">{c["in_eu_oss"]:,}</td><td data-v="{c["share_pct"] or 0}">{c["share_pct"]} %</td></tr>'
+                   for c in cov["catalogues"])
+    miss = "".join(f'<li>{e(r["name"])} <span class="small">({e(", ".join(r["curated_catalogues"]))})</span></li>' for r in cov["missing_important"]["top"][:15])
+    st = cov["stale"]
+    return ('<section id="eu-oss"><h2>Coverage of the EU OSS Catalogue</h2>'
+            f'<p>How much of what we harvested is in the <a href="https://interoperable-europe.ec.europa.eu/eu-oss-catalogue" rel="noopener">EU Open Source Solutions Catalogue</a>, which sources feed it, and what is lost on the way. '
+            f'The catalogue pulls a daily list of repositories from {s["providers"]} providers and reads each repository\'s publiccode.yml (<a href="{doc}HOW-IT-WORKS.md" rel="noopener">how it works</a>, '
+            f'<a href="{doc}GAPS.md" rel="noopener">gaps report</a>, data: <a href="{BASE}/api/eu-oss-coverage.json">JSON</a>). Generated {e(cov["generated"])}. Not listed is a research gap, not proof of absence.</p>'
+            + tiles([("EU OSS solutions", s["eu_oss_listings"]), ("providers", s["providers"]), ("our catalogues federated", s["catalogues_federated"]),
+                     ("reached only indirectly", s["catalogues_indirect"]), ("curated active software missing", s["curated_active_missing"]),
+                     ("entries without valid publiccode.yml", f'{st["publiccode_invalid_pct"]} %')])
+            + '<div class="grid2">'
+            f'<div class="card"><h3>Share of software in the EU OSS Catalogue, by country</h3><p class="small">Countries with at least 25 software records in our harvest; countries at 0 % are omitted: {e(", ".join(c["country"] for c in ctry if not c["in_eu_oss"]))}. Forge-heavy countries (FR, NL) list many repositories that are not products.</p>{by_country}</div>'
+            f'<div class="card"><h3>Share per curated or federated catalogue</h3>{by_cat}</div></div>'
+            '<h3>Sync loss: provider list → EU OSS Catalogue</h3><div class="tw"><table><thead><tr><th scope=col>Provider</th><th scope=col>URLs in its list</th><th scope=col>In EU OSS</th><th scope=col>Share</th><th scope=col>Why the rest is missing</th></tr></thead>'
+            f'<tbody>{sync}</tbody></table></div>'
+            f'<h3>Most-listed software that is not in the EU OSS Catalogue</h3><p class="small">Active software listed in the most curated catalogues; full list in the gaps report.</p><ol>{miss}</ol>'
+            f'<details class="card"><summary>All catalogues: federation status and share</summary><div class="tw"><table class="sortable"><thead><tr><th scope=col>Catalogue</th><th scope=col>Country</th><th scope=col>Federation</th><th scope=col>Software</th><th scope=col>In EU OSS</th><th scope=col>Share</th></tr></thead><tbody>{cats}</tbody></table></div></details>'
+            '</section>')
