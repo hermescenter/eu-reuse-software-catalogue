@@ -16,7 +16,7 @@
 
 Madame, Monsieur,
 
-Nous sommes le Hermes Center for Transparency and Digital Human Rights (Centre Hermes pour la transparence et les droits humains numériques), une association italienne à but non lucratif. Nous menons *Open Source First* (https://hermescenter.github.io/opensource1st/), un projet de recherche ouvert sur la manière dont les administrations publiques en Europe évaluent et réutilisent les logiciels libres et open source. Dans ce cadre, nous recensons les catalogues et les forges où les organismes publics publient des logiciels destinés à être réutilisés, afin que les administrations, l'EU Open Source Solutions Catalogue et les chercheurs puissent les trouver.
+Nous sommes le Hermes Center for Transparency and Digital Human Rights (Centre Hermes pour la transparence et les droits humains numériques), une association italienne à but non lucratif. Nous menons *Open Source First* (https://opensource1st.eu/), un projet de recherche ouvert sur la manière dont les administrations publiques en Europe évaluent et réutilisent les logiciels libres et open source. Dans ce cadre, nous recensons les catalogues et les forges où les organismes publics publient des logiciels destinés à être réutilisés, afin que les administrations, l'EU Open Source Solutions Catalogue et les chercheurs puissent les trouver.
 
 Le 2026-12-13, nous avons lu les 41 dépôts publics de l'organisation via l'API GitHub (organisation GitHub : https://github.com/belgif). Nous avons ensuite vérifié, au moyen de requêtes automatisées courtoises (en lecture seule, espacées d'au moins 5 secondes), ce qui relève de l'organisation elle-même : si les dépôts comportent des métadonnées standard (publiccode.yml), des licences reconnaissables et des liens fonctionnels, et s'ils figurent dans un catalogue fédéré avec l'EU OSS Catalogue. La plateforme GitHub elle-même (API, limites) n'est pas évaluée. Voici nos observations :
 
@@ -50,6 +50,6 @@ Nous vous remercions de publier cette organisation GitHub : elle facilite déjà
 
 Veuillez agréer, Madame, Monsieur, l'expression de nos salutations distinguées.
 L'équipe Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Si vous préférez ne plus recevoir de messages de notre part concernant ce projet, répondez « no further contact » (« ne plus me contacter ») : nous en prendrons note et ne vous écrirons plus.*

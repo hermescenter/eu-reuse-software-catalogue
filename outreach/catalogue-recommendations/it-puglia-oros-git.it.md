@@ -16,7 +16,7 @@
 
 Buongiorno,
 
-siamo il Centro Hermes per la Trasparenza e i Diritti Umani Digitali, un'associazione italiana senza scopo di lucro. Curiamo *Open Source First* (https://hermescenter.github.io/opensource1st/), un progetto di ricerca aperto su come le pubbliche amministrazioni europee valutano e riutilizzano il software open source. Nell'ambito del progetto mappiamo i cataloghi e le forge in cui gli enti pubblici pubblicano software per il riuso, affinché le amministrazioni, l'EU Open Source Solutions Catalogue e i ricercatori possano trovarlo.
+siamo il Centro Hermes per la Trasparenza e i Diritti Umani Digitali, un'associazione italiana senza scopo di lucro. Curiamo *Open Source First* (https://opensource1st.eu/), un progetto di ricerca aperto su come le pubbliche amministrazioni europee valutano e riutilizzano il software open source. Nell'ambito del progetto mappiamo i cataloghi e le forge in cui gli enti pubblici pubblicano software per il riuso, affinché le amministrazioni, l'EU Open Source Solutions Catalogue e i ricercatori possano trovarlo.
 
 In data 2026-12-13 abbiamo letto i 23 progetti pubblici restituiti dall'API GitLab anonima (forge di codice pubblica: https://oros-git.regione.puglia.it). Abbiamo poi verificato, con richieste automatizzate rispettose (in sola lettura, ad almeno 5 secondi di distanza l'una dall'altra), quanto sia agevole copiare automaticamente questa forge di codice pubblica e mantenerne una copia aggiornata. Ecco cosa abbiamo osservato:
 
@@ -54,6 +54,6 @@ Grazie per aver pubblicato questa forge di codice pubblica: rende già più faci
 
 Cordiali saluti,
 Il team di Open Source First, Centro Hermes per la Trasparenza e i Diritti Umani Digitali
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Qualora non si desideri ricevere ulteriori messaggi da parte nostra su questo progetto, è sufficiente rispondere "no further contact" (oppure "nessun ulteriore contatto"): ne prenderemo nota e non scriveremo più.*

@@ -16,7 +16,7 @@
 
 Poštovani,
 
-mi smo Hermes Center for Transparency and Digital Human Rights, talijanska neprofitna udruga. Vodimo *Open Source First* (https://hermescenter.github.io/opensource1st/), otvoreni istraživački projekt o tome kako javne uprave u Europi vrednuju i ponovno upotrebljavaju softver otvorenog koda. U sklopu projekta kartiramo kataloge i platforme za razvoj koda (forges) na kojima javna tijela objavljuju softver za ponovnu uporabu, kako bi ga uprave, Katalog rješenja otvorenog koda EU-a (EU Open Source Solutions Catalogue) i istraživači mogli pronaći.
+mi smo Hermes Center for Transparency and Digital Human Rights, talijanska neprofitna udruga. Vodimo *Open Source First* (https://opensource1st.eu/), otvoreni istraživački projekt o tome kako javne uprave u Europi vrednuju i ponovno upotrebljavaju softver otvorenog koda. U sklopu projekta kartiramo kataloge i platforme za razvoj koda (forges) na kojima javna tijela objavljuju softver za ponovnu uporabu, kako bi ga uprave, Katalog rješenja otvorenog koda EU-a (EU Open Source Solutions Catalogue) i istraživači mogli pronaći.
 
 Dana 2026-12-13 pročitali smo 87 javnih repozitorija organizacije putem GitHub API-ja (GitHub organizacija: https://github.com/codeforcroatia). Zatim smo obzirnim automatiziranim zahtjevima (samo čitanje, u razmacima od najmanje 5 sekundi) provjerili ono što je pod nadzorom same organizacije: sadrže li repozitoriji standardne metapodatke (publiccode.yml), prepoznatljive licencije i ispravne poveznice te dospijevaju li u katalog federiran s katalogom EU OSS Catalogue. Sama platforma GitHub (API, ograničenja) ne ocjenjuje se. Što smo utvrdili:
 
@@ -50,6 +50,6 @@ Zahvaljujemo Vam što objavljujete ovu GitHub organizaciju: ona već sada olakš
 
 S poštovanjem,
 Tim projekta Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Ako ne želite primati daljnje poruke od nas u vezi s ovim projektom, odgovorite „no further contact” („bez daljnjeg kontakta”) i to ćemo zabilježiti te Vam više nećemo pisati.*

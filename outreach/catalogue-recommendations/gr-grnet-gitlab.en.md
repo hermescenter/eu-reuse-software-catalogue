@@ -15,7 +15,7 @@
 
 Hello,
 
-We are the Hermes Center for Transparency and Digital Human Rights, an Italian non-profit association. We run *Open Source First* (https://hermescenter.github.io/opensource1st/), an open research project on how public administrations in Europe evaluate and reuse open-source software. As part of it we map the catalogues and forges where public bodies publish software for reuse, so that administrations, the EU Open Source Solutions Catalogue and researchers can find it.
+We are the Hermes Center for Transparency and Digital Human Rights, an Italian non-profit association. We run *Open Source First* (https://opensource1st.eu/), an open research project on how public administrations in Europe evaluate and reuse open-source software. As part of it we map the catalogues and forges where public bodies publish software for reuse, so that administrations, the EU Open Source Solutions Catalogue and researchers can find it.
 
 On 2026-12-13 we read the 139 public projects returned by the anonymous GitLab API (public code forge: https://gitlab.grnet.gr). We then checked, with polite automated requests (read only, at least 5 seconds apart), how easy it is to copy this public code forge by machine and to keep a copy up to date. What we observed:
 
@@ -53,6 +53,6 @@ Thank you for publishing this public code forge: it already makes public softwar
 
 Kind regards,
 The Open Source First team, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *If you prefer not to receive further messages from us about this project, reply "no further contact" and we will record it and not write again.*

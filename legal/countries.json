@@ -1,5 +1,5 @@
 {
- "source": "https://hermescenter.github.io/opensource1st/api/countries.json",
+ "source": "https://opensource1st.eu/api/countries.json",
  "source_project": "https://github.com/hermescenter/opensource1st",
  "fetched": "2026-12-14",
  "version": "0.2.0",
@@ -59,8 +59,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/at/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/at.json"
+   "url": "https://opensource1st.eu/en/country/at/",
+   "json": "https://opensource1st.eu/api/countries/at.json"
   },
   {
    "code": "BE",
@@ -86,8 +86,8 @@
     }
    ],
    "open_questions": 4,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/be/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/be.json"
+   "url": "https://opensource1st.eu/en/country/be/",
+   "json": "https://opensource1st.eu/api/countries/be.json"
   },
   {
    "code": "BG",
@@ -133,8 +133,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/bg/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/bg.json"
+   "url": "https://opensource1st.eu/en/country/bg/",
+   "json": "https://opensource1st.eu/api/countries/bg.json"
   },
   {
    "code": "HR",
@@ -200,8 +200,8 @@
     }
    ],
    "open_questions": 6,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/hr/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/hr.json"
+   "url": "https://opensource1st.eu/en/country/hr/",
+   "json": "https://opensource1st.eu/api/countries/hr.json"
   },
   {
    "code": "CY",
@@ -237,8 +237,8 @@
     }
    ],
    "open_questions": 4,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/cy/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/cy.json"
+   "url": "https://opensource1st.eu/en/country/cy/",
+   "json": "https://opensource1st.eu/api/countries/cy.json"
   },
   {
    "code": "CZ",
@@ -275,8 +275,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/cz/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/cz.json"
+   "url": "https://opensource1st.eu/en/country/cz/",
+   "json": "https://opensource1st.eu/api/countries/cz.json"
   },
   {
    "code": "DK",
@@ -353,8 +353,8 @@
     }
    ],
    "open_questions": 7,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/dk/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/dk.json"
+   "url": "https://opensource1st.eu/en/country/dk/",
+   "json": "https://opensource1st.eu/api/countries/dk.json"
   },
   {
    "code": "EE",
@@ -431,8 +431,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/ee/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/ee.json"
+   "url": "https://opensource1st.eu/en/country/ee/",
+   "json": "https://opensource1st.eu/api/countries/ee.json"
   },
   {
    "code": "FI",
@@ -519,8 +519,8 @@
     }
    ],
    "open_questions": 7,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/fi/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/fi.json"
+   "url": "https://opensource1st.eu/en/country/fi/",
+   "json": "https://opensource1st.eu/api/countries/fi.json"
   },
   {
    "code": "FR",
@@ -577,8 +577,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/fr/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/fr.json"
+   "url": "https://opensource1st.eu/en/country/fr/",
+   "json": "https://opensource1st.eu/api/countries/fr.json"
   },
   {
    "code": "DE",
@@ -695,8 +695,8 @@
     }
    ],
    "open_questions": 6,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/de/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/de.json"
+   "url": "https://opensource1st.eu/en/country/de/",
+   "json": "https://opensource1st.eu/api/countries/de.json"
   },
   {
    "code": "GR",
@@ -732,8 +732,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/gr/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/gr.json"
+   "url": "https://opensource1st.eu/en/country/gr/",
+   "json": "https://opensource1st.eu/api/countries/gr.json"
   },
   {
    "code": "HU",
@@ -790,8 +790,8 @@
     }
    ],
    "open_questions": 6,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/hu/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/hu.json"
+   "url": "https://opensource1st.eu/en/country/hu/",
+   "json": "https://opensource1st.eu/api/countries/hu.json"
   },
   {
    "code": "IE",
@@ -857,8 +857,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/ie/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/ie.json"
+   "url": "https://opensource1st.eu/en/country/ie/",
+   "json": "https://opensource1st.eu/api/countries/ie.json"
   },
   {
    "code": "IT",
@@ -914,8 +914,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/it/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/it.json"
+   "url": "https://opensource1st.eu/en/country/it/",
+   "json": "https://opensource1st.eu/api/countries/it.json"
   },
   {
    "code": "LV",
@@ -964,8 +964,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/lv/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/lv.json"
+   "url": "https://opensource1st.eu/en/country/lv/",
+   "json": "https://opensource1st.eu/api/countries/lv.json"
   },
   {
    "code": "LT",
@@ -1023,8 +1023,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/lt/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/lt.json"
+   "url": "https://opensource1st.eu/en/country/lt/",
+   "json": "https://opensource1st.eu/api/countries/lt.json"
   },
   {
    "code": "LU",
@@ -1071,8 +1071,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/lu/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/lu.json"
+   "url": "https://opensource1st.eu/en/country/lu/",
+   "json": "https://opensource1st.eu/api/countries/lu.json"
   },
   {
    "code": "MT",
@@ -1109,8 +1109,8 @@
     }
    ],
    "open_questions": 4,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/mt/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/mt.json"
+   "url": "https://opensource1st.eu/en/country/mt/",
+   "json": "https://opensource1st.eu/api/countries/mt.json"
   },
   {
    "code": "NL",
@@ -1146,8 +1146,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/nl/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/nl.json"
+   "url": "https://opensource1st.eu/en/country/nl/",
+   "json": "https://opensource1st.eu/api/countries/nl.json"
   },
   {
    "code": "PL",
@@ -1194,8 +1194,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/pl/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/pl.json"
+   "url": "https://opensource1st.eu/en/country/pl/",
+   "json": "https://opensource1st.eu/api/countries/pl.json"
   },
   {
    "code": "PT",
@@ -1252,8 +1252,8 @@
     }
    ],
    "open_questions": 6,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/pt/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/pt.json"
+   "url": "https://opensource1st.eu/en/country/pt/",
+   "json": "https://opensource1st.eu/api/countries/pt.json"
   },
   {
    "code": "RO",
@@ -1300,8 +1300,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/ro/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/ro.json"
+   "url": "https://opensource1st.eu/en/country/ro/",
+   "json": "https://opensource1st.eu/api/countries/ro.json"
   },
   {
    "code": "SK",
@@ -1339,8 +1339,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/sk/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/sk.json"
+   "url": "https://opensource1st.eu/en/country/sk/",
+   "json": "https://opensource1st.eu/api/countries/sk.json"
   },
   {
    "code": "SI",
@@ -1407,8 +1407,8 @@
     }
    ],
    "open_questions": 6,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/si/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/si.json"
+   "url": "https://opensource1st.eu/en/country/si/",
+   "json": "https://opensource1st.eu/api/countries/si.json"
   },
   {
    "code": "ES",
@@ -1454,8 +1454,8 @@
     }
    ],
    "open_questions": 5,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/es/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/es.json"
+   "url": "https://opensource1st.eu/en/country/es/",
+   "json": "https://opensource1st.eu/api/countries/es.json"
   },
   {
    "code": "SE",
@@ -1521,8 +1521,8 @@
     }
    ],
    "open_questions": 7,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/se/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/se.json"
+   "url": "https://opensource1st.eu/en/country/se/",
+   "json": "https://opensource1st.eu/api/countries/se.json"
   },
   {
    "code": "EU",
@@ -1610,8 +1610,8 @@
     }
    ],
    "open_questions": 8,
-   "url": "https://hermescenter.github.io/opensource1st/en/country/eu/",
-   "json": "https://hermescenter.github.io/opensource1st/api/countries/eu.json"
+   "url": "https://opensource1st.eu/en/country/eu/",
+   "json": "https://opensource1st.eu/api/countries/eu.json"
   }
  ]
 }

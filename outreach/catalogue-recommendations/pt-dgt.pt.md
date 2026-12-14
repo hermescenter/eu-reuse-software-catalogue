@@ -16,7 +16,7 @@
 
 Exmos. Senhores,
 
-Somos o Hermes Center for Transparency and Digital Human Rights, uma associação italiana sem fins lucrativos. Desenvolvemos o *Open Source First* (https://hermescenter.github.io/opensource1st/), um projeto de investigação aberto sobre a forma como as administrações públicas na Europa avaliam e reutilizam software de código aberto. No âmbito deste projeto, mapeamos os catálogos e as forjas onde os organismos públicos publicam software para reutilização, para que as administrações, o EU Open Source Solutions Catalogue e os investigadores o possam encontrar.
+Somos o Hermes Center for Transparency and Digital Human Rights, uma associação italiana sem fins lucrativos. Desenvolvemos o *Open Source First* (https://opensource1st.eu/), um projeto de investigação aberto sobre a forma como as administrações públicas na Europa avaliam e reutilizam software de código aberto. No âmbito deste projeto, mapeamos os catálogos e as forjas onde os organismos públicos publicam software para reutilização, para que as administrações, o EU Open Source Solutions Catalogue e os investigadores o possam encontrar.
 
 Em 2026-12-13 lemos os 23 repositórios públicos da organização, através da API do GitHub (organização GitHub: https://github.com/dgterritorio). Verificámos depois, com pedidos automáticos moderados (apenas de leitura, com um intervalo mínimo de 5 segundos), aquilo que a própria organização controla: se os repositórios incluem metadados normalizados (publiccode.yml), licenças reconhecíveis e ligações funcionais, e se chegam a um catálogo federado com o EU OSS Catalogue. A plataforma GitHub em si (API, limites) não é avaliada. O que observámos:
 
@@ -47,6 +47,6 @@ Agradecemos a publicação desta organização GitHub: já torna o software púb
 
 Com os melhores cumprimentos,
 A equipa do Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Caso prefiram não receber mais mensagens nossas sobre este projeto, basta responder "no further contact" ("sem mais contactos"): registaremos o pedido e não voltaremos a escrever.*

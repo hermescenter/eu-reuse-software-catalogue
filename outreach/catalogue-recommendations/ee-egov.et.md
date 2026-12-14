@@ -16,7 +16,7 @@
 
 Tere
 
-Oleme Hermes Center for Transparency and Digital Human Rights, Itaalia mittetulundusühing. Me juhime projekti *Open Source First* (https://hermescenter.github.io/opensource1st/), mis on avatud uurimisprojekt selle kohta, kuidas Euroopa avaliku sektori asutused hindavad ja taaskasutavad avatud lähtekoodiga tarkvara. Selle raames kaardistame katalooge ja koodiplatvorme (forges), kus avaliku sektori asutused avaldavad tarkvara taaskasutamiseks, et asutused, EU Open Source Solutions Catalogue ja teadlased selle üles leiaksid.
+Oleme Hermes Center for Transparency and Digital Human Rights, Itaalia mittetulundusühing. Me juhime projekti *Open Source First* (https://opensource1st.eu/), mis on avatud uurimisprojekt selle kohta, kuidas Euroopa avaliku sektori asutused hindavad ja taaskasutavad avatud lähtekoodiga tarkvara. Selle raames kaardistame katalooge ja koodiplatvorme (forges), kus avaliku sektori asutused avaldavad tarkvara taaskasutamiseks, et asutused, EU Open Source Solutions Catalogue ja teadlased selle üles leiaksid.
 
 2026-12-13 lugesime GitHubi API kaudu organisatsiooni 92 avalikku repositooriumi (GitHubi organisatsioon: https://github.com/e-gov). Seejärel kontrollisime viisakate automaatsete päringutega (ainult lugemine, vähemalt 5-sekundiliste vahedega) seda, mis on organisatsiooni enda kontrolli all: kas repositooriumidel on standardsed metaandmed (publiccode.yml), äratuntavad litsentsid ja töötavad lingid ning kas need jõuavad EU OSS Catalogue'iga föderatsioonis olevasse kataloogi. GitHubi platvormi ennast (API, piirangud) ei hinnata. Meie tähelepanekud:
 
@@ -47,6 +47,6 @@ Täname, et avaldate selle GitHubi organisatsiooni: see muudab juba praegu avali
 
 Lugupidamisega
 Projekti Open Source First meeskond, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Kui te ei soovi meilt selle projekti kohta rohkem sõnumeid saada, vastake "no further contact" ("edasist kontakti ei soovi"), siis märgime selle üles ega kirjuta teile enam.*

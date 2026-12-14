@@ -16,7 +16,7 @@
 
 Muy señores nuestros:
 
-Somos el Hermes Center for Transparency and Digital Human Rights (Centro Hermes para la Transparencia y los Derechos Humanos Digitales), una asociación italiana sin ánimo de lucro. Llevamos a cabo *Open Source First* (https://hermescenter.github.io/opensource1st/), un proyecto de investigación abierto sobre cómo las administraciones públicas de Europa evalúan y reutilizan el software de código abierto. En este marco, cartografiamos los catálogos y las forjas en los que los organismos públicos publican software para su reutilización, de modo que las administraciones, el EU Open Source Solutions Catalogue y los investigadores puedan encontrarlo.
+Somos el Hermes Center for Transparency and Digital Human Rights (Centro Hermes para la Transparencia y los Derechos Humanos Digitales), una asociación italiana sin ánimo de lucro. Llevamos a cabo *Open Source First* (https://opensource1st.eu/), un proyecto de investigación abierto sobre cómo las administraciones públicas de Europa evalúan y reutilizan el software de código abierto. En este marco, cartografiamos los catálogos y las forjas en los que los organismos públicos publican software para su reutilización, de modo que las administraciones, el EU Open Source Solutions Catalogue y los investigadores puedan encontrarlo.
 
 El 2026-12-13 leímos los 46 repositorios públicos de la organización a través de la API de GitHub (organización de GitHub: https://github.com/ctt-gob-es). A continuación comprobamos, mediante solicitudes automatizadas respetuosas (solo lectura, con al menos 5 segundos de intervalo), los aspectos que dependen de la propia organización: si los repositorios incluyen metadatos estándar (publiccode.yml), licencias reconocibles y enlaces operativos, y si llegan a un catálogo federado con el EU OSS Catalogue. La propia plataforma GitHub (API, límites) no se evalúa. Esto es lo que observamos:
 
@@ -47,6 +47,6 @@ Les agradecemos que publiquen esta organización de GitHub: ya facilita encontra
 
 Atentamente,
 El equipo de Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Si prefieren no recibir más mensajes nuestros sobre este proyecto, respondan "no further contact" («no deseo más contactos»): lo registraremos y no volveremos a escribirles.*

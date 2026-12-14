@@ -16,7 +16,7 @@
 
 Szanowni Państwo,
 
-jesteśmy Hermes Center for Transparency and Digital Human Rights, włoskim stowarzyszeniem non-profit. Prowadzimy *Open Source First* (https://hermescenter.github.io/opensource1st/), otwarty projekt badawczy poświęcony temu, jak administracje publiczne w Europie oceniają i ponownie wykorzystują oprogramowanie open source. W ramach projektu mapujemy katalogi i platformy hostingu kodu (forge), na których instytucje publiczne udostępniają oprogramowanie do ponownego wykorzystania, tak aby administracje, EU Open Source Solutions Catalogue i badacze mogli je odnaleźć.
+jesteśmy Hermes Center for Transparency and Digital Human Rights, włoskim stowarzyszeniem non-profit. Prowadzimy *Open Source First* (https://opensource1st.eu/), otwarty projekt badawczy poświęcony temu, jak administracje publiczne w Europie oceniają i ponownie wykorzystują oprogramowanie open source. W ramach projektu mapujemy katalogi i platformy hostingu kodu (forge), na których instytucje publiczne udostępniają oprogramowanie do ponownego wykorzystania, tak aby administracje, EU Open Source Solutions Catalogue i badacze mogli je odnaleźć.
 
 W dniu 2026-12-13 odczytaliśmy 3 publiczne repozytoria organizacji za pośrednictwem API GitHub (organizacja GitHub: https://github.com/Ministerstwo-Cyfryzacji). Następnie, za pomocą oszczędnych zautomatyzowanych zapytań (wyłącznie odczyt, w odstępach co najmniej 5 sekund), sprawdziliśmy elementy pozostające pod kontrolą samej organizacji: czy repozytoria zawierają standardowe metadane (publiccode.yml), rozpoznawalne licencje i działające linki oraz czy trafiają do katalogu sfederowanego z EU OSS Catalogue. Sama platforma GitHub (API, limity) nie podlega ocenie. Nasze obserwacje:
 
@@ -50,6 +50,6 @@ Dziękujemy za udostępnienie tej organizacji GitHub: już teraz ułatwia ona od
 
 Z wyrazami szacunku
 Zespół Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Jeżeli nie życzą sobie Państwo otrzymywać od nas dalszych wiadomości dotyczących tego projektu, wystarczy odpowiedzieć "no further contact" („proszę o brak dalszego kontaktu”) – odnotujemy to i nie będziemy więcej pisać.*

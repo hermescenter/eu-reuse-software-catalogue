@@ -16,7 +16,7 @@
 
 Vážená paní, vážený pane,
 
-jsme Hermes Center for Transparency and Digital Human Rights, italské neziskové sdružení. Provozujeme *Open Source First* (https://hermescenter.github.io/opensource1st/), otevřený výzkumný projekt o tom, jak orgány veřejné správy v Evropě hodnotí a opakovaně využívají software s otevřeným zdrojovým kódem. V jeho rámci mapujeme katalogy a platformy pro sdílení kódu (forge), na nichž veřejné instituce zveřejňují software k opakovanému využití, aby jej mohly najít úřady, EU Open Source Solutions Catalogue i výzkumníci.
+jsme Hermes Center for Transparency and Digital Human Rights, italské neziskové sdružení. Provozujeme *Open Source First* (https://opensource1st.eu/), otevřený výzkumný projekt o tom, jak orgány veřejné správy v Evropě hodnotí a opakovaně využívají software s otevřeným zdrojovým kódem. V jeho rámci mapujeme katalogy a platformy pro sdílení kódu (forge), na nichž veřejné instituce zveřejňují software k opakovanému využití, aby jej mohly najít úřady, EU Open Source Solutions Catalogue i výzkumníci.
 
 Dne 2026-12-13 jsme načetli 29 veřejných projektů vrácených anonymním GitLab API (veřejná platforma pro sdílení kódu: https://code.gov.cz). Poté jsme pomocí šetrných automatizovaných požadavků (pouze čtení, s odstupem nejméně 5 sekund) ověřili, jak snadno lze tuto veřejnou platformu strojově zkopírovat a kopii udržovat aktuální. Naše zjištění:
 
@@ -54,6 +54,6 @@ Děkujeme za provozování této veřejné platformy pro sdílení kódu: již n
 
 S pozdravem
 tým Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Pokud si nepřejete dostávat od nás další zprávy týkající se tohoto projektu, odpovězte prosím "no further contact" („žádný další kontakt“); tuto skutečnost zaznamenáme a již Vám nebudeme psát.*

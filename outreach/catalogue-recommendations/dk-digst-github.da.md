@@ -16,7 +16,7 @@
 
 Goddag,
 
-Vi er Hermes Center for Transparency and Digital Human Rights, en italiensk almennyttig forening. Vi driver *Open Source First* (https://hermescenter.github.io/opensource1st/), et åbent forskningsprojekt om, hvordan offentlige myndigheder i Europa vurderer og genbruger open source-software. Som en del af projektet kortlægger vi de kataloger og kodeplatforme (forges), hvor offentlige myndigheder offentliggør software til genbrug, så myndigheder, EU Open Source Solutions Catalogue og forskere kan finde den.
+Vi er Hermes Center for Transparency and Digital Human Rights, en italiensk almennyttig forening. Vi driver *Open Source First* (https://opensource1st.eu/), et åbent forskningsprojekt om, hvordan offentlige myndigheder i Europa vurderer og genbruger open source-software. Som en del af projektet kortlægger vi de kataloger og kodeplatforme (forges), hvor offentlige myndigheder offentliggør software til genbrug, så myndigheder, EU Open Source Solutions Catalogue og forskere kan finde den.
 
 Den 2026-12-13 læste vi organisationens 46 offentlige repositorier via GitHub API (GitHub-organisation: https://github.com/digst). Derefter kontrollerede vi med hensynsfulde automatiserede forespørgsler (kun læsning, mindst 5 sekunders mellemrum), hvad organisationen selv har kontrol over: om repositorierne har standardiserede metadata (publiccode.yml), genkendelige licenser og fungerende links, og om de når et katalog, der er fødereret med EU OSS Catalogue. Selve GitHub-platformen (API, begrænsninger) indgår ikke i vurderingen. Det observerede vi:
 
@@ -50,6 +50,6 @@ Tak, fordi I offentliggør denne GitHub-organisation: den gør det allerede lett
 
 Med venlig hilsen
 Open Source First-teamet, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Hvis I foretrækker ikke at modtage flere henvendelser fra os om dette projekt, så svar "no further contact" ("ingen yderligere kontakt"), så noterer vi det og skriver ikke igen.*

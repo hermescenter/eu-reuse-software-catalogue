@@ -4,7 +4,7 @@
 
 ## Context
 
-Before buying or building software, public bodies in several Member States must compare the existing solutions. Examples are Italy (CAD art. 68 and the AgID guidelines on acquisition and reuse, *valutazione comparativa*), Spain (RD 203/2021, art. 64) and Hungary (Decree 314/2018). Our country analyses list more: https://hermescenter.github.io/opensource1st/en/#matrix
+Before buying or building software, public bodies in several Member States must compare the existing solutions. Examples are Italy (CAD art. 68 and the AgID guidelines on acquisition and reuse, *valutazione comparativa*), Spain (RD 203/2021, art. 64) and Hungary (Decree 314/2018). Our country analyses list more: https://opensource1st.eu/en/#matrix
 
 We listed 23 capabilities such a comparison needs and checked whether publiccode.yml 0.8.0, ADMS-AP 2.01 and the EU OSS Catalogue can carry each one: https://hermescenter.github.io/eu-reuse-software-catalogue/en/eu-oss/#premarket
 

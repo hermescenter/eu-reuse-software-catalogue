@@ -16,7 +16,7 @@
 
 Geachte heer, mevrouw,
 
-Wij zijn het Hermes Center for Transparency and Digital Human Rights, een Italiaanse vereniging zonder winstoogmerk. Wij voeren *Open Source First* uit (https://hermescenter.github.io/opensource1st/), een open onderzoeksproject naar de manier waarop overheidsorganisaties in Europa opensourcesoftware beoordelen en hergebruiken. In dat kader brengen wij de catalogi en codeplatforms (forges) in kaart waarop overheidsinstanties software voor hergebruik publiceren, zodat overheden, de EU Open Source Solutions Catalogue en onderzoekers die kunnen vinden.
+Wij zijn het Hermes Center for Transparency and Digital Human Rights, een Italiaanse vereniging zonder winstoogmerk. Wij voeren *Open Source First* uit (https://opensource1st.eu/), een open onderzoeksproject naar de manier waarop overheidsorganisaties in Europa opensourcesoftware beoordelen en hergebruiken. In dat kader brengen wij de catalogi en codeplatforms (forges) in kaart waarop overheidsinstanties software voor hergebruik publiceren, zodat overheden, de EU Open Source Solutions Catalogue en onderzoekers die kunnen vinden.
 
 Op 2026-12-13 hebben wij de 248 openbare projecten gelezen die de anonieme Forgejo API teruggeeft (openbaar codeplatform: https://code.overheid.nl). Vervolgens hebben wij met beleefde geautomatiseerde verzoeken (alleen lezen, met minstens 5 seconden tussenpauze) gecontroleerd hoe gemakkelijk dit openbare codeplatform machinaal kan worden gekopieerd en hoe een kopie actueel kan worden gehouden. Wat wij hebben vastgesteld:
 
@@ -54,6 +54,6 @@ Dank u voor het publiceren van dit openbare codeplatform, dat publieke software 
 
 Met vriendelijke groet,
 Het team van Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Als u geen verdere berichten van ons over dit project wenst te ontvangen, antwoord dan met "no further contact" ("geen verder contact"); wij zullen dat vastleggen en u niet meer schrijven.*

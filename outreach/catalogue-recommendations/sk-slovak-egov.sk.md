@@ -16,7 +16,7 @@
 
 Vážená pani, vážený pán,
 
-sme Hermes Center for Transparency and Digital Human Rights, talianske neziskové združenie. Prevádzkujeme *Open Source First* (https://hermescenter.github.io/opensource1st/), otvorený výskumný projekt o tom, ako orgány verejnej správy v Európe hodnotia a opätovne využívajú softvér s otvoreným zdrojovým kódom. V jeho rámci mapujeme katalógy a platformy na zdieľanie kódu (forge), na ktorých verejné inštitúcie zverejňujú softvér na opätovné použitie, aby ho mohli nájsť úrady, EU Open Source Solutions Catalogue aj výskumníci.
+sme Hermes Center for Transparency and Digital Human Rights, talianske neziskové združenie. Prevádzkujeme *Open Source First* (https://opensource1st.eu/), otvorený výskumný projekt o tom, ako orgány verejnej správy v Európe hodnotia a opätovne využívajú softvér s otvoreným zdrojovým kódom. V jeho rámci mapujeme katalógy a platformy na zdieľanie kódu (forge), na ktorých verejné inštitúcie zverejňujú softvér na opätovné použitie, aby ho mohli nájsť úrady, EU Open Source Solutions Catalogue aj výskumníci.
 
 Dňa 2026-12-13 sme načítali 28 verejných repozitárov organizácie prostredníctvom GitHub API (organizácia GitHub: https://github.com/slovak-egov). Následne sme pomocou šetrných automatizovaných požiadaviek (iba čítanie, s odstupom najmenej 5 sekúnd) overili to, čo má organizácia sama pod kontrolou: či repozitáre obsahujú štandardné metadáta (publiccode.yml), rozpoznateľné licencie a funkčné odkazy a či sa dostávajú do katalógu federovaného s EU OSS Catalogue. Samotná platforma GitHub (API, limity) sa nehodnotí. Naše zistenia:
 
@@ -47,6 +47,6 @@ Radi pomôžeme, ak to bude užitočné: môžeme poskytnúť náš kód na zber
 
 S pozdravom
 tím Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Ak si neželáte dostávať od nás ďalšie správy týkajúce sa tohto projektu, odpovedzte, prosím, "no further contact" („žiadny ďalší kontakt“); zaznamenáme to a už Vám nebudeme písať.*

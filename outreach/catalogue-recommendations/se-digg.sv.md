@@ -16,7 +16,7 @@
 
 Hej,
 
-Vi är Hermes Center for Transparency and Digital Human Rights, en italiensk ideell förening. Vi driver *Open Source First* (https://hermescenter.github.io/opensource1st/), ett öppet forskningsprojekt om hur offentliga förvaltningar i Europa utvärderar och återanvänder programvara med öppen källkod. Inom projektet kartlägger vi de kataloger och kodplattformar (forges) där offentliga organ publicerar programvara för återanvändning, så att förvaltningar, EU Open Source Solutions Catalogue och forskare kan hitta den.
+Vi är Hermes Center for Transparency and Digital Human Rights, en italiensk ideell förening. Vi driver *Open Source First* (https://opensource1st.eu/), ett öppet forskningsprojekt om hur offentliga förvaltningar i Europa utvärderar och återanvänder programvara med öppen källkod. Inom projektet kartlägger vi de kataloger och kodplattformar (forges) där offentliga organ publicerar programvara för återanvändning, så att förvaltningar, EU Open Source Solutions Catalogue och forskare kan hitta den.
 
 Den 2026-12-13 läste vi organisationens 95 publika repositorier via GitHub API (GitHub-organisation: https://github.com/diggsweden). Därefter kontrollerade vi, med hänsynsfulla automatiserade förfrågningar (endast läsning, minst 5 sekunders mellanrum), det som organisationen själv har kontroll över: om repositorierna har standardiserad metadata (publiccode.yml), igenkännbara licenser och fungerande länkar, och om de når en katalog som är federerad med EU OSS Catalogue. Själva GitHub-plattformen (API, begränsningar) bedöms inte. Detta observerade vi:
 
@@ -47,6 +47,6 @@ Tack för att ni publicerar denna GitHub-organisation: den gör redan offentlig 
 
 Med vänliga hälsningar,
 Open Source First-teamet, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Om ni föredrar att inte få fler meddelanden från oss om detta projekt, svara "no further contact" ("ingen ytterligare kontakt"), så noterar vi det och skriver inte igen.*

@@ -16,7 +16,7 @@
 
 Sehr geehrte Damen und Herren,
 
-wir sind das Hermes Center for Transparency and Digital Human Rights, ein italienischer gemeinnütziger Verein. Wir betreiben *Open Source First* (https://hermescenter.github.io/opensource1st/), ein offenes Forschungsprojekt dazu, wie öffentliche Verwaltungen in Europa Open-Source-Software bewerten und nachnutzen. In diesem Rahmen erfassen wir die Kataloge und Code-Plattformen (Forges), auf denen öffentliche Stellen Software zur Nachnutzung veröffentlichen, damit Verwaltungen, der EU Open Source Solutions Catalogue und Forschende sie finden können.
+wir sind das Hermes Center for Transparency and Digital Human Rights, ein italienischer gemeinnütziger Verein. Wir betreiben *Open Source First* (https://opensource1st.eu/), ein offenes Forschungsprojekt dazu, wie öffentliche Verwaltungen in Europa Open-Source-Software bewerten und nachnutzen. In diesem Rahmen erfassen wir die Kataloge und Code-Plattformen (Forges), auf denen öffentliche Stellen Software zur Nachnutzung veröffentlichen, damit Verwaltungen, der EU Open Source Solutions Catalogue und Forschende sie finden können.
 
 Am 2026-12-13 haben wir 442 Einträge gelesen (Harvesting läuft noch) (Katalog: https://software.opencode.de/de/verzeichnis). Anschließend haben wir mit zurückhaltenden automatisierten Anfragen (nur lesend, mit mindestens 5 Sekunden Abstand) geprüft, wie leicht sich dieser Katalog maschinell kopieren und eine Kopie aktuell halten lässt. Unsere Beobachtungen:
 
@@ -54,6 +54,6 @@ Vielen Dank für die Veröffentlichung dieses Katalogs, der das Auffinden öffen
 
 Mit freundlichen Grüßen
 Das Team von Open Source First, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Wenn Sie keine weiteren Nachrichten von uns zu diesem Projekt erhalten möchten, antworten Sie bitte mit "no further contact" ("kein weiterer Kontakt"); wir werden dies vermerken und Ihnen nicht mehr schreiben.*

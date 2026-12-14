@@ -16,7 +16,7 @@
 
 Hyvä vastaanottaja,
 
-Olemme Hermes Center for Transparency and Digital Human Rights, italialainen voittoa tavoittelematon yhdistys. Toteutamme *Open Source First* -hanketta (https://hermescenter.github.io/opensource1st/), joka on avoin tutkimushanke siitä, miten julkishallinnot Euroopassa arvioivat ja uudelleenkäyttävät avoimen lähdekoodin ohjelmistoja. Osana hanketta kartoitamme luetteloita ja koodialustoja (forges), joissa julkiset toimijat julkaisevat ohjelmistoja uudelleenkäytettäviksi, jotta hallinnot, EU Open Source Solutions Catalogue ja tutkijat löytävät ne.
+Olemme Hermes Center for Transparency and Digital Human Rights, italialainen voittoa tavoittelematon yhdistys. Toteutamme *Open Source First* -hanketta (https://opensource1st.eu/), joka on avoin tutkimushanke siitä, miten julkishallinnot Euroopassa arvioivat ja uudelleenkäyttävät avoimen lähdekoodin ohjelmistoja. Osana hanketta kartoitamme luetteloita ja koodialustoja (forges), joissa julkiset toimijat julkaisevat ohjelmistoja uudelleenkäytettäviksi, jotta hallinnot, EU Open Source Solutions Catalogue ja tutkijat löytävät ne.
 
 Luimme 2026-12-13 organisaation 117 julkista repositoriota GitHub API:n kautta (GitHub-organisaatio: https://github.com/vrk-kpa). Tämän jälkeen tarkistimme hienovaraisilla automaattisilla pyynnöillä (vain luku, vähintään 5 sekunnin välein) asiat, jotka ovat organisaation omassa hallinnassa: onko repositorioissa standardimuotoiset metatiedot (publiccode.yml), tunnistettavat lisenssit ja toimivat linkit, ja päätyvätkö ne EU OSS Catalogue -luettelon kanssa federoituun luetteloon. Itse GitHub-alustaa (API, rajoitukset) ei pisteytetä. Havaintomme:
 
@@ -50,6 +50,6 @@ Kiitos, että julkaisette tämän GitHub-organisaation: se helpottaa jo nyt julk
 
 Ystävällisin terveisin
 Open Source First -tiimi, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Jos ette halua saada meiltä enempää viestejä tästä hankkeesta, vastatkaa "no further contact" ("ei enempää yhteydenottoja"), niin kirjaamme asian emmekä kirjoita teille uudelleen.*

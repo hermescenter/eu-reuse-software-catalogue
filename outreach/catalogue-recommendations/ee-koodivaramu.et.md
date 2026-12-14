@@ -16,7 +16,7 @@
 
 Tere
 
-Oleme Hermes Center for Transparency and Digital Human Rights, Itaalia mittetulundusühing. Me juhime projekti *Open Source First* (https://hermescenter.github.io/opensource1st/), mis on avatud uurimisprojekt selle kohta, kuidas Euroopa avaliku sektori asutused hindavad ja taaskasutavad avatud lähtekoodiga tarkvara. Selle raames kaardistame katalooge ja koodiplatvorme (forges), kus avaliku sektori asutused avaldavad tarkvara taaskasutamiseks, et asutused, EU Open Source Solutions Catalogue ja teadlased selle üles leiaksid.
+Oleme Hermes Center for Transparency and Digital Human Rights, Itaalia mittetulundusühing. Me juhime projekti *Open Source First* (https://opensource1st.eu/), mis on avatud uurimisprojekt selle kohta, kuidas Euroopa avaliku sektori asutused hindavad ja taaskasutavad avatud lähtekoodiga tarkvara. Selle raames kaardistame katalooge ja koodiplatvorme (forges), kus avaliku sektori asutused avaldavad tarkvara taaskasutamiseks, et asutused, EU Open Source Solutions Catalogue ja teadlased selle üles leiaksid.
 
 2026-12-13 lugesime 561 avalikku projekti, mille tagastas anonüümne GitLabi API (avalik koodiplatvorm: https://koodivaramu.eesti.ee). Seejärel kontrollisime viisakate automaatsete päringutega (ainult lugemine, vähemalt 5-sekundiliste vahedega), kui lihtne on seda avalikku koodiplatvormi masinate abil kopeerida ja koopiat ajakohasena hoida. Meie tähelepanekud:
 
@@ -54,6 +54,6 @@ Täname, et avaldate selle avaliku koodiplatvormi: see muudab juba praegu avalik
 
 Lugupidamisega
 Projekti Open Source First meeskond, Hermes Center for Transparency and Digital Human Rights
-https://hermescenter.github.io/opensource1st/ · https://github.com/hermescenter/opensource1st
+https://opensource1st.eu/ · https://github.com/hermescenter/opensource1st
 
 *Kui te ei soovi meilt selle projekti kohta rohkem sõnumeid saada, vastake "no further contact" ("edasist kontakti ei soovi"), siis märgime selle üles ega kirjuta teile enam.*

@@ -9,7 +9,7 @@ canonical link to the full analysis. The site build reads only this file, so it 
 The legal analyses are authored in opensource1st; never edit legal/countries.json by hand: fix the source there.
 Polite fetching: one request per second, identified user agent, stops on the first error (the old file is kept).
 
-Usage:  python3 legal/sync.py [--base https://hermescenter.github.io/opensource1st]
+Usage:  python3 legal/sync.py [--base https://opensource1st.eu]
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ def get(url: str) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--base", default="https://hermescenter.github.io/opensource1st")
+    ap.add_argument("--base", default="https://opensource1st.eu")
     a = ap.parse_args()
     base = a.base.rstrip("/")
     idx = get(f"{base}/api/countries.json")
