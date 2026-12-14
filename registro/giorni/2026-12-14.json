@@ -1,0 +1,124 @@
+{
+ "data": "2026-12-14",
+ "settimana": "2026-W51",
+ "fonte": {
+  "eu-reuse": "51b919331e25f660"
+ },
+ "voci": [
+  {
+   "id": "2026-12-14-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Il catalogo diventa un progetto autonomo, separato da Open Source First",
+    "en": "The catalogue becomes a standalone project, separate from Open Source First"
+   },
+   "sintesi": {
+    "it": "Il catalogo del software pubblico riusabile è stato trasferito dal progetto Open Source First a un archivio proprio, conservandone la storia, con un sito, una pipeline e una documentazione indipendenti. Nasce il nome EU Reuse Software Catalogue con logo e identità visiva; la home mostra i numeri principali e i vecchi indirizzi e le segnalazioni sull'EU OSS Catalogue rimandano ora al nuovo progetto.",
+    "en": "The catalogue of reusable public software has been moved from the Open Source First project to its own repository, keeping its history, with an independent site, pipeline and documentation. The name EU Reuse Software Catalogue is introduced with a logo and visual identity; the home page shows the headline numbers, and old addresses and issues about the EU OSS Catalogue now point to the new project."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@472e7c6225",
+    "hermescenter/eu-reuse-software-catalogue@e467c911f5",
+    "hermescenter/eu-reuse-software-catalogue@411e5ef6c1",
+    "hermescenter/eu-reuse-software-catalogue@87e8c4dcd2",
+    "hermescenter/eu-reuse-software-catalogue@ab64059fc1",
+    "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
+    "hermescenter/eu-reuse-software-catalogue@bd3e0c8854",
+    "hermescenter/eu-reuse-software-catalogue@44a779659d"
+   ],
+   "n_commit": 8,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#1",
+    "hermescenter/eu-reuse-software-catalogue#2",
+    "hermescenter/eu-reuse-software-catalogue#6",
+    "hermescenter/eu-reuse-software-catalogue#12",
+    "hermescenter/eu-reuse-software-catalogue#16"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogues/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova sezione sulle regole per paese prima di acquistare software",
+    "en": "New section on per-country rules before buying software"
+   },
+   "sintesi": {
+    "it": "Una nuova sezione riporta, per ogni paese, la sintesi delle regole da seguire prima dell'acquisto di software, importata dalla ricerca Open Source First e aggiornata automaticamente. La verifica del riuso è collegata ai cataloghi, così chi acquista può controllare se esiste già software pubblico disponibile.",
+    "en": "A new section gives, for each country, the summary of rules to follow before buying software, imported from the Open Source First research and updated automatically. The reuse check is linked to the catalogues, so buyers can see whether public software is already available."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@e029700c78"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#3"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/legal/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagina per partecipare, badge di collaborazione e statistiche senza cookie",
+    "en": "Join page, collaboration badges and cookieless statistics"
+   },
+   "sintesi": {
+    "it": "Una nuova pagina spiega come contribuire, con moduli di segnalazione e badge che enti e gestori dei cataloghi possono inserire nei propri siti. Le visite al sito sono misurate senza cookie, con una pagina dedicata a statistiche e privacy.",
+    "en": "A new page explains how to contribute, with issue forms and badges that public bodies and catalogue maintainers can embed in their own sites. Site visits are measured without cookies, with a dedicated statistics and privacy page."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@88aca83821"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#4",
+    "hermescenter/eu-reuse-software-catalogue#5"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Registro attività, gruppo e bot Telegram per seguire il progetto",
+    "en": "Activity log, Telegram group and bot to follow the project"
+   },
+   "sintesi": {
+    "it": "È online il registro attività del progetto, con un gruppo Telegram che riceve aggiornamenti in inglese in tempo reale, ogni giorno alle 8:30 e ogni lunedì, e un bot dedicato. La storia importata da Open Source First non viene annunciata di nuovo.",
+    "en": "The project's activity log is online, with a Telegram group receiving updates in English live, daily at 8:30 and every Monday, plus a dedicated bot. History imported from Open Source First is not re-announced."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@0cbc146369",
+    "hermescenter/eu-reuse-software-catalogue@e6447bccf0"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#5"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/log/"
+   ]
+  }
+ ],
+ "kpi": {
+  "software": 34820,
+  "cataloghi": 40,
+  "enti": 1017
+ }
+}
