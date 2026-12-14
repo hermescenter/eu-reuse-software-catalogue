@@ -44,7 +44,7 @@ Vores forslag i prioriteret rækkefølge:
 
 Al dokumentation (datoer, kilder, den forespørgsel vi foretog, og det svar vi fik) er offentlig: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-dk-digst-github. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Vi hjælper gerne, hvis det kan være nyttigt: vi kan dele vores høstningskode (EUPL-1.2), teste en ny eksport eller et nyt feed, før I offentliggør det, eller gennemgå en publiccode.yml-skabelon. Hvis noget af det, vi har skrevet, er forkert eller forældet, så giv os besked, og vi retter det offentligt.
+Vi hjælper gerne, hvis det kan være nyttigt: vi kan dele vores høstningskode (AGPL-3.0), teste en ny eksport eller et nyt feed, før I offentliggør det, eller gennemgå en publiccode.yml-skabelon. Hvis noget af det, vi har skrevet, er forkert eller forældet, så giv os besked, og vi retter det offentligt.
 
 Tak, fordi I offentliggør denne GitHub-organisation: den gør det allerede lettere at finde offentlig software.
 

@@ -94,7 +94,7 @@ def llms_txt(en: dict, modified: str, views: list[str]) -> str:
 
 {en['hero']['lead']}
 
-Publisher: Hermes Center for Transparency and Digital Human Rights. Last updated {modified}. Content CC BY 4.0, code EUPL-1.2. Agent-compiled data pending human review; "not found" is a research gap, not proof of absence; every fact is checked against an opened official source.
+Publisher: Hermes Center for Transparency and Digital Human Rights. Last updated {modified}. Content CC BY 4.0, code AGPL-3.0. Agent-compiled data pending human review; "not found" is a research gap, not proof of absence; every fact is checked against an opened official source.
 
 ## Main content
 

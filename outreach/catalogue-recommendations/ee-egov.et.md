@@ -41,7 +41,7 @@ Meie ettepanekud prioriteedi järjekorras:
 
 Kõik tõendid (kuupäevad, allikad, meie tehtud päring ja saadud vastus) on avalikud: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-ee-egov. Andmed: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metoodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Aitame hea meelega, kui sellest on kasu: saame jagada oma andmekogumiskoodi (EUPL-1.2), testida uut eksporti või voogu enne selle avaldamist või vaadata üle publiccode.yml-i malli. Kui midagi meie kirjutatust on vale või aegunud, andke meile palun teada ja me parandame selle avalikult.
+Aitame hea meelega, kui sellest on kasu: saame jagada oma andmekogumiskoodi (AGPL-3.0), testida uut eksporti või voogu enne selle avaldamist või vaadata üle publiccode.yml-i malli. Kui midagi meie kirjutatust on vale või aegunud, andke meile palun teada ja me parandame selle avalikult.
 
 Täname, et avaldate selle GitHubi organisatsiooni: see muudab juba praegu avaliku tarkvara leidmise lihtsamaks.
 

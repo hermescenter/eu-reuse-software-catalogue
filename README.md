@@ -9,7 +9,7 @@
 [![Join](https://img.shields.io/badge/join-organisations%20%26%20people-0FA38C)](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/)
 [![Statistics](https://img.shields.io/badge/statistics-public%2C%20cookieless-16306B)](https://stats-eureuse.mxmap.it/)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE.md)
-[![Code: EUPL-1.2](https://img.shields.io/badge/code-EUPL--1.2-lightgrey)](LICENSE.md)
+[![Code: AGPL-3.0](https://img.shields.io/badge/code-AGPL--3.0-lightgrey)](LICENSE)
 [![EU Reuse: supporter](https://hermescenter.github.io/eu-reuse-software-catalogue/assets/badges/supporter.svg)](https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/)
 
 - 🌐 **Site:** https://hermescenter.github.io/eu-reuse-software-catalogue/

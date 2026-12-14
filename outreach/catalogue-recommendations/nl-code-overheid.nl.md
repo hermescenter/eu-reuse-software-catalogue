@@ -48,7 +48,7 @@ Onze suggesties, in volgorde van prioriteit:
 
 Al het bewijsmateriaal (data, bronnen, het verzoek dat wij hebben gedaan en het antwoord dat wij kregen) is openbaar: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-nl-code-overheid. Gegevens: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Methode: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Wij helpen graag als dat nuttig is: wij kunnen onze harvestingcode (EUPL-1.2) delen, een nieuwe export of feed testen voordat u die publiceert, of een publiccode.yml-sjabloon nakijken. Als iets wat wij hebben geschreven onjuist of verouderd is, laat het ons dan weten; wij zullen het openbaar corrigeren.
+Wij helpen graag als dat nuttig is: wij kunnen onze harvestingcode (AGPL-3.0) delen, een nieuwe export of feed testen voordat u die publiceert, of een publiccode.yml-sjabloon nakijken. Als iets wat wij hebben geschreven onjuist of verouderd is, laat het ons dan weten; wij zullen het openbaar corrigeren.
 
 Dank u voor het publiceren van dit openbare codeplatform, dat publieke software nu al gemakkelijker vindbaar maakt.
 

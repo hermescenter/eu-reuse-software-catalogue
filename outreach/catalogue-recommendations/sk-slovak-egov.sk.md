@@ -41,7 +41,7 @@ Naše odporúčania podľa priority:
 
 Všetky podklady (dátumy, zdroje, nami odoslaná požiadavka a prijatá odpoveď) sú verejné: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-sk-slovak-egov. Dáta: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Radi pomôžeme, ak to bude užitočné: môžeme poskytnúť náš kód na zber dát (EUPL-1.2), otestovať nový export alebo feed pred jeho zverejnením alebo skontrolovať šablónu publiccode.yml. Ak je čokoľvek z toho, čo sme uviedli, nesprávne alebo neaktuálne, dajte nám, prosím, vedieť a verejne to opravíme.
+Radi pomôžeme, ak to bude užitočné: môžeme poskytnúť náš kód na zber dát (AGPL-3.0), otestovať nový export alebo feed pred jeho zverejnením alebo skontrolovať šablónu publiccode.yml. Ak je čokoľvek z toho, čo sme uviedli, nesprávne alebo neaktuálne, dajte nám, prosím, vedieť a verejne to opravíme.
 
 Ďakujeme za zverejňovanie tejto organizácie GitHub: už teraz uľahčuje vyhľadávanie verejného softvéru.
 

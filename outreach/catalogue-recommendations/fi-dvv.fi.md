@@ -44,7 +44,7 @@ Ehdotuksemme tärkeysjärjestyksessä:
 
 Kaikki todisteet (päivämäärät, lähteet, tekemämme pyyntö ja saamamme vastaus) ovat julkisia: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-fi-dvv. Tiedot: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Menetelmä: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Autamme mielellämme, jos siitä on hyötyä: voimme jakaa tiedonkeruukoodimme (EUPL-1.2), testata uuden viennin tai syötteen ennen kuin julkaisette sen tai tarkistaa publiccode.yml-mallipohjan. Jos jokin kirjoittamamme on virheellistä tai vanhentunutta, kertokaa siitä meille, niin korjaamme sen julkisesti.
+Autamme mielellämme, jos siitä on hyötyä: voimme jakaa tiedonkeruukoodimme (AGPL-3.0), testata uuden viennin tai syötteen ennen kuin julkaisette sen tai tarkistaa publiccode.yml-mallipohjan. Jos jokin kirjoittamamme on virheellistä tai vanhentunutta, kertokaa siitä meille, niin korjaamme sen julkisesti.
 
 Kiitos, että julkaisette tämän GitHub-organisaation: se helpottaa jo nyt julkisten ohjelmistojen löytämistä.
 

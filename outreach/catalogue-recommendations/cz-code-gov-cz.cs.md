@@ -48,7 +48,7 @@ Naše doporučení podle priority:
 
 Veškeré podklady (data zjištění, zdroje, námi odeslaný požadavek a obdržená odpověď) jsou veřejné: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-cz-code-gov-cz. Data: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodika: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Rádi pomůžeme, bude-li to užitečné: můžeme poskytnout náš kód pro sběr dat (EUPL-1.2), otestovat nový export nebo feed před jeho zveřejněním nebo zkontrolovat šablonu publiccode.yml. Pokud je cokoli z toho, co jsme uvedli, chybné nebo zastaralé, dejte nám prosím vědět a veřejně to opravíme.
+Rádi pomůžeme, bude-li to užitečné: můžeme poskytnout náš kód pro sběr dat (AGPL-3.0), otestovat nový export nebo feed před jeho zveřejněním nebo zkontrolovat šablonu publiccode.yml. Pokud je cokoli z toho, co jsme uvedli, chybné nebo zastaralé, dejte nám prosím vědět a veřejně to opravíme.
 
 Děkujeme za provozování této veřejné platformy pro sdílení kódu: již nyní usnadňuje vyhledávání veřejného softwaru.
 

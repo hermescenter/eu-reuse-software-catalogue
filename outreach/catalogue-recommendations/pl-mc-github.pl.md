@@ -44,7 +44,7 @@ Nasze sugestie, w kolejności priorytetu:
 
 Wszystkie dowody (daty, źródła, wysłane przez nas zapytanie i otrzymana odpowiedź) są publiczne: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-pl-mc-github. Dane: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metoda: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Chętnie pomożemy, jeśli będzie to przydatne: możemy udostępnić nasz kod do pobierania danych (EUPL-1.2), przetestować nowy eksport lub feed przed jego publikacją albo przejrzeć szablon publiccode.yml. Jeżeli cokolwiek z tego, co napisaliśmy, jest błędne lub nieaktualne, prosimy o informację – poprawimy to publicznie.
+Chętnie pomożemy, jeśli będzie to przydatne: możemy udostępnić nasz kod do pobierania danych (AGPL-3.0), przetestować nowy eksport lub feed przed jego publikacją albo przejrzeć szablon publiccode.yml. Jeżeli cokolwiek z tego, co napisaliśmy, jest błędne lub nieaktualne, prosimy o informację – poprawimy to publicznie.
 
 Dziękujemy za udostępnienie tej organizacji GitHub: już teraz ułatwia ona odnalezienie oprogramowania publicznego.
 

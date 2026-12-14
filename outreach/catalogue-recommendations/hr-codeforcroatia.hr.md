@@ -44,7 +44,7 @@ Naši prijedlozi, prema redoslijedu prioriteta:
 
 Svi dokazi (datumi, izvori, zahtjev koji smo uputili i odgovor koji smo primili) javno su dostupni: https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/#c-hr-codeforcroatia. Podaci: https://hermescenter.github.io/eu-reuse-software-catalogue/api/catalogue-audit.json. Metodologija: https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/mapping/catalogue-audit/README.md.
 
-Rado ćemo pomoći ako Vam je to korisno: možemo podijeliti naš kod za prikupljanje podataka (EUPL-1.2), testirati novi izvoz ili feed prije nego što ga objavite ili pregledati predložak datoteke publiccode.yml. Ako je nešto što smo napisali netočno ili zastarjelo, molimo da nam javite i javno ćemo to ispraviti.
+Rado ćemo pomoći ako Vam je to korisno: možemo podijeliti naš kod za prikupljanje podataka (AGPL-3.0), testirati novi izvoz ili feed prije nego što ga objavite ili pregledati predložak datoteke publiccode.yml. Ako je nešto što smo napisali netočno ili zastarjelo, molimo da nam javite i javno ćemo to ispraviti.
 
 Zahvaljujemo Vam što objavljujete ovu GitHub organizaciju: ona već sada olakšava pronalaženje javnog softvera.
 
