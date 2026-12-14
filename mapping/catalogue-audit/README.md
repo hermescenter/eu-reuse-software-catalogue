@@ -56,8 +56,8 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `it-italia-software` italia-software on GitHub | Dipartimento per la trasformazione digitale (Developers Italia) | IT | forge-org | 13 | 64 | Add a recognised LICENSE file to every repository (high) |
 | `it-salerno-riuso` Comune di Salerno - riuso GitLab | Comune di Salerno | IT | forge | 0 | 64 | Check repository links and fix dead or private ones (high) |
 | `nl-design-system` nl-design-system on GitHub | NL Design System (BZK-funded community) | NL | forge-org | 50 | 64 | Add publiccode.yml to reusable repositories (medium) |
+| `de-opencode-softwareverzeichnis` openCoDE Softwareverzeichnis | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder | DE | catalogue | 0 | 62 | Offer a documented, keyless read-only API (high) |
 | `fr-sill` SILL - Socle interministériel de logiciels libres | DINUM (Pôle Open Source et Communs Numériques) | FR | catalogue | 672 | 62 | Check repository links and fix dead or private ones (high) |
-| `de-opencode-softwareverzeichnis` openCoDE Softwareverzeichnis | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder | DE | catalogue | 442 | 61 | Offer a documented, keyless read-only API (high) |
 | `fr-code-gouv` code.gouv.fr - public-sector source code repositories | DINUM (Pôle Open Source et Communs Numériques) | FR | aggregator | 17,851 | 59 | Expose a standard metadata format (high) |
 | `bg-egov` governmentbg on GitHub | Ministry of e-Government (BG) | BG | forge-org | 200 | 57 | Add publiccode.yml to reusable repositories (high) |
 | `ch-swiss` swiss on GitHub | Swiss Federal Chancellery | CH | forge-org | 59 | 57 | Add publiccode.yml to reusable repositories (medium) |
@@ -103,21 +103,21 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | Criterion | Measured | Good | Partial | Missing | Recommended to | High priority for |
 |---|---:|---:|---:|---:|---:|---:|
 | Federation with the EU OSS Catalogue | 55 | 2 | 13 | 40 | 53 | 0 |
-| Standard metadata | 46 | 4 | 16 | 26 | 42 | 26 |
-| Licences (SPDX, consistent) | 46 | 6 | 22 | 18 | 40 | 18 |
+| Standard metadata | 46 | 3 | 17 | 26 | 43 | 26 |
+| Licences (SPDX, consistent) | 45 | 6 | 21 | 18 | 39 | 18 |
 | Contact / feedback channel | 56 | 30 | 26 | 0 | 26 | 0 |
 | Bulk export | 23 | 4 | 14 | 5 | 19 | 5 |
 | robots.txt and sitemap | 23 | 5 | 15 | 3 | 18 | 0 |
-| Maintainer organisation | 53 | 35 | 14 | 4 | 18 | 0 |
-| Shared category vocabulary | 53 | 5 | 3 | 45 | 15 | 0 |
+| Maintainer organisation | 52 | 35 | 13 | 4 | 17 | 0 |
 | Rate limits | 23 | 9 | 13 | 1 | 14 | 1 |
+| Shared category vocabulary | 52 | 5 | 3 | 44 | 14 | 0 |
 | Incremental updates | 23 | 10 | 10 | 3 | 13 | 0 |
 | Open licence of the metadata | 11 | 0 | 3 | 8 | 11 | 0 |
-| Multilingual metadata | 10 | 0 | 1 | 9 | 10 | 0 |
-| Repository URLs | 55 | 46 | 2 | 7 | 9 | 7 |
+| Repository URLs | 54 | 45 | 2 | 7 | 9 | 7 |
+| Multilingual metadata | 9 | 0 | 1 | 8 | 9 | 0 |
 | Machine-readable API | 23 | 17 | 2 | 4 | 6 | 4 |
 | Bot / WAF access | 23 | 20 | 1 | 2 | 3 | 2 |
-| Stable identifiers | 20 | 17 | 3 | 0 | 3 | 0 |
+| Stable identifiers | 19 | 16 | 3 | 0 | 3 | 0 |
 | Pagination and filters | 17 | 16 | 1 | 0 | 1 | 0 |
 | Readable without JavaScript | 23 | 22 | 1 | 0 | 1 | 0 |
 

@@ -1542,6 +1542,7 @@
    "support_providers": 31.2,
    "supports_key": 0.9
   },
-  "stale": false
+  "stale": true,
+  "note": "harvest cache missing: figures from the previous run"
  }
 }

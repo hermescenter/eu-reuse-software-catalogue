@@ -1,4 +1,4 @@
-/* Open Source First — searchable data views (Explore software, Stakeholders, Health).
+/* EU Reuse Software Catalogue — searchable data views (Explore software, Stakeholders, Health).
    Vanilla JS, no dependencies. Loads one JSON file lazily, builds facet filters, a paged result table and a
    detail panel. State lives in the URL hash (#country=IT&q=…, #sw=<id>, #id=<id>) so every view is linkable. */
 (function () {

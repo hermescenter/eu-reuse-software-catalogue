@@ -31,12 +31,12 @@ def cell(score, title: str) -> str:
 def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
     aud = load(AUD / "audit.json", None)
     url = f"{BASE}/en/catalogue-health/"
-    title = "Catalogue health: how easy is each software catalogue to crawl and keep up to date | Open Source First"
-    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › <a href="../health/">Health</a> › Catalogue health</nav>'
+    title = "Catalogue health: how easy is each software catalogue to crawl and keep up to date | EU Reuse Software Catalogue"
+    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../health/">Health</a> › Catalogue health</nav>'
     if not aud or not aud.get("catalogues"):
         body = crumbs + "<h1>Catalogue health</h1><p class=\"note\">The catalogue audit has not been generated yet (stage <code>catalogue-audit</code>).</p>"
         desc = "Audit of public-sector software catalogues: not generated yet."
-        ld = graph("en", title, desc, url, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail)
+        ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail)
         return write("catalogue-health", title, desc, url, body, en, avail, ld, "0.5", f"- [Catalogue health]({url}): not generated yet")
     dump("api/catalogue-audit.json", aud)
     rows = sorted(aud["catalogues"], key=lambda r: (-(r["score"] or 0), r["id"]))
@@ -135,7 +135,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
             f'<section id="catalogues"><h2>Findings and recommendations per catalogue</h2><p class="small">Each entry lists the evidence (with date and source file) behind every score, and the recommendations in priority order.</p>{details}</section>')
     desc = (f"Audit of {len(rows)} public-sector software catalogues and forges: {len(crit)} criteria (API, bulk export, rate limits, bot blocks, change feeds, SPDX licences, "
             f"repository links, federation with the EU OSS Catalogue…), median score {sc[len(sc) // 2]}/100, {nrec} evidence-based recommendations.")
-    ld = graph("en", title, desc, url, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail,
+    ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail,
                extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Crawlability and freshness audit of public-sector software catalogues", "description": desc,
                        "url": url, "dateModified": modified, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
                        "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},

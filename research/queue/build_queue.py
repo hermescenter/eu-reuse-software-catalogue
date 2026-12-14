@@ -50,10 +50,6 @@ for cc in EU27 + ["EU"]:
     c = [x for x in cats if x.get("country") == cc]
     unverified_counts = sum(1 for x in c if str(x.get("count")) in ("n/v", "None", ""))
     if cc != "EU":
-        T(f"L-{cc}-subnational", "L", cc, f"{cc}: sub-national rules (regions/Länder/cities) on open source and pre-market software evaluation",
-          "country files cover the national level only", 2, [f"countries/{cc}.json"])
-        if cc not in countries_json:
-            T(f"L-{cc}-national", "L", cc, f"{cc}: national legal analysis", "missing country file", 1, [f"countries/{cc}.json"])
         T(f"E-{cc}-regions", "E", cc, f"{cc}: every region/Land/county — OSS publication, policy, in-house provider",
           f"{lv.get('region',0)} region records so far", 1 if lv.get("region", 0) < 5 else 3, [f"mapping/data/entities-{cc}-<date>.jsonl"])
         T(f"E-{cc}-cities", "E", cc, f"{cc}: 10 largest cities (official statistics) — forge, catalogue, initiatives, municipal IT company",

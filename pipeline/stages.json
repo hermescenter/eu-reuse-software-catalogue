@@ -1,50 +1,6 @@
 {
-  "about": "Every stage of the Open Source First data pipeline: what it reads, what it writes, what it needs. Run with `python3 pipeline/run.py`. When you add or change a stage, update this file, pipeline/PIPELINE.md and the relevant research/tracks/*.md (and AGENTS.md if agents must behave differently).",
+  "about": "Every stage of the EU Reuse Software Catalogue data pipeline: what it reads, what it writes, what it needs. Run with `python3 pipeline/run.py`. When you add or change a stage, update this file, pipeline/PIPELINE.md and the relevant research/tracks/*.md (and AGENTS.md if agents must behave differently).",
   "stages": [
-    {
-      "id": "legal-validate",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_countries.py"
-      ],
-      "reads": [
-        "countries/*.json"
-      ],
-      "writes": [],
-      "network": false,
-      "kind": "check"
-    },
-    {
-      "id": "i18n-validate",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_i18n.py"
-      ],
-      "reads": [
-        "i18n/*.json"
-      ],
-      "writes": [],
-      "network": false,
-      "kind": "check"
-    },
-    {
-      "id": "links-check",
-      "track": "L",
-      "cmd": [
-        "python3",
-        "scripts/check_links.py"
-      ],
-      "reads": [
-        "data.json",
-        "countries/*.json"
-      ],
-      "writes": [],
-      "network": true,
-      "kind": "check",
-      "optional": true
-    },
     {
       "id": "catalogues-build",
       "track": "C",
@@ -398,8 +354,6 @@
     }
   ],
   "default_offline": [
-    "legal-validate",
-    "i18n-validate",
     "access-index",
     "queue",
     "catalogue-audit",

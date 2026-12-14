@@ -1,4 +1,4 @@
-"""Shared constants and helpers for the Open Source First build scripts."""
+"""Shared constants and helpers for the EU Reuse Software Catalogue build scripts."""
 from __future__ import annotations
 
 import html
@@ -12,10 +12,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 CONFIG = json.loads((ROOT / "site.json").read_text("utf-8"))
-# Custom domain (e.g. opensource1st.hermescenter.org): set OS1ST_DOMAIN once DNS is in place.
-DOMAIN = os.environ.get("OS1ST_DOMAIN", "").strip()
+# Custom domain (e.g. opensource1st.hermescenter.org): set EUREUSE_DOMAIN once DNS is in place.
+DOMAIN = os.environ.get("EUREUSE_DOMAIN", "").strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else CONFIG["base_url"].rstrip("/")
 REPO = CONFIG["repo"]
+SITE_NAME = CONFIG["name"]
+LEGAL_SITE = CONFIG["legal_site"].rstrip("/")
 OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
 LOGO = "assets/logo-512.png"
 PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",

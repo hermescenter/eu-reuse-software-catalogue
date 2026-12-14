@@ -3012,11 +3012,11 @@
    ],
    "contact_page": "https://opencode.de/de/kontakt",
    "contact_method": "link found on the maintainer's homepage, verified",
-   "score": 61,
+   "score": 62,
    "band": "fair",
    "group_scores": {
     "access": 64,
-    "freshness": 75,
+    "freshness": 50,
     "quality": 50,
     "openness": 67
    },
@@ -3072,63 +3072,59 @@
     },
     "incremental": {
      "score": 1,
-     "evidence": "96 % of entries carry a last-update date; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
+     "evidence": "No entries read; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-14",
      "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-13.json"
     },
     "stable_ids": {
-     "score": 2,
-     "evidence": "100 % of entries have an identifier; 100 % have their own page URL.",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
+     "source": null
     },
     "std_metadata": {
-     "score": 2,
-     "evidence": "424 of 442 directory entries have a publiccode.yml in their GitLab project (96 %).",
+     "score": 1,
+     "evidence": "0 of 0 directory entries have a publiccode.yml in their GitLab project (0 %).",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-14",
      "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
     },
     "repo_urls": {
-     "score": 2,
-     "evidence": "96 % of 442 entries link a repository; of 416 distinct repositories checked, 100 % are publicly reachable (1 require a login (not public)); 9 not checked yet. 17 directory entries point to GitLab projects that the public API answers with 404.",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/software/repo-health.jsonl",
-     "gone": 0,
-     "auth_or_blocked": 1,
-     "dc_blocked": 0
+     "source": null
     },
     "licences": {
-     "score": 1,
-     "evidence": "Licence declared for 84 % of 442 entries; 77 % of declared values are valid SPDX identifiers/expressions (86 use deprecated SPDX ids); 0 of 20 comparable entries differ from the licence detected in the repository.",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/software/repo-health.jsonl; spdx-licenses.json",
-     "mismatches": 0
+     "source": null
     },
     "maintainer": {
-     "score": 1,
-     "evidence": "Maintaining/publishing organisation present for 96 % of entries; 0 % with an organisation identifier URI.",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
+     "source": null
     },
     "categories": {
-     "score": 0,
-     "evidence": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 11 % carry any category or tag.",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/taxonomy/taxonomy.json"
+     "source": null
     },
     "multilingual": {
-     "score": 0,
-     "evidence": "0 % of entries have descriptions in two or more languages (languages seen: und 128).",
-     "url": "https://software.opencode.de/de/verzeichnis",
+     "score": null,
+     "evidence": "Not measured.",
+     "url": null,
      "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
+     "source": null
     },
     "metadata_licence": {
      "score": 0,
@@ -3139,7 +3135,7 @@
     },
     "federation": {
      "score": 2,
-     "evidence": "Source 'DE - Open Code' of the EU OSS Catalogue with 572 solutions (129 % of the 442 entries we read here).",
+     "evidence": "Source 'DE - Open Code' of the EU OSS Catalogue with 572 solutions (57200 % of the 0 entries we read here).",
      "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
      "date": "2026-12-12",
      "source": "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json"
@@ -3153,29 +3149,25 @@
     }
    },
    "metrics": {
-    "listings": 442,
+    "listings": 0,
     "listings_file": "mapping/software/raw/opencode-dir/ (harvest cache)",
-    "repo_url_pct": 96.2,
-    "repos_distinct": 425,
-    "repos_checked": 416,
-    "repo_scope": {
-     "ok": 415,
-     "auth-required": 1
-    },
+    "repo_url_pct": 0.0,
+    "repos_distinct": 0,
+    "repos_checked": 0,
+    "repo_scope": {},
     "repos_archived": 0,
-    "repo_ok_pct": 99.8,
-    "licence_declared_pct": 84.4,
-    "licence_spdx_pct": 77.2,
-    "licence_deprecated_ids": 86,
-    "licence_detected_pct": 7.5,
-    "licence_compared": 20,
+    "repo_ok_pct": 0.0,
+    "licence_declared_pct": 0.0,
+    "licence_spdx_pct": 0.0,
+    "licence_deprecated_ids": 0,
+    "licence_detected_pct": 0.0,
+    "licence_compared": 0,
     "licence_mismatch": 0,
     "licence_conflict_diffs": 0,
-    "maintainer_pct": 96.2,
+    "maintainer_pct": 0.0,
     "categories_shared_pct": 0.0,
-    "categories_any_pct": 11.1,
-    "multilingual_pct": 0.0,
-    "last_update_pct": 96.2
+    "categories_any_pct": 0.0,
+    "last_update_pct": 0.0
    },
    "findings": [
     {
@@ -3205,39 +3197,15 @@
     {
      "criterion": "incremental",
      "score": 1,
-     "text": "96 % of entries carry a last-update date; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
+     "text": "No entries read; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-14",
      "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-13.json"
     },
     {
-     "criterion": "licences",
+     "criterion": "std_metadata",
      "score": 1,
-     "text": "Licence declared for 84 % of 442 entries; 77 % of declared values are valid SPDX identifiers/expressions (86 use deprecated SPDX ids); 0 of 20 comparable entries differ from the licence detected in the repository.",
-     "url": "https://software.opencode.de/de/verzeichnis",
-     "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/software/repo-health.jsonl; spdx-licenses.json"
-    },
-    {
-     "criterion": "maintainer",
-     "score": 1,
-     "text": "Maintaining/publishing organisation present for 96 % of entries; 0 % with an organisation identifier URI.",
-     "url": "https://software.opencode.de/de/verzeichnis",
-     "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
-    },
-    {
-     "criterion": "categories",
-     "score": 0,
-     "text": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 11 % carry any category or tag.",
-     "url": "https://software.opencode.de/de/verzeichnis",
-     "date": "2026-12-14",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/taxonomy/taxonomy.json"
-    },
-    {
-     "criterion": "multilingual",
-     "score": 0,
-     "text": "0 % of entries have descriptions in two or more languages (languages seen: und 128).",
+     "text": "0 of 0 directory entries have a publiccode.yml in their GitLab project (0 %).",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-14",
      "source": "mapping/software/raw/opencode-dir/ (harvest cache)"
@@ -3284,17 +3252,17 @@
      "priority": "medium",
      "title": "Add a change feed or an updated-since filter",
      "action": "Offer an Atom/RSS or JSON change feed, or an `updated_since` filter on the API, and expose a last-modified date per entry.",
-     "why_now": "96 % of entries carry a last-update date; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
+     "why_now": "No entries read; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
      "benefit": "Aggregators fetch only what changed, keeping copies current with a fraction of the requests.",
      "rank": 4
     },
     {
-     "criterion": "licences",
+     "criterion": "std_metadata",
      "priority": "medium",
-     "title": "Declare licences as SPDX identifiers, consistent with the code",
-     "action": "Record every licence as an SPDX identifier or expression and check it against the LICENSE file in the repository.",
-     "why_now": "Licence declared for 84 % of 442 entries; 77 % of declared values are valid SPDX identifiers/expressions (86 use deprecated SPDX ids); 0 of 20 comparable entries differ from the licence detected in the repository.",
-     "benefit": "Buyers and reusers can check licence compatibility automatically; mismatches are found early.",
+     "title": "Expose a standard metadata format",
+     "action": "Expose each entry as publiccode.yml (and the catalogue as DCAT-AP / ADMS-AP or schema.org SoftwareSourceCode), alongside your own format.",
+     "why_now": "0 of 0 directory entries have a publiccode.yml in their GitLab project (0 %).",
+     "benefit": "The EU OSS Catalogue and other national catalogues can harvest your entries without custom parsers.",
      "rank": 5
     },
     {
@@ -3305,36 +3273,9 @@
      "why_now": "No licence for the catalogue metadata found (our record: 'per project', consulted 2026-12-12).",
      "benefit": "Others may legally copy, federate and republish the catalogue data.",
      "rank": 6
-    },
-    {
-     "criterion": "categories",
-     "priority": "medium",
-     "title": "Classify entries with a shared vocabulary",
-     "action": "Add publiccode.yml categories (or another shared vocabulary) next to your own categories or tags.",
-     "why_now": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 11 % carry any category or tag.",
-     "benefit": "Entries become comparable across catalogues and searchable by function in the EU OSS Catalogue.",
-     "rank": 7
-    },
-    {
-     "criterion": "multilingual",
-     "priority": "medium",
-     "title": "Add an English description next to the original",
-     "action": "Offer at least an English short description alongside the original language (publiccode.yml supports several languages).",
-     "why_now": "0 % of entries have descriptions in two or more languages (languages seen: und 128).",
-     "benefit": "Administrations in other countries can find and evaluate the software.",
-     "rank": 8
-    },
-    {
-     "criterion": "maintainer",
-     "priority": "low",
-     "title": "Add a structured maintainer organisation",
-     "action": "Give every entry a maintaining-organisation field with an identifier (national organisation register, Wikidata or similar).",
-     "why_now": "Maintaining/publishing organisation present for 96 % of entries; 0 % with an organisation identifier URI.",
-     "benefit": "Reusers know whom to ask, and catalogues can be joined by organisation.",
-     "rank": 9
     }
    ],
-   "partial": "listing harvest in progress: 442 directory entries enumerated",
+   "partial": "listing harvest in progress: 0 directory entries enumerated",
    "harvest_date": "2026-12-14",
    "unreadable": []
   },
@@ -4113,10 +4054,10 @@
     "repos_distinct": 257,
     "repos_checked": 255,
     "repo_scope": {
-     "blocked_everywhere": 37,
      "ok": 171,
-     "auth-required": 4,
-     "gone": 43
+     "blocked_everywhere": 37,
+     "gone": 43,
+     "auth-required": 4
     },
     "repos_archived": 3,
     "repo_ok_pct": 67.1,
@@ -6245,9 +6186,9 @@
     "repo_scope": {
      "ok": 16044,
      "auth-required": 1028,
-     "datacenter_blocked": 35,
      "gone": 455,
      "blocked_everywhere": 284,
+     "datacenter_blocked": 35,
      "unknown": 1
     },
     "repos_archived": 505,
@@ -6611,10 +6552,10 @@
     "repos_distinct": 812,
     "repos_checked": 809,
     "repo_scope": {
-     "ok": 574,
      "blocked_everywhere": 90,
-     "gone": 126,
+     "ok": 574,
      "auth-required": 19,
+     "gone": 126,
      "unknown": 1
     },
     "repos_archived": 18,
@@ -7256,10 +7197,10 @@
     "repos_distinct": 556,
     "repos_checked": 553,
     "repo_scope": {
-     "blocked_everywhere": 56,
      "ok": 431,
      "gone": 53,
-     "auth-required": 13
+     "auth-required": 13,
+     "blocked_everywhere": 56
     },
     "repos_archived": 11,
     "repo_ok_pct": 77.9,
@@ -9737,8 +9678,8 @@
     "repos_checked": 644,
     "repo_scope": {
      "ok": 621,
-     "blocked_everywhere": 14,
-     "auth-required": 9
+     "auth-required": 9,
+     "blocked_everywhere": 14
     },
     "repos_archived": 7,
     "repo_ok_pct": 96.4,
@@ -16075,8 +16016,8 @@
   "stable_ids": {
    "label": "Stable identifiers",
    "group": "freshness",
-   "measured": 20,
-   "good": 17,
+   "measured": 19,
+   "good": 16,
    "partial": 3,
    "missing": 0,
    "mean": 92,
@@ -16087,18 +16028,18 @@
    "label": "Standard metadata",
    "group": "quality",
    "measured": 46,
-   "good": 4,
-   "partial": 16,
+   "good": 3,
+   "partial": 17,
    "missing": 26,
-   "mean": 26,
-   "recommended_to": 42,
+   "mean": 25,
+   "recommended_to": 43,
    "high_priority_for": 26
   },
   "repo_urls": {
    "label": "Repository URLs",
    "group": "quality",
-   "measured": 55,
-   "good": 46,
+   "measured": 54,
+   "good": 45,
    "partial": 2,
    "missing": 7,
    "mean": 85,
@@ -16108,45 +16049,45 @@
   "licences": {
    "label": "Licences (SPDX, consistent)",
    "group": "quality",
-   "measured": 46,
+   "measured": 45,
    "good": 6,
-   "partial": 22,
+   "partial": 21,
    "missing": 18,
    "mean": 37,
-   "recommended_to": 40,
+   "recommended_to": 39,
    "high_priority_for": 18
   },
   "maintainer": {
    "label": "Maintainer organisation",
    "group": "quality",
-   "measured": 53,
+   "measured": 52,
    "good": 35,
-   "partial": 14,
+   "partial": 13,
    "missing": 4,
-   "mean": 79,
-   "recommended_to": 18,
+   "mean": 80,
+   "recommended_to": 17,
    "high_priority_for": 0
   },
   "categories": {
    "label": "Shared category vocabulary",
    "group": "quality",
-   "measured": 53,
+   "measured": 52,
    "good": 5,
    "partial": 3,
-   "missing": 45,
+   "missing": 44,
    "mean": 12,
-   "recommended_to": 15,
+   "recommended_to": 14,
    "high_priority_for": 0
   },
   "multilingual": {
    "label": "Multilingual metadata",
    "group": "quality",
-   "measured": 10,
+   "measured": 9,
    "good": 0,
    "partial": 1,
-   "missing": 9,
-   "mean": 5,
-   "recommended_to": 10,
+   "missing": 8,
+   "mean": 6,
+   "recommended_to": 9,
    "high_priority_for": 0
   },
   "metadata_licence": {

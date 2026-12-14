@@ -142,11 +142,11 @@ def targets_section(tg: dict, cur: dict) -> str:
 def eu_oss_view(en: dict, avail: list[str], modified: str) -> list[dict]:
     cov = load(EUD / "coverage.json", None)
     url = f"{BASE}/en/eu-oss/"
-    title = "EU OSS Catalogue: what is covered, what is missing and why | Open Source First"
-    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › <a href="../health/">Health</a> › EU OSS Catalogue coverage</nav>'
+    title = "EU OSS Catalogue: what is covered, what is missing and why | EU Reuse Software Catalogue"
+    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../health/">Health</a> › EU OSS Catalogue coverage</nav>'
     if not cov:
         body = crumbs + '<h1>EU OSS Catalogue coverage</h1><p class="note">Not generated yet (stage <code>eu-oss-coverage</code>).</p>'
-        ld = graph("en", title, "Not generated yet.", url, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("EU OSS coverage", url)], avail)
+        ld = graph("en", title, "Not generated yet.", url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("EU OSS coverage", url)], avail)
         return [write_page("eu-oss", 2, title, "EU OSS Catalogue coverage: not generated yet.", url, body, en, avail, ld, "0.6", f"- [EU OSS Catalogue coverage]({url}): not generated yet")]
     rows = status_rows()
     pm = load(EUD / "premarket-coverage.json", {}) or {}
@@ -325,7 +325,7 @@ def eu_oss_view(en: dict, avail: list[str], modified: str) -> list[dict]:
             f'<a href="{REPO}/blob/main/docs/EU-INDEX-PROPOSAL.md" rel="noopener">EU-wide index proposal</a>.</p></section>')
     desc = (f"Which of {s['our_software_total']:,} public-sector software records from {s['catalogues_harvested']} catalogues reach the EU OSS Catalogue, and why the others do not: "
             f"per country and catalogue, sync loss, {st['publiccode_invalid_pct']} % frozen entries, lost fields, pre-market capabilities, searchable list and CSV.")
-    ld = graph("en", title, desc, url, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("EU OSS coverage", url)], avail,
+    ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("EU OSS coverage", url)], avail,
                extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Coverage of the EU Open Source Solutions Catalogue, per software record", "description": desc,
                        "url": url, "dateModified": modified, "license": LICENSE, "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
                        "keywords": ["EU OSS Catalogue", "Interoperable Europe", "publiccode.yml", "federation", "open source", "public sector", "software reuse"],
@@ -430,13 +430,13 @@ def plan_view(en: dict, avail: list[str], modified: str) -> dict | None:
     h1 = m[1] if m else "EU OSS Catalogue improvement plan"
     body_md = md[m.end():] if m else md
     url = f"{BASE}/en/eu-oss/plan/"
-    title = f"{h1} | Open Source First"
+    title = f"{h1} | EU Reuse Software Catalogue"
     desc = ("Argued limitations of the EU Open Source Solutions Catalogue, with evidence, and a phased plan of changes for the portal, national catalogues, "
             "publishers' publiccode.yml and the publiccode.yml standard, with measurable targets tracked on /en/eu-oss/.")
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Open Source First</a> › <a href="../">EU OSS Catalogue coverage</a> › Improvement plan</nav>'
+    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">EU Reuse Software Catalogue</a> › <a href="../">EU OSS Catalogue coverage</a> › Improvement plan</nav>'
             f'<h1>{md_inline(h1)}</h1><p class="small">Rendered from <a href="{REPO}/blob/main/docs/EU-OSS-IMPROVEMENT-PLAN.md" rel="noopener">docs/EU-OSS-IMPROVEMENT-PLAN.md</a>; '
             'targets and their current values: <a href="../#targets">tracked on the coverage page</a>.</p>' + md_to_html(body_md))
-    ld = graph("en", title, desc, url, modified, "Article", [("Open Source First", f"{BASE}/en/"), ("EU OSS coverage", f"{BASE}/en/eu-oss/"), ("Improvement plan", url)], avail)
+    ld = graph("en", title, desc, url, modified, "Article", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("EU OSS coverage", f"{BASE}/en/eu-oss/"), ("Improvement plan", url)], avail)
     return write_page("eu-oss/plan", 3, title, desc, url, body, en, avail, ld, "0.6",
                       f"- [EU OSS Catalogue improvement plan]({url}) · [Markdown]({url}index.md): limitations with evidence and phased, measurable changes for the portal, national catalogues, publishers and the publiccode.yml standard")
 

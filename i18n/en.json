@@ -1,0 +1,29 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Public-sector reusable and open-source software across EU, national, regional and local catalogues",
+  "doc_title": "EU Reuse Software Catalogue — reusable public-sector software across European catalogues",
+  "description": "One index of public-sector reusable and open-source software across EU, national, regional and local catalogues: software and its listings (duplicates, mirrors, forks, variants), the bodies that publish or use it, and the health of every catalogue.",
+  "footer": "EU Reuse Software Catalogue · Hermes Center for Transparency and Digital Human Rights · Content licensed CC BY 4.0 · Code licensed EUPL-1.2",
+  "skip": "Skip to content"
+ },
+ "hero": {
+  "lead": "Before buying software, a public administration should check whether something reusable already exists. This catalogue gathers what EU, national, regional and local catalogues list, matches the same software across them, and shows who publishes and uses it. The legal rules on how to evaluate software before procurement are researched in the companion project Open Source First."
+ },
+ "cta": {
+  "h": "Help improve the catalogue",
+  "p": "The catalogue is built in the open. Public officers, catalogue maintainers, developers and AI agents: report missing catalogues or software, correct a match, or tell us about a source we cannot read. Propose changes through pull requests or issues on GitHub.",
+  "github": "Contribute on GitHub",
+  "agents": "Contribute with your AI agent",
+  "telegram": "Join the Telegram channel",
+  "changelog": "Legal research (Open Source First)",
+  "needs_h": "Where we need help",
+  "needs": [
+   "Catalogues and forges we have not mapped yet (regional and local level)",
+   "Corrections to software matches: duplicates, forks, variants",
+   "Public bodies and in-house IT companies that publish software",
+   "Sources we could not read (access failures)",
+   "Feedback from catalogue maintainers"
+  ]
+ }
+}

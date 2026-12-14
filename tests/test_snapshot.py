@@ -111,10 +111,10 @@ def test_index_lists_weeks_with_replica_commands(proj, tmp_path):
     assert "bash replica.sh https://example.org/s 2026-W50" in text and "| 2026-W50 |" in text
 
 
-def test_opensource1st_config_never_includes_private_data():
-    """Open Source First: ~/outreach-private (contacts, vendor basket) and anything outside the repo stay out."""
+def test_project_config_never_includes_private_data():
+    """EU Reuse Software Catalogue: ~/outreach-private (contacts, vendor basket) and anything outside the repo stay out."""
     cfg = snap.load_config(ROOT / "pipeline" / "snapshot.json")
-    assert cfg["public_url"].endswith("/snapshots/opensource1st")
+    assert cfg["public_url"].endswith("/snapshots/eu-reuse-software-catalogue")
     for inc in cfg["include"]:
         assert not inc.startswith(("/", "..", "~")), inc
         assert "outreach-private" not in inc, inc

@@ -645,10 +645,10 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
         + f"<h3>Overlap between catalogues</h3><p class=small>Top {len(top_k)} catalogues by software count. Columns use catalogue ids; hover for names.</p>{ov}")
 
     url = f"{BASE}/en/software/"
-    title = "Explore open-source software in EU public-sector catalogues | Open Source First"
+    title = "Explore open-source software in EU public-sector catalogues | EU Reuse Software Catalogue"
     desc = (f"Searchable database of {n:,} open-source software records from {len(by_kat_l)} public-sector catalogues "
             f"({len(L):,} listings): countries, taxonomy, licences, maintainers, proprietary products substituted, overlap between catalogues.")
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Explore software</nav>'
+    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › Explore software</nav>'
             '<h1>Explore public-sector open-source software</h1>'
             '<p class="lead">One record per software, with every catalogue listing side by side: what each catalogue says about its name, '
             'licence, version, maintainer and category, and how the copies relate (mirror, fork, variant, distribution, deployment). '
@@ -660,7 +660,7 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
             '<section id="limits"><h2>Limits</h2><p>Catalogues describe software in their own vocabulary; categories are mapped through the '
             'project taxonomy crosswalk and may be ambiguous. A missing catalogue, licence or alternative is a research gap, not a fact. '
             'Proprietary product names are used only to say what a free alternative replaces; no vendor endorsement.</p></section>')
-    ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Explore software", url)], avail,
+    ld = graph("en", title, desc, url, modified, "CollectionPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Explore software", url)], avail,
                extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Open-source software in EU public-sector catalogues",
                        "description": desc, "url": url, "dateModified": modified, "license": LICENSE, "isAccessibleForFree": True,
                        "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
@@ -790,10 +790,10 @@ def stakeholders_view(recs: list[dict], en: dict, avail: list[str], modified: st
              + f'<div class="card"><h3>Software offers</h3><p>{with_offers:,} organisations with at least one recorded software offer '
              f'(develops, maintains, deploys/hosts, operates as a service) — see each record.</p></div></div>')
     url = f"{BASE}/en/stakeholders/"
-    title = "Stakeholders: public bodies, in-house IT companies and associations in EU public-sector software | Open Source First"
+    title = "Stakeholders: public bodies, in-house IT companies and associations in EU public-sector software | EU Reuse Software Catalogue"
     desc = (f"Searchable database of {n:,} organisations in {len(ccs)} countries: national, regional and local administrations, publicly owned in-house IT "
             "companies, central purchasing bodies and associations, with open-source status, forges, catalogues, software offers and evidence.")
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Stakeholders</nav>'
+    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › Stakeholders</nav>'
             '<h1>Stakeholders in public-sector software</h1>'
             '<p class="lead">Who builds, buys, hosts and shares software for European public administrations: public bodies, publicly owned in-house IT companies, '
             'aggregations and associations. Every claim has an evidence link with a confidence level. '
@@ -802,7 +802,7 @@ def stakeholders_view(recs: list[dict], en: dict, avail: list[str], modified: st
             '<section id="browse"><h2>Search the database</h2>'
             + explorer("stakeholders", "Search name, local name, website, forge, product…", "../../api/stakeholders.json")
             + f'</section><section id="stats"><h2>Statistics</h2>{stats}</section>')
-    ld = graph("en", title, desc, url, modified, "CollectionPage", [("Open Source First", f"{BASE}/en/"), ("Stakeholders", url)], avail,
+    ld = graph("en", title, desc, url, modified, "CollectionPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Stakeholders", url)], avail,
                extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Public bodies, in-house IT companies and associations in EU public-sector software",
                        "description": desc, "url": url, "dateModified": modified, "license": LICENSE, "isAccessibleForFree": True,
                        "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
@@ -1011,7 +1011,7 @@ def health_view(en: dict, avail: list[str], modified: str, stake: list[dict], sw
     pltab = "".join(f'<tr><td>{e(k)}</td><td>{v.get("proposed", "")}</td><td>{v.get("verified", "")}</td><td>{v.get("new_verified", "")}</td>'
                     f'<td>{v.get("dead", "")}</td><td>{v.get("dead_rate", "")}</td></tr>' for k, v in pl.items())
     qtab = "".join(f'<tr><td>{e(q["date"][:10])}</td><td><code>{e(q["h"][:7])}</code></td><td>{q["total"]}</td><td>{e(", ".join(f"{k} {v}" for k, v in q["by_status"].items()))}</td></tr>' for q in qh)
-    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Open Source First</a> › Health</nav>'
+    body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › Health</nav>'
             '<h1>Research health dashboard</h1>'
             f'<p class="lead">How the research is run and what needs fixing: every data operation, every access-check round and LLM run, and the open issues '
             f'that block verification. Generated <strong>{e(gen)}</strong> from the repository at build time. Data: <a href="{BASE}/api/health.json">JSON</a>.</p>'
@@ -1038,10 +1038,10 @@ def health_view(en: dict, avail: list[str], modified: str, stake: list[dict], sw
             + (f'<h3>Cross-LLM sweep results</h3><div class="tw"><table><thead><tr><th scope=col>LLM</th><th scope=col>URLs proposed</th><th scope=col>Verified</th><th scope=col>New verified</th><th scope=col>Dead</th><th scope=col>Dead rate</th></tr></thead><tbody>{pltab}</tbody></table></div>' if pltab else "")
             + "</section>")
     url = f"{BASE}/en/health/"
-    title = "Research health dashboard: operations log and issues to fix | Open Source First"
-    desc = f"Public internals of the Open Source First research: {len(log)} data operations, access-check rounds, LLM runs and {len(issues):,} open issues (blocked sources, conflicts, coverage gaps, open tasks)."
-    ld = graph("en", title, desc, url, modified, "WebPage", [("Open Source First", f"{BASE}/en/"), ("Health", url)], avail,
-               extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "Open Source First research operations and open issues", "description": desc,
+    title = "Research health dashboard: operations log and issues to fix | EU Reuse Software Catalogue"
+    desc = f"Public internals of the EU Reuse Software Catalogue research: {len(log)} data operations, access-check rounds, LLM runs and {len(issues):,} open issues (blocked sources, conflicts, coverage gaps, open tasks)."
+    ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", url)], avail,
+               extra=[{"@type": "Dataset", "@id": f"{url}#dataset", "name": "EU Reuse Software Catalogue research operations and open issues", "description": desc,
                        "url": url, "dateModified": modified, "license": LICENSE, "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#org"},
                        "publisher": {"@id": f"{BASE}/#org"},
                        "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/health.json"}]}])
