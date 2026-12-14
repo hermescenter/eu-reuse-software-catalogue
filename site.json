@@ -15,5 +15,7 @@
     "naver": ""
   },
   "goatcounter": "https://stats-eureuse.mxmap.it/count",
-  "telegram_bot": "https://t.me/EuReuseSoftwareCatalogueBot"
+  "telegram_bot": "https://t.me/EuReuseSoftwareCatalogueBot",
+  "telegram_pinned": 9,
+  "domain": ""
 }

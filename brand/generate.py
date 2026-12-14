@@ -31,7 +31,11 @@ GREY = "#B8C4DC"
 FONT = "Titillium Web, DejaVu Sans, sans-serif"
 NAME, SHORT = "EU Reuse Software Catalogue", "EU Reuse"
 TAGLINE = "Reusable public-sector software across European catalogues"
-URL = "hermescenter.github.io/eu-reuse-software-catalogue"
+import json as _json
+# Address shown on covers and previews: from site.json (base_url, or the custom domain once set), so a domain change
+# only needs site.json + `python3 brand/generate.py` + `python3 tools/publish_identity.py`.
+_site = _json.loads((ROOT / "site.json").read_text("utf-8"))
+URL = (_site.get("domain") or _site["base_url"]).removeprefix("https://").removeprefix("http://").rstrip("/")
 CHROME = shutil.which("google-chrome") or shutil.which("chromium") or "chromium"
 COVERS = (("cover-x-mastodon", 1500, 500), ("cover-linkedin", 1584, 396), ("cover-facebook", 1640, 624),
           ("cover-youtube", 2560, 1440), ("preview-github", 1280, 640), ("preview-social", 1200, 630),

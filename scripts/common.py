@@ -12,8 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 CONFIG = json.loads((ROOT / "site.json").read_text("utf-8"))
-# Custom domain (e.g. opensource1st.hermescenter.org): set EUREUSE_DOMAIN once DNS is in place.
-DOMAIN = os.environ.get("EUREUSE_DOMAIN", "").strip()
+# Custom domain (the future .eu, #17): set "domain" in site.json (or EUREUSE_DOMAIN) once DNS is in place.
+DOMAIN = (os.environ.get("EUREUSE_DOMAIN", "") or CONFIG.get("domain", "")).strip()
 BASE = f"https://{DOMAIN}" if DOMAIN else CONFIG["base_url"].rstrip("/")
 REPO = CONFIG["repo"]
 SITE_NAME = CONFIG["name"]
