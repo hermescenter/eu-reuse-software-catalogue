@@ -1,0 +1,6 @@
+{
+ "llm": "deepseek",
+ "country": "BG",
+ "date": "2026-12-14",
+ "raw": "json\nCopy\nDownload\n[\n  {\n    \"kind\": \"association\",\n    \"name\": \"EURITAS (European Association of Public IT Service Providers)\",\n    \"url\": \"https://www.euritas.org/\",\n    \"level\": \"EU\",\n    \"note\": \"Information Services JSC is a member; working group on open source.\"\n  },\n  {\n    \"kind\": \"catalogue\",\n    \"name\": \"Bivol BGElections GitHub Repository\",\n    \"url\": \"https://github.com/bivol/BGElections\",\n    \"level\": \"national\",\n    \"note\": \"Open-source election result calculation code; not an official public administration catalogue, but publicly referenced.\"\n  },\n  {\n    \"kind\": \"initiative\",\n    \"name\": \"RouterCfg Open Source Software\",\n    \"url\": \"https://github.com/\",\n    \"level\": \"national\",\n    \"note\": \"Open-source network management tool used by Information Services JSC; GitHub publication referenced in academic paper, but official URL not confirmed.\"\n  }\n]"
+}

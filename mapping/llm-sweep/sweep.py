@@ -63,11 +63,14 @@ class Chat:
         ans = (f"(()=>{{const n=[...document.querySelectorAll({json.dumps(c['answer'])})];return n.map(x=>x.innerText).join('\\n')}})()" if c.get("join")
                else f"(()=>{{const n=document.querySelectorAll({json.dumps(c['answer'])});return n.length?n[n.length-1].innerText:''}})()")
         busy = f"!!document.querySelector({json.dumps(c['busy'])})"
-        last, stable, end = "", 0, time.time() + timeout
+        last, stable, end = "", 0, time.time() + timeout; s._stalled = 0
         while time.time() < end:
             time.sleep(6)
             txt, b = t.js(ans) or "", t.js(busy)
             complete = ('[' not in txt) or txt.rstrip().rstrip('`').rstrip().endswith(']')
+            if txt and txt == last and not b and not complete and len(txt) <= 10:
+                stalled = getattr(s, "_stalled", 0) + 1; s._stalled = stalled
+                if stalled >= 10: s._stalled = 0; return txt  # answer stopped after a few chars (e.g. ChatGPT '['): let main retry
             if txt and txt == last and len(txt) > 10 and (not b or stable >= 5):
                 stable += 1
                 if (stable >= 3 and complete) or (stable >= 20 and len(txt) > 300): return txt
