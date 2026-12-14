@@ -1,0 +1,942 @@
+{
+ "about": "Capabilities a public officer needs for a pre-market evaluation (Italian valutazione comparativa, CAD art. 68 and AgID guidelines; equivalents in countries/*.json), mapped to publiccode.yml 0.8.0, ADMS-AP 2.01, the EU OSS Catalogue fields and the fields of our harvested catalogues. status = present | partial | missing. Measured coverage: premarket-coverage.json (premarket.py).",
+ "version": "0.1",
+ "consulted": "2026-12-14",
+ "sources": {
+  "publiccode_yml": "https://yml.publiccode.tools/ (schema v0.8.0, mapping/taxonomy/sources/publiccode-v0.8.0-schema.*.rst)",
+  "adms_ap": "https://github.com/SEMICeu/ADMS-AP/tree/HEAD/releases/2.01 (adms-ap_v2.01_rdf_schema.ttl)",
+  "eu_oss": "https://gitlab.dhs.tech.ec.europa.eu/ec-europa/digit-joinup-reference/-/tree/592e197317c563a2afa0348878fecda3de6e94b9/web/modules/custom/eu_oss_catalogue/config/install",
+  "legal": "countries/IT.json and other countries/*.json (instrument ids)"
+ },
+ "capabilities": [
+  {
+   "id": "functional_fit",
+   "label": "Function and features (what it does)",
+   "need": "match the needs document (fase 1.3) against what the software does",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "copertura dei requisiti funzionali e non funzionali",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "ES-RD203-64",
+     "text": "consult the reuse directory before acquiring/developing an application",
+     "url": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "HU-314-2018 14. §",
+     "text": "check the state application catalogue for a suitable application first",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2018-314-20-22",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "categories",
+     "description.<lang>.shortDescription",
+     "description.<lang>.longDescription",
+     "description.<lang>.features",
+     "intendedAudience.scope"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dct:description",
+     "dcat:keyword",
+     "dcat:theme (EU data-theme, not a software-function vocabulary)",
+     "dct:type (EIRA)"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_categories",
+     "oss_short_description",
+     "oss_long_description",
+     "oss_features",
+     "oss_scope"
+    ]
+   },
+   "proxy": "categories or taxonomy categories, and a description"
+  },
+  {
+   "id": "licence",
+   "label": "Licence (OSI/SPDX) and its obligations",
+   "need": "verify the licence is OSI-approved / among the suggested ones and compatible with the intended use and integrations",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.4 (fase 2.4)",
+     "text": "verificare che la licenza sia tra quelle suggerite o certificata OSI; compatibilità con il software di integrazione",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "DE-EGOVG-16A",
+     "text": "priority to open-source over closed or restrictively licensed software",
+     "url": "https://www.gesetze-im-internet.de/egovg/__16a.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "legal.license (SPDX expression)"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dct:licence on Distribution (LicenceDocument, not SPDX-typed)"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_license"
+    ]
+   },
+   "proxy": "licence as listed"
+  },
+  {
+   "id": "owner",
+   "label": "Owner / publishing administration (titolarità)",
+   "need": "know who holds the rights and who to ask for reuse",
+   "basis": [
+    {
+     "ref": "IT-CAD-69",
+     "text": "code of software commissioned by an administration is published for reuse; rights held by the commissioning administration",
+     "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "ES-L40-157",
+     "text": "applications owned by an administration are made available to others",
+     "url": "https://www.boe.es/eli/es/l/2015/10/01/40",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "organisation.uri",
+     "organisation.name",
+     "legal.mainCopyrightOwner"
+    ]
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "dct:publisher (foaf:Agent, publisher type)"
+    ]
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "oss_owner (free text; organisation.uri dropped)"
+    ]
+   },
+   "proxy": "publisher/owner as listed"
+  },
+  {
+   "id": "adopters",
+   "label": "Other administrations using it",
+   "need": "number and type of other PAs using the project",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "numero e tipologia di altre PA che usano il progetto",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "usedBy (deprecated in v0.8.0, free text, no identifiers)"
+    ]
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "oss_used_by (free-text vocabulary)"
+    ]
+   },
+   "proxy": "used_by / number of organisations using"
+  },
+  {
+   "id": "maintainer",
+   "label": "Maintainer and maintenance model",
+   "need": "presence of a maintainer; who maintains it and until when",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "presenza di un manutentore del software",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "maintenance.type",
+     "maintenance.contractors[].name/until/website",
+     "maintenance.contacts"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dcat:contactPoint (vCard)"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_maintenance_type",
+     "oss_maintenance_contractors",
+     "oss_maintenance_contacts"
+    ]
+   },
+   "proxy": "maintenance type or maintainer"
+  },
+  {
+   "id": "support_providers",
+   "label": "Support, installation and training providers",
+   "need": "third-party agreements for installation, customisation, training; providers on the market",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "accordi con terzi per installazione, personalizzazione o fruibilità (es. servizi di installazione e formazione)",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "garanzie del fornitore su livelli di servizio (SLA)",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "maintenance.contractors (only the contracted maintainer, not an open list of service providers)"
+    ]
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "oss_maintenance_contractors"
+    ]
+   },
+   "proxy": "maintenance contractors / service providers as listed"
+  },
+  {
+   "id": "vitality",
+   "label": "Project vitality (activity, releases, contributors, longevity)",
+   "need": "assess the risk that the project is abandoned",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "vitalità del progetto: frequenza delle modifiche, dei rilasci, comunità di utenti, longevità, numero di sviluppatori unici",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "missing",
+    "keys": [],
+    "note": "computed from the repository (Developers Italia and EU OSS vitality index), not declared"
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dct:modified"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_vitality_index",
+     "oss_git_stars",
+     "oss_git_forks",
+     "oss_git_open_issues"
+    ]
+   },
+   "proxy": "last update date in the listing, or repository checked by us"
+  },
+  {
+   "id": "maturity",
+   "label": "Maturity, version and release date",
+   "need": "development status and current release",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "copertura dei requisiti non funzionali; tempi di messa in produzione (Stempi)",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "developmentStatus",
+     "softwareVersion",
+     "releaseDate"
+    ]
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "adms:status",
+     "owl:versionInfo",
+     "dct:issued",
+     "adms:versionNotes"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_development_status",
+     "oss_software_version",
+     "oss_release_date"
+    ]
+   },
+   "proxy": "status, version or release date"
+  },
+  {
+   "id": "interoperability",
+   "label": "Interoperability standards supported",
+   "need": "suitability to interoperate with other PA systems; open standards lists",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "utilizzo di standard per l'interoperabilità",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "conformità dichiarata all'interoperabilità (linee guida ex art. 73 CAD)",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "NL-FS-LIJST",
+     "text": "use the open standards on the list for ICT purchases from EUR 50,000, or explain",
+     "url": "https://www.forumstandaardisatie.nl/publicaties/lijst-verplichte-open-standaarden",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "EU-IEA-2024-903 Art. 3",
+     "text": "interoperability assessment before binding requirements with cross-border effect",
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/903/oj",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "supports[].id (v0.8.0: alias or URI of a standard/regulation)",
+     "it.conforme.modelloInteroperabilita (deprecated)"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "Interoperability Level (legal/organisational/semantic/technical; not the standards themselves)",
+     "dct:relation"
+    ]
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "supports[] or IT conformance flag"
+  },
+  {
+   "id": "open_formats_apis",
+   "label": "Open data formats and open interfaces/APIs",
+   "need": "open formats for data/metadata/documents; public, documented, freely implementable interfaces",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "utilizzo di formati di dati aperti, di interfacce aperte",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "description.<lang>.apiDocumentation",
+     "inputTypes/outputTypes (deprecated MIME types)"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dct:format / adms:representationTechnique on Distribution"
+    ]
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "API documentation link or declared formats"
+  },
+  {
+   "id": "exit_portability",
+   "label": "Data portability and exit (migration away)",
+   "need": "cost and feasibility of migrating to another solution (part of the TCO)",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.3.2",
+     "text": "TCO comprensivo del costo di migrazione verso un'altra soluzione",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/valutazione-comparativa.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.7",
+     "text": "voci TCO: migrazione dei dati da soluzioni precedenti",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/total-cost-of-ownership-tco.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "missing",
+    "keys": []
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "none"
+  },
+  {
+   "id": "security",
+   "label": "Security posture",
+   "need": "adequate guarantees on security levels; minimum security measures for PAs",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "garanzie del fornitore su livelli di sicurezza",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "conformità ai livelli minimi di sicurezza per le PA",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "it.conforme.misureMinimeSicurezza (deprecated)",
+     "supports[] (alias of a security framework)"
+    ],
+    "note": "no security policy/contact, SBOM or advisory feed key"
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "IT security conformance flag or supports[]"
+  },
+  {
+   "id": "data_protection",
+   "label": "Personal-data protection (GDPR)",
+   "need": "conformity of processes with data-protection law",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "conformità alla normativa in materia di protezione dei dati personali",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "protezione dei dati personali",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "it.conforme.gdpr (deprecated)",
+     "supports[].id alias:gdpr"
+    ]
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "GDPR flag or supports alias:gdpr"
+  },
+  {
+   "id": "accessibility",
+   "label": "Accessibility",
+   "need": "conformity with accessibility requirements",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "conformità ai requisiti di accessibilità (Legge 4/2004)",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "it.conforme.lineeGuidaDesign (deprecated)",
+     "supports[]"
+    ]
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "IT design/accessibility flag or supports[]"
+  },
+  {
+   "id": "deployment",
+   "label": "Deployment and hosting options (on-premise, cloud, SaaS)",
+   "need": "choose the delivery mode; cloud (SaaS) is one of the six solution types",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1)(d)",
+     "text": "software fruibile in modalità cloud computing",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.8",
+     "text": "scelta della modalità di erogazione del software",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/scelta-della-modalita-di-erogazione-del-software.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "softwareType",
+     "platforms",
+     "dependsOn.hardware"
+    ],
+    "note": "no key for available SaaS offers or reference deployments"
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "Distribution (dcat:accessURL, dct:format)"
+    ]
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "oss_software_type",
+     "oss_platforms"
+    ]
+   },
+   "proxy": "software type or platforms"
+  },
+  {
+   "id": "dependencies",
+   "label": "Mandatory dependencies (open, proprietary, hardware)",
+   "need": "lock-in risks: e.g. proprietary database licence, proprietary cloud APIs",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "vincoli e dipendenze obbligatorie con software aperto o proprietario",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "dependsOn.open",
+     "dependsOn.proprietary",
+     "dependsOn.hardware"
+    ]
+   },
+   "adms_ap": {
+    "status": "partial",
+    "keys": [
+     "dct:relation"
+    ]
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "depends_on as listed"
+  },
+  {
+   "id": "tco",
+   "label": "Total cost of ownership elements",
+   "need": "licences/hardware, customisation, maintenance, training, data migration, over the life cycle",
+   "basis": [
+    {
+     "ref": "IT-CAD-68 (1-bis)",
+     "text": "costo complessivo del programma o soluzione",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82!vig=~art68",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-AGID-LG §2.7",
+     "text": "voci: hardware e licenze, personalizzazione, manutenzione correttiva ed evolutiva, formazione, migrazione dei dati",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/total-cost-of-ownership-tco.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "missing",
+    "keys": []
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "none"
+  },
+  {
+   "id": "skills_stack",
+   "label": "Technology stack and required skills",
+   "need": "internal skills on the environments and languages used",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2 (fase 2.2)",
+     "text": "competenze interne della PA su ambienti e linguaggi utilizzati",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "missing",
+    "keys": [],
+    "note": "programming languages/runtime not declared; forges detect them"
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "programming language detected by the forge"
+  },
+  {
+   "id": "localisation",
+   "label": "Languages available (UI and documentation)",
+   "need": "usable in the administration's language(s)",
+   "basis": [
+    {
+     "ref": "functional requirement",
+     "text": "part of the needs analysis (fase 1); no specific legal provision identified",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-1-individuazione-delle-esigenze.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "localisation.availableLanguages",
+     "localisation.localisationReady",
+     "description.<lang>"
+    ]
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "dct:language"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_available_languages"
+    ]
+   },
+   "proxy": "languages as listed"
+  },
+  {
+   "id": "documentation",
+   "label": "User, admin and API documentation",
+   "need": "documented enough to be reused",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5",
+     "text": "codice sorgente con documentazione",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "IT-CAD-69",
+     "text": "source code made available with its documentation",
+     "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "description.<lang>.documentation",
+     "description.<lang>.apiDocumentation"
+    ]
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "foaf:page (Documentation)"
+    ]
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "oss_documentation (apiDocumentation dropped)"
+    ]
+   },
+   "proxy": "documentation link"
+  },
+  {
+   "id": "national_platforms",
+   "label": "Integration with national platforms and regulations",
+   "need": "e.g. eID (SPID/CIE), payments (pagoPA), registers (ANPR); national equivalents",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.2",
+     "text": "verifica preliminare sulla scheda Developers Italia (sezione IT)",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "supports[] (v0.8.0)",
+     "it.piattaforme.* (deprecated)"
+    ]
+   },
+   "adms_ap": {
+    "status": "missing",
+    "keys": []
+   },
+   "eu_oss": {
+    "status": "missing",
+    "fields": []
+   },
+   "proxy": "supports[] or it.piattaforme"
+  },
+  {
+   "id": "source_code",
+   "label": "Source code publicly available and reachable",
+   "need": "reuse requires access to code and the right to modify it",
+   "basis": [
+    {
+     "ref": "IT-CAD-69",
+     "text": "publication in a public repository under an open licence",
+     "url": "https://docs.italia.it/italia/piano-triennale-ict/codice-amministrazione-digitale-docs/it/stabile/_rst/capo_VI-articolo_69.html",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "present",
+    "keys": [
+     "url",
+     "landingURL",
+     "isBasedOn"
+    ]
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "dcat:distribution / dcat:accessURL",
+     "dcat:landingPage"
+    ]
+   },
+   "eu_oss": {
+    "status": "present",
+    "fields": [
+     "oss_git_url",
+     "oss_landing_url"
+    ]
+   },
+   "proxy": "repository URL (and our reachability check)"
+  },
+  {
+   "id": "identity_provenance",
+   "label": "Stable identifier and provenance of the record",
+   "need": "cite the evaluated version and source in the comparative-assessment file (documento agli atti)",
+   "basis": [
+    {
+     "ref": "IT-AGID-LG §2.5.7 (fase 2.7)",
+     "text": "documento che motivi l'impossibilità, da conservare agli atti",
+     "url": "https://docs.italia.it/italia/developers-italia/lg-acquisizione-e-riuso-software-per-pa-docs/it/stabile/acquisizione-software/macro-fase-2-analisi-delle-soluzioni-a-riuso-delle-pa-e-delle-soluzioni-open-source.html",
+     "consulted": "2026-12-14"
+    },
+    {
+     "ref": "ES-RD203-64",
+     "text": "conclusions of the directory consultation are incorporated into the contracting file",
+     "url": "https://www.boe.es/eli/es/rd/2021/03/30/203",
+     "consulted": "2026-12-14"
+    }
+   ],
+   "publiccode": {
+    "status": "partial",
+    "keys": [
+     "url (de facto identifier)",
+     "publiccodeYmlVersion"
+    ],
+    "note": "no record identifier, no last-reviewed date"
+   },
+   "adms_ap": {
+    "status": "present",
+    "keys": [
+     "dct:identifier",
+     "adms:identifier",
+     "dct:modified"
+    ]
+   },
+   "eu_oss": {
+    "status": "partial",
+    "fields": [
+     "solution URL (title-based slug)"
+    ]
+   },
+   "proxy": "catalogue entry id and URL"
+  }
+ ],
+ "publiccode_extension_proposal": {
+  "about": "Proposed optional publiccode.yml keys (namespace 'procurement', for discussion with the publiccode.yml Steering Committee). Everything is declarative and verifiable by link; nothing replaces the administration's own assessment.",
+  "keys": {
+   "supports": "(existing in v0.8.0) use it systematically for standards, regulations and national platforms; ask catalogues to display it",
+   "procurement.serviceProviders[]": {
+    "name": "",
+    "url": "",
+    "services": [
+     "installation",
+     "customisation",
+     "training",
+     "hosting",
+     "support"
+    ],
+    "countries": [
+     "IT"
+    ],
+    "since": "YYYY-MM-DD",
+    "sourceURL": "where the claim can be verified"
+   },
+   "procurement.saasOffers[]": {
+    "provider": "",
+    "url": "",
+    "hostingCountry": "EU|<ISO>",
+    "certifications": [
+     "alias or URI"
+    ]
+   },
+   "procurement.referenceDeployments[]": {
+    "organisation": {
+     "uri": "",
+     "name": ""
+    },
+    "since": "",
+    "scale": "free text",
+    "contactURL": "organisational contact page, not a person"
+   },
+   "procurement.dataPortability": {
+    "exportFormats": [
+     "MIME or standard URI"
+    ],
+    "importFormats": [],
+    "exitDocumentation": "URL",
+    "dataModelDocumentation": "URL"
+   },
+   "procurement.interfaces[]": {
+    "type": "REST|GraphQL|SOAP|...",
+    "specification": "URL (OpenAPI, WSDL, ...)",
+    "standards": [
+     "alias or URI"
+    ]
+   },
+   "procurement.security": {
+    "policy": "URL of SECURITY.md or disclosure policy",
+    "contact": "organisational address or URL",
+    "sbom": "URL",
+    "advisories": "URL of advisory feed",
+    "lastAudit": {
+     "date": "",
+     "by": "",
+     "report": "URL"
+    }
+   },
+   "procurement.accessibility": {
+    "standard": "alias:en-301-549 | URI",
+    "statement": "URL",
+    "level": "AA"
+   },
+   "procurement.tcoHints": {
+    "licenceCost": 0,
+    "typicalHosting": "free text (cpu/ram/storage)",
+    "trainingMaterial": "URL",
+    "migrationGuides": [
+     "URL"
+    ]
+   },
+   "procurement.technology": {
+    "languages": [
+     "e.g. Java",
+     "Python"
+    ],
+    "runtime": [
+     "e.g. PostgreSQL"
+    ],
+    "containerImage": "URL"
+   },
+   "organisation.uri": "(existing) make it mandatory for public-sector publishers; EU OSS should keep it",
+   "metadataReviewed": "YYYY-MM-DD: date a human last reviewed this file"
+  },
+  "rules": [
+   "optional and additive (no breaking change); validated by publiccode-parser like other keys",
+   "organisation level only: no personal names or e-mail addresses",
+   "every claim with a URL that a public officer can open"
+  ]
+ }
+}
