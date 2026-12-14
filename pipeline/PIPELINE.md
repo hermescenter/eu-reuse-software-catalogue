@@ -1,9 +1,11 @@
 # Technical methodology: the data pipeline
 
+EU Reuse Software Catalogue (split out of Open Source First on 14/12/2026; legal track L stays there).
+
 The project is a pipeline of small, independent stages. Each stage reads named inputs and writes named outputs (files in this repo), so anyone can (a) re-run everything from scratch, (b) re-run one stage, (c) replace or add a stage with their own script or AI agent. The machine-readable list is `pipeline/stages.json`; the runner is `pipeline/run.py`.
 
 ```
-           ┌─ legal (countries/*.json) ─────────────────────────────┐
+           ┌─ Open Source First API ─► legal-sync ─► legal/countries.json ─► site (/legal) ┐
 sources ──►├─ catalogues ─► software-harvest ─► software-match ─► repo-health ─┐
            ├─ entities / associations (research agents, track E/A) ──┤          ├─► access-index ─► queue ─► site (/software /stakeholders /health /catalogue-health)
            ├─ taxonomy (vocabularies) ─► offers ─────────────────────┤          │
@@ -20,7 +22,7 @@ software listings (+ Developers Italia publiccode.yml cache) ─► eu-oss-prema
 
 ```bash
 python3 pipeline/run.py --list        # stages, tracks, network needs
-python3 pipeline/run.py               # offline: validate, rebuild indexes, queue, site
+python3 pipeline/run.py               # offline: rebuild indexes, audit, EU OSS coverage, queue, site
 python3 pipeline/run.py --all         # + harvests and checks that need the network (slow; polite pacing built in)
 python3 pipeline/run.py --only software-match access-index queue site
 python3 -m http.server -d _site 8000  # look at the result
@@ -41,7 +43,8 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 
 | Stage | Re-runnable today | Note |
 |---|---|---|
-| legal-validate, i18n-validate, catalogue-audit, access-index, queue, site | yes | offline |
+| catalogue-audit, access-index, queue, site | yes | offline; the site is built by `scripts/build.py` into `_site/` (also by the Pages workflow) |
+| legal-sync | yes | network, light (29 requests 1 s apart): imports the Open Source First legal summary into `legal/countries.json` (data contract, #3); the legal research itself (track L) lives in hermescenter/opensource1st |
 | eu-oss-coverage, eu-oss-premarket | yes | offline; `mapping/eu-oss/` (how the EU OSS Catalogue works, federation, coverage/gaps, per-software status and reason in `software-status.jsonl`, pre-market capabilities); rendered at `/en/eu-oss/` by `scripts/eu_oss.py`, improvement-plan targets in `targets.json` |
 | eu-oss-sources | yes | network, light: reads the EU OSS providers' own source lists and checks publiccode.yml in repositories missing from the catalogue; never touches the rate-limited EU OSS site |
 | catalogue-audit-probe | yes | network, light (minutes): robots.txt, sitemap, API headers, contact pages, publiccode.yml per GitHub organisation; see `mapping/catalogue-audit/README.md` |

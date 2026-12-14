@@ -14,8 +14,8 @@ import glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, "outreach", "catalogue-recommendations")
-SITE = "https://hermescenter.github.io/opensource1st"
-REPO = "https://github.com/hermescenter/opensource1st"
+SITE = "https://hermescenter.github.io/eu-reuse-software-catalogue"
+REPO = "https://github.com/hermescenter/eu-reuse-software-catalogue"
 KIND = {"catalogue": "catalogue", "registry": "registry", "aggregator": "aggregated catalogue", "forge": "public code forge", "forge-org": "GitHub organisation"}
 
 
@@ -75,7 +75,7 @@ def draft(r, date):
 
 Hello,
 
-We are the Hermes Center for Transparency and Digital Human Rights, an Italian non-profit association. We run *Open Source First* ({SITE}/), an open research project on how public administrations in Europe evaluate and reuse open-source software. As part of it we map the catalogues and forges where public bodies publish software for reuse, so that administrations, the EU Open Source Solutions Catalogue and researchers can find it.
+We are the Hermes Center for Transparency and Digital Human Rights, an Italian non-profit association. We run the *EU Reuse Software Catalogue* ({SITE}/), an open index of public-sector reusable and open-source software across European catalogues, companion of our legal research *Open Source First* on how administrations evaluate software before buying it. We map the catalogues and forges where public bodies publish software for reuse, so that administrations, the EU Open Source Solutions Catalogue and researchers can find it.
 
 On {r.get('harvest_date') or date} we read {read_how(r)} ({KIND.get(r['kind'], r['kind'])}: {r['url']}). {checked_txt(r)} What we observed:
 
@@ -94,7 +94,7 @@ We would be glad to help if useful: we can share our harvesting code (EUPL-1.2),
 Thank you for publishing this {KIND.get(r['kind'], r['kind'])}: it already makes public software easier to find.
 
 Kind regards,
-The Open Source First team, Hermes Center for Transparency and Digital Human Rights
+The EU Reuse Software Catalogue team, Hermes Center for Transparency and Digital Human Rights
 {SITE}/ · {REPO}
 
 *If you prefer not to receive further messages from us about this project, reply "no further contact" and we will record it and not write again.*

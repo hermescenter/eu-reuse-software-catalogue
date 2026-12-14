@@ -336,6 +336,24 @@
       "kind": "transform"
     },
     {
+      "id": "legal-sync",
+      "track": "L",
+      "cmd": [
+        "python3",
+        "legal/sync.py"
+      ],
+      "reads": [
+        "network: https://hermescenter.github.io/opensource1st/api/countries.json and /api/countries/<cc>.json"
+      ],
+      "writes": [
+        "legal/countries.json"
+      ],
+      "network": true,
+      "kind": "harvest",
+      "status": "ok (29 requests, 1 s apart)",
+      "note": "Imports the Open Source First legal summary (data contract). Never edit legal/countries.json: fix the source in opensource1st."
+    },
+    {
       "id": "site",
       "track": "all",
       "cmd": [
@@ -343,7 +361,10 @@
         "scripts/build.py"
       ],
       "reads": [
-        "**"
+        "**",
+        "i18n/en.json",
+        "legal/countries.json",
+        "site.json"
       ],
       "writes": [
         "_site/**"

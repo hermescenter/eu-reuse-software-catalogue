@@ -24,20 +24,41 @@ from common import BASE, CONFIG, DOMAIN, LEGAL_SITE, OUT, REPO, ROOT, SITE_NAME,
 from pages import catalogues_page, mapping_page, shell  # noqa: E402
 from seo import graph, llms_txt, robots, sitemap  # noqa: E402
 from views import build_views  # noqa: E402
+from legal import legal_view  # noqa: E402
+from community import join_view, stats_view  # noqa: E402
 
 
-def home(en: dict, avail: list[str], modified: str, cards: list[tuple[str, str, str]]) -> str:
+def home(en: dict, avail: list[str], modified: str, cards: list[tuple[str, str, str]], numbers: list[tuple[str, object]]) -> str:
     """Home page: what the catalogue is, the views, the link to the legal research."""
     s = en["site"]
     items = "".join(f'<article class="card"><h3><a href="{h}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, h, d in cards)
-    body = (f'<section class="hero"><h1>{e(s["title"])}</h1><p class="lead">{e(s["tagline"])}</p><p>{e(en["hero"]["lead"])}</p></section>'
+    tiles = "".join(f"<div><b>{v}</b>{e(k)}</div>" for k, v in numbers if v)
+    tg = CONFIG.get("telegram_url")
+    body = (f'<section class="hero"><h1><img class="logotype" src="assets/logotype.svg" alt="{e(s["title"])}" width="420" height="77"></h1>'
+            f'<p class="lead">{e(s["tagline"])}</p><p>{e(en["hero"]["lead"])}</p><div class="stats">{tiles}</div>'
+            f'<p><a class="btn pri" href="en/software/">Explore software</a> <a class="btn" href="en/legal/">How to buy software in your country</a> '
+            f'<a class="btn" href="en/join/">Join</a>' + (f' <a class="btn tg" href="{e(tg)}" rel="noopener">✈ Telegram</a>' if tg else "") + '</p></section>'
             f'<section><h2>Views</h2><div class="grid">{items}</div></section>'
-            f'<section><h2>How to buy software in your country</h2><p>The rules on evaluating software before procurement '
+            f'<section><h2>Two projects, one goal</h2><p>The rules on evaluating software before procurement '
             f'(reuse first, comparative assessment, market consultation) are researched country by country in '
-            f'<a href="{LEGAL_SITE}/" rel="noopener">Open Source First</a>. Country procedures will be shown here once reviewed by a '
-            f'national expert; they are guidance, not legal advice.</p></section>')
+            f'<a href="{LEGAL_SITE}/" rel="noopener">Open Source First</a>; this catalogue shows what can be reused. '
+            f'Country procedures will be shown here once reviewed by a national expert; they are guidance, not legal advice.</p></section>')
     ld = graph("en", s["doc_title"], s["description"], f"{BASE}/", modified, "WebPage", [(SITE_NAME, f"{BASE}/")], avail)
     return shell(s["doc_title"], s["description"], f"{BASE}/", 0, body, en, avail, ld)
+
+
+def numbers() -> list[tuple[str, object]]:
+    """Headline counts for the home page, read from the built JSON (missing files are skipped)."""
+    def n(rel, key):
+        try:
+            d = json.loads((OUT / rel).read_text("utf-8"))
+        except (OSError, ValueError):
+            return None
+        v = d.get(key) if isinstance(d, dict) else d
+        return f"{len(v):,}" if isinstance(v, list) else None
+    return [("software records", n("api/software.json", "items")), ("catalogues", n("api/catalogues.json", "catalogues")),
+            ("public bodies and organisations", n("api/stakeholders.json", "records")),
+            ("jurisdictions (legal rules)", n("api/legal.json", "countries"))]
 
 
 def main() -> int:
@@ -73,6 +94,8 @@ def main() -> int:
         llms.append(f"- [Who publishes open source]({murl}) · [Markdown]({murl}index.md) · [JSON]({BASE}/api/mapping.json): {mdesc}")
 
     views = build_views(en, avail, modified)
+    lv = legal_view(en, avail, modified)
+    views += ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified)]
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views]
 
@@ -80,11 +103,12 @@ def main() -> int:
              ("Stakeholders", "en/stakeholders/", "Public bodies, in-house IT companies and associations that publish or use the software."),
              ("Catalogues", "en/catalogues/", "Where administrations publish software for reuse, and how to reach it."),
              ("Mapping", "en/mapping/", "Regions, cities and in-house IT companies with verified open-source publication."),
+             ("How to buy software in your country", "en/legal/", "The rules before procurement in each EU country (reuse first, comparative assessment), summarised from Open Source First."),
              ("Catalogue health", "en/catalogue-health/", "How easy each catalogue is to crawl and keep up to date."),
              ("EU OSS Catalogue", "en/eu-oss/", "What the EU OSS Catalogue covers, what is missing and why."),
              ("Research health", "en/health/", "Operations log, access failures and open issues.")]
     cards = [c for c in cards if (OUT / c[1] / "index.html").exists()]
-    html = home(en, avail, modified, cards)
+    html = home(en, avail, modified, cards, numbers())
     (OUT / "index.html").write_text(html, "utf-8")
     (OUT / "index.md").write_text(f"# {SITE_NAME}\n\nURL: {BASE}/ · Updated: {modified}\n\n{html_to_text(html)}\n", "utf-8")
     (OUT / "en").mkdir(exist_ok=True)

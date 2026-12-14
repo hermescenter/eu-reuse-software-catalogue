@@ -1,4 +1,4 @@
-"""Run the Open Source First pipeline (all stages or a subset) in a reproducible order.
+"""Run the EU Reuse Software Catalogue pipeline (all stages or a subset) in a reproducible order.
     python3 pipeline/run.py --list                 # show stages
     python3 pipeline/run.py                        # offline stages (validate, indexes, queue, site)
     python3 pipeline/run.py --all                  # everything except manual stages (network, slow)
