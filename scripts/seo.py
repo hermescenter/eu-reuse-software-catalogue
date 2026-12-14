@@ -27,7 +27,7 @@ def graph(lang: str, title: str, desc: str, url: str, modified: str, kind: str, 
           page_extra: dict | None = None) -> dict:
     """JSON-LD @graph: Organization + WebSite + page + BreadcrumbList (+ extra nodes such as Dataset/Legislation)."""
     img = {"@type": "ImageObject", "url": f"{BASE}/{OG_IMAGE}", "width": 1200, "height": 630}
-    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "Open Source First",
+    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "Open Source First", "alternateName": "Open Source First: comparative analysis of pre-market software evaluation in EU public procurement",
             "publisher": {"@id": f"{BASE}/#org"}, "inLanguage": avail, "license": LICENSE}
     page = {"@type": kind, "@id": f"{url}#page", "url": url, "name": title, "headline": title[:110], "description": desc,
             "inLanguage": in_language or lang, "dateModified": modified, "license": LICENSE, "isAccessibleForFree": True,
