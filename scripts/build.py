@@ -27,6 +27,7 @@ from views import build_views  # noqa: E402
 from legal import legal_view  # noqa: E402
 from community import join_view, stats_view  # noqa: E402
 from activity_log import log_view  # noqa: E402
+from reuse import reuse_view  # noqa: E402
 
 
 def home(en: dict, avail: list[str], modified: str, cards: list[tuple[str, str, str]], numbers: list[tuple[str, object]]) -> str:
@@ -96,11 +97,13 @@ def main() -> int:
 
     views = build_views(en, avail, modified)
     lv = legal_view(en, avail, modified)
-    views += ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)]
+    rv = reuse_view(en, avail, modified)
+    views += ([rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)]
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views]
 
     cards = [("Explore software", "en/software/", "Every software listed by the catalogues, matched across them: duplicates, mirrors, forks, variants."),
+             ("Reuse evidence", "en/reuse/", "Open-source software and the public bodies that reuse it, found by reading every lead URL, each with its evidence quote."),
              ("Stakeholders", "en/stakeholders/", "Public bodies, in-house IT companies and associations that publish or use the software."),
              ("Catalogues", "en/catalogues/", "Where administrations publish software for reuse, and how to reach it."),
              ("Mapping", "en/mapping/", "Regions, cities and in-house IT companies with verified open-source publication."),

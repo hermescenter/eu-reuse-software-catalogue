@@ -44,6 +44,7 @@ def main():
         for s in r.get("software", []):
             st["software_items"] += 1
             if not s.get("supported"): st["software_unsupported"] += 1; continue
+            if r["leads_to_open_source"] == "no": st["software_on_page_judged_off_topic"] += 1; continue
             if s.get("is_open_source") != "yes": st["software_not_shown_open_source"] += 1; continue
             reusers = [{k: u[k] for k in ("organisation", "country", "role", "evidence_quote", "evidence_url")} for u in s.get("reusers", []) if u.get("evidence_ok")]
             public = s.get("publisher_type") in PUBLIC or (s.get("publisher_type") == "unknown" and op.get("type") in PUBLIC) or bool(reusers)

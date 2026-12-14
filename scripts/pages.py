@@ -11,7 +11,7 @@ import re
 from common import BASE, CONFIG, LEGAL_SITE, LICENSE, REPO, ROOT, SITE_NAME, e, md_inline, paras, table
 from seo import graph, head_meta
 
-NAV = [("Explore", "en/software/"), ("Stakeholders", "en/stakeholders/"), ("Catalogues", "en/catalogues/"),
+NAV = [("Explore", "en/software/"), ("Stakeholders", "en/stakeholders/"), ("Reuse", "en/reuse/"), ("Catalogues", "en/catalogues/"),
        ("Mapping", "en/mapping/"), ("Legal rules", "en/legal/"), ("Health", "en/health/"),
        ("Catalogue health", "en/catalogue-health/"), ("EU OSS", "en/eu-oss/"), ("Log", "en/log/"), ("Join", "en/join/")]
 
