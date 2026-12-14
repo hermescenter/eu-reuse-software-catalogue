@@ -268,7 +268,7 @@ def eu_oss_view(en: dict, avail: list[str], modified: str) -> list[dict]:
             '<a href="#sync">Sync loss</a> · <a href="#stale">Frozen and stale</a> · <a href="#fields">Lost fields</a> · <a href="#premarket">Pre-market</a> · <a href="#targets">Targets</a> · <a href="#browse">Every software</a> · <a href="#downloads">Downloads</a></nav>'
             '<section id="status"><h2>Status of every software record</h2>'
             f'<p><b>Covered</b>: {e(ss.get("definitions", {}).get("covered", ""))}. <b>Indirect</b>: {e(ss.get("definitions", {}).get("indirect", ""))}. <b>Missing</b>: not in the EU OSS Catalogue; the reason is the first blocker on the path provider list → supported forge → publiccode.yml → validation → catalogue.</p>'
-            + stacked([(f"All {ntot:,} software records", ss.get("by_status", {})), (f"Active software in a curated catalogue ({sum(ca.values()):,})", ca)], "EU OSS status of software records")
+            + stacked([("All records", ss.get("by_status", {})), ("Active, curated", ca)], "EU OSS status of software records")
             + '<p class="small">Curated catalogues select products (SILL, Comptoir du Libre, Developers Italia, OpenCatalogi, offentligkod.se, OS2, DPG registry); forges and repository dumps (code.gouv.fr, openCoDE, code.europa.eu, NL OSS register) list every repository, so their low shares are expected.</p></section>'
             '<section id="country"><h2>Per country</h2><div class="grid2">'
             f'<div class="card"><h3>All software records</h3><p class="small">Countries with at least 25 records or any record in the EU catalogue; sorted by share in the EU OSS Catalogue. Click a country to filter the list.</p>'

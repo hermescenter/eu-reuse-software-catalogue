@@ -29,3 +29,11 @@
 {"stage": "access-index", "start": "2026-12-14T07:39:42Z", "seconds": 0.2, "exit": 0, "commit": "c5b5364"}
 {"stage": "queue", "start": "2026-12-14T07:39:42Z", "seconds": 0.1, "exit": 0, "commit": "c5b5364"}
 {"stage": "site", "start": "2026-12-14T07:40:02Z", "seconds": 19.9, "exit": 0, "commit": "c5b5364"}
+{"stage": "legal-validate", "start": "2026-12-14T08:16:39Z", "seconds": 0.0, "exit": 0, "commit": "08a4390"}
+{"stage": "i18n-validate", "start": "2026-12-14T08:16:39Z", "seconds": 0.1, "exit": 0, "commit": "08a4390"}
+{"stage": "catalogue-audit", "start": "2026-12-14T08:16:42Z", "seconds": 2.9, "exit": 0, "commit": "08a4390"}
+{"stage": "eu-oss-coverage", "start": "2026-12-14T08:16:45Z", "seconds": 2.8, "exit": 0, "commit": "08a4390"}
+{"stage": "eu-oss-premarket", "start": "2026-12-14T08:16:48Z", "seconds": 3.8, "exit": 0, "commit": "08a4390"}
+{"stage": "access-index", "start": "2026-12-14T08:16:49Z", "seconds": 0.2, "exit": 0, "commit": "08a4390"}
+{"stage": "queue", "start": "2026-12-14T08:16:49Z", "seconds": 0.1, "exit": 0, "commit": "08a4390"}
+{"stage": "site", "start": "2026-12-14T08:17:12Z", "seconds": 23.3, "exit": 0, "commit": "08a4390"}

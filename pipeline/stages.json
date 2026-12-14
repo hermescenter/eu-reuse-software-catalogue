@@ -314,6 +314,7 @@
       ],
       "writes": [
         "mapping/eu-oss/coverage.json",
+        "mapping/eu-oss/software-status.jsonl",
         "mapping/eu-oss/GAPS.md"
       ],
       "network": false,
@@ -392,7 +393,8 @@
         "_site/**"
       ],
       "network": false,
-      "kind": "publish"
+      "kind": "publish",
+      "note": "also /en/eu-oss/ and /en/eu-oss/plan/ (scripts/eu_oss.py) from mapping/eu-oss/{coverage.json,software-status.jsonl,premarket-*.json,targets.json} and docs/EU-OSS-IMPROVEMENT-PLAN.md"
     }
   ],
   "default_offline": [

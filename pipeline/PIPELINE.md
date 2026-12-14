@@ -11,7 +11,8 @@ sources ──►├─ catalogues ─► software-harvest ─► software-match
                          access-probe (multi-route retries) ─────────────────────┘
 software harvest + repo-health + access checks ─► catalogue-audit-probe (light checks) ─► catalogue-audit
         ─► mapping/catalogue-audit/audit.json, outreach/catalogue-recommendations/ ─► site (/catalogue-health)
-EU OSS Catalogue provider lists (eu-oss-sources) + software harvest + audit ─► eu-oss-coverage ─► mapping/eu-oss/coverage.json, GAPS.md ─► site (/catalogue-health#eu-oss)
+EU OSS Catalogue provider lists (eu-oss-sources) + software harvest + audit ─► eu-oss-coverage ─► mapping/eu-oss/coverage.json, software-status.jsonl, GAPS.md ─► site (/eu-oss, /catalogue-health#eu-oss)
+mapping/eu-oss/targets.json + docs/EU-OSS-IMPROVEMENT-PLAN.md ─► site (/eu-oss/plan, /eu-oss#targets: plan metrics recomputed on every build)
 software listings (+ Developers Italia publiccode.yml cache) ─► eu-oss-premarket ─► mapping/eu-oss/premarket-coverage.json, PREMARKET-CAPABILITIES.md
 ```
 
@@ -41,7 +42,7 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | Stage | Re-runnable today | Note |
 |---|---|---|
 | legal-validate, i18n-validate, catalogue-audit, access-index, queue, site | yes | offline |
-| eu-oss-coverage, eu-oss-premarket | yes | offline; `mapping/eu-oss/` (how the EU OSS Catalogue works, federation, coverage/gaps, pre-market capabilities) |
+| eu-oss-coverage, eu-oss-premarket | yes | offline; `mapping/eu-oss/` (how the EU OSS Catalogue works, federation, coverage/gaps, per-software status and reason in `software-status.jsonl`, pre-market capabilities); rendered at `/en/eu-oss/` by `scripts/eu_oss.py`, improvement-plan targets in `targets.json` |
 | eu-oss-sources | yes | network, light: reads the EU OSS providers' own source lists and checks publiccode.yml in repositories missing from the catalogue; never touches the rate-limited EU OSS site |
 | catalogue-audit-probe | yes | network, light (minutes): robots.txt, sitemap, API headers, contact pages, publiccode.yml per GitHub organisation; see `mapping/catalogue-audit/README.md` |
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |

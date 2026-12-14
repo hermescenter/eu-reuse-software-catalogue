@@ -1847,8 +1847,8 @@
     "repos_checked": 2305,
     "repo_scope": {
      "ok": 2285,
-     "blocked_everywhere": 7,
-     "auth-required": 13
+     "auth-required": 13,
+     "blocked_everywhere": 7
     },
     "repos_archived": 0,
     "repo_ok_pct": 99.1,
@@ -4113,9 +4113,9 @@
     "repos_distinct": 257,
     "repos_checked": 255,
     "repo_scope": {
+     "ok": 171,
      "blocked_everywhere": 37,
      "gone": 43,
-     "ok": 171,
      "auth-required": 4
     },
     "repos_archived": 3,
@@ -5368,8 +5368,32 @@
     {
      "criterion": "bot_access",
      "score": null,
-     "text": "Open access failure on interoperable-europe.ec.europa.eu: HTTP 429 'Sorry' WAF page for plain HTTP clients (datacenter and residential); pages readable only with headless Chrome; no JSON/RSS endpoint found (scope not_rechecked).",
+     "text": "Open access failure on interoperable-europe.ec.europa.eu: HTTP 429 (WAF 'Sorry' page) from the project server on 2026-12-14; read instead through a third-party fetch service the same day (scope not_rechecked).",
+     "url": "https://interoperable-europe.ec.europa.eu/interoperable-europe/news/eu-open-source-solutions-catalogue-now-live",
+     "date": "2026-12-14",
+     "source": "mapping/data/access-failures.jsonl"
+    },
+    {
+     "criterion": "bot_access",
+     "score": null,
+     "text": "Open access failure on interoperable-europe.ec.europa.eu: HTTP 429 (WAF 'Sorry' page) from the project server on 2026-12-14; read instead through a third-party fetch service the same day (scope not_rechecked).",
+     "url": "https://interoperable-europe.ec.europa.eu/collection/guidelines-sharing-interoperability-solutions/pathway-6",
+     "date": "2026-12-14",
+     "source": "mapping/data/access-failures.jsonl"
+    },
+    {
+     "criterion": "bot_access",
+     "score": null,
+     "text": "Open access failure on interoperable-europe.ec.europa.eu: HTTP 429 WAF page (2026-12-13, harvest notes); no machine-readable export of the catalogue found; HTTP 429 'Sorry' WAF page for plain HTTP clients (datacenter and residential); pages readable only wit (scope not_rechecked).",
      "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/feed.xml",
+     "date": "2026-12-14",
+     "source": "mapping/data/access-failures.jsonl"
+    },
+    {
+     "criterion": "bot_access",
+     "score": null,
+     "text": "Open access failure on interoperable-europe.ec.europa.eu: not tried: Joinup config enables a GET REST resource for nodes in RDF formats (rest.resource.entity.node, cookie auth); anonymous access for oss_solution nodes unverified, and the host rate-limits (scope not_rechecked).",
+     "url": "https://interoperable-europe.ec.europa.eu/node/{nid}?_format=jsonld",
      "date": "2026-12-14",
      "source": "mapping/data/access-failures.jsonl"
     }
@@ -6220,10 +6244,10 @@
     "repos_checked": 17846,
     "repo_scope": {
      "ok": 16044,
-     "blocked_everywhere": 284,
      "auth-required": 1028,
-     "datacenter_blocked": 35,
      "gone": 455,
+     "blocked_everywhere": 284,
+     "datacenter_blocked": 35,
      "unknown": 1
     },
     "repos_archived": 505,
@@ -7232,10 +7256,10 @@
     "repos_distinct": 556,
     "repos_checked": 553,
     "repo_scope": {
-     "gone": 53,
-     "ok": 431,
      "auth-required": 13,
-     "blocked_everywhere": 56
+     "ok": 431,
+     "blocked_everywhere": 56,
+     "gone": 53
     },
     "repos_archived": 11,
     "repo_ok_pct": 77.9,
@@ -9713,8 +9737,8 @@
     "repos_checked": 644,
     "repo_scope": {
      "ok": 621,
-     "blocked_everywhere": 14,
-     "auth-required": 9
+     "auth-required": 9,
+     "blocked_everywhere": 14
     },
     "repos_archived": 7,
     "repo_ok_pct": 96.4,
