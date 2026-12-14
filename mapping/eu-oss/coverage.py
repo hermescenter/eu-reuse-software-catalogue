@@ -144,7 +144,7 @@ def main():
             software_active=len(live), in_eu_oss_active=len(live & eu_sw), share_active_pct=pct(len(live & eu_sw), len(live)),
             federation=fstat, providers=[p["label"] for p in provs],
             publiccode_software=len(pcs) if pcl else None, publiccode_in_eu_oss=len(pcs & eu_sw) if pcl else None,
-            reached_via=dict(via.most_common()),
+            reached_via=dict(sorted(via.items(), key=lambda kv: (-kv[1], kv[0]))),
         ))
 
     # ---------------- per country
@@ -339,7 +339,7 @@ def main():
                    development_status_obsolete=len(obsolete), still_listed_but_inactive_in_developers_italia=di_inactive,
                    stale_or_error_diffs_with_other_listings=dict(stale_diffs.most_common()), version_diffs_examples=behind,
                    latest_release_age=dict(rel_age)),
-        metadata_loss=dict(pairs_compared=dict(pairs), fields=loss_rows,
+        metadata_loss=dict(pairs_compared=dict(sorted(pairs.items(), key=lambda kv: (-kv[1], kv[0]))), fields=loss_rows,
                            source_description_languages=dict(sorted(desc_langs_src.items())),
                            structural=dict(mapped=PUBLICCODE_FIELDS_MAPPED, not_mapped=PUBLICCODE_FIELDS_NOT_MAPPED, evidence=MODULE_FIELDS, consulted="2026-12-14")),
         languages=dict(available_languages_count=dict(sorted(lang_n.items())), top_languages=dict(lang_v.most_common(25)),

@@ -72,7 +72,7 @@ A solution is a Drupal node of type `oss_solution` with fields prefixed `oss_`. 
 | `/eu-oss-catalogue/feed.xml`, `/jsonapi` | 429 / 404 | `mapping/software/unreadable.json` (2026-12-13) |
 | Bulk export, change feed, SPARQL, OAI-PMH, DCAT/ADMS-AP | **none found** for EU OSS solutions | module routes are admin-only (`MOD/eu_oss_catalogue.routing.yml`) |
 
-The catalogue therefore **consumes** public APIs but **offers none**. Our [catalogue audit](../catalogue-audit/README.md) scores it 44/100, mainly for this reason.
+The catalogue therefore **consumes** public APIs but **offers none**. Our [catalogue audit](../catalogue-audit/README.md) scores it 41/100 (audit of 2026-12-14 on the complete harvest; 44 on the partial one), mainly for this reason.
 
 ## 6. Federation and synchronisation (issue #4)
 

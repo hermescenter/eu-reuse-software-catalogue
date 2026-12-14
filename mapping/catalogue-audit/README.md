@@ -1,6 +1,6 @@
 # Catalogue audit: how easy is each software catalogue to crawl and keep up to date?
 
-Generated 2026-12-13 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-13.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
+Generated 2026-12-14 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-13.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
 
 Scores describe how **reusable by machines** a catalogue is today, as we measured it: they are not a ranking of the catalogues' value, nor of the software they list. A low score often reflects a choice that made sense locally (e.g. a small curated list on a web page). Every score has dated evidence; corrections are welcome (issues or pull requests).
 
@@ -37,7 +37,7 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 
 ## Results
 
-**56 catalogues/sources audited** ([('forge-org', 33), ('forge', 12), ('catalogue', 7), ('registry', 2), ('aggregator', 2)] by kind). Score distribution: median 50, min 36, max 80; bands: good 4, fair 36, needs work 16.
+**56 catalogues/sources audited** ([('forge-org', 33), ('forge', 12), ('catalogue', 7), ('registry', 2), ('aggregator', 2)] by kind). Score distribution: median 50, min 36, max 80; bands: good 4, fair 35, needs work 17.
 
 | Catalogue | Maintainer | Country | Kind | Listings | Score | Top recommendation |
 |---|---|---|---|---:|---:|---|
@@ -51,14 +51,14 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `nl-code-overheid` code.overheid.nl | Dutch government (Ministry of the Interior and Kingdom Relations) | NL | forge | 248 | 68 | Add a change feed or an updated-since filter (medium) |
 | `fr-adullact-forge` Forge ADULLACT (gitlab.adullact.net) | ADULLACT | FR | forge | 390 | 67 | Add a recognised LICENSE file to every repository (high) |
 | `it-bz-fuss-gitlab` FUSS GitLab (Provincia autonoma di Bolzano) | Autonomous Province of Bolzano (FUSS project) | IT | forge | 46 | 67 | Add a recognised LICENSE file to every repository (high) |
-| `fr-sill` SILL - Socle interministériel de logiciels libres | DINUM (Pôle Open Source et Communs Numériques) | FR | catalogue | 672 | 65 | Add a change feed or an updated-since filter (medium) |
 | `de-muenchen-opensource` it-at-m on GitHub | City of Munich - it@M / OSPO | DE | forge-org | 228 | 64 | Add publiccode.yml to reusable repositories (medium) |
 | `it-consiglio-puglia-gitlab` Consiglio Regionale della Puglia GitLab | Consiglio regionale della Puglia | IT | forge | 0 | 64 | Check repository links and fix dead or private ones (high) |
 | `it-italia-software` italia-software on GitHub | Dipartimento per la trasformazione digitale (Developers Italia) | IT | forge-org | 13 | 64 | Add a recognised LICENSE file to every repository (high) |
 | `it-salerno-riuso` Comune di Salerno - riuso GitLab | Comune di Salerno | IT | forge | 0 | 64 | Check repository links and fix dead or private ones (high) |
 | `nl-design-system` nl-design-system on GitHub | NL Design System (BZK-funded community) | NL | forge-org | 50 | 64 | Add publiccode.yml to reusable repositories (medium) |
+| `fr-sill` SILL - Socle interministériel de logiciels libres | DINUM (Pôle Open Source et Communs Numériques) | FR | catalogue | 672 | 62 | Check repository links and fix dead or private ones (high) |
+| `de-opencode-softwareverzeichnis` openCoDE Softwareverzeichnis | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder | DE | catalogue | 442 | 61 | Offer a documented, keyless read-only API (high) |
 | `fr-code-gouv` code.gouv.fr - public-sector source code repositories | DINUM (Pôle Open Source et Communs Numériques) | FR | aggregator | 17,851 | 59 | Expose a standard metadata format (high) |
-| `de-opencode-softwareverzeichnis` openCoDE Softwareverzeichnis | ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder | DE | catalogue | 442 | 58 | Offer a documented, keyless read-only API (high) |
 | `bg-egov` governmentbg on GitHub | Ministry of e-Government (BG) | BG | forge-org | 200 | 57 | Add publiccode.yml to reusable repositories (high) |
 | `ch-swiss` swiss on GitHub | Swiss Federal Chancellery | CH | forge-org | 59 | 57 | Add publiccode.yml to reusable repositories (medium) |
 | `cy-gov-cy` gov-cy on GitHub | Deputy Ministry of Research, Innovation and Digital Policy (DSF) | CY | forge-org | 31 | 57 | Add publiccode.yml to reusable repositories (medium) |
@@ -76,14 +76,13 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `it-italia-github` italia on GitHub | Dipartimento per la trasformazione digitale / AgID (Developers Italia) | IT | forge-org | 442 | 50 | Add publiccode.yml to reusable repositories (medium) |
 | `mt-govmt-mita` GOVMT-MITA on GitHub | Malta Information Technology Agency (MITA) | MT | forge-org | 8 | 50 | Add publiccode.yml to reusable repositories (high) |
 | `nl-open-webconcept` OpenWebconcept on GitHub | Open Webconcept (municipal community) | NL | forge-org | 60 | 50 | Add publiccode.yml to reusable repositories (high) |
-| `nl-opencatalogi` OpenCatalogi | OpenCatalogi (Gemeente Rotterdam and participating municipalities; built by Conduction) | NL | aggregator | 1,611 | 50 | Publish a complete bulk export (high) |
 | `pt-azores` GovernoRegionalAcores on GitHub | Governo Regional dos Açores | PT | forge-org | 12 | 50 | Add publiccode.yml to reusable repositories (high) |
 | `pt-dgt` dgterritorio on GitHub | Direção-Geral do Território | PT | forge-org | 23 | 50 | Add publiccode.yml to reusable repositories (high) |
 | `pt-fccn` fccn on GitHub | FCCN - digital services of FCT | PT | forge-org | 125 | 50 | Add publiccode.yml to reusable repositories (high) |
 | `se-helsingborg` helsingborg-stad on GitHub | City of Helsingborg | SE | forge-org | 382 | 50 | Add publiccode.yml to reusable repositories (high) |
 | `dk-os2` OS2 product portfolio (OS2 IT-løsninger) | OS2 - Offentligt digitaliseringsfællesskab | DK | catalogue | 36 | 47 | Offer a documented, keyless read-only API (high) |
 | `fr-comptoir` Comptoir du Libre | ADULLACT | FR | catalogue | 816 | 47 | Expose a standard metadata format (high) |
-| `eu-oss-catalogue` EU Open Source Solutions Catalogue | European Commission (DG DIGIT, Interoperable Europe / OSOR) | EU | catalogue | 181 | 44 | Let identified, polite crawlers through (high) |
+| `nl-opencatalogi` OpenCatalogi | OpenCatalogi (Gemeente Rotterdam and participating municipalities; built by Conduction) | NL | aggregator | 1,611 | 47 | Publish a complete bulk export (high) |
 | `se-offentligkod` offentligkod.se | NOSAD network (Swedish public-sector open-source community) | SE | catalogue | 166 | 44 | Expose a standard metadata format (high) |
 | `be-belgif` belgif on GitHub | FPS BOSA (Belgian Interoperability Framework) | BE | forge-org | 41 | 43 | Add publiccode.yml to reusable repositories (high) |
 | `es-ctt-github` ctt-gob-es on GitHub | Secretaría General de Administración Digital (CTT) | ES | forge-org | 46 | 43 | Add publiccode.yml to reusable repositories (high) |
@@ -91,6 +90,7 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `pt-tml` tmlmobilidade on GitHub | Transportes Metropolitanos de Lisboa | PT | forge-org | 10 | 43 | Add publiccode.yml to reusable repositories (high) |
 | `sk-slovak-egov` slovak-egov on GitHub | Ministry of Investments, Regional Development and Informatisation (MIRRI) | SK | forge-org | 28 | 43 | Add publiccode.yml to reusable repositories (high) |
 | `uk-gchq` gchq on GitHub | GCHQ | GB | forge-org | 72 | 43 | Add publiccode.yml to reusable repositories (high) |
+| `eu-oss-catalogue` EU Open Source Solutions Catalogue | European Commission (DG DIGIT, Interoperable Europe / OSOR) | EU | catalogue | 1,286 | 41 | Let identified, polite crawlers through (high) |
 | `bg-git-egov` Хранилище за изходен код (git.egov.bg, GitLab) | Ministry of e-Government (BG) / IAIEU | BG | forge | 0 | 40 | Let identified, polite crawlers through (high) |
 | `dk-digst-github` digst on GitHub | Danish Agency for Digital Government (Digitaliseringsstyrelsen) | DK | forge-org | 46 | 36 | Add publiccode.yml to reusable repositories (high) |
 | `gr-eellak` eellak on GitHub | GFOSS - Open Technologies Alliance (EELLAK) | GR | forge-org | 216 | 36 | Add publiccode.yml to reusable repositories (high) |
@@ -111,10 +111,10 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | Maintainer organisation | 53 | 35 | 14 | 4 | 18 | 0 |
 | Shared category vocabulary | 53 | 5 | 3 | 45 | 15 | 0 |
 | Rate limits | 23 | 9 | 13 | 1 | 14 | 1 |
-| Incremental updates | 23 | 10 | 11 | 2 | 13 | 0 |
+| Incremental updates | 23 | 10 | 10 | 3 | 13 | 0 |
 | Open licence of the metadata | 11 | 0 | 3 | 8 | 11 | 0 |
 | Multilingual metadata | 10 | 0 | 1 | 9 | 10 | 0 |
-| Repository URLs | 55 | 46 | 3 | 6 | 9 | 6 |
+| Repository URLs | 55 | 46 | 2 | 7 | 9 | 7 |
 | Machine-readable API | 23 | 17 | 2 | 4 | 6 | 4 |
 | Bot / WAF access | 23 | 20 | 1 | 2 | 3 | 2 |
 | Stable identifiers | 20 | 17 | 3 | 0 | 3 | 0 |

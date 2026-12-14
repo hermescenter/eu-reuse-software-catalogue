@@ -278,6 +278,69 @@
       "status": "ok"
     },
     {
+      "id": "eu-oss-sources",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/eu-oss/fetch_sources.py"
+      ],
+      "reads": [
+        "mapping/software/listings-eu-oss-catalogue-*.jsonl",
+        "network: provider endpoints of the EU OSS Catalogue (not the EU OSS site)"
+      ],
+      "writes": [
+        "mapping/eu-oss/sources-<date>.json",
+        "mapping/eu-oss/unreadable.json"
+      ],
+      "network": true,
+      "kind": "harvest",
+      "status": "ok (minutes; >= 6 s per host)"
+    },
+    {
+      "id": "eu-oss-coverage",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/eu-oss/coverage.py"
+      ],
+      "reads": [
+        "mapping/software/listings-*.jsonl",
+        "mapping/software/software.jsonl",
+        "mapping/software/diffs.jsonl",
+        "mapping/software/repo-health.jsonl",
+        "mapping/eu-oss/federation.json",
+        "mapping/eu-oss/sources-*.json",
+        "mapping/catalogue-audit/audit.json"
+      ],
+      "writes": [
+        "mapping/eu-oss/coverage.json",
+        "mapping/eu-oss/GAPS.md"
+      ],
+      "network": false,
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
+      "id": "eu-oss-premarket",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/eu-oss/premarket.py"
+      ],
+      "reads": [
+        "mapping/eu-oss/premarket-schema.json",
+        "mapping/software/listings-*.jsonl",
+        "mapping/software/raw/developers-italia/software.json (optional cache)"
+      ],
+      "writes": [
+        "mapping/eu-oss/premarket-coverage.json",
+        "mapping/eu-oss/PREMARKET-CAPABILITIES.md (generated table between markers)"
+      ],
+      "network": false,
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
       "id": "access-index",
       "track": "X",
       "cmd": [
@@ -338,6 +401,8 @@
     "access-index",
     "queue",
     "catalogue-audit",
+    "eu-oss-coverage",
+    "eu-oss-premarket",
     "site"
   ]
 }

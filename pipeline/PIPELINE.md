@@ -11,6 +11,8 @@ sources ──►├─ catalogues ─► software-harvest ─► software-match
                          access-probe (multi-route retries) ─────────────────────┘
 software harvest + repo-health + access checks ─► catalogue-audit-probe (light checks) ─► catalogue-audit
         ─► mapping/catalogue-audit/audit.json, outreach/catalogue-recommendations/ ─► site (/catalogue-health)
+EU OSS Catalogue provider lists (eu-oss-sources) + software harvest + audit ─► eu-oss-coverage ─► mapping/eu-oss/coverage.json, GAPS.md ─► site (/catalogue-health#eu-oss)
+software listings (+ Developers Italia publiccode.yml cache) ─► eu-oss-premarket ─► mapping/eu-oss/premarket-coverage.json, PREMARKET-CAPABILITIES.md
 ```
 
 ## Run it
@@ -34,11 +36,13 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 6. **No personal data** in public outputs (organisation level only); private data lives outside the repo.
 7. **Document as you go.** If you add or change a stage: update `stages.json`, this file, the track spec in `research/tracks/`, and `AGENTS.md` if agents must work differently. A pull request that changes behaviour without updating the methodology is incomplete.
 
-## Status of stages (2026-12-13)
+## Status of stages (2026-12-14)
 
 | Stage | Re-runnable today | Note |
 |---|---|---|
 | legal-validate, i18n-validate, catalogue-audit, access-index, queue, site | yes | offline |
+| eu-oss-coverage, eu-oss-premarket | yes | offline; `mapping/eu-oss/` (how the EU OSS Catalogue works, federation, coverage/gaps, pre-market capabilities) |
+| eu-oss-sources | yes | network, light: reads the EU OSS providers' own source lists and checks publiccode.yml in repositories missing from the catalogue; never touches the rate-limited EU OSS site |
 | catalogue-audit-probe | yes | network, light (minutes): robots.txt, sitemap, API headers, contact pages, publiccode.yml per GitHub organisation; see `mapping/catalogue-audit/README.md` |
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
 | software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
