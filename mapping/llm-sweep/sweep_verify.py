@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 D = os.path.join(ROOT, "mapping", "data")
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 TODAY = time.strftime("%Y-%m-%d")
-known = json.load(open("known_by_cc.json"))
+known = json.load(open(os.path.join(ROOT, "mapping", "llm-sweep", "known_by_cc.json")))
 def norm(s): return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower())
 def parse(raw):
     s = re.sub(r"```(?:json)?", "", raw)

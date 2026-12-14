@@ -3,3 +3,4 @@ __pycache__/
 pubblicazione/
 pipeline/snapshot.log
 .registro-cache/
+mapping/llm-sweep/sweep_verify_cache.json

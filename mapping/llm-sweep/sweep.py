@@ -107,7 +107,7 @@ def prompt_for(cc, known):
 if __name__ == "__main__":
     import signal; signal.signal(signal.SIGTERM, lambda *a: sys.exit(1))
     llms = sys.argv[1].split(","); ccs = sys.argv[2].split(",")
-    known = json.load(open("known_by_cc.json"))
+    known = json.load(open(os.path.join(ROOT, "mapping", "llm-sweep", "known_by_cc.json")))
     for llm in llms:
         ch = Chat(llm)
         try:

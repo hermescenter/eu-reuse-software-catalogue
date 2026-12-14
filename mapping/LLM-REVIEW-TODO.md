@@ -19,27 +19,27 @@ One identical prompt per jurisdiction (27 states + EU) listing what we already k
 
 | LLM | Jurisdictions answered | Proposed URLs | Verified (reachable + name match) | New verified | Dead (404/no DNS) | Dead rate |
 |---|---|---|---|---|---|---|
-| chatgpt | 28/28 | 552 | 442 | 169 | 33 | 0.060 |
+| chatgpt | 28/28 | 552 | 441 | 168 | 33 | 0.060 |
 | gemini | 28/28 | 544 | 434 | 163 | 25 | 0.046 |
-| grok | 15/28 | 242 | 203 | 55 | 9 | 0.037 |
-| qwen | 10/28 | 295 | 230 | 182 | 40 | 0.136 |
+| grok | 15/28 | 242 | 204 | 56 | 9 | 0.037 |
+| qwen | 28/28 | 836 | 585 | 442 | 143 | 0.171 |
 | deepseek | 20/28 | 203 | 125 | 57 | 33 | 0.163 |
 
-Totals after the 2026-12-14 re-runs: 1,681 candidates (was 1,145), 1,293 verified (was 917), 590 verified and not already known (was 428); 134 URLs proposed by more than one LLM (was 60).
+Totals after the 2026-12-14 re-runs: 2,171 candidates (was 1,145), 1,604 verified (was 917), 837 verified and not already known (was 428); 171 URLs proposed by more than one LLM (was 60). Qwen completed the 18 missing jurisdictions on 2026-12-14 (5 minutes between jurisdictions; RO re-run once after an empty answer); its dead rate (17%) is the highest, so its leads need the most review.
 
 **Not usable in this run (owner action needed):**
 
 - chatgpt: logged out mid-run on 2026-12-12 after 7 jurisdictions; after the owner's re-login the remaining 21 ran on 2026-12-14 (CZ and IE first stopped after '[' and were re-run successfully)
 - grok: free-tier limit reached after 15 jurisdictions; resume when the quota resets
 - zai (GLM): agent mode answered IT with research notes, no JSON; then 'concurrent conversation limit' and 'daily usage quota exhausted'
-- qwen: works but slow (5-25 min per answer with thinking); stopped after 10 jurisdictions to close the run
+- qwen: works but slow (5-25 min per answer with thinking); stopped after 10 jurisdictions on 2026-12-12, the other 18 completed on 2026-12-14 (eu-reuse #19)
 - deepseek: after the owner's re-login 20/28 ran on 2026-12-14 (AT–MT); logged out again mid-run (sign-in page asking for account e-mail verification); NL PL PT RO SE SI SK EU still missing, owner action needed **Update 2026-12-14 (eu-reuse #19): the DeepSeek web account is SUSPENDED until 2026-12-21 09:53 for 'violation of user policies' (automated use of the web UI). Do not automate the DeepSeek web UI again; run the 8 missing jurisdictions through the official API (or an API provider) when a key is available.** Remaining logouts before that were also caused by split routing (chat via home, risk-control service fengkongcloud.com via datacenter), fixed in the shared Chrome PAC.
 - mistral: Le Chat redirects to 'Vibe Work' agent mode; no answer captured in 45 s
 - kimi: prompt not sent (editor does not accept Enter/insertText)
 - perplexity: login wall
 - copilot: login wall (Microsoft account)
 
-**Jurisdictions still to run per LLM:** chatgpt: none; gemini: none; deepseek: NL PL PT RO SE SI SK EU; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: DK FI EE LV LT IE CZ SK HU SI HR RO BG GR CY MT LU EU
+**Jurisdictions still to run per LLM:** chatgpt: none; gemini: none; deepseek: NL PL PT RO SE SI SK EU; grok: IE CZ SK HU SI HR RO BG GR CY MT LU EU; qwen: none
 
 Verification is automatic (HTTP from datacenter, then residential; GitHub API for forge orgs; name match against page title/text). `verified` candidates still need human review before entering `deep-*.jsonl`.
 
@@ -49,6 +49,8 @@ Verification is automatic (HTTP from datacenter, then residential; GitHub API fo
 | Model | Done | Failed / still pending | Reason |
 |---|---|---|---|
 | chatgpt | 21/21 | none | |
-| deepseek | 20/28 | NL PL PT RO SE SI SK EU | logged out mid-run (sign-in requires e-mail verification): owner must log in again |
+| deepseek | 20/28 | NL PL PT RO SE SI SK EU | web account suspended until 2026-12-21 (automated use): status `blocked`, only via the official API |
+| qwen | 18/18 | none | RO empty answer once, re-run ok |
+| grok | 0/13 | IE CZ SK HU SI HR RO BG GR CY MT LU EU | free-tier quota; run when it resets (5 min between jurisdictions) |
 
 Re-run: `python3 mapping/llm-sweep/sweep_verify.py` then `python3 pipeline/run.py` (done on 2026-12-14 for the runs above).

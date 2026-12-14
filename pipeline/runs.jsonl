@@ -83,3 +83,15 @@
 {"stage": "access-index", "start": "2026-12-14T10:08:13Z", "seconds": 0.3, "exit": 0, "commit": "cdea127"}
 {"stage": "queue", "start": "2026-12-14T10:08:13Z", "seconds": 0.1, "exit": 0, "commit": "cdea127"}
 {"stage": "site", "start": "2026-12-14T10:08:37Z", "seconds": 23.9, "exit": 0, "commit": "cdea127"}
+{"stage": "catalogue-audit", "start": "2026-12-14T13:44:27Z", "seconds": 7.9, "exit": 0, "commit": "d9db801"}
+{"stage": "eu-oss-coverage", "start": "2026-12-14T13:44:33Z", "seconds": 6.9, "exit": 0, "commit": "d9db801"}
+{"stage": "eu-oss-premarket", "start": "2026-12-14T13:44:45Z", "seconds": 11.2, "exit": 0, "commit": "d9db801"}
+{"stage": "access-index", "start": "2026-12-14T13:44:45Z", "seconds": 0.5, "exit": 0, "commit": "d9db801"}
+{"stage": "queue", "start": "2026-12-14T13:44:45Z", "seconds": 0.2, "exit": 0, "commit": "d9db801"}
+{"stage": "site", "start": "2026-12-14T13:45:20Z", "seconds": 34.8, "exit": 0, "commit": "d9db801"}
+{"stage": "catalogue-audit", "start": "2026-12-14T13:45:29Z", "seconds": 3.4, "exit": 0, "commit": "d9db801"}
+{"stage": "eu-oss-coverage", "start": "2026-12-14T13:45:34Z", "seconds": 5.1, "exit": 0, "commit": "d9db801"}
+{"stage": "eu-oss-premarket", "start": "2026-12-14T13:45:39Z", "seconds": 4.7, "exit": 0, "commit": "d9db801"}
+{"stage": "access-index", "start": "2026-12-14T13:45:39Z", "seconds": 0.3, "exit": 0, "commit": "d9db801"}
+{"stage": "queue", "start": "2026-12-14T13:45:39Z", "seconds": 0.1, "exit": 0, "commit": "d9db801"}
+{"stage": "site", "start": "2026-12-14T13:46:12Z", "seconds": 32.9, "exit": 0, "commit": "d9db801"}

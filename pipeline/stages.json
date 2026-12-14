@@ -343,7 +343,7 @@
         "legal/sync.py"
       ],
       "reads": [
-        "network: https://hermescenter.github.io/opensource1st/api/countries.json and /api/countries/<cc>.json"
+        "network: https://opensource1st.eu/api/countries.json and /api/countries/<cc>.json"
       ],
       "writes": [
         "legal/countries.json"
