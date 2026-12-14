@@ -42,6 +42,44 @@ def dig(obj, keys):
     return obj
 
 
+def raw_publiccode_url(key):
+    """Same raw-file URLs as the EU OSS conf CI (.gitlab-ci.yml): HEAD/publiccode.yml on GitHub, GitLab, Codeberg."""
+    host, _, path = key.partition("/")
+    if host == "github.com" and path.count("/") == 1:
+        return f"https://raw.githubusercontent.com/{path}/HEAD/publiccode.yml"
+    if "gitlab" in host or host in ("code.europa.eu",):
+        return f"https://{key}/-/raw/HEAD/publiccode.yml"
+    if host == "codeberg.org" and path.count("/") == 1:
+        return f"https://{key}/raw/branch/HEAD/publiccode.yml"
+    return None
+
+
+def check_publiccode(out):
+    """For source-list URLs that the EU OSS Catalogue does not show, check whether the repository has a publiccode.yml."""
+    import glob
+    eu = sorted(glob.glob(os.path.join(ROOT, "mapping", "software", "listings-eu-oss-catalogue-*.jsonl")))
+    keys = set()
+    if eu:
+        with open(eu[-1], encoding="utf-8") as f:
+            keys = {json.loads(l).get("repo_key") for l in f if l.strip()}
+    for pid, s in out["sources"].items():
+        if pid == "developers_italia":
+            continue          # every record is a publiccode.yml by construction
+        for u in s["urls"]:
+            k = u.get("repo_key")
+            if not k or k in keys:
+                continue
+            raw = raw_publiccode_url(k)
+            if not raw:
+                u["publiccode_yml"] = "not checked (host/URL form)"; continue
+            st, body = fetch(raw, accept="text/plain", pace=2, retries=2)
+            u["publiccode_yml"] = "present" if st == 200 and b"publiccodeYmlVersion" in body[:4000] else ("absent" if st in (404, 401, 403) or st == 200 else f"HTTP {st}")
+            u["publiccode_checked"] = DATE
+            if st == 200 and b"publiccodeYmlVersion" in body[:4000]:
+                m = [ln for ln in body.decode("utf-8", "replace").splitlines() if ln.startswith("publiccodeYmlVersion")]
+                u["publiccode_version"] = m[0].split(":", 1)[1].strip().strip("'\"") if m else None
+
+
 def main():
     out = {"generated": DATE, "method": "read the provider endpoints configured in the EU OSS Catalogue module; >= 6 s per host",
            "module_source": MODULE, "sources": {}}
@@ -85,6 +123,7 @@ def main():
                                             "notes": [f"HTTP {st} without API key (key required; not requested)"]}
     if st != 200:
         unreadable.append({"url": NL, "reason": f"HTTP {st}: API key required", "wanted": "NL OSS register entries with publiccode.yml, as read by the EU OSS Catalogue", "country": "NL"})
+    check_publiccode(out)
     for pid in ("open_code", "code_europa_eu", "arte", "dmrid_dits", "ogcio", "city_of_ghent"):
         out["sources"][pid] = {"endpoints": [], "fetched": DATE, "n": None, "urls": [],
                                "notes": ["hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"]}

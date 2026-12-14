@@ -12,12 +12,12 @@
    "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue",
    "access": [
     "web",
-    "federation of national catalogues via public API"
+    "federation of national catalogues via public API (daily pull by the portal; no public export)"
    ],
    "lists": "Open-source solutions for public administrations, federated from Member State catalogues plus selected third-party solutions",
-   "count": "n/v",
-   "count_basis": "Count is rendered client-side; not retrievable without a browser",
-   "metadata": "ADMS-AP 2.01 (JSON-LD)",
+   "count": "1286",
+   "count_basis": "Server-rendered search facet total on 2026-12-12 and 1,286 solution pages harvested on 2026-12-13 (mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl)",
+   "metadata": "publiccode.yml (read from each source repository; validated with publiccode-validator-api); see mapping/eu-oss/HOW-IT-WORKS.md",
    "catalogue_licence": "n/v",
    "policy": "Interoperable Europe Act (Reg. (EU) 2024/903); EC open source strategy 2020-23",
    "status": "active",
@@ -290,7 +290,7 @@
    "lists": "Reusable solutions of the Spanish public administrations (all levels); federated with regional directories",
    "count": "n/v",
    "count_basis": "Listing pages are dynamic; count not retrievable",
-   "metadata": "Own schema; federated with EU OSS catalogue",
+   "metadata": "Own schema; not a provider of the EU OSS Catalogue on 2026-12-14 (mapping/eu-oss/federation.json)",
    "catalogue_licence": "n/v",
    "policy": "Ley 40/2015 Art. 157 (reuse of applications between administrations); ENI/ENS",
    "status": "active",

@@ -32,11 +32,16 @@
     },
     {
      "url": "https://github.com/etalab/decoupage-administratif",
-     "repo_key": "github.com/etalab/decoupage-administratif"
+     "repo_key": "github.com/etalab/decoupage-administratif",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0.2"
     },
     {
      "url": "https://github.com/mnfst/manifest",
-     "repo_key": "github.com/mnfst/manifest"
+     "repo_key": "github.com/mnfst/manifest",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/betagouv/django-magicauth",
@@ -64,11 +69,15 @@
     },
     {
      "url": "https://github.com/SocialGouv/archifiltre-docs",
-     "repo_key": "github.com/socialgouv/archifiltre-docs"
+     "repo_key": "github.com/socialgouv/archifiltre-docs",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/SocialGouv/dashlord",
-     "repo_key": "github.com/socialgouv/dashlord"
+     "repo_key": "github.com/socialgouv/dashlord",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/numerique-gouv/django-dsfr",
@@ -76,7 +85,10 @@
     },
     {
      "url": "https://github.com/demarches-simplifiees/demarches-simplifiees.fr",
-     "repo_key": "github.com/demarches-simplifiees/demarches-simplifiees.fr"
+     "repo_key": "github.com/demarches-simplifiees/demarches-simplifiees.fr",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0"
     },
     {
      "url": "https://github.com/ProgrammeVitam/vitam",
@@ -84,7 +96,10 @@
     },
     {
      "url": "https://github.com/numerique-gouv/sites-faciles",
-     "repo_key": "github.com/numerique-gouv/sites-faciles"
+     "repo_key": "github.com/numerique-gouv/sites-faciles",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0"
     },
     {
      "url": "https://github.com/GouvernementFR/dsfr",
@@ -122,7 +137,10 @@
     },
     {
      "url": "https://github.com/rmibelgium/wowbe",
-     "repo_key": "github.com/rmibelgium/wowbe"
+     "repo_key": "github.com/rmibelgium/wowbe",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0.5.0"
     },
     {
      "url": "https://github.com/comunica/comunica",
@@ -138,7 +156,8 @@
     },
     {
      "url": "https://orthanc.uclouvain.be/hg/orthanc/file/tip",
-     "repo_key": "orthanc.uclouvain.be/hg/orthanc/file/tip"
+     "repo_key": "orthanc.uclouvain.be/hg/orthanc/file/tip",
+     "publiccode_yml": "not checked (host/URL form)"
     }
    ],
    "notes": []
@@ -154,59 +173,84 @@
    "urls": [
     {
      "url": "https://github.com/omahoito",
-     "repo_key": "github.com/omahoito"
+     "repo_key": "github.com/omahoito",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/fmidev/smartmet-server",
-     "repo_key": "github.com/fmidev/smartmet-server"
+     "repo_key": "github.com/fmidev/smartmet-server",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "http://www.turku.fi/github",
-     "repo_key": "turku.fi/github"
+     "repo_key": "turku.fi/github",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/6aika/sixodp",
-     "repo_key": "github.com/6aika/sixodp"
+     "repo_key": "github.com/6aika/sixodp",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/NatLibFi/Skosmos",
-     "repo_key": "github.com/natlibfi/skosmos"
+     "repo_key": "github.com/natlibfi/skosmos",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/nlsfi/file-download-service",
-     "repo_key": "github.com/nlsfi/file-download-service"
+     "repo_key": "github.com/nlsfi/file-download-service",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/nls-oskari",
-     "repo_key": "github.com/nls-oskari"
+     "repo_key": "github.com/nls-oskari",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite",
-     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite"
+     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://gitlab.vismaconsulting.fi/public-ork/kansalaisaloite",
-     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kansalaisaloite"
+     "repo_key": "gitlab.vismaconsulting.fi/public-ork/kansalaisaloite",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/finnishnetsolutions/otakantaa",
-     "repo_key": "github.com/finnishnetsolutions/otakantaa"
+     "repo_key": "github.com/finnishnetsolutions/otakantaa",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/finnishtransportagency/digiroad2",
-     "repo_key": "github.com/finnishtransportagency/digiroad2"
+     "repo_key": "github.com/finnishtransportagency/digiroad2",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/tmfg/digitraffic",
-     "repo_key": "github.com/tmfg/digitraffic"
+     "repo_key": "github.com/tmfg/digitraffic",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/solita/livijuku",
-     "repo_key": "github.com/solita/livijuku"
+     "repo_key": "github.com/solita/livijuku",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/vrk-kpa/opendata",
-     "repo_key": "github.com/vrk-kpa/opendata"
+     "repo_key": "github.com/vrk-kpa/opendata",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/nordic-institute/X-Road",
@@ -214,231 +258,335 @@
     },
     {
      "url": "https://github.com/vrk-kpa/api-catalog",
-     "repo_key": "github.com/vrk-kpa/api-catalog"
+     "repo_key": "github.com/vrk-kpa/api-catalog",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/HSLdevcom/digitransit",
-     "repo_key": "github.com/hsldevcom/digitransit"
+     "repo_key": "github.com/hsldevcom/digitransit",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/vrk-kpa?utf8=%E2%9C%93&query=e-identification",
-     "repo_key": "github.com/vrk-kpa"
+     "repo_key": "github.com/vrk-kpa",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/City-of-Helsinki/servicemap-ui",
-     "repo_key": "github.com/city-of-helsinki/servicemap-ui"
+     "repo_key": "github.com/city-of-helsinki/servicemap-ui",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/finnishtransportagency/harja",
-     "repo_key": "github.com/finnishtransportagency/harja"
+     "repo_key": "github.com/finnishtransportagency/harja",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/suomenriistakeskus",
-     "repo_key": "github.com/suomenriistakeskus"
+     "repo_key": "github.com/suomenriistakeskus",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/vrk-kpa/ptv-releases",
-     "repo_key": "github.com/vrk-kpa/ptv-releases"
+     "repo_key": "github.com/vrk-kpa/ptv-releases",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Yleisradio/yle_tf",
-     "repo_key": "github.com/yleisradio/yle_tf"
+     "repo_key": "github.com/yleisradio/yle_tf",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Yleisradio/yle-api-template",
-     "repo_key": "github.com/yleisradio/yle-api-template"
+     "repo_key": "github.com/yleisradio/yle-api-template",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Yleisradio/yle-uutiset",
-     "repo_key": "github.com/yleisradio/yle-uutiset"
+     "repo_key": "github.com/yleisradio/yle-uutiset",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/NatLibFi/NDL-VuFind2",
-     "repo_key": "github.com/natlibfi/ndl-vufind2"
+     "repo_key": "github.com/natlibfi/ndl-vufind2",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/karolina-engine",
-     "repo_key": "github.com/karolina-engine"
+     "repo_key": "github.com/karolina-engine",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/soikea/sitoumus2050-public",
-     "repo_key": "github.com/soikea/sitoumus2050-public"
+     "repo_key": "github.com/soikea/sitoumus2050-public",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/finnishtransportagency/mmtis-national-access-point/",
-     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point"
+     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/aucor/aucor-starter",
-     "repo_key": "github.com/aucor/aucor-starter"
+     "repo_key": "github.com/aucor/aucor-starter",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/aucor/aucor-starter",
-     "repo_key": "github.com/aucor/aucor-starter"
+     "repo_key": "github.com/aucor/aucor-starter",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/aucor/aucor-starter",
-     "repo_key": "github.com/aucor/aucor-starter"
+     "repo_key": "github.com/aucor/aucor-starter",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/sykefi/marinedataportal",
-     "repo_key": "github.com/sykefi/marinedataportal"
+     "repo_key": "github.com/sykefi/marinedataportal",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/CSCfi/rems",
-     "repo_key": "github.com/cscfi/rems"
+     "repo_key": "github.com/cscfi/rems",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/KohaSuomi/Koha",
-     "repo_key": "github.com/kohasuomi/koha"
+     "repo_key": "github.com/kohasuomi/koha",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/digiexpress-io",
-     "repo_key": "github.com/digiexpress-io"
+     "repo_key": "github.com/digiexpress-io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/KohaSuomi/Koha",
-     "repo_key": "github.com/kohasuomi/koha"
+     "repo_key": "github.com/kohasuomi/koha",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/6aika/sixodp",
-     "repo_key": "github.com/6aika/sixodp"
+     "repo_key": "github.com/6aika/sixodp",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/NatLibFi/Skosmos",
-     "repo_key": "github.com/natlibfi/skosmos"
+     "repo_key": "github.com/natlibfi/skosmos",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "http://www.turku.fi/github",
-     "repo_key": "turku.fi/github"
+     "repo_key": "turku.fi/github",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/HSLdevcom/digitransit",
-     "repo_key": "github.com/hsldevcom/digitransit"
+     "repo_key": "github.com/hsldevcom/digitransit",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/City-of-Helsinki/servicemap-ui",
-     "repo_key": "github.com/city-of-helsinki/servicemap-ui"
+     "repo_key": "github.com/city-of-helsinki/servicemap-ui",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.turku.fi/github-turkufi",
-     "repo_key": "turku.fi/github-turkufi"
+     "repo_key": "turku.fi/github-turkufi",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/NatLibFi/NDL-VuFind2",
-     "repo_key": "github.com/natlibfi/ndl-vufind2"
+     "repo_key": "github.com/natlibfi/ndl-vufind2",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Kuntaliitto/kuntaliitto.fi",
-     "repo_key": "github.com/kuntaliitto/kuntaliitto.fi"
+     "repo_key": "github.com/kuntaliitto/kuntaliitto.fi",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/karolina-engine",
-     "repo_key": "github.com/karolina-engine"
+     "repo_key": "github.com/karolina-engine",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/dymesolutions/satakunta-events-ui",
-     "repo_key": "github.com/dymesolutions/satakunta-events-ui"
+     "repo_key": "github.com/dymesolutions/satakunta-events-ui",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/City-of-Pori/pori-events",
-     "repo_key": "github.com/city-of-pori/pori-events"
+     "repo_key": "github.com/city-of-pori/pori-events",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Kuntaliitto/kuntafibase",
-     "repo_key": "github.com/kuntaliitto/kuntafibase"
+     "repo_key": "github.com/kuntaliitto/kuntafibase",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/soikea/sitoumus2050-public",
-     "repo_key": "github.com/soikea/sitoumus2050-public"
+     "repo_key": "github.com/soikea/sitoumus2050-public",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/finnishtransportagency/mmtis-national-access-point/",
-     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point"
+     "repo_key": "github.com/finnishtransportagency/mmtis-national-access-point",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/hamk-uas/TavastiaEvents",
-     "repo_key": "github.com/hamk-uas/tavastiaevents"
+     "repo_key": "github.com/hamk-uas/tavastiaevents",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/espoon-voltti/evaka",
-     "repo_key": "github.com/espoon-voltti/evaka"
+     "repo_key": "github.com/espoon-voltti/evaka",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/DiakGit/karttasovellus",
-     "repo_key": "github.com/diakgit/karttasovellus"
+     "repo_key": "github.com/diakgit/karttasovellus",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/lupapiste/lupapiste",
-     "repo_key": "github.com/lupapiste/lupapiste"
+     "repo_key": "github.com/lupapiste/lupapiste",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/digiexpress-io",
-     "repo_key": "github.com/digiexpress-io"
+     "repo_key": "github.com/digiexpress-io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/DiakGit/karttasovellus",
-     "repo_key": "github.com/diakgit/karttasovellus"
+     "repo_key": "github.com/diakgit/karttasovellus",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/otavanopisto/muikku",
-     "repo_key": "github.com/otavanopisto/muikku"
+     "repo_key": "github.com/otavanopisto/muikku",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/otavanopisto/pyramus",
-     "repo_key": "github.com/otavanopisto/pyramus"
+     "repo_key": "github.com/otavanopisto/pyramus",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://docs.moodle.org/dev/Main_Page",
-     "repo_key": "docs.moodle.org/dev/main_page"
+     "repo_key": "docs.moodle.org/dev/main_page",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/haltu/airo",
-     "repo_key": "github.com/haltu/airo"
+     "repo_key": "github.com/haltu/airo",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/6aika/sixodp",
-     "repo_key": "github.com/6aika/sixodp"
+     "repo_key": "github.com/6aika/sixodp",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/NatLibFi/Skosmos",
-     "repo_key": "github.com/natlibfi/skosmos"
+     "repo_key": "github.com/natlibfi/skosmos",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/koski",
-     "repo_key": "github.com/opetushallitus/koski"
+     "repo_key": "github.com/opetushallitus/koski",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/hakurekisteri",
-     "repo_key": "github.com/opetushallitus/hakurekisteri"
+     "repo_key": "github.com/opetushallitus/hakurekisteri",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/koodisto",
-     "repo_key": "github.com/opetushallitus/koodisto"
+     "repo_key": "github.com/opetushallitus/koodisto",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/organisaatio",
-     "repo_key": "github.com/opetushallitus/organisaatio"
+     "repo_key": "github.com/opetushallitus/organisaatio",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/eperusteet",
-     "repo_key": "github.com/opetushallitus/eperusteet"
+     "repo_key": "github.com/opetushallitus/eperusteet",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/Opetushallitus/valtionavustus",
-     "repo_key": "github.com/opetushallitus/valtionavustus"
+     "repo_key": "github.com/opetushallitus/valtionavustus",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/mpassid",
-     "repo_key": "github.com/mpassid"
+     "repo_key": "github.com/mpassid",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/espoon-voltti/evaka",
-     "repo_key": "github.com/espoon-voltti/evaka"
+     "repo_key": "github.com/espoon-voltti/evaka",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/NatLibFi/NDL-VuFind2",
-     "repo_key": "github.com/natlibfi/ndl-vufind2"
+     "repo_key": "github.com/natlibfi/ndl-vufind2",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     }
    ],
    "notes": []
@@ -452,55 +600,74 @@
    "urls": [
     {
      "url": "https://github.com/mysociety/alaveteli",
-     "repo_key": "github.com/mysociety/alaveteli"
+     "repo_key": "github.com/mysociety/alaveteli",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.alfresco.com/ecm-software/alfresco-community-editions",
-     "repo_key": "alfresco.com/ecm-software/alfresco-community-editions"
+     "repo_key": "alfresco.com/ecm-software/alfresco-community-editions",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://angular.io",
-     "repo_key": "angular.io"
+     "repo_key": "angular.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/GoteborgsStad/anmalhinder-android",
-     "repo_key": "github.com/goteborgsstad/anmalhinder-android"
+     "repo_key": "github.com/goteborgsstad/anmalhinder-android",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/ansible/ansible",
-     "repo_key": "github.com/ansible/ansible"
+     "repo_key": "github.com/ansible/ansible",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/apache/camel",
-     "repo_key": "github.com/apache/camel"
+     "repo_key": "github.com/apache/camel",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/apache/httpd",
-     "repo_key": "github.com/apache/httpd"
+     "repo_key": "github.com/apache/httpd",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.archivematica.org/",
-     "repo_key": "archivematica.org"
+     "repo_key": "archivematica.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://argoproj.github.io/cd/",
-     "repo_key": "argoproj.github.io/cd"
+     "repo_key": "argoproj.github.io/cd",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.accesstomemory.org/",
-     "repo_key": "accesstomemory.org"
+     "repo_key": "accesstomemory.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/umea-kommun/BasicUse",
-     "repo_key": "github.com/umea-kommun/basicuse"
+     "repo_key": "github.com/umea-kommun/basicuse",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)",
-     "repo_key": "en.wikipedia.org"
+     "repo_key": "en.wikipedia.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://bigbluebutton.org",
-     "repo_key": "bigbluebutton.org"
+     "repo_key": "bigbluebutton.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/SUNET/cnaas-nms",
@@ -508,31 +675,39 @@
     },
     {
      "url": "https://caddyserver.com",
-     "repo_key": "caddyserver.com"
+     "repo_key": "caddyserver.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://camunda.com/",
-     "repo_key": "camunda.com"
+     "repo_key": "camunda.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.centos.org/",
-     "repo_key": "centos.org"
+     "repo_key": "centos.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://codeberg.org",
-     "repo_key": "codeberg.org"
+     "repo_key": "codeberg.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/openai/codex",
-     "repo_key": "github.com/openai/codex"
+     "repo_key": "github.com/openai/codex",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.collaboraoffice.com/",
-     "repo_key": "collaboraoffice.com"
+     "repo_key": "collaboraoffice.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://continue.dev",
-     "repo_key": "continue.dev"
+     "repo_key": "continue.dev",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/DIGGSweden/DCAT-AP-SE-Processor",
@@ -540,11 +715,14 @@
     },
     {
      "url": "https://github.com/replikativ/datahike",
-     "repo_key": "github.com/replikativ/datahike"
+     "repo_key": "github.com/replikativ/datahike",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://decidim.org",
-     "repo_key": "decidim.org"
+     "repo_key": "decidim.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/Forsakringskassan/designsystem",
@@ -556,51 +734,63 @@
     },
     {
      "url": "https://www.diagrams.net",
-     "repo_key": "diagrams.net"
+     "repo_key": "diagrams.net",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.discourse.org",
-     "repo_key": "discourse.org"
+     "repo_key": "discourse.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/diwise",
-     "repo_key": "github.com/diwise"
+     "repo_key": "github.com/diwise",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.djangoproject.com/",
-     "repo_key": "djangoproject.com"
+     "repo_key": "djangoproject.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.docker.com",
-     "repo_key": "docker.com"
+     "repo_key": "docker.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://docling.ai/",
-     "repo_key": "docling.ai"
+     "repo_key": "docling.ai",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.drupal.org",
-     "repo_key": "drupal.org"
+     "repo_key": "drupal.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.ejbca.org",
-     "repo_key": "ejbca.org"
+     "repo_key": "ejbca.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.essarch.org",
-     "repo_key": "essarch.org"
+     "repo_key": "essarch.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://element.io",
-     "repo_key": "element.io"
+     "repo_key": "element.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://bitbucket.org/metasolutions/entryscape/src/develop/",
-     "repo_key": "bitbucket.org/metasolutions/entryscape"
+     "repo_key": "bitbucket.org/metasolutions/entryscape",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://entryscape.com/catalog",
-     "repo_key": "entryscape.com/catalog"
+     "repo_key": "entryscape.com/catalog",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/Eyevinn/intercom-manager/",
@@ -608,43 +798,56 @@
     },
     {
      "url": "https://fastapi.tiangolo.com",
-     "repo_key": "fastapi.tiangolo.com"
+     "repo_key": "fastapi.tiangolo.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://gofastmcp.com/getting-started/welcome",
-     "repo_key": "gofastmcp.com/getting-started/welcome"
+     "repo_key": "gofastmcp.com/getting-started/welcome",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/mysociety/fixmystreet",
-     "repo_key": "github.com/mysociety/fixmystreet"
+     "repo_key": "github.com/mysociety/fixmystreet",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://codeberg.org/jordbruksverket",
-     "repo_key": "codeberg.org/jordbruksverket"
+     "repo_key": "codeberg.org/jordbruksverket",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://gatus.io",
-     "repo_key": "gatus.io"
+     "repo_key": "gatus.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "http://geoserver.org/",
-     "repo_key": "geoserver.org"
+     "repo_key": "geoserver.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://about.gitea.com/",
-     "repo_key": "about.gitea.com"
+     "repo_key": "about.gitea.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.gitlab.com",
-     "repo_key": "gitlab.com"
+     "repo_key": "gitlab.com",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/grafana/grafana",
-     "repo_key": "github.com/grafana/grafana"
+     "repo_key": "github.com/grafana/grafana",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.gravitee.io",
-     "repo_key": "gravitee.io"
+     "repo_key": "gravitee.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/AI-Riksarkivet/htrflow/",
@@ -652,63 +855,81 @@
     },
     {
      "url": "https://github.com/hajkmap/Hajk",
-     "repo_key": "github.com/hajkmap/hajk"
+     "repo_key": "github.com/hajkmap/hajk",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.vaultproject.io",
-     "repo_key": "vaultproject.io"
+     "repo_key": "vaultproject.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://helm.sh",
-     "repo_key": "helm.sh"
+     "repo_key": "helm.sh",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/inooLabs/intric-release/",
-     "repo_key": "github.com/inoolabs/intric-release"
+     "repo_key": "github.com/inoolabs/intric-release",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.jenkins.io",
-     "repo_key": "jenkins.io"
+     "repo_key": "jenkins.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://jitsi.org",
-     "repo_key": "jitsi.org"
+     "repo_key": "jitsi.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/Forsakringskassan/jitsi-outlook",
-     "repo_key": "github.com/forsakringskassan/jitsi-outlook"
+     "repo_key": "github.com/forsakringskassan/jitsi-outlook",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://jupyter.org",
-     "repo_key": "jupyter.org"
+     "repo_key": "jupyter.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://kafka.apache.org/",
-     "repo_key": "kafka.apache.org"
+     "repo_key": "kafka.apache.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://keepassxc.org/",
-     "repo_key": "keepassxc.org"
+     "repo_key": "keepassxc.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://koha-community.org",
-     "repo_key": "koha-community.org"
+     "repo_key": "koha-community.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://kubernetes.io/",
-     "repo_key": "kubernetes.io"
+     "repo_key": "kubernetes.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.langchain.com",
-     "repo_key": "langchain.com"
+     "repo_key": "langchain.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://laravel.com/",
-     "repo_key": "laravel.com"
+     "repo_key": "laravel.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.libreoffice.org",
-     "repo_key": "libreoffice.org"
+     "repo_key": "libreoffice.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "Linux",
@@ -716,11 +937,13 @@
     },
     {
      "url": "https://developers.llamaindex.ai/liteparse/",
-     "repo_key": "developers.llamaindex.ai/liteparse"
+     "repo_key": "developers.llamaindex.ai/liteparse",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.llamaindex.ai",
-     "repo_key": "llamaindex.ai"
+     "repo_key": "llamaindex.ai",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/diggsweden/mla",
@@ -728,31 +951,38 @@
     },
     {
      "url": "https://mariadb.org/",
-     "repo_key": "mariadb.org"
+     "repo_key": "mariadb.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://matomo.org",
-     "repo_key": "matomo.org"
+     "repo_key": "matomo.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://mattermost.com",
-     "repo_key": "mattermost.com"
+     "repo_key": "mattermost.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.mediawiki.org/wiki/MediaWiki",
-     "repo_key": "mediawiki.org"
+     "repo_key": "mediawiki.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.meilisearch.com/",
-     "repo_key": "meilisearch.com"
+     "repo_key": "meilisearch.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://moodle.org",
-     "repo_key": "moodle.org"
+     "repo_key": "moodle.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.mulesoft.com",
-     "repo_key": "mulesoft.com"
+     "repo_key": "mulesoft.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/municipio-se/municipio-deployment/tree/stage",
@@ -760,71 +990,92 @@
     },
     {
      "url": "https://github.com/flxst/nerblackbox",
-     "repo_key": "github.com/flxst/nerblackbox"
+     "repo_key": "github.com/flxst/nerblackbox",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://sbforge.org/display/NAS/NetarchiveSuite",
-     "repo_key": "sbforge.org/display/nas/netarchivesuite"
+     "repo_key": "sbforge.org/display/nas/netarchivesuite",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/nextcloud",
-     "repo_key": "github.com/nextcloud"
+     "repo_key": "github.com/nextcloud",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
-     "repo_key": "github.com/nginxproxymanager/nginx-proxy-manager"
+     "repo_key": "github.com/nginxproxymanager/nginx-proxy-manager",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://nodebb.org/",
-     "repo_key": "nodebb.org"
+     "repo_key": "nodebb.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://nodejs.org/en",
-     "repo_key": "nodejs.org/en"
+     "repo_key": "nodejs.org/en",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://ocrmypdf.readthedocs.io",
-     "repo_key": "ocrmypdf.readthedocs.io"
+     "repo_key": "ocrmypdf.readthedocs.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/Bostads-AB-Mimer/onecore",
-     "repo_key": "github.com/bostads-ab-mimer/onecore"
+     "repo_key": "github.com/bostads-ab-mimer/onecore",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://www.odoo.com",
-     "repo_key": "odoo.com"
+     "repo_key": "odoo.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://ollama.com",
-     "repo_key": "ollama.com"
+     "repo_key": "ollama.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "http://www.oeplatform.org",
-     "repo_key": "oeplatform.org"
+     "repo_key": "oeplatform.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://opencv.org",
-     "repo_key": "opencv.org"
+     "repo_key": "opencv.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://opencode.ai",
-     "repo_key": "opencode.ai"
+     "repo_key": "opencode.ai",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://wiki.openstreetmap.org/wiki/API",
-     "repo_key": "wiki.openstreetmap.org"
+     "repo_key": "wiki.openstreetmap.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://openwebui.com",
-     "repo_key": "openwebui.com"
+     "repo_key": "openwebui.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/origo-map/origo",
-     "repo_key": "github.com/origo-map/origo"
+     "repo_key": "github.com/origo-map/origo",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://pandas.pydata.org",
-     "repo_key": "pandas.pydata.org"
+     "repo_key": "pandas.pydata.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://gitlab.com/arbetsformedlingen/personal-data-gateway/api/impl",
@@ -832,167 +1083,213 @@
     },
     {
      "url": "https://github.com/containers/podman",
-     "repo_key": "github.com/containers/podman"
+     "repo_key": "github.com/containers/podman",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://pola.rs",
-     "repo_key": "pola.rs"
+     "repo_key": "pola.rs",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.portainer.io",
-     "repo_key": "portainer.io"
+     "repo_key": "portainer.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.postfix.org/start.html",
-     "repo_key": "postfix.org/start.html"
+     "repo_key": "postfix.org/start.html",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://postgis.net/",
-     "repo_key": "postgis.net"
+     "repo_key": "postgis.net",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "http://postgresql.org",
-     "repo_key": "postgresql.org"
+     "repo_key": "postgresql.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://prometheus.io",
-     "repo_key": "prometheus.io"
+     "repo_key": "prometheus.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.putty.org/",
-     "repo_key": "putty.org"
+     "repo_key": "putty.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://puppetlabs.com",
-     "repo_key": "puppetlabs.com"
+     "repo_key": "puppetlabs.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.scb.se/vara-tjanster/statistikprogram-for-px-filer/PxWeb/",
-     "repo_key": "scb.se/vara-tjanster/statistikprogram-for-px-filer/pxweb"
+     "repo_key": "scb.se/vara-tjanster/statistikprogram-for-px-filer/pxweb",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://pymupdf.readthedocs.io",
-     "repo_key": "pymupdf.readthedocs.io"
+     "repo_key": "pymupdf.readthedocs.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://pytorch.org",
-     "repo_key": "pytorch.org"
+     "repo_key": "pytorch.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.qgis.org",
-     "repo_key": "qgis.org"
+     "repo_key": "qgis.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://quarto.org/",
-     "repo_key": "quarto.org"
+     "repo_key": "quarto.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://posit.co/products/open-source/rstudio/",
-     "repo_key": "posit.co/products/open-source/rstudio"
+     "repo_key": "posit.co/products/open-source/rstudio",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://react.dev",
-     "repo_key": "react.dev"
+     "repo_key": "react.dev",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
-     "repo_key": "redhat.com/en/technologies/linux-platforms/enterprise-linux"
+     "repo_key": "redhat.com/en/technologies/linux-platforms/enterprise-linux",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.redhat.com/en/products/integration",
-     "repo_key": "redhat.com/en/products/integration"
+     "repo_key": "redhat.com/en/products/integration",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.redmine.org/",
-     "repo_key": "redmine.org"
+     "repo_key": "redmine.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://requests.readthedocs.io/en/latest/",
-     "repo_key": "requests.readthedocs.io/en/latest"
+     "repo_key": "requests.readthedocs.io/en/latest",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.rocket.chat/",
-     "repo_key": "rocket.chat"
+     "repo_key": "rocket.chat",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.roda-community.org",
-     "repo_key": "roda-community.org"
+     "repo_key": "roda-community.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/GoteborgsStad/boendeprocessAPP",
-     "repo_key": "github.com/goteborgsstad/boendeprocessapp"
+     "repo_key": "github.com/goteborgsstad/boendeprocessapp",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://scrapy.org",
-     "repo_key": "scrapy.org"
+     "repo_key": "scrapy.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/GoteborgsStad/smartakartan3.0",
-     "repo_key": "github.com/goteborgsstad/smartakartan3.0"
+     "repo_key": "github.com/goteborgsstad/smartakartan3.0",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://solr.apache.org/",
-     "repo_key": "solr.apache.org"
+     "repo_key": "solr.apache.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/SonarSource/sonarqube/",
-     "repo_key": "github.com/sonarsource/sonarqube"
+     "repo_key": "github.com/sonarsource/sonarqube",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://spring.io/projects/spring-boot",
-     "repo_key": "spring.io/projects/spring-boot"
+     "repo_key": "spring.io/projects/spring-boot",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://strapi.io/",
-     "repo_key": "strapi.io"
+     "repo_key": "strapi.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://supabase.com/",
-     "repo_key": "supabase.com"
+     "repo_key": "supabase.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://www.superdoc.dev/",
-     "repo_key": "superdoc.dev"
+     "repo_key": "superdoc.dev",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://taiga.io/",
-     "repo_key": "taiga.io"
+     "repo_key": "taiga.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://ubuntu.com/",
-     "repo_key": "ubuntu.com"
+     "repo_key": "ubuntu.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/varnishcache/varnish-cache",
-     "repo_key": "github.com/varnishcache/varnish-cache"
+     "repo_key": "github.com/varnishcache/varnish-cache",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://code.visualstudio.com",
-     "repo_key": "code.visualstudio.com"
+     "repo_key": "code.visualstudio.com",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://vitejs.dev",
-     "repo_key": "vitejs.dev"
+     "repo_key": "vitejs.dev",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://wso2.com/api-management",
-     "repo_key": "wso2.com/api-management"
+     "repo_key": "wso2.com/api-management",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://wekan.github.io/",
-     "repo_key": "wekan.github.io"
+     "repo_key": "wekan.github.io",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://js.wiki/",
-     "repo_key": "js.wiki"
+     "repo_key": "js.wiki",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://wordpress.org",
-     "repo_key": "wordpress.org"
+     "repo_key": "wordpress.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://zensical.org/",
-     "repo_key": "zensical.org"
+     "repo_key": "zensical.org",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/casualcore/casual",
@@ -1024,7 +1321,8 @@
     },
     {
      "url": "https://goose-docs.ai/",
-     "repo_key": "goose-docs.ai"
+     "repo_key": "goose-docs.ai",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/SUNET/hittade-server",
@@ -1048,19 +1346,25 @@
     },
     {
      "url": "https://platform.sunet.se/SUNET/knot.nvim",
-     "repo_key": "platform.sunet.se/sunet/knot.nvim"
+     "repo_key": "platform.sunet.se/sunet/knot.nvim",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://platform.sunet.se/SUNET/knotctl",
-     "repo_key": "platform.sunet.se/sunet/knotctl"
+     "repo_key": "platform.sunet.se/sunet/knotctl",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/mostlygeek/llama-swap",
-     "repo_key": "github.com/mostlygeek/llama-swap"
+     "repo_key": "github.com/mostlygeek/llama-swap",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/ggml-org/llama.cpp",
-     "repo_key": "github.com/ggml-org/llama.cpp"
+     "repo_key": "github.com/ggml-org/llama.cpp",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://github.com/SUNET/nextcloud-mfazones",
@@ -1080,11 +1384,13 @@
     },
     {
      "url": "https://omp.sh",
-     "repo_key": "omp.sh"
+     "repo_key": "omp.sh",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://pi.dev",
-     "repo_key": "pi.dev"
+     "repo_key": "pi.dev",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/SUNET/puppet-sunet",
@@ -1092,11 +1398,14 @@
     },
     {
      "url": "https://github.com/Luftfartsverket/reqstool-client",
-     "repo_key": "github.com/luftfartsverket/reqstool-client"
+     "repo_key": "github.com/luftfartsverket/reqstool-client",
+     "publiccode_yml": "absent",
+     "publiccode_checked": "2026-12-14"
     },
     {
      "url": "https://platform.sunet.se/Drive/shib_auth",
-     "repo_key": "platform.sunet.se/drive/shib_auth"
+     "repo_key": "platform.sunet.se/drive/shib_auth",
+     "publiccode_yml": "not checked (host/URL form)"
     },
     {
      "url": "https://github.com/SUNET/nextcloud-stepupauth",
@@ -1112,7 +1421,8 @@
     },
     {
      "url": "https://vllm.ai/",
-     "repo_key": "vllm.ai"
+     "repo_key": "vllm.ai",
+     "publiccode_yml": "not checked (host/URL form)"
     }
    ],
    "notes": []
@@ -1146,7 +1456,10 @@
     },
     {
      "url": "https://github.com/markaspot/mark-a-spot",
-     "repo_key": "github.com/markaspot/mark-a-spot"
+     "repo_key": "github.com/markaspot/mark-a-spot",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0.4.0"
     },
     {
      "url": "https://github.com/digitalfabrik/integreat-cms",
@@ -1226,7 +1539,10 @@
     },
     {
      "url": "https://codeberg.org/LiberaForms/server",
-     "repo_key": "codeberg.org/liberaforms/server"
+     "repo_key": "codeberg.org/liberaforms/server",
+     "publiccode_yml": "present",
+     "publiccode_checked": "2026-12-14",
+     "publiccode_version": "0.5.0"
     },
     {
      "url": "https://github.com/intuitem/ciso-assistant-community",

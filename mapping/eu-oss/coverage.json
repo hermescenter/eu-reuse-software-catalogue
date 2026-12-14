@@ -1,0 +1,5296 @@
+{
+ "generated": "2026-12-14",
+ "stage": "eu-oss-coverage",
+ "script": "mapping/eu-oss/coverage.py",
+ "inputs": {
+  "listings": {
+   "eu-oss-catalogue": "mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl"
+  },
+  "software": "mapping/software/software.jsonl",
+  "federation": "mapping/eu-oss/federation.json",
+  "sources": "mapping/eu-oss/sources-2026-12-14.json"
+ },
+ "about": "Coverage of the EU OSS Catalogue measured on our harvest (51 catalogues/forges + the EU OSS Catalogue). 'Not listed' is a research gap, not proof of absence.",
+ "summary": {
+  "eu_oss_listings": 1286,
+  "eu_oss_software": 1286,
+  "eu_oss_software_also_elsewhere": 1134,
+  "our_software_total": 34820,
+  "our_software_in_eu_oss_pct": 3.7,
+  "our_active_software": 13813,
+  "our_curated_active_software": 2130,
+  "curated_active_missing": 1713,
+  "curated_active_missing_with_publiccode": 62,
+  "catalogues_harvested": 51,
+  "catalogues_federated": 8,
+  "catalogues_indirect": 12,
+  "providers": 13,
+  "providers_matching_our_catalogues": 8
+ },
+ "catalogues": [
+  {
+   "id": "fr-code-gouv",
+   "name": "code.gouv.fr - public-sector source code repositories",
+   "country": "FR",
+   "kind": "aggregator",
+   "listings": 17851,
+   "software": 17847,
+   "in_eu_oss": 14,
+   "share_pct": 0.1,
+   "software_active": 2110,
+   "in_eu_oss_active": 14,
+   "share_active_pct": 0.7,
+   "federation": "federated (selection only)",
+   "providers": [
+    "Awesome CodeGouvFr"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Awesome CodeGouvFr": 13,
+    "Other": 1
+   }
+  },
+  {
+   "id": "de-opencode",
+   "name": "openCode (Open CoDE)",
+   "country": "DE",
+   "kind": "forge",
+   "listings": 3542,
+   "software": 3542,
+   "in_eu_oss": 463,
+   "share_pct": 13.1,
+   "software_active": 3137,
+   "in_eu_oss_active": 435,
+   "share_active_pct": 13.9,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Open Code"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Open Code": 463
+   }
+  },
+  {
+   "id": "nl-oss-register",
+   "name": "Open Source Register (developer.overheid.nl)",
+   "country": "NL",
+   "kind": "registry",
+   "listings": 3238,
+   "software": 3235,
+   "in_eu_oss": 7,
+   "share_pct": 0.2,
+   "software_active": 2290,
+   "in_eu_oss_active": 7,
+   "share_active_pct": 0.3,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Developer Overheid"
+   ],
+   "publiccode_software": 129,
+   "publiccode_in_eu_oss": 7,
+   "reached_via": {
+    "Developer Overheid": 6,
+    "Developers Italia": 1,
+    "Other": 1
+   }
+  },
+  {
+   "id": "code-europa-eu",
+   "name": "code.europa.eu",
+   "country": "EU",
+   "kind": "forge",
+   "listings": 2305,
+   "software": 2305,
+   "in_eu_oss": 24,
+   "share_pct": 1.0,
+   "software_active": 2015,
+   "in_eu_oss_active": 24,
+   "share_active_pct": 1.2,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Code Europa EU"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Code Europa EU": 24,
+    "Developers Italia": 1
+   }
+  },
+  {
+   "id": "nl-opencatalogi",
+   "name": "OpenCatalogi",
+   "country": "NL",
+   "kind": "aggregator",
+   "listings": 1611,
+   "software": 1511,
+   "in_eu_oss": 180,
+   "share_pct": 11.9,
+   "software_active": 506,
+   "in_eu_oss_active": 101,
+   "share_active_pct": 20.0,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": 56,
+   "publiccode_in_eu_oss": 1,
+   "reached_via": {
+    "Developers Italia": 177,
+    "Developer Overheid": 3,
+    "Awesome CodeGouvFr": 1
+   }
+  },
+  {
+   "id": "fr-comptoir",
+   "name": "Comptoir du Libre",
+   "country": "FR",
+   "kind": "catalogue",
+   "listings": 816,
+   "software": 811,
+   "in_eu_oss": 23,
+   "share_pct": 2.8,
+   "software_active": 692,
+   "in_eu_oss_active": 22,
+   "share_active_pct": 3.2,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 9,
+    "Other": 8,
+    "Awesome CodeGouvFr": 6
+   }
+  },
+  {
+   "id": "fr-sill",
+   "name": "SILL - Socle interministériel de logiciels libres",
+   "country": "FR",
+   "kind": "catalogue",
+   "listings": 672,
+   "software": 669,
+   "in_eu_oss": 22,
+   "share_pct": 3.3,
+   "software_active": 611,
+   "in_eu_oss_active": 21,
+   "share_active_pct": 3.4,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Other": 8,
+    "Awesome CodeGouvFr": 7,
+    "Developers Italia": 7
+   }
+  },
+  {
+   "id": "it-developers-italia",
+   "name": "Developers Italia - Catalogo del software open source",
+   "country": "IT",
+   "kind": "catalogue",
+   "listings": 648,
+   "software": 624,
+   "in_eu_oss": 586,
+   "share_pct": 93.9,
+   "software_active": 400,
+   "in_eu_oss_active": 369,
+   "share_active_pct": 92.2,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Developers Italia"
+   ],
+   "publiccode_software": 624,
+   "publiccode_in_eu_oss": 586,
+   "reached_via": {
+    "Developers Italia": 586,
+    "Developer Overheid": 1,
+    "Code Europa EU": 1
+   }
+  },
+  {
+   "id": "ee-koodivaramu",
+   "name": "Koodivaramu (State GitLab)",
+   "country": "EE",
+   "kind": "forge",
+   "listings": 561,
+   "software": 561,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 407,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "it-italia-github",
+   "name": "italia on GitHub",
+   "country": "IT",
+   "kind": "forge-org",
+   "listings": 442,
+   "software": 442,
+   "in_eu_oss": 20,
+   "share_pct": 4.5,
+   "software_active": 158,
+   "in_eu_oss_active": 16,
+   "share_active_pct": 10.1,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 20
+   }
+  },
+  {
+   "id": "be-imio",
+   "name": "IMIO on GitHub",
+   "country": "BE",
+   "kind": "forge-org",
+   "listings": 394,
+   "software": 394,
+   "in_eu_oss": 1,
+   "share_pct": 0.3,
+   "software_active": 187,
+   "in_eu_oss_active": 1,
+   "share_active_pct": 0.5,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Open Code Belgium": 1
+   }
+  },
+  {
+   "id": "fr-adullact-forge",
+   "name": "Forge ADULLACT (gitlab.adullact.net)",
+   "country": "FR",
+   "kind": "forge",
+   "listings": 390,
+   "software": 390,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 172,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "se-helsingborg",
+   "name": "helsingborg-stad on GitHub",
+   "country": "SE",
+   "kind": "forge-org",
+   "listings": 382,
+   "software": 382,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 138,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "be-vlaanderen",
+   "name": "Informatievlaanderen on GitHub",
+   "country": "BE",
+   "kind": "forge-org",
+   "listings": 336,
+   "software": 336,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 237,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "dpga",
+   "name": "Digital Public Goods Registry",
+   "country": "INT",
+   "kind": "registry",
+   "listings": 259,
+   "software": 259,
+   "in_eu_oss": 9,
+   "share_pct": 3.5,
+   "software_active": 228,
+   "in_eu_oss_active": 9,
+   "share_active_pct": 3.9,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Other": 4,
+    "Developers Italia": 4,
+    "Avoinkoodi.fi": 1
+   }
+  },
+  {
+   "id": "nl-code-overheid",
+   "name": "code.overheid.nl",
+   "country": "NL",
+   "kind": "forge",
+   "listings": 248,
+   "software": 248,
+   "in_eu_oss": 1,
+   "share_pct": 0.4,
+   "software_active": 238,
+   "in_eu_oss_active": 1,
+   "share_active_pct": 0.4,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 1,
+    "Developer Overheid": 1
+   }
+  },
+  {
+   "id": "de-muenchen-opensource",
+   "name": "it-at-m on GitHub",
+   "country": "DE",
+   "kind": "forge-org",
+   "listings": 228,
+   "software": 228,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 170,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "gr-eellak",
+   "name": "eellak on GitHub",
+   "country": "GR",
+   "kind": "forge-org",
+   "listings": 216,
+   "software": 216,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 26,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "gr-grnet",
+   "name": "grnet on GitHub",
+   "country": "GR",
+   "kind": "forge-org",
+   "listings": 208,
+   "software": 208,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 40,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "bg-egov",
+   "name": "governmentbg on GitHub",
+   "country": "BG",
+   "kind": "forge-org",
+   "listings": 200,
+   "software": 200,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 74,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "se-offentligkod",
+   "name": "offentligkod.se",
+   "country": "SE",
+   "kind": "catalogue",
+   "listings": 166,
+   "software": 166,
+   "in_eu_oss": 29,
+   "share_pct": 17.5,
+   "software_active": 161,
+   "in_eu_oss_active": 29,
+   "share_active_pct": 18.0,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Offentligkod.se"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Offentligkod.se": 29
+   }
+  },
+  {
+   "id": "gr-grnet-gitlab",
+   "name": "GRNET self-hosted GitLab (public projects)",
+   "country": "GR",
+   "kind": "forge",
+   "listings": 139,
+   "software": 139,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 8,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "pt-fccn",
+   "name": "fccn on GitHub",
+   "country": "PT",
+   "kind": "forge-org",
+   "listings": 125,
+   "software": 125,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 62,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "fi-dvv",
+   "name": "vrk-kpa on GitHub",
+   "country": "FI",
+   "kind": "forge-org",
+   "listings": 117,
+   "software": 117,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 39,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "se-digg",
+   "name": "diggsweden on GitHub",
+   "country": "SE",
+   "kind": "forge-org",
+   "listings": 95,
+   "software": 95,
+   "in_eu_oss": 2,
+   "share_pct": 2.1,
+   "software_active": 49,
+   "in_eu_oss_active": 2,
+   "share_active_pct": 4.1,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Offentligkod.se": 2
+   }
+  },
+  {
+   "id": "pt-ama",
+   "name": "amagovpt on GitHub",
+   "country": "PT",
+   "kind": "forge-org",
+   "listings": 94,
+   "software": 94,
+   "in_eu_oss": 1,
+   "share_pct": 1.1,
+   "software_active": 73,
+   "in_eu_oss_active": 1,
+   "share_active_pct": 1.4,
+   "federation": "federated (whole source)",
+   "providers": [
+    "ARTE"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "ARTE": 1
+   }
+  },
+  {
+   "id": "ee-egov",
+   "name": "e-gov on GitHub",
+   "country": "EE",
+   "kind": "forge-org",
+   "listings": 92,
+   "software": 92,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 41,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "gr-ellak-ma",
+   "name": "ellak-monades-aristeias on GitHub",
+   "country": "GR",
+   "kind": "forge-org",
+   "listings": 87,
+   "software": 87,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 4,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "hr-codeforcroatia",
+   "name": "codeforcroatia on GitHub",
+   "country": "HR",
+   "kind": "forge-org",
+   "listings": 87,
+   "software": 87,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 3,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "uk-gchq",
+   "name": "gchq on GitHub",
+   "country": "GB",
+   "kind": "forge-org",
+   "listings": 72,
+   "software": 72,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 28,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "nl-open-webconcept",
+   "name": "OpenWebconcept on GitHub",
+   "country": "NL",
+   "kind": "forge-org",
+   "listings": 60,
+   "software": 60,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 50,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "ch-swiss",
+   "name": "swiss on GitHub",
+   "country": "CH",
+   "kind": "forge-org",
+   "listings": 59,
+   "software": 59,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 54,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "nl-design-system",
+   "name": "nl-design-system on GitHub",
+   "country": "NL",
+   "kind": "forge-org",
+   "listings": 50,
+   "software": 50,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 31,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "dk-digst-github",
+   "name": "digst on GitHub",
+   "country": "DK",
+   "kind": "forge-org",
+   "listings": 46,
+   "software": 46,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 14,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "es-ctt-github",
+   "name": "ctt-gob-es on GitHub",
+   "country": "ES",
+   "kind": "forge-org",
+   "listings": 46,
+   "software": 46,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 18,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "it-bz-fuss-gitlab",
+   "name": "FUSS GitLab (Provincia autonoma di Bolzano)",
+   "country": "IT",
+   "kind": "forge",
+   "listings": 46,
+   "software": 46,
+   "in_eu_oss": 1,
+   "share_pct": 2.2,
+   "software_active": 24,
+   "in_eu_oss_active": 1,
+   "share_active_pct": 4.2,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 1
+   }
+  },
+  {
+   "id": "fr-lasuite",
+   "name": "suitenumerique on GitHub",
+   "country": "FR",
+   "kind": "forge-org",
+   "listings": 44,
+   "software": 44,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 43,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "be-belgif",
+   "name": "belgif on GitHub",
+   "country": "BE",
+   "kind": "forge-org",
+   "listings": 41,
+   "software": 41,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 33,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "dk-os2",
+   "name": "OS2 product portfolio (OS2 IT-løsninger)",
+   "country": "DK",
+   "kind": "catalogue",
+   "listings": 36,
+   "software": 36,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 34,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "cy-gov-cy",
+   "name": "gov-cy on GitHub",
+   "country": "CY",
+   "kind": "forge-org",
+   "listings": 31,
+   "software": 31,
+   "in_eu_oss": 1,
+   "share_pct": 3.2,
+   "software_active": 10,
+   "in_eu_oss_active": 1,
+   "share_active_pct": 10.0,
+   "federation": "federated (whole source)",
+   "providers": [
+    "Dept. of IT Services"
+   ],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Dept. of IT Services": 1
+   }
+  },
+  {
+   "id": "cz-code-gov-cz",
+   "name": "Portál otevřeného kódu (code.gov.cz)",
+   "country": "CZ",
+   "kind": "forge",
+   "listings": 29,
+   "software": 29,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 12,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "sk-slovak-egov",
+   "name": "slovak-egov on GitHub",
+   "country": "SK",
+   "kind": "forge-org",
+   "listings": 28,
+   "software": 28,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 11,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "it-puglia-oros-git",
+   "name": "Regione Puglia GitLab (oros-git)",
+   "country": "IT",
+   "kind": "forge",
+   "listings": 23,
+   "software": 23,
+   "in_eu_oss": 11,
+   "share_pct": 47.8,
+   "software_active": 23,
+   "in_eu_oss_active": 11,
+   "share_active_pct": 47.8,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 11
+   }
+  },
+  {
+   "id": "pt-dgt",
+   "name": "dgterritorio on GitHub",
+   "country": "PT",
+   "kind": "forge-org",
+   "listings": 23,
+   "software": 23,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 19,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "it-italia-software",
+   "name": "italia-software on GitHub",
+   "country": "IT",
+   "kind": "forge-org",
+   "listings": 13,
+   "software": 13,
+   "in_eu_oss": 10,
+   "share_pct": 76.9,
+   "software_active": 9,
+   "in_eu_oss_active": 9,
+   "share_active_pct": 100.0,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 10
+   }
+  },
+  {
+   "id": "pt-azores",
+   "name": "GovernoRegionalAcores on GitHub",
+   "country": "PT",
+   "kind": "forge-org",
+   "listings": 12,
+   "software": 12,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "in_eu_oss_active": 0,
+   "share_active_pct": null,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "pt-tml",
+   "name": "tmlmobilidade on GitHub",
+   "country": "PT",
+   "kind": "forge-org",
+   "listings": 10,
+   "software": 10,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 7,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "mt-govmt-mita",
+   "name": "GOVMT-MITA on GitHub",
+   "country": "MT",
+   "kind": "forge-org",
+   "listings": 8,
+   "software": 8,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "in_eu_oss_active": 0,
+   "share_active_pct": null,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "it-umbria-rcb",
+   "name": "RegioneUmbria-RCB on GitHub",
+   "country": "IT",
+   "kind": "forge-org",
+   "listings": 4,
+   "software": 4,
+   "in_eu_oss": 4,
+   "share_pct": 100.0,
+   "software_active": 4,
+   "in_eu_oss_active": 4,
+   "share_active_pct": 100.0,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 4
+   }
+  },
+  {
+   "id": "pl-mc-github",
+   "name": "Ministerstwo-Cyfryzacji on GitHub",
+   "country": "PL",
+   "kind": "forge-org",
+   "listings": 3,
+   "software": 3,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "in_eu_oss_active": 0,
+   "share_active_pct": null,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  },
+  {
+   "id": "gr-govgr",
+   "name": "govgr on GitHub",
+   "country": "GR",
+   "kind": "forge-org",
+   "listings": 1,
+   "software": 1,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "in_eu_oss_active": 0,
+   "share_active_pct": null,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {}
+  }
+ ],
+ "countries": [
+  {
+   "country": "FR",
+   "software": 19067,
+   "in_eu_oss": 32,
+   "share_pct": 0.2,
+   "software_active": 3123,
+   "share_active_pct": 1.0,
+   "software_in_curated_catalogues": 1088,
+   "share_curated_pct": 2.3,
+   "our_catalogues": [
+    "fr-adullact-forge",
+    "fr-code-gouv",
+    "fr-comptoir",
+    "fr-lasuite",
+    "fr-sill"
+   ],
+   "eu_oss_providers": [
+    "Awesome CodeGouvFr"
+   ]
+  },
+  {
+   "country": "NL",
+   "software": 4461,
+   "in_eu_oss": 8,
+   "share_pct": 0.2,
+   "software_active": 2664,
+   "share_active_pct": 0.3,
+   "software_in_curated_catalogues": 1275,
+   "share_curated_pct": 0.2,
+   "our_catalogues": [
+    "nl-code-overheid",
+    "nl-design-system",
+    "nl-open-webconcept",
+    "nl-opencatalogi",
+    "nl-oss-register"
+   ],
+   "eu_oss_providers": [
+    "Developer Overheid"
+   ]
+  },
+  {
+   "country": "DE",
+   "software": 3879,
+   "in_eu_oss": 572,
+   "share_pct": 14.7,
+   "software_active": 3416,
+   "share_active_pct": 15.9,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "de-muenchen-opensource",
+    "de-opencode"
+   ],
+   "eu_oss_providers": [
+    "Open Code"
+   ]
+  },
+  {
+   "country": "EU",
+   "software": 2335,
+   "in_eu_oss": 54,
+   "share_pct": 2.3,
+   "software_active": 2045,
+   "share_active_pct": 2.6,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
+   "our_catalogues": [
+    "code-europa-eu"
+   ],
+   "eu_oss_providers": [
+    "Code Europa EU"
+   ]
+  },
+  {
+   "country": "IT",
+   "software": 1107,
+   "in_eu_oss": 588,
+   "share_pct": 53.1,
+   "software_active": 578,
+   "share_active_pct": 64.2,
+   "software_in_curated_catalogues": 660,
+   "share_curated_pct": 88.8,
+   "our_catalogues": [
+    "it-bz-fuss-gitlab",
+    "it-developers-italia",
+    "it-italia-github",
+    "it-italia-software",
+    "it-puglia-oros-git",
+    "it-umbria-rcb"
+   ],
+   "eu_oss_providers": [
+    "Developers Italia"
+   ]
+  },
+  {
+   "country": "BE",
+   "software": 779,
+   "in_eu_oss": 9,
+   "share_pct": 1.2,
+   "software_active": 465,
+   "share_active_pct": 1.9,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "be-belgif",
+    "be-imio",
+    "be-vlaanderen"
+   ],
+   "eu_oss_providers": [
+    "City of Ghent",
+    "Open Code Belgium"
+   ]
+  },
+  {
+   "country": "EE",
+   "software": 653,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 448,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "ee-egov",
+    "ee-koodivaramu"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "GR",
+   "software": 651,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 78,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "gr-eellak",
+    "gr-ellak-ma",
+    "gr-govgr",
+    "gr-grnet",
+    "gr-grnet-gitlab"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "SE",
+   "software": 641,
+   "in_eu_oss": 29,
+   "share_pct": 4.5,
+   "software_active": 346,
+   "share_active_pct": 8.4,
+   "software_in_curated_catalogues": 166,
+   "share_curated_pct": 17.5,
+   "our_catalogues": [
+    "se-digg",
+    "se-helsingborg",
+    "se-offentligkod"
+   ],
+   "eu_oss_providers": [
+    "Offentligkod.se"
+   ]
+  },
+  {
+   "country": "PT",
+   "software": 264,
+   "in_eu_oss": 1,
+   "share_pct": 0.4,
+   "software_active": 161,
+   "share_active_pct": 0.6,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "pt-ama",
+    "pt-azores",
+    "pt-dgt",
+    "pt-fccn",
+    "pt-tml"
+   ],
+   "eu_oss_providers": [
+    "ARTE"
+   ]
+  },
+  {
+   "country": "BG",
+   "software": 200,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 74,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "bg-egov"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "FI",
+   "software": 118,
+   "in_eu_oss": 1,
+   "share_pct": 0.8,
+   "software_active": 40,
+   "share_active_pct": 2.5,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
+   "our_catalogues": [
+    "fi-dvv"
+   ],
+   "eu_oss_providers": [
+    "Avoinkoodi.fi"
+   ]
+  },
+  {
+   "country": "HR",
+   "software": 87,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 3,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "hr-codeforcroatia"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "DK",
+   "software": 82,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 48,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 36,
+   "share_curated_pct": 0.0,
+   "our_catalogues": [
+    "dk-digst-github",
+    "dk-os2"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "GB",
+   "software": 72,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 28,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "uk-gchq"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "CH",
+   "software": 59,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 54,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "ch-swiss"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "ES",
+   "software": 46,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 18,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "es-ctt-github"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "CY",
+   "software": 31,
+   "in_eu_oss": 1,
+   "share_pct": 3.2,
+   "software_active": 10,
+   "share_active_pct": 10.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "cy-gov-cy"
+   ],
+   "eu_oss_providers": [
+    "Dept. of IT Services"
+   ]
+  },
+  {
+   "country": "CZ",
+   "software": 29,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 12,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "cz-code-gov-cz"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "SK",
+   "software": 28,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 11,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "sk-slovak-egov"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "MT",
+   "software": 8,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "share_active_pct": null,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "mt-govmt-mita"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "PL",
+   "software": 3,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "share_active_pct": null,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "pl-mc-github"
+   ],
+   "eu_oss_providers": []
+  },
+  {
+   "country": "IE",
+   "software": 2,
+   "in_eu_oss": 2,
+   "share_pct": 100.0,
+   "software_active": 2,
+   "share_active_pct": 100.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [],
+   "eu_oss_providers": [
+    "OGCIO Building Blocks"
+   ]
+  }
+ ],
+ "sync_loss": [
+  {
+   "provider_id": "awesome_code_gouv_fr",
+   "label": "Awesome CodeGouvFr",
+   "source_list_size": 20,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 14,
+   "missing": 6,
+   "missing_reasons": {
+    "publiccode.yml present but not in the catalogue (invalid file or sync failure)": 3,
+    "no publiccode.yml in the repository (checked)": 3
+   },
+   "missing_examples": [
+    {
+     "url": "https://github.com/etalab/decoupage-administratif",
+     "reason": "publiccode.yml present but not in the catalogue (invalid file or sync failure)"
+    },
+    {
+     "url": "https://github.com/mnfst/manifest",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/SocialGouv/archifiltre-docs",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/SocialGouv/dashlord",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/demarches-simplifiees/demarches-simplifiees.fr",
+     "reason": "publiccode.yml present but not in the catalogue (invalid file or sync failure)"
+    },
+    {
+     "url": "https://github.com/numerique-gouv/sites-faciles",
+     "reason": "publiccode.yml present but not in the catalogue (invalid file or sync failure)"
+    }
+   ],
+   "note": "",
+   "unique_urls": 20,
+   "share_pct": 70.0
+  },
+  {
+   "provider_id": "imio",
+   "label": "Open Code Belgium",
+   "source_list_size": 10,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 8,
+   "missing": 2,
+   "missing_reasons": {
+    "publiccode.yml present but not in the catalogue (invalid file or sync failure)": 1,
+    "not a repository URL / unknown host": 1
+   },
+   "missing_examples": [
+    {
+     "url": "https://github.com/rmibelgium/wowbe",
+     "reason": "publiccode.yml present but not in the catalogue (invalid file or sync failure)"
+    },
+    {
+     "url": "https://orthanc.uclouvain.be/hg/orthanc/file/tip",
+     "reason": "not a repository URL / unknown host"
+    }
+   ],
+   "note": "",
+   "unique_urls": 10,
+   "share_pct": 80.0
+  },
+  {
+   "provider_id": "avoinkoodi_fi",
+   "label": "Avoinkoodi.fi",
+   "source_list_size": 72,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 1,
+   "missing": 53,
+   "missing_reasons": {
+    "no publiccode.yml in the repository (checked)": 43,
+    "organisation URL, not a repository": 7,
+    "not a repository URL / unknown host": 3
+   },
+   "missing_examples": [
+    {
+     "url": "https://github.com/omahoito",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://github.com/fmidev/smartmet-server",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "http://www.turku.fi/github",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/6aika/sixodp",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/NatLibFi/Skosmos",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/nlsfi/file-download-service",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/nls-oskari",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://gitlab.vismaconsulting.fi/public-ork/kuntalaisaloite",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://gitlab.vismaconsulting.fi/public-ork/kansalaisaloite",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/finnishnetsolutions/otakantaa",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/digiroad2",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/tmfg/digitraffic",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/solita/livijuku",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/opendata",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/api-catalog",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/HSLdevcom/digitransit",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/vrk-kpa?utf8=%E2%9C%93&query=e-identification",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://github.com/City-of-Helsinki/servicemap-ui",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/harja",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/suomenriistakeskus",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://github.com/vrk-kpa/ptv-releases",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle_tf",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle-api-template",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/Yleisradio/yle-uutiset",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/NatLibFi/NDL-VuFind2",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/karolina-engine",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://github.com/soikea/sitoumus2050-public",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/finnishtransportagency/mmtis-national-access-point/",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/aucor/aucor-starter",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/sykefi/marinedataportal",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/CSCfi/rems",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/KohaSuomi/Koha",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/digiexpress-io",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://www.turku.fi/github-turkufi",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/Kuntaliitto/kuntaliitto.fi",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/dymesolutions/satakunta-events-ui",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/City-of-Pori/pori-events",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/Kuntaliitto/kuntafibase",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/hamk-uas/TavastiaEvents",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/espoon-voltti/evaka",
+     "reason": "no publiccode.yml in the repository (checked)"
+    }
+   ],
+   "note": "",
+   "unique_urls": 54,
+   "share_pct": 1.9
+  },
+  {
+   "provider_id": "offentligkod_se",
+   "label": "Offentligkod.se",
+   "source_list_size": 166,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 30,
+   "missing": 136,
+   "missing_reasons": {
+    "not a repository URL / unknown host": 104,
+    "no publiccode.yml in the repository (checked)": 26,
+    "forge without a hosting-platform plugin": 3,
+    "organisation URL, not a repository": 1,
+    "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)": 1,
+    "not a repository URL": 1
+   },
+   "missing_examples": [
+    {
+     "url": "https://github.com/mysociety/alaveteli",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://www.alfresco.com/ecm-software/alfresco-community-editions",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://angular.io",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/GoteborgsStad/anmalhinder-android",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/ansible/ansible",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/apache/camel",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://github.com/apache/httpd",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://www.archivematica.org/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://argoproj.github.io/cd/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.accesstomemory.org/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/umea-kommun/BasicUse",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://bigbluebutton.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://caddyserver.com",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://camunda.com/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.centos.org/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://codeberg.org",
+     "reason": "forge without a hosting-platform plugin"
+    },
+    {
+     "url": "https://github.com/openai/codex",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://www.collaboraoffice.com/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://continue.dev",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/replikativ/datahike",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://decidim.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.diagrams.net",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.discourse.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/diwise",
+     "reason": "organisation URL, not a repository"
+    },
+    {
+     "url": "https://www.djangoproject.com/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.docker.com",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://docling.ai/",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.drupal.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.ejbca.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://www.essarch.org",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://element.io",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://bitbucket.org/metasolutions/entryscape/src/develop/",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://entryscape.com/catalog",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://fastapi.tiangolo.com",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://gofastmcp.com/getting-started/welcome",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "https://github.com/mysociety/fixmystreet",
+     "reason": "no publiccode.yml in the repository (checked)"
+    },
+    {
+     "url": "https://codeberg.org/jordbruksverket",
+     "reason": "forge without a hosting-platform plugin"
+    },
+    {
+     "url": "https://gatus.io",
+     "reason": "not a repository URL / unknown host"
+    },
+    {
+     "url": "http://geoserver.org/",
+     "reason": "not a repository URL / unknown host"
+    }
+   ],
+   "note": "",
+   "unique_urls": 166,
+   "share_pct": 18.1
+  },
+  {
+   "provider_id": "custom_other",
+   "label": "Other",
+   "source_list_size": 37,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 35,
+   "missing": 2,
+   "missing_reasons": {
+    "publiccode.yml present but not in the catalogue (invalid file or sync failure)": 1,
+    "forge without a hosting-platform plugin": 1
+   },
+   "missing_examples": [
+    {
+     "url": "https://github.com/markaspot/mark-a-spot",
+     "reason": "publiccode.yml present but not in the catalogue (invalid file or sync failure)"
+    },
+    {
+     "url": "https://codeberg.org/LiberaForms/server",
+     "reason": "forge without a hosting-platform plugin"
+    }
+   ],
+   "note": "",
+   "unique_urls": 37,
+   "share_pct": 94.6
+  },
+  {
+   "provider_id": "developers_italia",
+   "label": "Developers Italia",
+   "source_list_size": 614,
+   "fetched": "2026-12-14",
+   "in_eu_oss": 584,
+   "missing": 26,
+   "missing_reasons": {
+    "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)": 24,
+    "repository archived": 1,
+    "repository gone or private (repo-health)": 1
+   },
+   "missing_examples": [
+    {
+     "url": "https://gitlab.com/opencity-labs/area-personale/pitre-soap-proxy.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/INGV/hyp2000-ws.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/immuni-app/.github.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/AgID/GlobaLeaks.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/pagopa/daf-nteract.git",
+     "reason": "repository archived"
+    },
+    {
+     "url": "https://github.com/comunedirimini/GatewayFederaSpid.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/comunedirimini/IstanzeEDichiarazioni.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://bitbucket.org/Comune_Venezia/iris.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://gitlab.com/opencity-labs/opensegnalazioni.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://gitlab.com/comunedicagliari/componenti_icare.git",
+     "reason": "repository gone or private (repo-health)"
+    },
+    {
+     "url": "https://github.com/regione-marche/DCIMRM.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/regione-marche/redmine-password-packer.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ComunediAlessandria/Sito.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-connettoremds-java.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-gestoreesiti-java.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ministero-salute/sdk-lib-components.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/ComuneMontelupoFiorentino/ANNCSU-PostgreSQL-PDND-sync.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/Provincia-di-Pescara/GTE-Abruzzo.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/isprambiente/pdnd-java-client.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://bitbucket.org/art-uniroma2/showvoc.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/regione-marche/temporeale-frontend.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/regione-marche/temporeale-backend.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/RegioneBasilicata/PAIAA.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    },
+    {
+     "url": "https://github.com/5Tsrl/emma-backend.git",
+     "reason": "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)"
+    }
+   ],
+   "note": "",
+   "unique_urls": 610,
+   "share_pct": 95.7
+  },
+  {
+   "provider_id": "developer_overheid",
+   "label": "Developer Overheid",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "HTTP 401 without API key (key required; not requested)"
+  },
+  {
+   "provider_id": "open_code",
+   "label": "Open Code",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  },
+  {
+   "provider_id": "code_europa_eu",
+   "label": "Code Europa EU",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  },
+  {
+   "provider_id": "arte",
+   "label": "ARTE",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  },
+  {
+   "provider_id": "dmrid_dits",
+   "label": "Dept. of IT Services",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  },
+  {
+   "provider_id": "ogcio",
+   "label": "OGCIO Building Blocks",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  },
+  {
+   "provider_id": "city_of_ghent",
+   "label": "City of Ghent",
+   "source_list_size": null,
+   "fetched": "2026-12-14",
+   "in_eu_oss": null,
+   "missing": null,
+   "missing_reasons": {},
+   "missing_examples": [],
+   "note": "hosting-platform scan (every public project/repository of the instance or organisation with a publiccode.yml on the default branch); not enumerated here"
+  }
+ ],
+ "missing_important": {
+  "rule": "active software listed in at least one curated catalogue (kind catalogue/registry/aggregator) and not in the EU OSS Catalogue; ranked by number of curated catalogues, then all catalogues, then publiccode.yml evidence",
+  "total": 1713,
+  "with_publiccode_listing": 62,
+  "top": [
+   {
+    "sw_id": "sw-347aba440a5b",
+    "name": "Docs",
+    "repo": "https://github.com/suitenumerique/docs",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 5,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3e6c8909f1ac",
+    "name": "La Suite Drive",
+    "repo": "https://github.com/suitenumerique/drive",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 4,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6cf4e4c8822a",
+    "name": "La Suite Meet",
+    "repo": "https://github.com/suitenumerique/meet",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 4,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-e88c3c54d979",
+    "name": "Ansible",
+    "repo": "https://github.com/ansible/ansible",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8fb3216652a0",
+    "name": "Apache HTTP Server",
+    "repo": "https://github.com/apache/httpd",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4576dc7feabd",
+    "name": "Chamilo",
+    "repo": "https://github.com/chamilo/chamilo-lms",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-194d5f0251fc",
+    "name": "Element",
+    "repo": "https://github.com/element-hq/element-web",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-103869ec2e52",
+    "name": "Grafana",
+    "repo": "https://github.com/grafana/grafana",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c475afa53804",
+    "name": "Nginx Proxy Manager",
+    "repo": "https://github.com/nginxproxymanager/nginx-proxy-manager",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c3bb2268c86c",
+    "name": "Peertube",
+    "repo": "https://github.com/chocobozzz/peertube",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b70f7bb46c32",
+    "name": "Prometheus",
+    "repo": "https://github.com/prometheus/prometheus",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f621243029ee",
+    "name": "SonarQube",
+    "repo": "https://github.com/sonarsource/sonarqube",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8569ab805d14",
+    "name": "joomla!",
+    "repo": "https://github.com/joomla/joomla-cms",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a307bc4d7370",
+    "name": "podman",
+    "repo": "https://github.com/podman-container-tools/podman",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a9d7bae26429",
+    "name": "madis",
+    "repo": "https://gitlab.adullact.net/soluris/madis",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 4,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "self-hosted GitLab"
+   },
+   {
+    "sw_id": "sw-1b8e4e3282cd",
+    "name": "pr_prodige",
+    "repo": "https://gitlab.adullact.net/prodige/pr_prodige",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 4,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "self-hosted GitLab"
+   },
+   {
+    "sw_id": "sw-94a4bc2553f3",
+    "name": "Agent OCS",
+    "repo": "https://github.com/ocsinventory-ng/windowsagent",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2e6b4d41a69c",
+    "name": "Archifiltre",
+    "repo": "https://github.com/socialgouv/archifiltre-docs",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "auth-required",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-864c38e167d1",
+    "name": "DashLord",
+    "repo": "https://github.com/socialgouv/dashlord",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "auth-required",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c91fba438eed",
+    "name": "Démarches simplifiées",
+    "repo": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-15b796b1407a",
+    "name": "ESUP-OTP",
+    "repo": "https://github.com/esupportail/esup-otp-api",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3e629b5c9612",
+    "name": "Esup-Signature",
+    "repo": "https://github.com/esupportail/esup-signature",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-82c21f9bca03",
+    "name": "G'MIC",
+    "repo": "https://github.com/greyclab/gmic",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4d04e65e5e0c",
+    "name": "GeoNature",
+    "repo": "https://github.com/pnx-si/geonature",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-664cff46ca87",
+    "name": "Geotrek",
+    "repo": "https://github.com/geotrekce/geotrek-admin",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bc0292fc90df",
+    "name": "Mes Adresses",
+    "repo": "https://github.com/baseadressenationale/mes-adresses",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c799b48abb51",
+    "name": "OCS Inventory",
+    "repo": "https://github.com/ocsinventory-ng/ocsinventory-server",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-be6e4d7ded5b",
+    "name": "OCaml",
+    "repo": "https://github.com/ocaml/ocaml",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-e9e4a1bd0106",
+    "name": "SDK Géoportail",
+    "repo": "https://github.com/ignf/geoportal-sdk",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-605c49e8938b",
+    "name": "geOrchestra",
+    "repo": "https://github.com/georchestra/georchestra",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-5fbbbbdfd6e7",
+    "name": "GISA Campania",
+    "repo": "https://github.com/regione-campania/gisa",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-182a656bd23b",
+    "name": "Gateway Federa SPID",
+    "repo": "https://github.com/comunedirimini/gatewayfederaspid",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c4f1b43a6c4c",
+    "name": "INGV - HYP2000-WS",
+    "repo": "https://github.com/ingv/hyp2000-ws",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a91c47232ba4",
+    "name": "Istanze Digitali",
+    "repo": "https://github.com/comunedirimini/istanzeedichiarazioni",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-32646e613e83",
+    "name": "7zip",
+    "repo": "https://github.com/ip7z/7zip",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-cc3d6982e52f",
+    "name": "ARX Data Anonymization Tool",
+    "repo": "https://github.com/arx-deidentifier/arx",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-827df82f0659",
+    "name": "Acceleo",
+    "repo": "https://github.com/eclipse-acceleo/acceleo",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-74031ea2b622",
+    "name": "Additional Alerts",
+    "repo": "https://github.com/infotelglpi/additionalalerts",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-70a61c19b55d",
+    "name": "AgentJ",
+    "repo": "https://github.com/probesys/agentj",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-9a0435f7bae1",
+    "name": "AlmaLinux",
+    "repo": null,
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "no repository"
+   },
+   {
+    "sw_id": "sw-80599a4761f7",
+    "name": "Angular",
+    "repo": "https://github.com/angular/angular",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-587054e191df",
+    "name": "Apache Airflow",
+    "repo": "https://github.com/apache/airflow",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c255c31c95a8",
+    "name": "Apache Camel",
+    "repo": "https://github.com/apache/camel",
+    "countries": [
+     "FR",
+     "SE"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "se-offentligkod"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bbfbf18d748c",
+    "name": "Apache Guacamole",
+    "repo": "https://github.com/apache/guacamole-server",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-7abbc248cb49",
+    "name": "Apache Jmeter",
+    "repo": "https://github.com/apache/jmeter",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-df561b2e4bb3",
+    "name": "Apache Maven",
+    "repo": "https://github.com/apache/maven",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-48922556234d",
+    "name": "Apache SolR",
+    "repo": "https://github.com/apache/lucene-solr",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ae4de32240e4",
+    "name": "Apache Superset",
+    "repo": "https://github.com/apache/superset",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-9c8d09a542a2",
+    "name": "Apache Tomcat",
+    "repo": "https://gitbox.apache.org/repos/asf/tomcat",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-b0d5549ab8d8",
+    "name": "Apereo CAS",
+    "repo": "https://github.com/apereo/cas",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ba9294eb089f",
+    "name": "Arduino IDE",
+    "repo": "https://github.com/arduino/arduino",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-90c50f969bed",
+    "name": "Asqatasun",
+    "repo": "https://gitlab.com/asqatasun/asqatasun",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "gitlab.com"
+   },
+   {
+    "sw_id": "sw-d38027e36e64",
+    "name": "Assistant RGAA",
+    "repo": "https://github.com/boscop-fr/assistant-rgaa",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-00d117252cff",
+    "name": "AtoM - Access to Memory",
+    "repo": "https://github.com/artefactual/atom",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f37ec484d959",
+    "name": "Avidemux",
+    "repo": "https://github.com/mean00/avidemux2",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-92065b450080",
+    "name": "BackupPC",
+    "repo": "https://github.com/backuppc/backuppc",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-05244df739ee",
+    "name": "Bareos",
+    "repo": "https://github.com/bareos/bareos",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6d5fa2c92a4b",
+    "name": "Beekeeper Studio",
+    "repo": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c7cc82e1732c",
+    "name": "BigBlueButton",
+    "repo": "https://github.com/bigbluebutton/bigbluebutton",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-24ff65f16547",
+    "name": "Bitwarden",
+    "repo": "https://github.com/bitwarden/server",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4ea56ed504b0",
+    "name": "Blender",
+    "repo": "https://blender.org/download",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-9bc04027da9f",
+    "name": "BlueMind",
+    "repo": "https://forge.bluemind.net/stash/projects/bm/repos/bluemind-public",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-ab12b6404497",
+    "name": "Bonita",
+    "repo": null,
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "no repository"
+   },
+   {
+    "sw_id": "sw-92d4b3159ae0",
+    "name": "BookStack",
+    "repo": "https://github.com/bookstackapp/bookstack",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1123a9a826c0",
+    "name": "CKAN",
+    "repo": "https://github.com/ckan/ckan",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "dpga",
+     "fr-comptoir"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d75f009eec97",
+    "name": "Cachet",
+    "repo": "https://github.com/cachethq/cachet",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-98459b200a18",
+    "name": "Caddy",
+    "repo": "https://github.com/caddyserver/caddy",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2560c00678ab",
+    "name": "Centreon",
+    "repo": "https://github.com/centreon/centreon",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8c046e652dd2",
+    "name": "Ceph",
+    "repo": null,
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "no repository"
+   },
+   {
+    "sw_id": "sw-099c6261ba78",
+    "name": "ChatMD",
+    "repo": "https://forge.apps.education.fr/chatmd/chatmd.forge.apps.education.fr",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-0c21eb51f59a",
+    "name": "Checkmk",
+    "repo": "https://github.com/checkmk/checkmk",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-71baff381913",
+    "name": "Cherrytree",
+    "repo": "https://github.com/giuspen/cherrytree",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1ea0899fe5dd",
+    "name": "Chimithèque",
+    "repo": "https://github.com/tbellembois/gochimitheque",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3ef10e9b729b",
+    "name": "Chirpstack",
+    "repo": "https://github.com/chirpstack/chirpstack",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-439724e5c56d",
+    "name": "Chocolatey",
+    "repo": "https://github.com/chocolatey/choco",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d567e9bc23d3",
+    "name": "Chromium",
+    "repo": "https://chromium.googlesource.com/chromium/src",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-16129016070e",
+    "name": "CiviCRM",
+    "repo": "https://github.com/civicrm/civicrm-core",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-dad0b600467e",
+    "name": "ClamAV",
+    "repo": "https://github.com/cisco-talos/clamav",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c08a3e78c251",
+    "name": "Clojure",
+    "repo": "https://github.com/clojure/clojure",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-76772eda6efc",
+    "name": "CodeceptJS",
+    "repo": "https://github.com/codeceptjs/codeceptjs",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-600ab1b458c1",
+    "name": "CollectiveAccess",
+    "repo": null,
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "no repository"
+   },
+   {
+    "sw_id": "sw-9ec5fa57674d",
+    "name": "Colour Contrast Analyser",
+    "repo": "https://github.com/thepaciellogroup/ccae",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-003afcab3181",
+    "name": "Composer",
+    "repo": "https://github.com/composer/composer",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d7d374897ef0",
+    "name": "Constellation (logiciel)",
+    "repo": "https://github.com/reseau-constellation/iug",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-06e090128923",
+    "name": "Consul",
+    "repo": "https://github.com/hashicorp/consul",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d9f73fc0186e",
+    "name": "Corosync",
+    "repo": "https://github.com/corosync/corosync",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2b777487beea",
+    "name": "DBeaver",
+    "repo": "https://github.com/dbeaver/dbeaver",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f9ec32337814",
+    "name": "Dash",
+    "repo": "https://github.com/plotly/dash",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-972b351d5ab8",
+    "name": "Data Injection",
+    "repo": "https://github.com/pluginsglpi/datainjection",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b4f4634462c9",
+    "name": "DbFit",
+    "repo": "https://github.com/dbfit/dbfit",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-508ef3718115",
+    "name": "Debian",
+    "repo": "https://salsa.debian.org/public",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-8b3dae4c3216",
+    "name": "Deno",
+    "repo": "https://github.com/denoland/deno",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d931859e2ac0",
+    "name": "Dia Diagram Editor",
+    "repo": "https://git.code.sf.net/p/vsd2svg/code vsd2svg-code",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-859cb656c0ca",
+    "name": "DigiRisk",
+    "repo": "https://github.com/evarisk/digirisk",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-09e6d386ee65",
+    "name": "Discourse",
+    "repo": "https://github.com/discourse/discourse",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4c17d55775e0",
+    "name": "Dovecot",
+    "repo": "https://github.com/dovecot/core",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6dd609101dc1",
+    "name": "Draw.io Desktop",
+    "repo": "https://github.com/jgraph/drawio",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2b95657dbcd4",
+    "name": "Drupal",
+    "repo": "https://git.drupalcode.org/project/drupal",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-d8dc35ab7f7d",
+    "name": "Duplicati",
+    "repo": "https://github.com/duplicati/duplicati",
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-12d6897dd93a",
+    "name": "DynFi",
+    "repo": null,
+    "countries": [
+     "FR"
+    ],
+    "curated_catalogues": [
+     "fr-comptoir",
+     "fr-sill"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": false,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "no repository"
+   }
+  ],
+  "top_with_publiccode": [
+   {
+    "sw_id": "sw-5fbbbbdfd6e7",
+    "name": "GISA Campania",
+    "repo": "https://github.com/regione-campania/gisa",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-182a656bd23b",
+    "name": "Gateway Federa SPID",
+    "repo": "https://github.com/comunedirimini/gatewayfederaspid",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c4f1b43a6c4c",
+    "name": "INGV - HYP2000-WS",
+    "repo": "https://github.com/ingv/hyp2000-ws",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a91c47232ba4",
+    "name": "Istanze Digitali",
+    "repo": "https://github.com/comunedirimini/istanzeedichiarazioni",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia",
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-725c09385720",
+    "name": "open-government-publications",
+    "repo": "https://github.com/openwebconcept/open-government-publications",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c5b9ca35f188",
+    "name": "plugin-datainmap",
+    "repo": "https://github.com/openwebconcept/plugin-datainmap",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-17ee9d508588",
+    "name": "plugin-openconvenanten",
+    "repo": "https://github.com/openwebconcept/plugin-openconvenanten",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0c01225aa6cb",
+    "name": "plugin-openwoo",
+    "repo": "https://github.com/openwebconcept/plugin-openwoo",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-66661340fcdb",
+    "name": "plugin-pdc-base",
+    "repo": "https://github.com/openwebconcept/plugin-pdc-base",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8a1e29393249",
+    "name": "plugin-pdc-locations",
+    "repo": "https://github.com/openwebconcept/plugin-pdc-locations",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0d3ffc98dcbd",
+    "name": "plugin-prefill-gravity-forms",
+    "repo": "https://github.com/openwebconcept/plugin-prefill-gravity-forms",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-44925db6dd01",
+    "name": "plugin-samenwerkende-catalogi",
+    "repo": "https://github.com/openwebconcept/plugin-samenwerkende-catalogi",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-fc72a2699307",
+    "name": "plugin/owc-gravityforms-zaaksysteem",
+    "repo": "https://github.com/openwebconcept/plugin-owc-gravityforms-zaaksysteem",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3f64bb395e42",
+    "name": "themes",
+    "repo": "https://github.com/nl-design-system/themes",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3e3330f45176",
+    "name": "MijnZaakNotificaties",
+    "repo": "https://github.com/sudwest-fryslan/mijnzaaknotificaties",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-19bbd55b35ea",
+    "name": "NL Wallet",
+    "repo": "https://github.com/minbzk/nl-wallet",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a99bbc6cd96e",
+    "name": "Open Forms Builder and API",
+    "repo": "https://github.com/open-formulieren/open-forms",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-10f26aaa2083",
+    "name": "Open Forms SDK",
+    "repo": "https://github.com/open-formulieren/open-forms-sdk",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-053b39bb6ca3",
+    "name": "Open Notificaties",
+    "repo": "https://github.com/open-zaak/open-notificaties",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3ca1b55f6648",
+    "name": "Open Zaak",
+    "repo": "https://github.com/open-zaak/open-zaak",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-7c9f33e1e924",
+    "name": "Open Zaakbrug",
+    "repo": "https://github.com/sudwest-fryslan/openzaakbrug",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4431abceb399",
+    "name": "Utilità per Ambiente e Territorio",
+    "repo": "https://oros-git.regione.puglia.it/regione-puglia/aet/dipendenze",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": true,
+    "host": "other host"
+   },
+   {
+    "sw_id": "sw-a83bd7f2384e",
+    "name": "WebformulierenVerwerker",
+    "repo": "https://github.com/sudwest-fryslan/webformulierenverwerker",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-32c01c5d0b32",
+    "name": "ANNCSU-PostgreSQL-PDND-sync",
+    "repo": "https://github.com/comunemontelupofiorentino/anncsu-postgresql-pdnd-sync",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-908caa4edf41",
+    "name": "EMMA",
+    "repo": "https://github.com/5tsrl/emma-backend",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-e6daef25dd4d",
+    "name": "GTE-Abruzzo",
+    "repo": "https://github.com/provincia-di-pescara/gte-abruzzo",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-632c36b630e1",
+    "name": "Geleiding",
+    "repo": "https://github.com/geleiding/.github",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-760219015a20",
+    "name": "IRIS",
+    "repo": "https://bitbucket.org/comune_venezia/iris",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "Bitbucket"
+   },
+   {
+    "sw_id": "sw-b2fe1d7d1142",
+    "name": "Objects API",
+    "repo": "https://github.com/maykinmedia/open-object",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f7c5afb3ec47",
+    "name": "Objecttypes API",
+    "repo": "https://github.com/maykinmedia/objecttypes-api",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c027a36b2b63",
+    "name": "Open Inwoner Platform",
+    "repo": "https://github.com/maykinmedia/open-inwoner",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-cda3a95b1f82",
+    "name": "Open Personen",
+    "repo": "https://github.com/maykinmedia/open-personen",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3cfe2997f713",
+    "name": "Open Woo Service",
+    "repo": "https://github.com/commongateway/woobundle",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-e944910ad8be",
+    "name": "OpenCity Italia - OpenSegnalazioni",
+    "repo": "https://gitlab.com/opencity-labs/opensegnalazioni",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "gitlab.com"
+   },
+   {
+    "sw_id": "sw-b7d2e85b974a",
+    "name": "PAIAA",
+    "repo": "https://github.com/regionebasilicata/paiaa",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1ec0e5f17df9",
+    "name": "PDND Java Client",
+    "repo": "https://github.com/isprambiente/pdnd-java-client",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3598c428b92c",
+    "name": "PDND Open Notebooks",
+    "repo": "https://github.com/pagopa-archive/nteract-on-ckan",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6709568123a6",
+    "name": "PDND nteract",
+    "repo": "https://github.com/pagopa-archive/daf-nteract",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1b963f63a2a3",
+    "name": "Pitre SOAP Proxy",
+    "repo": "https://gitlab.com/opencity-labs/area-personale/pitre-soap-proxy",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "gitlab.com"
+   },
+   {
+    "sw_id": "sw-ea9ca7eb4c62",
+    "name": "RM_DCIM",
+    "repo": "https://github.com/regione-marche/dcimrm",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a1cf4298d6f4",
+    "name": "SISA CAGLIARI",
+    "repo": "https://gitlab.com/comunedicagliari/componenti_icare",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "auth-required",
+    "inactive_in_source": false,
+    "host": "gitlab.com"
+   },
+   {
+    "sw_id": "sw-c37c5dc81618",
+    "name": "ShowVoc",
+    "repo": "https://bitbucket.org/art-uniroma2/showvoc",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "Bitbucket"
+   },
+   {
+    "sw_id": "sw-1abee4e53443",
+    "name": "Slackbot",
+    "repo": "https://github.com/geleiding/slackbot",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-519eb4c9d9df",
+    "name": "Temporeale Backend",
+    "repo": "https://github.com/regione-marche/temporeale-backend",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-305fdcd06161",
+    "name": "Temporeale Frontend",
+    "repo": "https://github.com/regione-marche/temporeale-frontend",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c6b398fe8bc5",
+    "name": "ZdsToZGWBundle",
+    "repo": "https://github.com/commongateway/zdstozgwbundle",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c6f527ed206c",
+    "name": "clonezilla-fuss",
+    "repo": "https://gitlab.fuss.bz.it/fuss/clonezilla-fuss",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "auth-required",
+    "inactive_in_source": true,
+    "host": "self-hosted GitLab"
+   },
+   {
+    "sw_id": "sw-c9250c06f1a0",
+    "name": "conduction-theme",
+    "repo": "https://github.com/conductionnl/conduction-theme",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-adced3bb8cd3",
+    "name": "it-fse-gtw-indexer",
+    "repo": "https://github.com/ministero-salute/it-fse-gtw-indexer",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d04f55766b6b",
+    "name": "it-fse-gtw-log-collector",
+    "repo": "https://github.com/ministero-salute/it-fse-gtw-log-collector",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b204c0a54e72",
+    "name": "it-fse-gtw-publisher",
+    "repo": "https://github.com/ministero-salute/it-fse-gtw-publisher",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": true,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-5547d695d7d9",
+    "name": "octofuss",
+    "repo": "https://gitlab.fuss.bz.it/fuss/octofuss",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "auth-required",
+    "inactive_in_source": true,
+    "host": "self-hosted GitLab"
+   },
+   {
+    "sw_id": "sw-03df2beef04a",
+    "name": "opencatalog-action-test",
+    "repo": "https://github.com/remko48/opencatalog-action-test",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0b03b56075dc",
+    "name": "opencatalogi.nl",
+    "repo": "https://github.com/opencatalogi/opencatalogi.nl",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-166d66e2d92a",
+    "name": "redmine password packer",
+    "repo": "https://github.com/regione-marche/redmine-password-packer",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8a571d0b58b6",
+    "name": "scan-app",
+    "repo": "https://github.com/remko48/scan-app",
+    "countries": [
+     "NL"
+    ],
+    "curated_catalogues": [
+     "nl-opencatalogi"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "blocked_everywhere",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-52fd183584b3",
+    "name": "sdk-lib-componnets",
+    "repo": "https://github.com/ministero-salute/sdk-lib-components",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2fa81bb9417d",
+    "name": "sdk-lib-connettoremds-java",
+    "repo": "https://github.com/ministero-salute/sdk-lib-connettoremds-java",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-60ca1cc6cf64",
+    "name": "sdk-lib-downloader-anagrafiche-client",
+    "repo": "https://github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4e93fc667550",
+    "name": "sdk-lib-gestoreanagrafiche-java",
+    "repo": "https://github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java",
+    "countries": [
+     "IT"
+    ],
+    "curated_catalogues": [
+     "it-developers-italia"
+    ],
+    "n_catalogues": 1,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   }
+  ],
+  "by_country": {
+   "FR": 920,
+   "NL": 384,
+   "?": 206,
+   "SE": 132,
+   "IT": 44,
+   "DK": 34
+  }
+ },
+ "stale": {
+  "publiccode_invalid": 272,
+  "publiccode_invalid_pct": 21.2,
+  "publiccode_invalid_note": "the module does not update a solution whose publiccode.yml became invalid (data frozen); new invalid ones are rejected",
+  "repo_gone_or_private": 0,
+  "repo_gone_examples": [],
+  "repo_archived_on_forge": 7,
+  "repo_archived_examples": [
+   {
+    "listing": "eu-oss-catalogue:design-comuni-italia-drupal",
+    "repo": "https://github.com/italia/design-comuni-drupal-theme"
+   },
+   {
+    "listing": "eu-oss-catalogue:design-italia-wordpress-theme",
+    "repo": "https://github.com/italia/design-wordpress-theme"
+   },
+   {
+    "listing": "eu-oss-catalogue:dxc-industrialized-ai-starter",
+    "repo": "https://github.com/dxc-technology/DXC-Industrialized-AI-Starter"
+   },
+   {
+    "listing": "eu-oss-catalogue:inpa",
+    "repo": "https://github.com/alex-sandri/inpa-ios"
+   },
+   {
+    "listing": "eu-oss-catalogue:io-design-system",
+    "repo": "https://github.com/pagopa/io-app-design-system"
+   },
+   {
+    "listing": "eu-oss-catalogue:piattaforma-unitaria-0",
+    "repo": "https://github.com/pagopa/p4pa-docs-italia-dev"
+   },
+   {
+    "listing": "eu-oss-catalogue:piattaforma-unitaria-1",
+    "repo": "https://github.com/pagopa/p4pa-docs-italia"
+   }
+  ],
+  "development_status_obsolete": 10,
+  "still_listed_but_inactive_in_developers_italia": [
+   {
+    "di_listing": "it-developers-italia:9791a091-07da-4193-a319-674166087a0b",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/comunessg/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:e98ae43f-551f-40ca-abc0-5f2ceccd29ca",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/Comune-di-Messina/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:c597a5fb-f222-40fb-8593-afbcdc839fe1",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/pietro.cennamo/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:2190702b-e231-4e2b-b919-95c3e07128f2",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/n.mersi/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:b349448d-480c-4b0e-b718-d8606da6c633",
+    "name": "crowdspin",
+    "repo": "https://github.com/DXC-Technology-Italy/crowdspin.git"
+   },
+   {
+    "di_listing": "it-developers-italia:e36f2ecf-7fce-4182-8709-6d91ba2ae6a5",
+    "name": "PortaleAppalti",
+    "repo": "https://github.com/regione-marche/e-procurement-PortaleAppalti.git"
+   },
+   {
+    "di_listing": "it-developers-italia:590e2701-be10-47e6-976d-a7a88668f3f7",
+    "name": "WSGene",
+    "repo": "https://github.com/regione-marche/e-procurement-WSGene.git"
+   },
+   {
+    "di_listing": "it-developers-italia:eb2a2396-9203-442f-8219-bb3a0b3f072f",
+    "name": "compo-java",
+    "repo": "https://github.com/regione-marche/e-procurement-compo-java.git"
+   },
+   {
+    "di_listing": "it-developers-italia:408c6d81-f485-4688-9be0-67ea5773b082",
+    "name": "WSLogin",
+    "repo": "https://github.com/regione-marche/e-procurement-WSLogin.git"
+   },
+   {
+    "di_listing": "it-developers-italia:81a37a11-9715-4509-9fda-c73dd17b25fd",
+    "name": "WSProgrammi",
+    "repo": "https://github.com/regione-marche/e-procurement-WSProgrammi.git"
+   },
+   {
+    "di_listing": "it-developers-italia:9692b240-36f7-42a9-be6b-285bc2895f96",
+    "name": "WSPubblicazioni",
+    "repo": "https://github.com/regione-marche/e-procurement-WSPubblicazioni.git"
+   },
+   {
+    "di_listing": "it-developers-italia:d09daaf6-2f5f-4dcb-89e5-82b9c93ce909",
+    "name": "WSTabelleDiContesto",
+    "repo": "https://github.com/regione-marche/e-procurement-WSTabelleDiContesto.git"
+   },
+   {
+    "di_listing": "it-developers-italia:36037fb3-32d3-4b8d-b67f-626b883d5171",
+    "name": "WSDatiTabelleContesto",
+    "repo": "https://github.com/regione-marche/e-procurement-WSDatiTabelleContesto.git"
+   },
+   {
+    "di_listing": "it-developers-italia:3d7a0e49-74da-430f-ad9e-4c6b037fcc87",
+    "name": "M2-Repository",
+    "repo": "https://github.com/regione-marche/e-procurement-m2-repository.git"
+   },
+   {
+    "di_listing": "it-developers-italia:a414e10b-82ec-4648-a444-3cdbaf6717fa",
+    "name": "Comunicati stampa per CMS Plone",
+    "repo": "https://github.com/RegioneER/rer.ufficiostampa.git"
+   },
+   {
+    "di_listing": "it-developers-italia:e0679d7b-6ea5-4a38-b781-d87f31dd12b6",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/gchiarito/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:0e141d83-9a6a-4b2d-a29d-f5eb2d2bca16",
+    "name": "epas-to-presentiinsede",
+    "repo": "https://github.com/consiglionazionaledellericerche/epas-to-presentiinsede.git"
+   },
+   {
+    "di_listing": "it-developers-italia:1df14b7e-15b9-4ae1-a9cd-6ac77b5e7fea",
+    "name": "Bootstrap Italia",
+    "repo": "https://github.com/RegioneLombardia/bootstrap-lombardia.git"
+   },
+   {
+    "di_listing": "it-developers-italia:81f90bff-5342-4ff1-85bd-f823f2429338",
+    "name": "Bootstrap Italia",
+    "repo": "https://github.com/RegioneER/bootstrap-italia.git"
+   },
+   {
+    "di_listing": "it-developers-italia:c86f0951-2924-43fe-a805-8f1e04877524",
+    "name": "SIMEL2",
+    "repo": "https://riuso.comune.salerno.it/Petrarolo/simel_2.git"
+   },
+   {
+    "di_listing": "it-developers-italia:19b1ab57-f9f3-4113-bc99-7b58a1773a04",
+    "name": "Contatto digitale",
+    "repo": "https://github.com/regione-piemonte/cod-fse.git"
+   },
+   {
+    "di_listing": "it-developers-italia:cb7b4efc-065f-48d3-a423-49e5f7554de8",
+    "name": "Design React Kit",
+    "repo": "https://github.com/RegioneLombardia/design-react-kit.git"
+   }
+  ],
+  "stale_or_error_diffs_with_other_listings": {
+   "version/stale": 87,
+   "status/stale": 6
+  },
+  "version_diffs_examples": [
+   {
+    "a": "it-developers-italia:a457b872-238c-4fba-9cd4-84c3af013ae0",
+    "b": "eu-oss-catalogue:dss",
+    "a_value": "6.3",
+    "b_value": "5.10.1",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:f94f868f-0c33-4ada-be4e-efa812043cb0",
+    "b": "eu-oss-catalogue:nextcloud-server",
+    "a_value": "23",
+    "b_value": "v35.0.4",
+    "comparison": "behind"
+   },
+   {
+    "a": "eu-oss-catalogue:nextcloud-server",
+    "b": "nl-opencatalogi:30077b9f-9682-4462-af7b-6cf99025455c",
+    "a_value": "v35.0.4",
+    "b_value": "0.3",
+    "comparison": "ahead"
+   },
+   {
+    "a": "fr-sill:234",
+    "b": "eu-oss-catalogue:decidim",
+    "a_value": "v0.32.2",
+    "b_value": "v0.32.3",
+    "comparison": "behind"
+   },
+   {
+    "a": "fr-sill:200",
+    "b": "eu-oss-catalogue:openfisca-core",
+    "a_value": "v0.2",
+    "b_value": "44.0.4",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:5cc14825-0d07-408f-a691-2ea68a298d13",
+    "b": "eu-oss-catalogue:qfield",
+    "a_value": "v2.0.0",
+    "b_value": "v4.4.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "eu-oss-catalogue:alfresco",
+    "b": "nl-opencatalogi:ebfecd7b-6a76-4818-8305-d10713b07502",
+    "a_value": "23.1.0.11",
+    "b_value": "0.3",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:fc2d4196-caa7-48e1-8b7a-aa04f6bd28ca",
+    "b": "eu-oss-catalogue:app-builder",
+    "a_value": "2.1.0",
+    "b_value": "v3.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:c743b1f1-7d2e-4fac-a676-d6d27f2c892d",
+    "b": "eu-oss-catalogue:bootstrap-italia",
+    "a_value": "v2.18.1",
+    "b_value": "v2.18.3",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:1df14b7e-15b9-4ae1-a9cd-6ac77b5e7fea",
+    "b": "eu-oss-catalogue:bootstrap-italia",
+    "a_value": "v2.3.4",
+    "b_value": "v2.18.3",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:81f90bff-5342-4ff1-85bd-f823f2429338",
+    "b": "eu-oss-catalogue:bootstrap-italia",
+    "a_value": "v2.6.1",
+    "b_value": "v2.18.3",
+    "comparison": "behind"
+   },
+   {
+    "a": "fr-sill:434",
+    "b": "eu-oss-catalogue:bunkerweb",
+    "a_value": "v1.6.18-rc3",
+    "b_value": "v1.6.20",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:454eb01c-947a-4388-bf0c-6bc996ad0941",
+    "b": "eu-oss-catalogue:catasto-impianti-termici-cit",
+    "a_value": "15.1.0",
+    "b_value": "v14.1.0",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:b5525a2c-ec86-4c1b-8612-27574faf68b8",
+    "b": "eu-oss-catalogue:catasto-impianti-termici-cit",
+    "a_value": "11.0.0",
+    "b_value": "v14.1.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:5a177170-0145-41c0-8307-209381e3714c",
+    "b": "eu-oss-catalogue:cool-jconon",
+    "a_value": "6.0.10",
+    "b_value": "5.0.0",
+    "comparison": "ahead"
+   },
+   {
+    "a": "eu-oss-catalogue:customer-satisfaction-cms-plone",
+    "b": "nl-opencatalogi:916d2be0-a899-486d-abea-ef1b50741217",
+    "a_value": "1.0.1",
+    "b_value": "0.3",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:573363ae-207d-41e3-b3b8-67bead15d354",
+    "b": "eu-oss-catalogue:dataplotly",
+    "a_value": "3.7",
+    "b_value": "4.7.2",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:98862b90-6992-4267-b826-4bdbadd42344",
+    "b": "eu-oss-catalogue:db-alle",
+    "a_value": "v8.13",
+    "b_value": "v9.11-1",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:f4d54c52-6c11-4c18-9edd-0d44ec2527d8",
+    "b": "eu-oss-catalogue:decsira",
+    "a_value": "6.10.0",
+    "b_value": "6.11.0-008",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:5299a59a-27e6-4d79-aae1-bf0cfb76ad8e",
+    "b": "eu-oss-catalogue:design-angular-kit",
+    "a_value": "v21.3.1",
+    "b_value": "v22.0.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:24817620-5eb1-42da-aa9e-b6021ac0f908",
+    "b": "eu-oss-catalogue:design-angular-kit",
+    "a_value": "v20.2.1",
+    "b_value": "v22.0.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:cb7b4efc-065f-48d3-a423-49e5f7554de8",
+    "b": "eu-oss-catalogue:design-react-kit",
+    "a_value": "v5.0.4",
+    "b_value": "v5.11.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:29936b01-b6e8-4e4f-b5b4-ad7a4b7632d8",
+    "b": "eu-oss-catalogue:digital-covid-certificate-android-sdk",
+    "a_value": "1.1.10",
+    "b_value": "1.1.12",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:713023c1-42d8-4be8-801a-0e04d4a25d4c",
+    "b": "eu-oss-catalogue:django-delivery",
+    "a_value": "v0.11.1",
+    "b_value": "v0.10.0",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:cbea04d6-0759-49b4-8937-62f2f1b68d93",
+    "b": "eu-oss-catalogue:django-freeradius-manager",
+    "a_value": "v0.4.0",
+    "b_value": "v0.5.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "it-developers-italia:60a0b2b5-fd94-4370-aefc-f2df0f1f3ef8",
+    "b": "eu-oss-catalogue:django-mdq",
+    "a_value": "1.2.0",
+    "b_value": "v0.6.5",
+    "comparison": "ahead"
+   },
+   {
+    "a": "eu-oss-catalogue:domando",
+    "b": "nl-opencatalogi:ebb46f3f-3971-4f69-93e0-64131ac1ad2a",
+    "a_value": "v1.4.0",
+    "b_value": "0.3",
+    "comparison": "ahead"
+   },
+   {
+    "a": "fr-sill:210",
+    "b": "eu-oss-catalogue:esup-pod",
+    "a_value": "v5.0.0_alpha26-04-02",
+    "b_value": "4.2.0",
+    "comparison": "ahead"
+   },
+   {
+    "a": "it-developers-italia:3bfa37a9-085f-4cf5-827c-31600b288022",
+    "b": "eu-oss-catalogue:fastreport",
+    "a_value": "2021.4.0",
+    "b_value": "v2026.1.0",
+    "comparison": "behind"
+   },
+   {
+    "a": "eu-oss-catalogue:freepbx",
+    "b": "nl-opencatalogi:5d43fa90-8aaa-4199-be38-111593934733",
+    "a_value": "16",
+    "b_value": "0.3",
+    "comparison": "ahead"
+   }
+  ],
+  "latest_release_age": {
+   "< 1 year": 503,
+   "> 5 years": 201,
+   "1-3 years": 286,
+   "3-5 years": 212,
+   "no release date": 84
+  }
+ },
+ "metadata_loss": {
+  "pairs_compared": {
+   "it-developers-italia": 610,
+   "nl-oss-register": 7,
+   "nl-opencatalogi": 1
+  },
+  "fields": [
+   {
+    "field": "organisation identifier (publiccode organisation.uri / IPA code)",
+    "source_has": 615,
+    "missing_in_eu_oss": 615,
+    "loss_pct": 100.0
+   },
+   {
+    "field": "depends_on",
+    "source_has": 267,
+    "missing_in_eu_oss": 267,
+    "loss_pct": 100.0
+   },
+   {
+    "field": "is_based_on (variant of)",
+    "source_has": 38,
+    "missing_in_eu_oss": 38,
+    "loss_pct": 100.0
+   },
+   {
+    "field": "homepage",
+    "source_has": 277,
+    "missing_in_eu_oss": 9,
+    "loss_pct": 3.2
+   },
+   {
+    "field": "used_by",
+    "source_has": 322,
+    "missing_in_eu_oss": 7,
+    "loss_pct": 2.2
+   },
+   {
+    "field": "version",
+    "source_has": 444,
+    "missing_in_eu_oss": 9,
+    "loss_pct": 2.0
+   },
+   {
+    "field": "maintenance contractors",
+    "source_has": 191,
+    "missing_in_eu_oss": 3,
+    "loss_pct": 1.6
+   },
+   {
+    "field": "available languages",
+    "source_has": 598,
+    "missing_in_eu_oss": 8,
+    "loss_pct": 1.3
+   },
+   {
+    "field": "categories",
+    "source_has": 599,
+    "missing_in_eu_oss": 8,
+    "loss_pct": 1.3
+   },
+   {
+    "field": "platforms",
+    "source_has": 610,
+    "missing_in_eu_oss": 8,
+    "loss_pct": 1.3
+   },
+   {
+    "field": "licence",
+    "source_has": 610,
+    "missing_in_eu_oss": 8,
+    "loss_pct": 1.3
+   }
+  ],
+  "source_description_languages": {
+   "0": 6,
+   "1": 564,
+   "2": 47,
+   "3": 1
+  },
+  "structural": {
+   "mapped": [
+    "name",
+    "url",
+    "landingURL",
+    "logo",
+    "categories",
+    "developmentStatus",
+    "softwareType",
+    "platforms",
+    "releaseDate",
+    "softwareVersion",
+    "legal.license",
+    "legal.mainCopyrightOwner",
+    "maintenance.type",
+    "maintenance.contacts",
+    "maintenance.contractors",
+    "localisation.availableLanguages",
+    "intendedAudience.scope",
+    "usedBy",
+    "publiccodeYmlVersion",
+    "description.<lang>.shortDescription",
+    "description.<lang>.longDescription",
+    "description.<lang>.features",
+    "description.<lang>.documentation",
+    "description.<lang>.screenshots"
+   ],
+   "not_mapped": [
+    "applicationSuite",
+    "isBasedOn",
+    "dependsOn (open/proprietary/hardware)",
+    "roadmap",
+    "inputTypes",
+    "outputTypes",
+    "intendedAudience.countries",
+    "intendedAudience.unsupportedCountries",
+    "localisation.localisationReady",
+    "legal.repoOwner",
+    "legal.authorsFile",
+    "description.<lang>.apiDocumentation",
+    "description.<lang>.videos",
+    "description.<lang>.awards",
+    "organisation (uri, v0.4+)",
+    "fundedBy",
+    "maintenance.contractors.until/website (partly kept in contractor node)",
+    "it.* country section (accessibility conformance, interoperability, riuso codiceIPA, SPID/CIE/pagoPA/ANPR)",
+    "other country sections and extension keys"
+   ],
+   "evidence": "https://gitlab.dhs.tech.ec.europa.eu/ec-europa/digit-joinup-reference/-/tree/592e197317c563a2afa0348878fecda3de6e94b9/web/modules/custom/eu_oss_catalogue/config/install",
+   "consulted": "2026-12-14"
+  }
+ },
+ "languages": {
+  "available_languages_count": {
+   "0": 31,
+   "1": 838,
+   "2": 329,
+   "3": 19,
+   "4": 6,
+   "5": 12,
+   "6": 7,
+   "7": 3,
+   "8": 2,
+   "9": 3,
+   "10": 36
+  },
+  "top_languages": {
+   "German": 551,
+   "English": 543,
+   "Italian": 509,
+   "French": 63,
+   "Spanish": 52,
+   "it-IT": 33,
+   "Dutch": 25,
+   "Czech": 16,
+   "Arabic": 15,
+   "Danish": 14,
+   "Bulgarian": 14,
+   "Swedish": 14,
+   "Finnish": 13,
+   "Russian": 12,
+   "Portuguese, International": 11,
+   "Greek": 11,
+   "zh": 10,
+   "Catalan": 10,
+   "Polish": 10,
+   "Estonian": 9,
+   "Japanese": 7,
+   "IT": 7,
+   "Afrikaans": 6,
+   "Turkish": 6,
+   "Ukrainian": 6
+  },
+  "note": "localisation.availableLanguages as shown on the English solution page. Descriptions are stored per language as Drupal translations (one per publiccode.yml description language); our harvest read only the English page, so description-language counts on the EU side are not measured."
+ }
+}

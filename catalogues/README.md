@@ -2,13 +2,13 @@
 
 Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catalogues.json`, `catalogues.csv` (CC BY 4.0). Counts are the numbers returned by the cited API or page on the consulted date; `n/v` = not verified. Regenerate with `python3 catalogues/build_catalogues.py`.
 
-**40 catalogues, forges and registries** mapped: EU 8, Global 2, local 1, national 26, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **29,168** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
+**40 catalogues, forges and registries** mapped: EU 8, Global 2, local 1, national 26, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **30,454** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
 
 ## Summary table
 
 | Catalogue | Country | Level | Entries | API | publiccode.yml | Status | URL |
 |---|---|---|---|---|---|---|---|
-| EU Open Source Solutions Catalogue | EU | EU | n/v | yes | no | active | https://interoperable-europe.ec.europa.eu/eu-oss-catalogue |
+| EU Open Source Solutions Catalogue | EU | EU | 1286 | yes | yes | active | https://interoperable-europe.ec.europa.eu/eu-oss-catalogue |
 | Interoperable Europe Solutions (ex-Joinup) | EU | EU | n/v | no | no | active | https://interoperable-europe.ec.europa.eu/interoperable_solutions |
 | code.europa.eu | EU | EU | 2342 | yes | no | active | https://code.europa.eu |
 | Public Sector Tech Watch (PSTW) | EU | EU | 1600+ | no | no | active | https://interoperable-europe.ec.europa.eu/collection/public-sector-tech-watch |
@@ -87,10 +87,10 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 
 - **Owner:** European Commission (DIGIT/Interoperable Europe, OSOR) · **Level:** EU · **Country:** EU · **Status:** active
 - **URL:** https://interoperable-europe.ec.europa.eu/eu-oss-catalogue
-- **Access points:** web; federation of national catalogues via public API
+- **Access points:** web; federation of national catalogues via public API (daily pull by the portal; no public export)
 - **Lists:** Open-source solutions for public administrations, federated from Member State catalogues plus selected third-party solutions
-- **Entries:** n/v (Count is rendered client-side; not retrievable without a browser)
-- **Metadata:** ADMS-AP 2.01 (JSON-LD) · **Catalogue licence:** n/v
+- **Entries:** 1286 (Server-rendered search facet total on 2026-12-12 and 1,286 solution pages harvested on 2026-12-13 (mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl))
+- **Metadata:** publiccode.yml (read from each source repository; validated with publiccode-validator-api); see mapping/eu-oss/HOW-IT-WORKS.md · **Catalogue licence:** n/v
 - **Legal basis / policy:** Interoperable Europe Act (Reg. (EU) 2024/903); EC open source strategy 2020-23
 
 ### Interoperable Europe Solutions (ex-Joinup)
@@ -226,7 +226,7 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 - **Access points:** web; federated search across regional directories
 - **Lists:** Reusable solutions of the Spanish public administrations (all levels); federated with regional directories
 - **Entries:** n/v (Listing pages are dynamic; count not retrievable)
-- **Metadata:** Own schema; federated with EU OSS catalogue · **Catalogue licence:** n/v
+- **Metadata:** Own schema; not a provider of the EU OSS Catalogue on 2026-12-14 (mapping/eu-oss/federation.json) · **Catalogue licence:** n/v
 - **Legal basis / policy:** Ley 40/2015 Art. 157 (reuse of applications between administrations); ENI/ENS
 - **Notes:** Registry of solutions incl. regional entries.
 
