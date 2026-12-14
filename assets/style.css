@@ -1,4 +1,4 @@
-:root{--bg:#f7f8fb;--fg:#17202e;--mut:#5a6577;--card:#fff;--line:#dde2ea;--acc:#1f3a8a;--acc2:#b8860b;--tA:#1f6f43;--tB:#1f3a8a;--tC:#7a3e9d;--tD:#a35a00;--tE:#6b7280;--note:#fff8e1}
+:root{--bg:#f7f8fb;--fg:#17202e;--mut:#5a6577;--card:#fff;--line:#dde2ea;--acc:#16306B;--acc2:#0b7f6d;--tA:#1f6f43;--tB:#1f3a8a;--tC:#7a3e9d;--tD:#a35a00;--tE:#6b7280;--note:#fff8e1}
 @media (prefers-color-scheme:dark){:root{--bg:#0f141c;--fg:#e6e9ef;--mut:#9aa4b4;--card:#171e29;--line:#2a3343;--acc:#8fb0ff;--acc2:#ffd34d;--note:#2a2614;--tA:#4cc38a;--tB:#8fb0ff;--tC:#c79bea;--tD:#f0a54a;--tE:#9aa4b4}}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{margin:0;overflow-wrap:break-word;hyphens:auto;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
@@ -98,3 +98,9 @@ a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 .s-cov{background:var(--h4)}.s-ind{background:var(--h2)}.s-mis{background:var(--vzt);box-shadow:inset 0 0 0 1px var(--line)}
 .sbl{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut);margin:4px 0}.sbl span{display:inline-flex;align-items:center;gap:5px}.sbl i{display:inline-block;width:12px;height:12px;border-radius:2px}
 .vz3 li{grid-template-columns:minmax(90px,34%) 1fr auto}
+
+/* EU Reuse identity (#2) */
+.brand img{display:block;flex:none}
+.hero .logotype{max-width:420px;width:100%;height:auto}
+@media (prefers-color-scheme:dark){.hero .logotype{filter:brightness(0) invert(1)}}
+code{font-size:13px;overflow-wrap:anywhere}
