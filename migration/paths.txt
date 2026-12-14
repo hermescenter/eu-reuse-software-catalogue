@@ -1,0 +1,31 @@
+# Paths extracted from hermescenter/opensource1st with full history (git filter-repo --paths-from-file).
+# Moved: deleted from opensource1st after the merge (redirects kept there).
+mapping/
+catalogues/
+outreach/catalogue-recommendations/
+outreach/upstream-tickets/
+proposals/
+docs/EU-INDEX-PROPOSAL.md
+docs/EU-OSS-IMPROVEMENT-PLAN.md
+tools/release/
+tests/test_snapshot.py
+research/tracks/
+research/queue/
+scripts/views.py
+scripts/catalogue_health.py
+scripts/eu_oss.py
+assets/views.js
+# Shared: copied with history, both repositories keep (and diverge) their own copy.
+pipeline/
+scripts/common.py
+scripts/seo.py
+scripts/pages.py
+scripts/indexnow.py
+assets/style.css
+assets/favicon.svg
+AGENT-QUICKSTART.md
+AGENTS.md
+SNAPSHOTS.md
+assets/apple-touch-icon.png
+assets/logo-512.png
+assets/og-image.jpg
