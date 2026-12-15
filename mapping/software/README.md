@@ -99,7 +99,7 @@ Model fields: `listing_id, catalogue_id, catalogue_entry_id, catalogue_entry_url
 Added: `repo_key` (normalised repo URL), `homepage`, `taxonomy_categories[]` / `taxonomy_domains[]` (unified taxonomy, track T, via the crosswalk in `mapping/taxonomy/taxonomy.json`), **`used_in_sectors[]`**, `status_as_listed`, `last_update_as_listed`, `release_date`, `maintenance_type`, `software_type`, `platforms`, `languages`, `used_by` (organisations), `is_based_on`, `depends_on`, `cross_ids` (e.g. SILL↔Comptoir), `wikidata`, `country`, `similar_external` (SILL), `extra{}` (catalogue-specific raw fields).
 Descriptions are truncated to 600 characters; e-mail addresses are masked everywhere.
 
-**Functional categories vs usage sectors.** `taxonomy_categories` holds only *what the software is*: publiccode.yml `categories` (Developers Italia, openCoDE, OpenCatalogi, EU OSS, forge topics using publiccode codes), SILL categories (+ the taxonomy's keyword rules), offentligkod keywords, the Comptoir *generic* (`generique/*`) and tooling (`outillage/*`) areas, and example names verified in the taxonomy. Lists that say *where* a software is used go to `used_in_sectors[]`: Comptoir `cartographie/metiers/*` (e.g. QGIS or Joomla! listed under "culture-patrimoine" or "famille-enfance-education-scolaire" because municipalities use them there), publiccode.yml `intendedAudience.scope`, DPG `sectors`. 2,460 software records have at least one functional category; 544 have usage sectors.
+**Functional categories vs usage sectors.** `taxonomy_categories` holds only *what the software is*: publiccode.yml `categories` (Developers Italia, openCoDE, OpenCatalogi, EU OSS, forge topics using publiccode codes), SILL categories (+ the taxonomy's keyword rules), offentligkod keywords, the Comptoir *generic* (`generique/*`) and tooling (`outillage/*`) areas, and example names verified in the taxonomy. Lists that say *where* a software is used go to `used_in_sectors[]`: Comptoir `cartographie/metiers/*` (e.g. QGIS or Joomla! listed under "culture-patrimoine" or "famille-enfance-education-scolaire" because municipalities use them there), publiccode.yml `intendedAudience.scope`, DPG `sectors`. 19,907 software records have at least one functional category; 544 have usage sectors.
 
 ## Canonical software
 
@@ -143,16 +143,18 @@ Listings appearing twice in the same catalogue for one software (catalogue dupli
 
 | Software → software relation (status) | Count |
 |---|---:|
-| fork (confirmed) | 1,085 |
+| fork (confirmed) | 1,187 |
 | variant (confirmed) | 86 |
 | depends-on (confirmed) | 771 |
 | component-of (confirmed) | 101 |
 | deployment (confirmed) | 126 |
 | distribution (confirmed) | 12 |
 | successor-of (confirmed) | 1 |
-| mirror (candidate) | 87 |
-| same (candidate) | 3,694 |
-| same-name-different-software (candidate) | 70 |
+| same (confirmed) | 189 |
+| mirror (confirmed) | 161 |
+| same-name-different-software (confirmed) | 120 |
+| same (candidate) | 3,222 |
+| same-name-different-software (candidate) | 57 |
 
 Listing → software: same 37,461, mirror 59.
 
@@ -207,51 +209,51 @@ Software records per proprietary product (bases `sill-similar` + `taxonomy-categ
 
 | Product | Software records |
 |---|---:|
-| Dataiku | 352 |
-| GraphPad Prism | 352 |
-| LabVIEW | 352 |
-| MATLAB | 352 |
-| SAS | 352 |
-| Stata | 352 |
-| Tableau | 352 |
-| Microsoft Teams | 283 |
-| Sencha Ext JS | 192 |
-| ACDSee | 189 |
-| Adobe After Effects | 189 |
-| Adobe Illustrator | 189 |
-| Adobe Lightroom | 189 |
-| Adobe Photoshop | 189 |
-| Adobe Photoshop Elements | 189 |
-| Adobe Premiere Elements | 189 |
-| Adobe Premiere Pro | 189 |
-| Adobe XD | 189 |
-| Affinity Photo | 189 |
-| Corel AfterShot Pro | 189 |
-| CorelDRAW | 189 |
-| FastStone Image Viewer | 189 |
-| Figma | 189 |
-| Google Photos | 189 |
-| InVision | 189 |
+| IBM InfoSphere DataStage | 1,620 |
+| Informatica | 1,620 |
+| Sketch Engine | 1,363 |
+| WordSmith Tools | 1,363 |
+| Dataiku | 1,234 |
+| GraphPad Prism | 1,234 |
+| LabVIEW | 1,234 |
+| MATLAB | 1,234 |
+| SAS | 1,234 |
+| Stata | 1,234 |
+| Tableau | 1,234 |
+| Sencha Ext JS | 1,169 |
+| Contentful | 668 |
+| Squarespace | 668 |
+| Webflow | 668 |
+| Splunk | 557 |
+| Microsoft Teams | 522 |
+| Microsoft Hyper-V | 430 |
+| Nutanix | 430 |
+| VMware | 430 |
+| VMware ESXi | 430 |
+| VMware Workstation Player | 430 |
+| VMware vSphere | 430 |
+| Pronote | 375 |
+| ACDSee | 289 |
 
 Directly declared by the SILL and category-checked (`sill-similar`): Microsoft Windows 5, Sublime Text 5, Apple macOS 4, JetBrains WebStorm 4, Microsoft Office 4, VMware 4, Microsoft Teams 3, GitHub 3, Microsoft Project 3, Microsoft Word 3, Atlassian Jira 3, MATLAB 3, Microsoft Excel 3, MobaXterm 3, Adobe Acrobat 3.
 
-Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): 688 software records by category, of which 18 declared directly in the SILL.
+Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): 1,268 software records by category, of which 18 declared directly in the SILL.
 
 | Microsoft product | Software records (any basis) | declared in SILL |
 |---|---:|---:|
-| Microsoft Teams | 283 | 3 |
-| Microsoft Clipchamp | 189 | 2 |
-| Microsoft Access | 174 | 2 |
-| Microsoft Word | 173 | 3 |
-| Microsoft Excel | 173 | 3 |
-| Microsoft OneNote | 106 | 2 |
-| Microsoft Project | 103 | 3 |
-| Microsoft 365 / Microsoft Office (kontorpakke) | 102 | 0 |
-| Microsoft Office | 102 | 4 |
-| Microsoft PowerPoint | 102 | 2 |
-| Microsoft SharePoint | 16 | 1 |
-| Microsoft 365 / Microsoft Office (templates) | 7 | 0 |
-| Microsoft Outlook | 3 | 1 |
+| Microsoft Teams | 522 | 3 |
+| Microsoft Clipchamp | 289 | 2 |
+| Microsoft Access | 247 | 2 |
+| Microsoft Word | 227 | 3 |
+| Microsoft Excel | 227 | 3 |
+| Microsoft OneNote | 184 | 2 |
+| Microsoft Project | 165 | 3 |
+| Microsoft SharePoint | 153 | 1 |
+| Microsoft 365 / Microsoft Office (kontorpakke) | 112 | 0 |
+| Microsoft Office | 112 | 4 |
+| Microsoft PowerPoint | 112 | 2 |
+| Microsoft 365 / Microsoft Office (templates) | 36 | 0 |
+| Microsoft Outlook | 12 | 1 |
 
 
 ## Known limits

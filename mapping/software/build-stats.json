@@ -129,16 +129,18 @@
   "repo-url (Forgejo mirror original_url)": 59
  },
  "relation_types": {
-  "fork (confirmed)": 1085,
+  "fork (confirmed)": 1187,
   "variant (confirmed)": 86,
   "depends-on (confirmed)": 771,
   "component-of (confirmed)": 101,
   "deployment (confirmed)": 126,
   "distribution (confirmed)": 12,
   "successor-of (confirmed)": 1,
-  "mirror (candidate)": 87,
-  "same (candidate)": 3694,
-  "same-name-different-software (candidate)": 70
+  "same (confirmed)": 189,
+  "mirror (confirmed)": 161,
+  "same-name-different-software (confirmed)": 120,
+  "same (candidate)": 3222,
+  "same-name-different-software (candidate)": 57
  },
  "listing_relations": {
   "same": 37461,
@@ -208,7 +210,7 @@
   "PL": 3,
   "IE": 2
  },
- "with_taxonomy": 2460,
+ "with_taxonomy": 19907,
  "with_sectors": 544,
  "duplicates_in_catalogue": {
   "it-developers-italia": 18,
@@ -223,99 +225,99 @@
  "cross_links": 738,
  "microsoft_365_by_product": {
   "Microsoft Teams": {
-   "any_basis": 283,
+   "any_basis": 522,
    "sill_direct": 3
   },
   "Microsoft Clipchamp": {
-   "any_basis": 189,
+   "any_basis": 289,
    "sill_direct": 2
   },
   "Microsoft Access": {
-   "any_basis": 174,
+   "any_basis": 247,
    "sill_direct": 2
   },
   "Microsoft Word": {
-   "any_basis": 173,
+   "any_basis": 227,
    "sill_direct": 3
   },
   "Microsoft Excel": {
-   "any_basis": 173,
+   "any_basis": 227,
    "sill_direct": 3
   },
   "Microsoft OneNote": {
-   "any_basis": 106,
+   "any_basis": 184,
    "sill_direct": 2
   },
   "Microsoft Project": {
-   "any_basis": 103,
+   "any_basis": 165,
    "sill_direct": 3
   },
+  "Microsoft SharePoint": {
+   "any_basis": 153,
+   "sill_direct": 1
+  },
   "Microsoft 365 / Microsoft Office (kontorpakke)": {
-   "any_basis": 102,
+   "any_basis": 112,
    "sill_direct": 0
   },
   "Microsoft Office": {
-   "any_basis": 102,
+   "any_basis": 112,
    "sill_direct": 4
   },
   "Microsoft PowerPoint": {
-   "any_basis": 102,
+   "any_basis": 112,
    "sill_direct": 2
   },
-  "Microsoft SharePoint": {
-   "any_basis": 16,
-   "sill_direct": 1
-  },
   "Microsoft 365 / Microsoft Office (templates)": {
-   "any_basis": 7,
+   "any_basis": 36,
    "sill_direct": 0
   },
   "Microsoft Outlook": {
-   "any_basis": 3,
+   "any_basis": 12,
    "sill_direct": 1
   }
  },
  "substitutes_top": {
-  "Dataiku": 352,
-  "GraphPad Prism": 352,
-  "LabVIEW": 352,
-  "MATLAB": 352,
-  "SAS": 352,
-  "Stata": 352,
-  "Tableau": 352,
-  "Microsoft Teams": 283,
-  "Sencha Ext JS": 192,
-  "ACDSee": 189,
-  "Adobe After Effects": 189,
-  "Adobe Illustrator": 189,
-  "Adobe Lightroom": 189,
-  "Adobe Photoshop": 189,
-  "Adobe Photoshop Elements": 189,
-  "Adobe Premiere Elements": 189,
-  "Adobe Premiere Pro": 189,
-  "Adobe XD": 189,
-  "Affinity Photo": 189,
-  "Corel AfterShot Pro": 189,
-  "CorelDRAW": 189,
-  "FastStone Image Viewer": 189,
-  "Figma": 189,
-  "Google Photos": 189,
-  "InVision": 189,
-  "Microsoft Clipchamp": 189,
-  "PaintShop Pro": 189,
-  "Sibelius": 189,
-  "Windows Movie Maker": 189,
-  "Atlassian Jira": 174,
-  "Microsoft Access": 174,
-  "Microsoft Word": 173,
-  "Microsoft Excel": 173,
-  "Contentful": 170,
-  "Squarespace": 170,
-  "Webflow": 170,
-  "Microsoft Hyper-V": 109,
-  "Nutanix": 109,
-  "VMware": 109,
-  "VMware ESXi": 109
+  "IBM InfoSphere DataStage": 1620,
+  "Informatica": 1620,
+  "Sketch Engine": 1363,
+  "WordSmith Tools": 1363,
+  "Dataiku": 1234,
+  "GraphPad Prism": 1234,
+  "LabVIEW": 1234,
+  "MATLAB": 1234,
+  "SAS": 1234,
+  "Stata": 1234,
+  "Tableau": 1234,
+  "Sencha Ext JS": 1169,
+  "Contentful": 668,
+  "Squarespace": 668,
+  "Webflow": 668,
+  "Splunk": 557,
+  "Microsoft Teams": 522,
+  "Microsoft Hyper-V": 430,
+  "Nutanix": 430,
+  "VMware": 430,
+  "VMware ESXi": 430,
+  "VMware Workstation Player": 430,
+  "VMware vSphere": 430,
+  "Pronote": 375,
+  "ACDSee": 289,
+  "Adobe After Effects": 289,
+  "Adobe Illustrator": 289,
+  "Adobe Lightroom": 289,
+  "Adobe Photoshop": 289,
+  "Adobe Photoshop Elements": 289,
+  "Adobe Premiere Elements": 289,
+  "Adobe Premiere Pro": 289,
+  "Adobe XD": 289,
+  "Affinity Photo": 289,
+  "Corel AfterShot Pro": 289,
+  "CorelDRAW": 289,
+  "FastStone Image Viewer": 289,
+  "Figma": 289,
+  "Google Photos": 289,
+  "InVision": 289
  },
  "substitutes_direct_top": {
   "Microsoft Windows": 5,
@@ -336,6 +338,7 @@
   "Microsoft Hyper-V": 3,
   "VMware ESXi": 3,
   "JetBrains PyCharm Professional": 3,
+  "Esri ArcGIS": 2,
   "Google Drive": 2,
   "WhatsApp": 2,
   "Squarespace": 2,
@@ -344,6 +347,7 @@
   "Algolia": 2,
   "Azure AI Search": 2,
   "BMC Remedy": 2,
+  "Airtable": 2,
   "Microsoft Access": 2,
   "Evernote": 2,
   "Microsoft OneNote": 2,
@@ -355,12 +359,10 @@
   "Microsoft Clipchamp": 2,
   "Adobe After Effects": 2,
   "Dropbox": 2,
-  "Google Photos": 2,
-  "Postman": 2,
-  "Notion": 2
+  "Google Photos": 2
  },
  "alternatives_to_microsoft_365": {
-  "software_any_basis": 688,
+  "software_any_basis": 1268,
   "software_direct_sill": 18
  },
  "repo_health": {
