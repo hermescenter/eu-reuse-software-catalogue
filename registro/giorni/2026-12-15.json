@@ -2,21 +2,21 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "f7a61c4381186281"
+  "eu-reuse": "f6dcf74d202bc048"
  },
  "voci": [
   {
    "id": "2026-12-15-eu-reuse-1",
    "contesto": "eu-reuse",
-   "tipo": "infrastruttura",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
     "it": "Il catalogo ha un dominio proprio: eureuse.eu",
     "en": "The catalogue gets its own domain: eureuse.eu"
    },
    "sintesi": {
-    "it": "Il 15/12/2026 è stato registrato il dominio eureuse.eu, puntato al sito pubblicato su GitHub Pages; la configurazione del sito, le copertine, l'immagine per le anteprime social e i testi di presentazione su GitHub e nei canali della comunità sono stati aggiornati al nuovo indirizzo. La segnalazione ai motori di ricerca (IndexNow) è predisposta e partirà quando il dominio sarà raggiungibile in HTTPS.",
-    "en": "On 15/12/2026 the domain eureuse.eu was registered and pointed to the site published on GitHub Pages; the site configuration, covers, social preview image and the presentation texts on GitHub and in the community channels were updated to the new address. Notification to search engines (IndexNow) is set up and will be sent once the domain is reachable over HTTPS."
+    "it": "Il 15/12/2026 è stato registrato il dominio eureuse.eu e la configurazione del sito punta ora a questo indirizzo, con il DNS verso GitHub Pages. Copertine, immagine per le anteprime social e testi di presentazione sono stati rigenerati con il nuovo indirizzo, ed è stata predisposta la chiave IndexNow per segnalare le pagine ai motori di ricerca una volta attivo l'HTTPS.",
+    "en": "On 15/12/2026 the domain eureuse.eu was registered and the site configuration now points to this address, with DNS directed to GitHub Pages. Covers, the social preview image and the presentation texts were regenerated with the new address, and an IndexNow key was prepared to notify search engines of the pages once HTTPS is live."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@d6634febd1",
@@ -37,12 +37,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pagina iniziale disponibile nelle 24 lingue ufficiali dell'UE",
-    "en": "Home page available in the 24 official EU languages"
+    "it": "Pagina iniziale nelle 24 lingue dell'UE, con anteprime social per lingua",
+    "en": "Home page in the 24 EU languages, with social previews per language"
    },
    "sintesi": {
-    "it": "La pagina iniziale è ora disponibile in 24 lingue dell'UE, con traduzione automatica dichiarata come tale, e ogni lingua ha la sua scheda per i social con i numeri reali, una mappa del software per paese e i formati numerici locali. Sono stati aggiunti anche indicazioni di lingua per i motori di ricerca, una mappa del sito più completa, una pagina 404 e un file CITATION.cff per citare il progetto.",
-    "en": "The home page is now available in 24 EU languages, machine-translated and marked as such, and each language has its own social card with real numbers, a map of software per country and local number formats. Language hints for search engines, a more complete sitemap, a 404 page and a CITATION.cff file for citing the project were also added."
+    "it": "La pagina iniziale è disponibile nelle 24 lingue ufficiali dell'UE, con traduzione automatica dichiarata come tale. Ogni lingua ha la sua immagine di anteprima con i numeri reali, una mappa del software per paese e il formato numerico locale; sono stati aggiunti anche indicazioni di lingua per i motori di ricerca, una sitemap più completa, una pagina 404, un file per citare il progetto e un controllo automatico di questi elementi a ogni pubblicazione.",
+    "en": "The home page is available in the 24 official EU languages, with machine translation marked as such. Each language has its own preview image with real numbers, a map of software per country and the local number format; language hints for search engines, a more complete sitemap, a 404 page, a file for citing the project and an automatic check of these elements at every publication were also added."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@a15f4f1e35"
@@ -58,20 +58,22 @@
   {
    "id": "2026-12-15-eu-reuse-3",
    "contesto": "eu-reuse",
-   "tipo": "metodo",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Abbinamenti tra cataloghi e categorie assegnati in modo automatico e motivato",
-    "en": "Matches across catalogues and categories assigned automatically, with reasons"
+    "it": "Classificate con un modello linguistico 17.447 delle 32.320 voci senza categoria",
+    "en": "17,447 of the 32,320 uncategorised records classified with a language model"
    },
    "sintesi": {
-    "it": "Gli abbinamenti candidati dello stesso software tra cataloghi vengono ora decisi automaticamente: prima con prove oggettive (commit in comune, progetto da cui deriva un fork), altrimenti con il giudizio motivato di un modello linguistico. Lo stesso modello classifica le schede ancora senza categoria, con controllo nel codice che le categorie esistano nella tassonomia; le categorie indicate dai cataloghi restano sempre prioritarie, quindi i conteggi per categoria e i duplicati possono cambiare.",
-    "en": "Candidate matches of the same software across catalogues are now decided automatically: first through objective evidence (shared commits, the project a fork derives from), otherwise through the reasoned judgement of a language model. The same model classifies records that still have no category, with a check in code that categories exist in the taxonomy; categories given by the catalogues always take precedence, so per-category counts and duplicates may change."
+    "it": "Delle 32.320 voci prive di categoria, 17.447 ricevono ora da 1 a 3 categorie della tassonomia assegnate da un modello linguistico, mentre 14.913 restano senza (per lo più librerie, configurazioni e modelli); ogni voce riceve comunque un tipo, e le categorie indicate dai cataloghi hanno sempre la precedenza. Un controllo con un secondo modello su un campione fisso di 400 voci dà un accordo del 78,5% sul tipo e del 71,8% sulle categorie. Nello stesso lavoro sono state decise in modo automatico le prime 608 coppie candidate di software uguale tra cataloghi, usando commit comuni, il progetto da cui deriva un fork o, in mancanza, un giudizio motivato del modello.",
+    "en": "Of the 32,320 records without a category, 17,447 now receive 1 to 3 taxonomy categories assigned by a language model, while 14,913 remain without (mostly libraries, configurations and templates); every record still receives a kind, and categories given by the catalogues always take precedence. A cross-check with a second model on a fixed sample of 400 records shows 78.5% agreement on kind and 71.8% on categories. In the same work the first 608 candidate pairs of the same software across catalogues were adjudicated automatically, using shared commits, the parent project of a fork or, failing that, a reasoned judgement by the model."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@43067104f1"
+    "hermescenter/eu-reuse-software-catalogue@43067104f1",
+    "hermescenter/eu-reuse-software-catalogue@ca46fcafba",
+    "hermescenter/eu-reuse-software-catalogue@538713bedf"
    ],
-   "n_commit": 1,
+   "n_commit": 3,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#23",
     "hermescenter/eu-reuse-software-catalogue#24",
@@ -84,15 +86,15 @@
   {
    "id": "2026-12-15-eu-reuse-4",
    "contesto": "eu-reuse",
-   "tipo": "dati",
-   "rilevante": true,
+   "tipo": "metodo",
+   "rilevante": false,
    "titolo": {
     "it": "Corrispondenza tra le categorie di Valutazione Comparativa e la tassonomia del catalogo",
-    "en": "Crosswalk between Valutazione Comparativa categories and the catalogue taxonomy"
+    "en": "Mapping between Valutazione Comparativa categories and the catalogue taxonomy"
    },
    "sintesi": {
-    "it": "Le categorie di Valutazione Comparativa sono state collegate alla tassonomia del catalogo: le categorie funzionali sono mappate, le tipologie di acquisto segnalate a parte e i prefissi CPV usati solo dove li usa Valutazione Comparativa. La corrispondenza è verificata in fase di costruzione della tassonomia e pubblicata in taxonomy.json.",
-    "en": "The Valutazione Comparativa categories have been linked to the catalogue taxonomy: functional categories are mapped, purchase types are marked separately and CPV prefixes are used only where Valutazione Comparativa uses them. The crosswalk is validated when the taxonomy is built and published in taxonomy.json."
+    "it": "Le categorie usate da Valutazione Comparativa sono state collegate a quelle della tassonomia del catalogo: le categorie funzionali sono mappate, i tipi di acquisto sono segnalati a parte e i prefissi CPV sono usati solo dove li usa la fonte. La corrispondenza è verificata automaticamente e pubblicata nel file della tassonomia.",
+    "en": "The categories used by Valutazione Comparativa were linked to those of the catalogue taxonomy: functional categories are mapped, purchase types are flagged separately and CPV prefixes are used only where the source uses them. The mapping is checked automatically and published in the taxonomy file."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@57a11e8df8"
@@ -106,21 +108,23 @@
   {
    "id": "2026-12-15-eu-reuse-5",
    "contesto": "eu-reuse",
-   "tipo": "bugfix",
+   "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Risolto l'esaurimento di memoria del server del 14/12",
-    "en": "Fixed the server out-of-memory event of 14/12"
+    "it": "Automazioni più robuste: memoria del server e sessioni scadute",
+    "en": "More robust automations: server memory and expired sessions"
    },
    "sintesi": {
-    "it": "Le chiamate al modello linguistico usato per la revisione degli URL e per il registro attività ora partono da una cartella vuota: avviate da una cartella con 1,8 milioni di file, una singola chiamata occupava 6,6 GB di RAM e aveva esaurito la memoria il 14/12, mentre in una cartella vuota ne usa 245 MB.",
-    "en": "Calls to the language model used for URL review and the activity log now start from an empty folder: when launched from a folder with 1.8 million files, a single call used 6.6 GB of RAM and had exhausted memory on 14/12, while in an empty folder it uses 245 MB."
+    "it": "È stata risolta la causa dell'esaurimento di memoria del 14/12: una chiamata automatica lanciata in una cartella con 1,8 milioni di file occupava 6,6 GB di RAM, contro 245 MB in una cartella vuota. La rilevazione periodica sulle risposte dei modelli linguistici ora riconosce quando la sessione non è più autenticata e si ferma; il giro del 15/12 si è interrotto così dopo 3 risposte vuote ed è stato annotato tra le attività da riprendere.",
+    "en": "The cause of the out-of-memory event of 14/12 was fixed: an automated call launched in a folder with 1.8 million files used 6.6 GB of RAM, against 245 MB in an empty folder. The periodic survey of language model answers now recognises when the session is no longer authenticated and stops; the run of 15/12 stopped this way after 3 empty answers and was recorded among the pending tasks."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@7fefe89860"
+    "hermescenter/eu-reuse-software-catalogue@7fefe89860",
+    "hermescenter/eu-reuse-software-catalogue@51a3916f22"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
+    "hermescenter/eu-reuse-software-catalogue#19",
     "hermescenter/eu-reuse-software-catalogue#21"
    ],
    "link": []
