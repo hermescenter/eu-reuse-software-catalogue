@@ -1,8 +1,36 @@
 {
  "data": "2026-12-15",
  "settimana": "2026-W51",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "a08ec5cfde42dcf4"
+ },
+ "voci": [
+  {
+   "id": "2026-12-15-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "infrastruttura",
+   "rilevante": true,
+   "titolo": {
+    "it": "Il catalogo avrà un proprio dominio: eureuse.eu",
+    "en": "The catalogue gets its own domain: eureuse.eu"
+   },
+   "sintesi": {
+    "it": "Il sito è stato configurato per il nuovo dominio eureuse.eu, registrato il 15/12/2026 e puntato su GitHub Pages, che diventa l'indirizzo di base del catalogo. È stata predisposta anche la chiave IndexNow per segnalare più rapidamente le pagine aggiornate ai motori di ricerca; la segnalazione partirà quando il dominio sarà attivo in HTTPS, al momento ancora in attesa.",
+    "en": "The site has been configured for the new domain eureuse.eu, registered on 15/12/2026 and pointed to GitHub Pages, which becomes the catalogue's base address. An IndexNow key has also been set up to notify search engines of updated pages more quickly; notifications will start once the domain is live over HTTPS, which is still pending."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@d6634febd1",
+    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#17"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  }
+ ],
  "kpi": {
   "software": 34820,
   "cataloghi": 40,
