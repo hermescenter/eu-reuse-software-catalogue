@@ -325,13 +325,18 @@ def costruisci_input(c, giorno, commits):
     return testo, urls
 
 
+# claude -p in an empty dir: in /tmp (1.8 million entries) it took 6.6 GB of RAM (#21)
+CWD_LLM = os.path.expanduser("~/.cache/eu-reuse-claude-cwd")
+os.makedirs(CWD_LLM, exist_ok=True)
+
+
 def chiama_modello(sistema, testo, schema, motore, max_tokens=16000):
     if motore == "cli":
         prompt = sistema + "\n\n────────\n\n" + testo
         cmd = ["claude", "-p", "--output-format", "json", "--json-schema", json.dumps(schema),
                "--model", MODELLO, "--tools", ""]
         for tentativo in range(3):
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd="/tmp")
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd=CWD_LLM)
             try:
                 d = json.loads(r.stdout)
                 if not d.get("is_error") and d.get("structured_output") is not None:

@@ -294,11 +294,13 @@ def material(c, g):
 
 
 def ask(prompt):
+    # empty working dir: in /tmp (1.8 million entries) claude -p took 6.6 GB of RAM
+    os.makedirs(os.path.join(RAW, "_cwd"), exist_ok=True)
     cmd = ["claude", "-p", "--output-format", "json", "--json-schema", json.dumps(SCHEMA), "--model", MODEL, "--tools", ""]
     err = ""
     for attempt in range(3):
         try:
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd="/tmp")
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd=os.path.join(RAW, "_cwd"))
             d = json.loads(r.stdout)
             if not d.get("is_error") and d.get("structured_output") is not None:
                 return d["structured_output"], d.get("total_cost_usd")
