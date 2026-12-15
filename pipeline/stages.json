@@ -110,6 +110,46 @@
       "status": "ok"
     },
     {
+      "id": "classify",
+      "track": "T",
+      "cmd": [
+        "python3",
+        "mapping/taxonomy/classify.py"
+      ],
+      "reads": [
+        "mapping/software/software.jsonl",
+        "mapping/software/listings-*.jsonl",
+        "mapping/taxonomy/taxonomy.json",
+        "llm: claude -p (CLASSIFY_MODEL)"
+      ],
+      "writes": [
+        "mapping/taxonomy/llm-classification.jsonl"
+      ],
+      "network": false,
+      "kind": "llm",
+      "manual": "hours, resumable; categories only where catalogues give none (#25); re-run software-match after"
+    },
+    {
+      "id": "match-adjudicate",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/adjudicate.py"
+      ],
+      "reads": [
+        "mapping/software/relations.jsonl",
+        "mapping/software/software.jsonl",
+        "network: forge APIs (GitHub via gh, GitLab v4)",
+        "llm: claude -p (ADJUDICATE_MODEL)"
+      ],
+      "writes": [
+        "mapping/software/adjudications.jsonl"
+      ],
+      "network": true,
+      "kind": "llm",
+      "manual": "hours, resumable; decides candidate matches without human review (#24); re-run software-match after"
+    },
+    {
       "id": "repo-health",
       "track": "S",
       "cmd": [
@@ -411,6 +451,40 @@
       "network": false,
       "kind": "publish",
       "note": "also /en/eu-oss/ and /en/eu-oss/plan/ (scripts/eu_oss.py) from mapping/eu-oss/{coverage.json,software-status.jsonl,premarket-*.json,targets.json} and docs/EU-OSS-IMPROVEMENT-PLAN.md"
+    },
+    {
+      "id": "og-cards",
+      "track": "site",
+      "cmd": [
+        "python3",
+        "brand/og.py"
+      ],
+      "reads": [
+        "_site/api/numbers.json",
+        "i18n/*.json",
+        "mapping/software/software.jsonl"
+      ],
+      "writes": [
+        "assets/og/<lang>.jpg",
+        "_site/assets/og/<lang>.jpg"
+      ],
+      "network": false,
+      "kind": "offline",
+      "manual": "needs google-chrome and ImageMagick"
+    },
+    {
+      "id": "check-seo",
+      "track": "site",
+      "cmd": [
+        "python3",
+        "scripts/check_seo.py"
+      ],
+      "reads": [
+        "_site/"
+      ],
+      "writes": [],
+      "network": false,
+      "kind": "offline"
     }
   ],
   "default_offline": [
@@ -420,6 +494,8 @@
     "catalogue-audit",
     "eu-oss-coverage",
     "eu-oss-premarket",
-    "site"
+    "site",
+    "og-cards",
+    "check-seo"
   ]
 }

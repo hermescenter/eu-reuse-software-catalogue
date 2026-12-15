@@ -53,6 +53,9 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
 | taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |
 | url-review | manual | network + LLM, hours, resumable: reads every reachable sweep URL (robots.txt, ≥5 s/host, headless Chrome for JavaScript pages, forge APIs) and lets an LLM say what is there, which open-source software, what it does, who publishes and who reuses it; quotes and repository URLs are checked in code against the fetched material. **Replaces the human review of sweep leads** (maintainers' decision, 14/12/2026, #21); see `mapping/url-review/README.md` |
+| match-adjudicate | manual | network + LLM, resumable: decides every candidate match (same / mirror / homonym) from shared commits and forge fork data, else an LLM judgement with reason; `unclear` stays candidate (#24) |
+| classify | manual | LLM, resumable: kind and functional categories of records that no catalogue categorises, only taxonomy ids accepted; `taxonomy_source: llm` (#25) |
+| og-cards, check-seo | yes | social preview per language (`brand/og.py`, real numbers + hex map) and SEO checks on `_site/` (also in the Pages workflow) (#23) |
 | url-review-export | yes | offline: checked items → `mapping/data/url-review-software.jsonl`, `url-review-catalogues.jsonl` (harvest candidates), listings for `software-match` |
 | llm-sweep | manual | needs a browser session with LLM web UIs; see `mapping/llm-sweep/README.md` |
 | entity/association research | agent tasks | not a script: research agents follow `research/tracks/*.md`; one-off scripts used so far are in `mapping/data/*.py` for transparency |

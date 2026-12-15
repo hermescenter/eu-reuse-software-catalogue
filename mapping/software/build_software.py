@@ -101,6 +101,14 @@ def pub_similar(a, b):
 
 PLACEHOLDER_VERSIONS = set()
 
+LLM_CLASS = {}
+_lc = os.path.join(REPO, "mapping", "taxonomy", "llm-classification.jsonl")
+if os.path.exists(_lc):
+    for _l in open(_lc, encoding="utf-8"):
+        if _l.strip():
+            _r = json.loads(_l); LLM_CLASS[_r["sw_id"]] = _r
+
+
 def main():
     L, cat_dates = latest_listings()
     vc = collections.Counter((l["catalogue_id"], l.get("version_as_listed")) for l in L if l.get("version_as_listed"))
@@ -234,6 +242,10 @@ def main():
                       and re.search(r"\d|^(MIT|ISC|Zlib|Unlicense|BSD|MPL|CECILL-[BC]|Vim|PostgreSQL|WTFPL|0BSD|NOASSERTION)", str(l["licence_as_listed"]))} - {"NOASSERTION"})
         if h and h.get("licence_detected") and SPDX.match(h["licence_detected"]) and h["licence_detected"] != "NOASSERTION" and not lic: lic = [h["licence_detected"]]
         cats = sorted({c for l in ls for c in l.get("taxonomy_categories") or []})
+        tax_src = "catalogues" if cats else None
+        llm_c = LLM_CLASS.get(sw_id)
+        if not cats and llm_c and llm_c.get("categories"):
+            cats, tax_src = sorted(llm_c["categories"]), "llm"     # only where no catalogue gives a category (#25)
         doms = sorted({d for l in ls for d in l.get("taxonomy_domains") or []} | {c.split(".")[0] for c in cats})
         sectors = sorted({s for l in ls for s in l.get("used_in_sectors") or []})
         # maintainers (organisations)
@@ -293,7 +305,7 @@ def main():
             "upstream_repo": ("https://" + upstream) if upstream else None,
             "homepage": next((l.get("homepage") for l in ls if l.get("homepage")), None),
             "licence_spdx": lic, "licence_families": lic_fam, "primary_listing_id": primary["listing_id"],
-            "taxonomy_categories": cats, "taxonomy_domains": doms, "used_in_sectors": sectors,
+            "taxonomy_categories": cats, "taxonomy_source": tax_src, "kind": (llm_c or {}).get("kind"), "taxonomy_domains": doms, "used_in_sectors": sectors,
             "substitutes": subs, "maintainers": maint, "status": status,
             "first_seen": min(firsts).isoformat() if firsts else None, "last_checked": DATE,
             "countries": sorted(countries), "listing_ids": [l["listing_id"] for l in ls],
@@ -476,6 +488,26 @@ def main():
                 addrel({"from": a["sw_id"], "to": b["sw_id"], "type": t, "evidence_url": a["upstream_repo"] or byid[a["primary_listing_id"]].get("catalogue_entry_url"),
                         "evidence_url_to": b["upstream_repo"] or byid[b["primary_listing_id"]].get("catalogue_entry_url"),
                         "method": m, "confidence": c, "status": "candidate", "note": "not merged: needs reviewer confirmation"})
+
+    # ---- automated adjudication of candidates (#24): adjudications.jsonl written by adjudicate.py
+    adj = {}
+    ap = os.path.join(SW, "adjudications.jsonl")
+    if os.path.exists(ap):
+        for line in open(ap, encoding="utf-8"):
+            if line.strip():
+                x = json.loads(line); adj[(x["from"], x["to"])] = x
+    DEC = {"mirror": ("mirror", "confirmed"), "fork": ("fork", "confirmed"), "same_software": ("same", "confirmed"),
+           "different_software": ("same-name-different-software", "confirmed"), "unclear": (None, "candidate")}
+    for r in rel:
+        x = adj.get((r["from"], r["to"])) if r.get("status") == "candidate" else None
+        if not x or x["decision"] not in DEC: continue
+        t, s = DEC[x["decision"]]
+        r["candidate_method"] = r["method"]
+        if t: r["type"] = t
+        r["status"], r["method"] = s, "adjudicated: " + x["method"]
+        r["note"] = x.get("reason") or r.get("note")
+        if x.get("model"): r["model"] = x["model"]
+        r["adjudicated"] = x["date"]
 
     # ---- write
     def W(name, rows):
