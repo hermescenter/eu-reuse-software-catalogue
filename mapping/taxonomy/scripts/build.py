@@ -404,6 +404,14 @@ LEG = json.load(open(os.path.join(S, "offers_legend.json"))) if os.path.exists(o
 tax = {"offers_source_legend": LEG, "name": "Open Source First unified taxonomy of public-sector software", "version": "0.1.0", "date": DATE, "levels": ["domain", "category"],
   "sources": {k: XW_NAMES[k] for k in XW_KEYS}, "domains": [], "mappings": {"publiccode_categories": T.PC_MAP, "publiccode_ambiguous": T.PC_AMBIGUOUS, "publiccode_scope_to_domains": T.SCOPE_MAP,
   "sill_categories": T.SILL_MAP, "sill_keyword_rules_fr": [[rx, c] for rx, c in KW], "proprietary_products": {"canonical_names": T.PROPRIETARY, "category_of_product": PROP_CAT, "note": "Editorial list: licence status from vendor knowledge; used to filter SILL similarExternalSoftwares."}, "comptoir_cartographie": T.CDL_MAP, "offentligkod_keywords": T.OFFKOD_MAP, "eu_oss_nonstandard_values": EXTRA_PC}}
+# crosswalk to Valutazione Comparativa purchase categories (#20): one shared table, validated here
+_xw = os.path.join(OUT, "crosswalk-valutazionecomparativa.json")
+if os.path.exists(_xw):
+    XW_VC = json.load(open(_xw, encoding="utf-8"))
+    _ids = {c["id"] for c in T.C}
+    _bad = [(k, x) for k, v in XW_VC["categories"].items() for x in v.get("taxonomy", []) + v.get("typical", []) if x not in _ids]
+    assert not _bad, f"crosswalk-valutazionecomparativa: unknown taxonomy ids {_bad}"
+    tax["mappings"]["valutazionecomparativa"] = XW_VC
 unverified_total = 0
 for did, dl, dd in T.DOMAINS:
     dom = {"id": did, "label": dl, "definition": dd, "categories": []}

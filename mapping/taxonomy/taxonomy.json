@@ -13366,6 +13366,189 @@
    "transport": "smart.mobility",
    "urban-development": "gis.planning-3d",
    "portal": "front.portal"
+  },
+  "valutazionecomparativa": {
+   "format": "eu-reuse.crosswalk/1",
+   "source": "Valutazione Comparativa, strumenti/corpo/categorie.yaml v0.1 (14/12/2026), hermescenter/valutazionecomparativa#53",
+   "target": "mapping/taxonomy/taxonomy.json (EU Reuse unified taxonomy)",
+   "version": "0.1",
+   "date": "2026-12-15",
+   "issue": "hermescenter/eu-reuse-software-catalogue#20",
+   "note": "Functional categories map to one or more taxonomy categories. Purchase-type categories (how software is bought, not what it does) have type 'purchase' and map to no functional category, or to the categories they usually involve as 'typical'. CPV prefixes are those already used by Valutazione Comparativa; none are added here.",
+   "categories": {
+    "produttivita-posta": {
+     "type": "functional",
+     "label_it": "Suite di produttività e posta",
+     "taxonomy": [
+      "office.suite",
+      "office.online",
+      "mail.groupware",
+      "mail.client",
+      "mail.chat",
+      "mail.scheduling",
+      "collab.workspace",
+      "collab.files",
+      "conf.video"
+     ]
+    },
+    "sicurezza": {
+     "type": "functional",
+     "label_it": "Sicurezza informatica e backup",
+     "taxonomy": [
+      "sec.network",
+      "sec.antimalware",
+      "sec.siem-vuln",
+      "sec.secrets",
+      "itsm.backup",
+      "infra.endpoint"
+     ],
+     "cpv_prefixes": [
+      "48730",
+      "48731",
+      "48732",
+      "48760",
+      "48761",
+      "48710"
+     ]
+    },
+    "sanita": {
+     "type": "functional",
+     "label_it": "Sanità",
+     "taxonomy": [
+      "health.clinical",
+      "health.public-health"
+     ],
+     "cpv_prefixes": [
+      "48814"
+     ]
+    },
+    "scuola-universita": {
+     "type": "functional",
+     "label_it": "Scuola e università",
+     "taxonomy": [
+      "edu.lms",
+      "edu.school",
+      "edu.research"
+     ]
+    },
+    "documentale-protocollo": {
+     "type": "functional",
+     "label_it": "Documentale, protocollo e conservazione",
+     "taxonomy": [
+      "docs.dms",
+      "docs.mail-registry",
+      "docs.archiving",
+      "docs.output",
+      "trust.esignature",
+      "trust.seal-timestamp-pki",
+      "trust.edelivery",
+      "gov.decisions",
+      "gov.transparency"
+     ],
+     "cpv_prefixes": [
+      "48311",
+      "48312",
+      "48313",
+      "48317"
+     ]
+    },
+    "gis": {
+     "type": "functional",
+     "label_it": "GIS e territorio",
+     "taxonomy": [
+      "gis.desktop",
+      "gis.server-webmap",
+      "gis.registers",
+      "gis.planning-3d"
+     ],
+     "cpv_prefixes": [
+      "48326"
+     ]
+    },
+    "sito-web-app": {
+     "type": "functional",
+     "label_it": "Siti web, portali e app",
+     "taxonomy": [
+      "web.cms",
+      "web.design-system",
+      "web.accessibility",
+      "web.search",
+      "web.analytics",
+      "front.portal",
+      "front.eforms",
+      "collab.intranet"
+     ]
+    },
+    "gestionale-ente": {
+     "type": "functional",
+     "label_it": "Gestionali dell'ente (contabilità, tributi, personale, servizi)",
+     "taxonomy": [
+      "erp.finance",
+      "erp.hr",
+      "erp.assets",
+      "erp.grants",
+      "lob.civil-registry",
+      "lob.permits",
+      "lob.local-tax",
+      "lob.cemeteries",
+      "lob.public-space",
+      "lob.safety-justice",
+      "pay.epayment",
+      "pay.einvoicing",
+      "proc.eprocurement",
+      "proc.contracts",
+      "front.crm",
+      "front.appointments",
+      "case.case-management",
+      "health.social",
+      "gov.elections",
+      "itsm.servicedesk"
+     ]
+    },
+    "cloud-hosting": {
+     "type": "purchase",
+     "label_it": "Cloud e hosting",
+     "taxonomy": [],
+     "typical": [
+      "infra.cloud",
+      "infra.storage",
+      "infra.web-servers"
+     ]
+    },
+    "licenze-prodotti": {
+     "type": "purchase",
+     "label_it": "Licenze di prodotti (sistemi, progettazione, grafica, database)",
+     "taxonomy": [],
+     "typical": [
+      "infra.server-os",
+      "infra.desktop-os",
+      "infra.databases",
+      "office.cad",
+      "office.graphics",
+      "data.analytics"
+     ]
+    },
+    "sviluppo-su-misura": {
+     "type": "purchase",
+     "label_it": "Sviluppo su misura",
+     "taxonomy": []
+    },
+    "manutenzione-assistenza": {
+     "type": "purchase",
+     "label_it": "Manutenzione, assistenza e servizi sul software",
+     "taxonomy": []
+    },
+    "fornitura-generica": {
+     "type": "purchase",
+     "label_it": "Fornitura di software (generica)",
+     "taxonomy": []
+    },
+    "altro": {
+     "type": "other",
+     "label_it": "Altro",
+     "taxonomy": []
+    }
+   }
   }
  }
 }
