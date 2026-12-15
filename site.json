@@ -1,7 +1,7 @@
 {
   "name": "EU Reuse Software Catalogue",
   "short": "EU Reuse",
-  "base_url": "https://hermescenter.github.io/eu-reuse-software-catalogue",
+  "base_url": "https://eureuse.eu",
   "repo": "https://github.com/hermescenter/eu-reuse-software-catalogue",
   "legal_site": "https://opensource1st.eu",
   "legal_repo": "https://github.com/hermescenter/opensource1st",
@@ -17,5 +17,5 @@
   "goatcounter": "https://stats-eureuse.mxmap.it/count",
   "telegram_bot": "https://t.me/EuReuseSoftwareCatalogueBot",
   "telegram_pinned": 9,
-  "domain": ""
+  "domain": "eureuse.eu"
 }
