@@ -30,7 +30,7 @@ Totals after the 2026-12-14 re-runs: 2,171 candidates (was 1,145), 1,604 verifie
 **Not usable in this run (owner action needed):**
 
 - chatgpt: logged out mid-run on 2026-12-12 after 7 jurisdictions; after the owner's re-login the remaining 21 ran on 2026-12-14 (CZ and IE first stopped after '[' and were re-run successfully)
-- grok: free-tier limit reached after 15 jurisdictions; resume when the quota resets
+- grok: free-tier limit reached after 15 jurisdictions; on 15/12 the session was logged out (grok.com shows Sign in / Sign up, empty answers): needs the owner to log in again
 - zai (GLM): agent mode answered IT with research notes, no JSON; then 'concurrent conversation limit' and 'daily usage quota exhausted'
 - qwen: works but slow (5-25 min per answer with thinking); stopped after 10 jurisdictions on 2026-12-12, the other 18 completed on 2026-12-14 (eu-reuse #19)
 - deepseek: after the owner's re-login 20/28 ran on 2026-12-14 (AT–MT); logged out again mid-run (sign-in page asking for account e-mail verification); NL PL PT RO SE SI SK EU still missing, owner action needed **Update 2026-12-14 (eu-reuse #19): the DeepSeek web account is SUSPENDED until 2026-12-21 09:53 for 'violation of user policies' (automated use of the web UI). Do not automate the DeepSeek web UI again; run the 8 missing jurisdictions through the official API (or an API provider) when a key is available.** Remaining logouts before that were also caused by split routing (chat via home, risk-control service fengkongcloud.com via datacenter), fixed in the shared Chrome PAC.
@@ -51,6 +51,6 @@ Verification is automatic (HTTP from datacenter, then residential; GitHub API fo
 | chatgpt | 21/21 | none | |
 | deepseek | 20/28 | NL PL PT RO SE SI SK EU | web account suspended until 2026-12-21 (automated use): status `blocked`, only via the official API |
 | qwen | 18/18 | none | RO empty answer once, re-run ok |
-| grok | 0/13 | IE CZ SK HU SI HR RO BG GR CY MT LU EU | free-tier quota; run when it resets (5 min between jurisdictions) |
+| grok | 0/13 | IE CZ SK HU SI HR RO BG GR CY MT LU EU | logged out on 15/12: owner must log in to grok.com in the shared Chrome, then `run_pending.py grok` (5 min between jurisdictions) |
 
 Re-run: `python3 mapping/llm-sweep/sweep_verify.py` then `python3 pipeline/run.py` (done on 2026-12-14 for the runs above).
