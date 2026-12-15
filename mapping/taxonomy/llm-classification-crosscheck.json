@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-15",
+ "first_model": "claude-sonnet-5-5",
+ "second_model": "claude-opus-5-5",
+ "sample": 400,
+ "seed": 25,
+ "kind_agree": 314,
+ "categories_exact": 257,
+ "categories_overlap": 153,
+ "domain_overlap": 160,
+ "both_empty": 134,
+ "first_only_has_categories": 21,
+ "second_only_has_categories": 64,
+ "agree_rate_exact_or_both_empty": 0.642,
+ "agree_rate_overlap_or_both_empty": 0.718
+}
