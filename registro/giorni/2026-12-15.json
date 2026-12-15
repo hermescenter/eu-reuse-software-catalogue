@@ -2,7 +2,7 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "a08ec5cfde42dcf4"
+  "eu-reuse": "f7a61c4381186281"
  },
  "voci": [
   {
@@ -11,24 +11,119 @@
    "tipo": "infrastruttura",
    "rilevante": true,
    "titolo": {
-    "it": "Il catalogo avrà un proprio dominio: eureuse.eu",
+    "it": "Il catalogo ha un dominio proprio: eureuse.eu",
     "en": "The catalogue gets its own domain: eureuse.eu"
    },
    "sintesi": {
-    "it": "Il sito è stato configurato per il nuovo dominio eureuse.eu, registrato il 15/12/2026 e puntato su GitHub Pages, che diventa l'indirizzo di base del catalogo. È stata predisposta anche la chiave IndexNow per segnalare più rapidamente le pagine aggiornate ai motori di ricerca; la segnalazione partirà quando il dominio sarà attivo in HTTPS, al momento ancora in attesa.",
-    "en": "The site has been configured for the new domain eureuse.eu, registered on 15/12/2026 and pointed to GitHub Pages, which becomes the catalogue's base address. An IndexNow key has also been set up to notify search engines of updated pages more quickly; notifications will start once the domain is live over HTTPS, which is still pending."
+    "it": "Il 15/12/2026 è stato registrato il dominio eureuse.eu, puntato al sito pubblicato su GitHub Pages; la configurazione del sito, le copertine, l'immagine per le anteprime social e i testi di presentazione su GitHub e nei canali della comunità sono stati aggiornati al nuovo indirizzo. La segnalazione ai motori di ricerca (IndexNow) è predisposta e partirà quando il dominio sarà raggiungibile in HTTPS.",
+    "en": "On 15/12/2026 the domain eureuse.eu was registered and pointed to the site published on GitHub Pages; the site configuration, covers, social preview image and the presentation texts on GitHub and in the community channels were updated to the new address. Notification to search engines (IndexNow) is set up and will be sent once the domain is reachable over HTTPS."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@d6634febd1",
-    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc"
+    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc",
+    "hermescenter/eu-reuse-software-catalogue@b793009079"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#17"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
+  },
+  {
+   "id": "2026-12-15-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagina iniziale disponibile nelle 24 lingue ufficiali dell'UE",
+    "en": "Home page available in the 24 official EU languages"
+   },
+   "sintesi": {
+    "it": "La pagina iniziale è ora disponibile in 24 lingue dell'UE, con traduzione automatica dichiarata come tale, e ogni lingua ha la sua scheda per i social con i numeri reali, una mappa del software per paese e i formati numerici locali. Sono stati aggiunti anche indicazioni di lingua per i motori di ricerca, una mappa del sito più completa, una pagina 404 e un file CITATION.cff per citare il progetto.",
+    "en": "The home page is now available in 24 EU languages, machine-translated and marked as such, and each language has its own social card with real numbers, a map of software per country and local number formats. Language hints for search engines, a more complete sitemap, a 404 page and a CITATION.cff file for citing the project were also added."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@a15f4f1e35"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#23"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-15-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Abbinamenti tra cataloghi e categorie assegnati in modo automatico e motivato",
+    "en": "Matches across catalogues and categories assigned automatically, with reasons"
+   },
+   "sintesi": {
+    "it": "Gli abbinamenti candidati dello stesso software tra cataloghi vengono ora decisi automaticamente: prima con prove oggettive (commit in comune, progetto da cui deriva un fork), altrimenti con il giudizio motivato di un modello linguistico. Lo stesso modello classifica le schede ancora senza categoria, con controllo nel codice che le categorie esistano nella tassonomia; le categorie indicate dai cataloghi restano sempre prioritarie, quindi i conteggi per categoria e i duplicati possono cambiare.",
+    "en": "Candidate matches of the same software across catalogues are now decided automatically: first through objective evidence (shared commits, the project a fork derives from), otherwise through the reasoned judgement of a language model. The same model classifies records that still have no category, with a check in code that categories exist in the taxonomy; categories given by the catalogues always take precedence, so per-category counts and duplicates may change."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@43067104f1"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#23",
+    "hermescenter/eu-reuse-software-catalogue#24",
+    "hermescenter/eu-reuse-software-catalogue#25"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
+   ]
+  },
+  {
+   "id": "2026-12-15-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Corrispondenza tra le categorie di Valutazione Comparativa e la tassonomia del catalogo",
+    "en": "Crosswalk between Valutazione Comparativa categories and the catalogue taxonomy"
+   },
+   "sintesi": {
+    "it": "Le categorie di Valutazione Comparativa sono state collegate alla tassonomia del catalogo: le categorie funzionali sono mappate, le tipologie di acquisto segnalate a parte e i prefissi CPV usati solo dove li usa Valutazione Comparativa. La corrispondenza è verificata in fase di costruzione della tassonomia e pubblicata in taxonomy.json.",
+    "en": "The Valutazione Comparativa categories have been linked to the catalogue taxonomy: functional categories are mapped, purchase types are marked separately and CPV prefixes are used only where Valutazione Comparativa uses them. The crosswalk is validated when the taxonomy is built and published in taxonomy.json."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@57a11e8df8"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#20"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Risolto l'esaurimento di memoria del server del 14/12",
+    "en": "Fixed the server out-of-memory event of 14/12"
+   },
+   "sintesi": {
+    "it": "Le chiamate al modello linguistico usato per la revisione degli URL e per il registro attività ora partono da una cartella vuota: avviate da una cartella con 1,8 milioni di file, una singola chiamata occupava 6,6 GB di RAM e aveva esaurito la memoria il 14/12, mentre in una cartella vuota ne usa 245 MB.",
+    "en": "Calls to the language model used for URL review and the activity log now start from an empty folder: when launched from a folder with 1.8 million files, a single call used 6.6 GB of RAM and had exhausted memory on 14/12, while in an empty folder it uses 245 MB."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@7fefe89860"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#21"
+   ],
+   "link": []
   }
  ],
  "kpi": {
