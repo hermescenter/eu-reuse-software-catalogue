@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-16",
+ "first_model": "claude-sonnet-5-5",
+ "second_model": "claude-opus-5-5",
+ "sample_urls": 60,
+ "seed": 21,
+ "leads_verdict_agree": 52,
+ "software_first": 107,
+ "software_second": 139,
+ "software_both": 85,
+ "share_of_first_confirmed_by_second": 0.794,
+ "share_of_second_found_by_first": 0.612,
+ "reuse_links_first": 22,
+ "reuse_links_second": 29,
+ "cost_usd": 11.29,
+ "per_url": [
+  {
+   "url": "https://www.digitalaustria.gv.at/verwaltung/digitale-infrastruktur/open-source-software.html",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/rik-ee",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/govlt/national-boundaries",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/HSEIreland",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 14,
+   "second": 11,
+   "both": 11,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/fmidev",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 15,
+   "second": 15,
+   "both": 11,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/ok-dk",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/belgium-2026-country-report",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/AplinkosMinisterija",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 7,
+   "second": 5,
+   "both": 5,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/grnet/synnefo",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 0,
+   "second": 1,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/iopeu-monitoring/interoperability-initiatives-slovakia",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.kf.vu.lt/en/hack4lt",
+   "leads_first": "yes",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 2,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://likta.lv/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://data.public.lu/en/datasets/places-parking-ettelbruck/",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 7,
+   "second": 9,
+   "both": 7,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/open-source-solutions-denmarks-new-digitalisation-strategy",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/RegionHovedstaden",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://hirlevel.egov.hu/2026/03/08/uj-eszkoz-segiti-az-onkormanyzati-koltsegvetesek-atlathatosagat-torokbalinton/",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/regione-piemonte/cit",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/IGNF",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 16,
+   "second": 17,
+   "both": 13,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.slovenjgradec.si",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.daugavpils.lv/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://anct.gouv.fr/",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 9,
+   "second": 12,
+   "both": 6,
+   "reusers_first": 9,
+   "reusers_second": 9
+  },
+  {
+   "url": "https://mpudt.gov.hr/UserDocsImages//RDD/dokumenti//Smjernice%20za%20nabavu%20programskih%20rje_enja%20i%20usluga%20-%20Final.pdf",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.smartcitiesireland.org/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/luxembourg-2025-country-report",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 2,
+   "second": 2,
+   "both": 1,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/Cevi-Tools",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/amagovpt/dadosgov-fe",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://conference.opensource.lu/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.netidee.at/opensource-guide-oesterreich",
+   "leads_first": "unclear",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 1,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/regione-piemonte/comonl",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 1,
+   "reusers_second": 1
+  },
+  {
+   "url": "https://www.gemeindebund.at/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://dev.egov.bg/",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 2,
+   "second": 15,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/Flanders-Make-vzw",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 4,
+   "second": 3,
+   "both": 3,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://ec.europa.eu/newsroom/joinup/items/itemType/1380?page=3",
+   "leads_first": "no",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 1,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://eoc.org.cy/the-cyprus-institute-european-digital-innovation-hub-in-cyprus-driving-digital-transformation-for-small-and-medium-sized-enterprises-and-public-organisations-in-cyprus/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/oppen-kallkod_hd02315/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 2,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/origo-map/origo",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 8,
+   "reusers_second": 8
+  },
+  {
+   "url": "https://www.keskkonnaamet.ee/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://fuug.fi/",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 1,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 2
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/collection/eu-ospo-network",
+   "leads_first": "yes",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/ComuneBologna",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 3,
+   "second": 3,
+   "both": 3,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.aalst.be/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.digg.se/analys-och-uppfoljning/publikationer/publikationer/2026-06-03-anskaffning-utveckling-och-publicering-av-oppen-programvara-policy-och-riktlinjer",
+   "leads_first": "yes",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/Ministerstwo-Cyfryzacji/ezd-analizy-it",
+   "leads_first": "no",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://opensource.muenchen.de/de/ospo.html",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.linz.at/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.noraonline.nl/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://gitlab.opencode.hr/groups/irb/-/achievements",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://github.com/amagovpt/a11yNPM",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 1,
+   "second": 1,
+   "both": 1,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.agid.gov.it/it/agenzia/strategia-quadro-normativo/codice-amministrazione-digitale",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://digitalnicesko.gov.cz/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://opencityitalia.it/",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 11,
+   "second": 15,
+   "both": 8,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://archi.gov.cz/nap:opensource",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 3,
+   "second": 13,
+   "both": 3,
+   "reusers_first": 1,
+   "reusers_second": 8
+  },
+  {
+   "url": "https://github.com/obshtestvo",
+   "leads_first": "yes",
+   "leads_second": "yes",
+   "first": 8,
+   "second": 8,
+   "both": 8,
+   "reusers_first": 0,
+   "reusers_second": 1
+  },
+  {
+   "url": "https://narodne-novine.nn.hr/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/inline-files/belgium-osor-factsheet-2026.pdf",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://siap.pti.org.pl/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://coss.fi/",
+   "leads_first": "no",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.vitako.de/",
+   "leads_first": "no",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.kunta.fi",
+   "leads_first": "unclear",
+   "leads_second": "unclear",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  },
+  {
+   "url": "https://www.consorzioit.net/",
+   "leads_first": "no",
+   "leads_second": "no",
+   "first": 0,
+   "second": 0,
+   "both": 0,
+   "reusers_first": 0,
+   "reusers_second": 0
+  }
+ ]
+}
