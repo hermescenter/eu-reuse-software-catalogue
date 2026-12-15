@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Softver javnog sektora za ponovnu uporabu i softver otvorenog koda u katalozima EU-a te nacionalnim, regionalnim i lokalnim katalozima",
+  "doc_title": "EU Reuse Software Catalogue — softver javnog sektora za ponovnu uporabu u europskim katalozima",
+  "description": "Jedinstveni indeks softvera javnog sektora za ponovnu uporabu i softvera otvorenog koda u katalozima EU-a te nacionalnim, regionalnim i lokalnim katalozima: softver i njegovi unosi (duplikati, zrcalne kopije, forkovi, inačice), tijela koja ga objavljuju ili koriste te stanje svakog kataloga.",
+  "footer": "EU Reuse Software Catalogue · Sadržaj licenciran pod CC BY 4.0 · Kôd licenciran pod AGPL-3.0",
+  "skip": "Preskoči na sadržaj"
+ },
+ "hero": {
+  "lead": "Prije nabave softvera javna bi uprava trebala provjeriti postoji li već nešto što se može ponovno upotrijebiti. Ovaj katalog okuplja ono što navode katalozi EU-a te nacionalni, regionalni i lokalni katalozi, povezuje isti softver među njima i prikazuje tko ga objavljuje i koristi. Pravna pravila o vrednovanju softvera prije nabave istražuju se u pratećem projektu Open Source First."
+ },
+ "cta": {
+  "h": "Pomozite poboljšati katalog",
+  "p": "Katalog se izrađuje otvoreno. Službenici u javnoj upravi, održavatelji kataloga, programeri i AI agenti: prijavite katalog ili softver koji nedostaje, ispravite povezivanje ili nas obavijestite o izvoru koji ne možemo pročitati. Izmjene predložite putem pull requestova ili prijava (issues) na GitHubu.",
+  "github": "Doprinesite na GitHubu",
+  "agents": "Doprinesite sa svojim AI agentom",
+  "telegram": "Pridružite se kanalu na Telegramu",
+  "changelog": "Pravno istraživanje (Open Source First)",
+  "needs_h": "Gdje nam je potrebna pomoć",
+  "needs": [
+   "Katalozi i forgeovi koje još nismo mapirali (regionalna i lokalna razina)",
+   "Ispravci povezivanja softvera: duplikati, forkovi, inačice",
+   "Javna tijela i vlastita informatička društva koja objavljuju softver",
+   "Izvori koje nismo mogli pročitati (neuspjeli pristupi)",
+   "Povratne informacije održavatelja kataloga"
+  ]
+ },
+ "home": {
+  "views_h": "Prikazi",
+  "btn_explore": "Pregledaj softver",
+  "btn_legal": "Kako kupiti softver u vašoj zemlji",
+  "btn_join": "Pridružite se",
+  "two_h": "Dva projekta, jedan cilj",
+  "two_p": "Pravila o vrednovanju softvera prije nabave (prvo ponovna uporaba, usporedna procjena, savjetovanje s tržištem) istražuju se po zemljama u projektu Open Source First; ovaj katalog prikazuje što se može ponovno upotrijebiti. Postupci pojedinih zemalja bit će prikazani ovdje nakon što ih pregleda nacionalni stručnjak; oni su smjernice, a ne pravni savjet.",
+  "lang_note": "Ova je stranica automatski prevedena. Detaljni prikazi i podaci dostupni su na engleskom jeziku.",
+  "numbers": {
+   "software": "zapisa o softveru",
+   "catalogues": "kataloga",
+   "bodies": "javnih tijela i organizacija",
+   "legal": "jurisdikcija (pravna pravila)"
+  },
+  "cards": {
+   "software": [
+    "Pregledaj softver",
+    "Sav softver naveden u katalozima, povezan među njima: duplikati, zrcalne kopije, forkovi, inačice."
+   ],
+   "reuse": [
+    "Dokazi o ponovnoj uporabi",
+    "Softver otvorenog koda i javna tijela koja ga ponovno koriste, pronađeni čitanjem svakog izvornog URL-a, svaki s citatom kao dokazom."
+   ],
+   "stakeholders": [
+    "Dionici",
+    "Javna tijela, vlastita informatička društva i udruge koje objavljuju ili koriste softver."
+   ],
+   "catalogues": [
+    "Katalozi",
+    "Gdje uprave objavljuju softver za ponovnu uporabu i kako do njega doći."
+   ],
+   "mapping": [
+    "Mapiranje",
+    "Regije, gradovi i vlastita informatička društva s provjerenom objavom softvera otvorenog koda."
+   ],
+   "legal": [
+    "Kako kupiti softver u vašoj zemlji",
+    "Pravila prije nabave u svakoj državi EU-a (prvo ponovna uporaba, usporedna procjena), sažeta iz projekta Open Source First."
+   ],
+   "catalogue-health": [
+    "Stanje kataloga",
+    "Koliko je svaki katalog jednostavno pretraživati i održavati ažurnim."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Što EU OSS Catalogue obuhvaća, što nedostaje i zašto."
+   ],
+   "health": [
+    "Stanje istraživanja",
+    "Dnevnik rada, neuspjeli pristupi i otvorena pitanja."
+   ]
+  },
+  "og": {
+   "kicker": "Otvoreni podaci · softver javnog sektora za ponovnu uporabu",
+   "line": "{software} zapisa o softveru iz {catalogues} kataloga u {countries} zemalja",
+   "cta": "Provjerite što već postoji prije nego što kupite"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

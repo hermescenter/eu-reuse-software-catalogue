@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Újrafelhasználható és nyílt forráskódú közszférabeli szoftverek uniós, nemzeti, regionális és helyi katalógusokban",
+  "doc_title": "EU Reuse Software Catalogue — újrafelhasználható közszférabeli szoftverek európai katalógusokban",
+  "description": "Egyetlen index az újrafelhasználható és nyílt forráskódú közszférabeli szoftverekről uniós, nemzeti, regionális és helyi katalógusokban: a szoftverek és listázásaik (duplikátumok, tükrök, forkok, változatok), a szoftvereket közzétevő vagy használó szervek, valamint az egyes katalógusok állapota.",
+  "footer": "EU Reuse Software Catalogue · A tartalom licence: CC BY 4.0 · A kód licence: AGPL-3.0",
+  "skip": "Ugrás a tartalomhoz"
+ },
+ "hero": {
+  "lead": "Szoftver beszerzése előtt a közigazgatási szervnek meg kell vizsgálnia, hogy létezik-e már újrafelhasználható megoldás. Ez a katalógus összegyűjti, amit az uniós, nemzeti, regionális és helyi katalógusok listáznak, összeveti az azonos szoftvereket a katalógusok között, és megmutatja, ki teszi közzé és ki használja őket. A szoftverek beszerzés előtti értékelésére vonatkozó jogszabályi szabályokat a társprojekt, az Open Source First kutatja."
+ },
+ "cta": {
+  "h": "Segítsen a katalógus fejlesztésében",
+  "p": "A katalógus nyíltan épül. Köztisztviselők, katalógusüzemeltetők, fejlesztők és mesterségesintelligencia-ügynökök: jelezzék a hiányzó katalógusokat vagy szoftvereket, javítsák az egyezéseket, vagy tájékoztassanak minket az általunk nem olvasható forrásokról. A változtatásokat pull requestekkel vagy issue-kkal javasolhatják a GitHubon.",
+  "github": "Közreműködés a GitHubon",
+  "agents": "Közreműködés MI-ügynökkel",
+  "telegram": "Csatlakozás a Telegram-csatornához",
+  "changelog": "Jogi kutatás (Open Source First)",
+  "needs_h": "Hol van szükségünk segítségre",
+  "needs": [
+   "Az általunk még nem feltérképezett katalógusok és forge-ok (regionális és helyi szint)",
+   "A szoftveregyezések javítása: duplikátumok, forkok, változatok",
+   "Szoftvert közzétevő közintézmények és házon belüli informatikai társaságok",
+   "Az általunk nem olvasható források (hozzáférési hibák)",
+   "Visszajelzések a katalógusüzemeltetőktől"
+  ]
+ },
+ "home": {
+  "views_h": "Nézetek",
+  "btn_explore": "Szoftverek böngészése",
+  "btn_legal": "Hogyan vásároljunk szoftvert az Ön országában",
+  "btn_join": "Csatlakozás",
+  "two_h": "Két projekt, egy cél",
+  "two_p": "A szoftverek beszerzés előtti értékelésére vonatkozó szabályokat (újrafelhasználás elsőbbsége, összehasonlító értékelés, piaci konzultáció) országonként az Open Source First kutatja; ez a katalógus azt mutatja meg, mi használható fel újra. Az országos eljárásokat azután tesszük közzé, hogy nemzeti szakértő felülvizsgálta őket; ezek útmutatásnak minősülnek, nem jogi tanácsadásnak.",
+  "lang_note": "Ez az oldal automatikus fordítás. A részletes nézetek és az adatok angol nyelvűek.",
+  "numbers": {
+   "software": "szoftverrekord",
+   "catalogues": "katalógus",
+   "bodies": "közintézmény és szervezet",
+   "legal": "joghatóság (jogi szabályok)"
+  },
+  "cards": {
+   "software": [
+    "Szoftverek böngészése",
+    "A katalógusokban listázott valamennyi szoftver, katalógusokon átívelően összevetve: duplikátumok, tükrök, forkok, változatok."
+   ],
+   "reuse": [
+    "Újrafelhasználási bizonyítékok",
+    "Nyílt forráskódú szoftverek és az azokat újrafelhasználó közintézmények, minden kiinduló URL áttekintésével, egyenként bizonyító idézettel."
+   ],
+   "stakeholders": [
+    "Érdekelt felek",
+    "A szoftvert közzétevő vagy használó közintézmények, házon belüli informatikai társaságok és egyesületek."
+   ],
+   "catalogues": [
+    "Katalógusok",
+    "Hol teszik közzé a közigazgatási szervek az újrafelhasználható szoftvereket, és hogyan érhetők el."
+   ],
+   "mapping": [
+    "Térképezés",
+    "Igazoltan nyílt forráskódú közzétételt végző régiók, városok és házon belüli informatikai társaságok."
+   ],
+   "legal": [
+    "Hogyan vásároljunk szoftvert az Ön országában",
+    "Az egyes uniós tagállamokban a beszerzés előtti szabályok (újrafelhasználás elsőbbsége, összehasonlító értékelés), az Open Source First alapján összefoglalva."
+   ],
+   "catalogue-health": [
+    "Katalógusok állapota",
+    "Mennyire egyszerű az egyes katalógusok feltérképezése és naprakészen tartása."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Mit fed le az EU OSS Catalogue, mi hiányzik belőle, és miért."
+   ],
+   "health": [
+    "Kutatás állapota",
+    "Működési napló, hozzáférési hibák és nyitott problémák."
+   ]
+  },
+  "og": {
+   "kicker": "Nyílt adatok · újrafelhasználható közszférabeli szoftverek",
+   "line": "{software} szoftverrekord {catalogues} katalógusból, {countries} országban",
+   "cta": "Vásárlás előtt ellenőrizze, mi létezik már"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Viešojo sektoriaus pakartotinai naudojama ir atvirojo kodo programinė įranga ES, nacionaliniuose, regioniniuose ir vietos katalogUOSE",
+  "doc_title": "EU Reuse Software Catalogue — pakartotinai naudojama viešojo sektoriaus programinė įranga Europos kataloguose",
+  "description": "Vienas viešojo sektoriaus pakartotinai naudojamos ir atvirojo kodo programinės įrangos indeksas, apimantis ES, nacionalinius, regioninius ir vietos katalogus: programinė įranga ir jos įrašai (dublikatai, veidrodiniai, šakotiniai variantai), ją skelbiančios ar naudojančios institucijos bei kiekvieno katalogo būklė.",
+  "footer": "EU Reuse Software Catalogue · Turinys licencijuotas CC BY 4.0 · Kodas licencijuotas AGPL-3.0",
+  "skip": "Pereiti prie turinio"
+ },
+ "hero": {
+  "lead": "Prieš pirkdama programinę įrangą, viešojo administravimo institucija turėtų patikrinti, ar jau nėra ko nors, ką galima naudoti pakartotinai. Šiame kataloge sujungta tai, kas įrašyta ES, nacionaliniuose, regioniniuose ir vietos kataloguose, sugretinama ta pati programinė įranga skirtinguose kataloguose ir parodoma, kas ją skelbia bei naudoja. Teisinės taisyklės, kaip vertinti programinę įrangą prieš viešąjį pirkimą, tiriamos susijusiame projekte Open Source First."
+ },
+ "cta": {
+  "h": "Padėkite tobulinti katalogą",
+  "p": "Katalogas kuriamas atvirai. Valstybės tarnautojai, katalogų prižiūrėtojai, kūrėjai ir dirbtinio intelekto agentai: praneškite apie trūkstamus katalogus ar programinę įrangą, pataisykite sugretinimą arba informuokite apie šaltinį, kurio negalime nuskaityti. Siūlykite pakeitimus per „pull request“ užklausas arba pranešimus GitHub platformoje.",
+  "github": "Prisidėkite GitHub platformoje",
+  "agents": "Prisidėkite naudodami savo dirbtinio intelekto agentą",
+  "telegram": "Prisijunkite prie Telegram kanalo",
+  "changelog": "Teisinis tyrimas (Open Source First)",
+  "needs_h": "Kur reikalinga pagalba",
+  "needs": [
+   "Katalogai ir kodo saugyklų platformos, kurių dar nesusiejome (regioninis ir vietos lygmuo)",
+   "Programinės įrangos sugretinimo pataisos: dublikatai, šakos, variantai",
+   "Viešojo sektoriaus institucijos ir savos IT įmonės, skelbiančios programinę įrangą",
+   "Šaltiniai, kurių nepavyko nuskaityti (prieigos klaidos)",
+   "Katalogų prižiūrėtojų atsiliepimai"
+  ]
+ },
+ "home": {
+  "views_h": "Rodiniai",
+  "btn_explore": "Naršyti programinę įrangą",
+  "btn_legal": "Kaip pirkti programinę įrangą jūsų šalyje",
+  "btn_join": "Prisijungti",
+  "two_h": "Du projektai, vienas tikslas",
+  "two_p": "Programinės įrangos vertinimo prieš viešąjį pirkimą taisyklės (pirmenybė pakartotiniam naudojimui, lyginamasis vertinimas, rinkos konsultacijos) tiriamos kiekvienoje šalyje atskirai projekte Open Source First; šis katalogas rodo, ką galima naudoti pakartotinai. Šalių procedūros bus pateiktos čia, kai jas peržiūrės nacionalinis ekspertas; tai yra rekomendacinio pobūdžio informacija, o ne teisinė konsultacija.",
+  "lang_note": "Šis puslapis išverstas automatiškai. Išsamūs rodiniai ir duomenys pateikiami anglų kalba.",
+  "numbers": {
+   "software": "programinės įrangos įrašų",
+   "catalogues": "katalogų",
+   "bodies": "viešojo sektoriaus institucijų ir organizacijų",
+   "legal": "jurisdikcijų (teisinės taisyklės)"
+  },
+  "cards": {
+   "software": [
+    "Naršyti programinę įrangą",
+    "Visa katalogų skelbiama programinė įranga, sugretinta tarp katalogų: dublikatai, veidrodiniai variantai, šakos, variantai."
+   ],
+   "reuse": [
+    "Pakartotinio naudojimo įrodymai",
+    "Atvirojo kodo programinė įranga ir ją pakartotinai naudojančios viešojo sektoriaus institucijos, nustatytos perskaičius kiekvieną nuorodą, su įrodymo citata."
+   ],
+   "stakeholders": [
+    "Suinteresuotosios šalys",
+    "Viešojo sektoriaus institucijos, savos IT įmonės ir asociacijos, kurios skelbia ar naudoja programinę įrangą."
+   ],
+   "catalogues": [
+    "Katalogai",
+    "Kur administracijos skelbia programinę įrangą pakartotiniam naudojimui ir kaip ją rasti."
+   ],
+   "mapping": [
+    "Žemėlapis",
+    "Regionai, miestai ir savos IT įmonės, patvirtintai skelbiantys atvirojo kodo programinę įrangą."
+   ],
+   "legal": [
+    "Kaip pirkti programinę įrangą jūsų šalyje",
+    "Prieš viešąjį pirkimą taikomos taisyklės kiekvienoje ES šalyje (pirmenybė pakartotiniam naudojimui, lyginamasis vertinimas), apibendrintos iš Open Source First."
+   ],
+   "catalogue-health": [
+    "Katalogų būklė",
+    "Kaip lengva kiekvieną katalogą nuskaityti ir atnaujinti."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Ką apima EU OSS Catalogue, ko jame trūksta ir kodėl."
+   ],
+   "health": [
+    "Tyrimo būklė",
+    "Veiklos žurnalas, prieigos klaidos ir neišspręstos problemos."
+   ]
+  },
+  "og": {
+   "kicker": "Atviri duomenys · pakartotinai naudojama viešojo sektoriaus programinė įranga",
+   "line": "{software} programinės įrangos įrašų iš {catalogues} katalogų {countries} šalyse",
+   "cta": "Patikrinkite, kas jau yra, prieš pirkdami"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

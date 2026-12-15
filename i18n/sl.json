@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Ponovno uporabljiva in odprtokodna programska oprema javnega sektorja v katalogih na ravni EU, nacionalni, regionalni in lokalni ravni",
+  "doc_title": "EU Reuse Software Catalogue — ponovno uporabljiva programska oprema javnega sektorja v evropskih katalogih",
+  "description": "En indeks ponovno uporabljive in odprtokodne programske opreme javnega sektorja v katalogih na ravni EU, nacionalni, regionalni in lokalni ravni: programska oprema in njeni vnosi (dvojniki, zrcalne kopije, vilice, različice), organi, ki jo objavljajo ali uporabljajo, ter stanje vsakega kataloga.",
+  "footer": "EU Reuse Software Catalogue · Vsebina je licencirana pod CC BY 4.0 · Koda je licencirana pod AGPL-3.0",
+  "skip": "Preskoči na vsebino"
+ },
+ "hero": {
+  "lead": "Preden javna uprava kupi programsko opremo, bi morala preveriti, ali že obstaja kaj ponovno uporabnega. Ta katalog zbira vnose katalogov na ravni EU, nacionalni, regionalni in lokalni ravni, povezuje isto programsko opremo med njimi ter prikazuje, kdo jo objavlja in uporablja. Pravna pravila o tem, kako ovrednotiti programsko opremo pred javnim naročilom, preučuje spremljevalni projekt Open Source First."
+ },
+ "cta": {
+  "h": "Pomagajte izboljšati katalog",
+  "p": "Katalog nastaja odprto. Javni uslužbenci, upravljavci katalogov, razvijalci in agenti UI: sporočite manjkajoče kataloge ali programsko opremo, popravite povezavo med vnosi ali nas opozorite na vir, ki ga ne moremo prebrati. Spremembe predlagajte prek zahtevkov za združitev (pull request) ali prijav (issues) na GitHubu.",
+  "github": "Sodelujte na GitHubu",
+  "agents": "Sodelujte s svojim agentom UI",
+  "telegram": "Pridružite se kanalu Telegram",
+  "changelog": "Pravna raziskava (Open Source First)",
+  "needs_h": "Kje potrebujemo pomoč",
+  "needs": [
+   "Katalogi in forge, ki jih še nismo popisali (regionalna in lokalna raven)",
+   "Popravki povezav med programsko opremo: dvojniki, vilice, različice",
+   "Javni organi in notranja informacijska podjetja, ki objavljajo programsko opremo",
+   "Viri, ki jih nismo mogli prebrati (neuspeli dostopi)",
+   "Povratne informacije upravljavcev katalogov"
+  ]
+ },
+ "home": {
+  "views_h": "Pogledi",
+  "btn_explore": "Prebrskaj programsko opremo",
+  "btn_legal": "Kako kupiti programsko opremo v vaši državi",
+  "btn_join": "Pridružite se",
+  "two_h": "Dva projekta, en cilj",
+  "two_p": "Pravila o vrednotenju programske opreme pred javnim naročilom (najprej ponovna uporaba, primerjalna presoja, predhodno posvetovanje s trgom) se po državah preučujejo v projektu Open Source First; ta katalog pa prikazuje, kaj je mogoče ponovno uporabiti. Postopki posameznih držav bodo tu prikazani, ko jih pregleda nacionalni strokovnjak; gre za smernice, ne za pravno svetovanje.",
+  "lang_note": "Ta stran je prevedena samodejno. Podrobni pogledi in podatki so v angleščini.",
+  "numbers": {
+   "software": "vnosov programske opreme",
+   "catalogues": "katalogov",
+   "bodies": "javnih organov in organizacij",
+   "legal": "jurisdikcij (pravna pravila)"
+  },
+  "cards": {
+   "software": [
+    "Prebrskaj programsko opremo",
+    "Vsa programska oprema, navedena v katalogih, povezana med katalogi: dvojniki, zrcalne kopije, vilice, različice."
+   ],
+   "reuse": [
+    "Dokazi o ponovni uporabi",
+    "Odprtokodna programska oprema in javni organi, ki jo ponovno uporabljajo, ugotovljeni s pregledom vsakega izhodiščnega naslova URL, vsak z navedbo dokaza."
+   ],
+   "stakeholders": [
+    "Deležniki",
+    "Javni organi, notranja informacijska podjetja in združenja, ki programsko opremo objavljajo ali uporabljajo."
+   ],
+   "catalogues": [
+    "Katalogi",
+    "Kje uprave objavljajo programsko opremo za ponovno uporabo in kako do nje."
+   ],
+   "mapping": [
+    "Zemljevid",
+    "Regije, mesta in notranja informacijska podjetja s preverjeno odprtokodno objavo."
+   ],
+   "legal": [
+    "Kako kupiti programsko opremo v vaši državi",
+    "Pravila pred javnim naročilom v posamezni državi EU (najprej ponovna uporaba, primerjalna presoja), povzeta iz projekta Open Source First."
+   ],
+   "catalogue-health": [
+    "Stanje katalogov",
+    "Kako enostavno je posamezen katalog pregledati in ohranjati posodobljenega."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Kaj zajema EU OSS Catalogue, kaj manjka in zakaj."
+   ],
+   "health": [
+    "Stanje raziskave",
+    "Dnevnik dejavnosti, neuspeli dostopi in odprta vprašanja."
+   ]
+  },
+  "og": {
+   "kicker": "Odprti podatki · ponovno uporabljiva programska oprema javnega sektorja",
+   "line": "{software} vnosov programske opreme iz {catalogues} katalogov v {countries} državah",
+   "cta": "Preverite, kaj že obstaja, preden kupite"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Herbruikbare en open-sourcesoftware van de publieke sector in Europese, nationale, regionale en lokale catalogi",
+  "doc_title": "EU Reuse Software Catalogue — herbruikbare software van de publieke sector in Europese catalogi",
+  "description": "Eén index van herbruikbare en open-sourcesoftware van de publieke sector in Europese, nationale, regionale en lokale catalogi: software en de bijbehorende vermeldingen (duplicaten, mirrors, forks, varianten), de organisaties die haar publiceren of gebruiken en de toestand van elke catalogus.",
+  "footer": "EU Reuse Software Catalogue · Inhoud gelicentieerd onder CC BY 4.0 · Code gelicentieerd onder AGPL-3.0",
+  "skip": "Ga naar de inhoud"
+ },
+ "hero": {
+  "lead": "Voordat een overheidsorganisatie software aanschaft, moet zij nagaan of er al iets herbruikbaars bestaat. Deze catalogus brengt samen wat Europese, nationale, regionale en lokale catalogi vermelden, koppelt dezelfde software over catalogi heen en toont wie haar publiceert en gebruikt. De wettelijke regels over de beoordeling van software vóór de aanbesteding worden onderzocht in het zusterproject Open Source First."
+ },
+ "cta": {
+  "h": "Help de catalogus te verbeteren",
+  "p": "De catalogus wordt openlijk gebouwd. Ambtenaren, catalogusbeheerders, ontwikkelaars en AI-agents: meld ontbrekende catalogi of software, corrigeer een koppeling of vertel ons over een bron die wij niet kunnen lezen. Stel wijzigingen voor via pull requests of issues op GitHub.",
+  "github": "Draag bij op GitHub",
+  "agents": "Draag bij met uw AI-agent",
+  "telegram": "Word lid van het Telegram-kanaal",
+  "changelog": "Juridisch onderzoek (Open Source First)",
+  "needs_h": "Waar wij hulp nodig hebben",
+  "needs": [
+   "Catalogi en forges die wij nog niet in kaart hebben gebracht (regionaal en lokaal niveau)",
+   "Correcties op softwarekoppelingen: duplicaten, forks, varianten",
+   "Overheidsorganisaties en eigen IT-bedrijven (in-house) die software publiceren",
+   "Bronnen die wij niet konden lezen (toegangsproblemen)",
+   "Feedback van catalogusbeheerders"
+  ]
+ },
+ "home": {
+  "views_h": "Weergaven",
+  "btn_explore": "Software verkennen",
+  "btn_legal": "Hoe koopt u software in uw land",
+  "btn_join": "Doe mee",
+  "two_h": "Twee projecten, één doel",
+  "two_p": "De regels voor het beoordelen van software vóór de aanbesteding (eerst hergebruik, vergelijkende beoordeling, marktconsultatie) worden land per land onderzocht in Open Source First; deze catalogus toont wat kan worden hergebruikt. Procedures per land worden hier getoond zodra een nationale deskundige ze heeft beoordeeld; zij zijn richtsnoeren, geen juridisch advies.",
+  "lang_note": "Deze pagina is automatisch vertaald. De gedetailleerde weergaven en de gegevens zijn in het Engels.",
+  "numbers": {
+   "software": "softwarerecords",
+   "catalogues": "catalogi",
+   "bodies": "overheidsorganisaties en andere organisaties",
+   "legal": "rechtsgebieden (wettelijke regels)"
+  },
+  "cards": {
+   "software": [
+    "Software verkennen",
+    "Alle software die in de catalogi is vermeld, over catalogi heen gekoppeld: duplicaten, mirrors, forks, varianten."
+   ],
+   "reuse": [
+    "Bewijs van hergebruik",
+    "Open-sourcesoftware en de overheidsorganisaties die haar hergebruiken, gevonden door elke aangedragen URL te lezen, telkens met een citaat als bewijs."
+   ],
+   "stakeholders": [
+    "Belanghebbenden",
+    "Overheidsorganisaties, eigen IT-bedrijven (in-house) en verenigingen die de software publiceren of gebruiken."
+   ],
+   "catalogues": [
+    "Catalogi",
+    "Waar overheden software publiceren voor hergebruik en hoe u er toegang toe krijgt."
+   ],
+   "mapping": [
+    "Kaart",
+    "Regio's, steden en eigen IT-bedrijven (in-house) met geverifieerde publicatie van open source."
+   ],
+   "legal": [
+    "Hoe koopt u software in uw land",
+    "De regels vóór de aanbesteding in elk EU-land (eerst hergebruik, vergelijkende beoordeling), samengevat uit Open Source First."
+   ],
+   "catalogue-health": [
+    "Toestand van de catalogi",
+    "Hoe gemakkelijk elke catalogus te doorzoeken en actueel te houden is."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Wat de EU OSS Catalogue omvat, wat ontbreekt en waarom."
+   ],
+   "health": [
+    "Toestand van het onderzoek",
+    "Activiteitenlogboek, toegangsproblemen en openstaande kwesties."
+   ]
+  },
+  "og": {
+   "kicker": "Open data · herbruikbare software van de publieke sector",
+   "line": "{software} softwarerecords uit {catalogues} catalogi in {countries} landen",
+   "cta": "Controleer wat er al bestaat voordat u koopt"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

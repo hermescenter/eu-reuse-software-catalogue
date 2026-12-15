@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Software reutilizabil și open-source din sectorul public, în cataloagele UE, naționale, regionale și locale",
+  "doc_title": "EU Reuse Software Catalogue — software reutilizabil din sectorul public în cataloagele europene",
+  "description": "Un index unic al software-ului reutilizabil și open-source din sectorul public, din cataloagele UE, naționale, regionale și locale: software-ul și înregistrările sale (duplicate, oglinzi, fork-uri, variante), organismele care îl publică sau îl utilizează și starea fiecărui catalog.",
+  "footer": "EU Reuse Software Catalogue · Conținut licențiat CC BY 4.0 · Cod licențiat AGPL-3.0",
+  "skip": "Salt la conținut"
+ },
+ "hero": {
+  "lead": "Înainte de a achiziționa software, o administrație publică ar trebui să verifice dacă există deja o soluție reutilizabilă. Acest catalog reunește ceea ce figurează în cataloagele UE, naționale, regionale și locale, corelează același software între ele și arată cine îl publică și îl utilizează. Normele juridice privind evaluarea software-ului înainte de achiziție sunt analizate în proiectul complementar Open Source First."
+ },
+ "cta": {
+  "h": "Contribuiți la îmbunătățirea catalogului",
+  "p": "Catalogul este construit în mod deschis. Funcționari publici, administratori de cataloage, dezvoltatori și agenți IA: semnalați cataloagele sau software-ul lipsă, corectați o corelare sau informați-ne despre o sursă pe care nu o putem citi. Propuneți modificări prin pull request-uri sau issue-uri pe GitHub.",
+  "github": "Contribuiți pe GitHub",
+  "agents": "Contribuiți cu agentul dvs. IA",
+  "telegram": "Alăturați-vă canalului Telegram",
+  "changelog": "Cercetare juridică (Open Source First)",
+  "needs_h": "Unde avem nevoie de ajutor",
+  "needs": [
+   "Cataloage și platforme de dezvoltare (forge) încă nemapate (nivel regional și local)",
+   "Corectarea corelărilor de software: duplicate, fork-uri, variante",
+   "Organisme publice și societăți IT in-house care publică software",
+   "Surse pe care nu le-am putut citi (erori de acces)",
+   "Opinii și sugestii din partea administratorilor de cataloage"
+  ]
+ },
+ "home": {
+  "views_h": "Vizualizări",
+  "btn_explore": "Explorați software-ul",
+  "btn_legal": "Cum se achiziționează software în țara dvs.",
+  "btn_join": "Participați",
+  "two_h": "Două proiecte, un singur scop",
+  "two_p": "Normele privind evaluarea software-ului înainte de achiziție (reutilizarea în primul rând, evaluarea comparativă, consultarea pieței) sunt analizate, țară cu țară, în Open Source First; acest catalog arată ce poate fi reutilizat. Procedurile naționale vor fi afișate aici după verificarea de către un expert național; ele reprezintă orientări, nu consultanță juridică.",
+  "lang_note": "Această pagină este tradusă automat. Vizualizările detaliate și datele sunt în limba engleză.",
+  "numbers": {
+   "software": "înregistrări de software",
+   "catalogues": "cataloage",
+   "bodies": "organisme publice și organizații",
+   "legal": "jurisdicții (norme juridice)"
+  },
+  "cards": {
+   "software": [
+    "Explorați software-ul",
+    "Tot software-ul listat în cataloage, corelat între acestea: duplicate, oglinzi, fork-uri, variante."
+   ],
+   "reuse": [
+    "Dovezi de reutilizare",
+    "Software open-source și organismele publice care îl reutilizează, identificate prin citirea fiecărui URL-pistă, fiecare cu citatul-dovadă aferent."
+   ],
+   "stakeholders": [
+    "Părți interesate",
+    "Organisme publice, societăți IT in-house și asociații care publică sau utilizează software-ul."
+   ],
+   "catalogues": [
+    "Cataloage",
+    "Unde publică administrațiile software pentru reutilizare și cum se poate accesa."
+   ],
+   "mapping": [
+    "Cartografiere",
+    "Regiuni, orașe și societăți IT in-house cu publicare open-source verificată."
+   ],
+   "legal": [
+    "Cum se achiziționează software în țara dvs.",
+    "Normele aplicabile înainte de achiziție în fiecare țară a UE (reutilizarea în primul rând, evaluarea comparativă), rezumate din Open Source First."
+   ],
+   "catalogue-health": [
+    "Starea cataloagelor",
+    "Cât de ușor poate fi parcurs și actualizat fiecare catalog."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Ce acoperă EU OSS Catalogue, ce lipsește și de ce."
+   ],
+   "health": [
+    "Starea cercetării",
+    "Jurnal de operațiuni, erori de acces și probleme deschise."
+   ]
+  },
+  "og": {
+   "kicker": "Date deschise · software reutilizabil din sectorul public",
+   "line": "{software} înregistrări de software din {catalogues} cataloage în {countries} țări",
+   "cta": "Verificați ce există deja înainte de a achiziționa"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

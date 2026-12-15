@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Återanvändbar programvara och öppen källkod inom offentlig sektor i kataloger på EU-nivå, nationell, regional och lokal nivå",
+  "doc_title": "EU Reuse Software Catalogue – återanvändbar programvara inom offentlig sektor i europeiska kataloger",
+  "description": "Ett enda register över återanvändbar programvara och öppen källkod inom offentlig sektor i kataloger på EU-nivå, nationell, regional och lokal nivå: programvaran och dess poster (dubbletter, speglingar, forkar, varianter), de organ som publicerar eller använder den samt hur varje katalog mår.",
+  "footer": "EU Reuse Software Catalogue · Innehållet licensieras under CC BY 4.0 · Koden licensieras under AGPL-3.0",
+  "skip": "Hoppa till innehållet"
+ },
+ "hero": {
+  "lead": "Innan en myndighet köper programvara bör den kontrollera om det redan finns något som kan återanvändas. Den här katalogen samlar det som kataloger på EU-nivå, nationell, regional och lokal nivå förtecknar, matchar samma programvara mellan dem och visar vem som publicerar och använder den. De rättsliga reglerna för hur programvara ska utvärderas före upphandling utreds i systerprojektet Open Source First."
+ },
+ "cta": {
+  "h": "Hjälp oss förbättra katalogen",
+  "p": "Katalogen byggs öppet. Tjänstemän, katalogförvaltare, utvecklare och AI-agenter: rapportera kataloger eller programvara som saknas, rätta en matchning eller berätta om en källa som vi inte kan läsa. Föreslå ändringar via pull requests eller ärenden på GitHub.",
+  "github": "Bidra på GitHub",
+  "agents": "Bidra med din AI-agent",
+  "telegram": "Gå med i Telegram-kanalen",
+  "changelog": "Rättslig utredning (Open Source First)",
+  "needs_h": "Där vi behöver hjälp",
+  "needs": [
+   "Kataloger och kodplattformar som vi ännu inte har kartlagt (regional och lokal nivå)",
+   "Rättelser av programvarumatchningar: dubbletter, forkar, varianter",
+   "Offentliga organ och egna IT-bolag som publicerar programvara",
+   "Källor som vi inte kunde läsa (misslyckad åtkomst)",
+   "Återkoppling från katalogförvaltare"
+  ]
+ },
+ "home": {
+  "views_h": "Vyer",
+  "btn_explore": "Utforska programvara",
+  "btn_legal": "Så köper du programvara i ditt land",
+  "btn_join": "Delta",
+  "two_h": "Två projekt, ett mål",
+  "two_p": "Reglerna för utvärdering av programvara före upphandling (återanvändning i första hand, jämförande bedömning, marknadsdialog) utreds land för land i Open Source First. Den här katalogen visar vad som kan återanvändas. Förfaranden per land visas här när de har granskats av en nationell expert. De utgör vägledning, inte juridisk rådgivning.",
+  "lang_note": "Den här sidan är automatiskt översatt. De detaljerade vyerna och uppgifterna finns på engelska.",
+  "numbers": {
+   "software": "programvaruposter",
+   "catalogues": "kataloger",
+   "bodies": "offentliga organ och organisationer",
+   "legal": "jurisdiktioner (rättsregler)"
+  },
+  "cards": {
+   "software": [
+    "Utforska programvara",
+    "All programvara som förtecknas i katalogerna, matchad mellan dem: dubbletter, speglingar, forkar, varianter."
+   ],
+   "reuse": [
+    "Belägg för återanvändning",
+    "Programvara med öppen källkod och de offentliga organ som återanvänder den, funnen genom att läsa varje ledtrådsadress, vardera med ett belägg i form av citat."
+   ],
+   "stakeholders": [
+    "Intressenter",
+    "Offentliga organ, egna IT-bolag och föreningar som publicerar eller använder programvaran."
+   ],
+   "catalogues": [
+    "Kataloger",
+    "Var förvaltningar publicerar programvara för återanvändning och hur man når den."
+   ],
+   "mapping": [
+    "Kartläggning",
+    "Regioner, städer och egna IT-bolag med verifierad publicering av öppen källkod."
+   ],
+   "legal": [
+    "Så köper du programvara i ditt land",
+    "Reglerna före upphandling i varje EU-land (återanvändning i första hand, jämförande bedömning), sammanfattade från Open Source First."
+   ],
+   "catalogue-health": [
+    "Katalogernas status",
+    "Hur lätt varje katalog är att genomsöka och hålla uppdaterad."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Vad EU OSS Catalogue omfattar, vad som saknas och varför."
+   ],
+   "health": [
+    "Utredningens status",
+    "Driftlogg, misslyckad åtkomst och öppna ärenden."
+   ]
+  },
+  "og": {
+   "kicker": "Öppna data · återanvändbar programvara inom offentlig sektor",
+   "line": "{software} programvaruposter från {catalogues} kataloger i {countries} länder",
+   "cta": "Kontrollera vad som redan finns innan du köper"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

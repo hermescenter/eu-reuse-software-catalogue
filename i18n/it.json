@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Software riusabile e open source della pubblica amministrazione nei cataloghi europei, nazionali, regionali e locali",
+  "doc_title": "EU Reuse Software Catalogue — software riusabile della pubblica amministrazione nei cataloghi europei",
+  "description": "Un unico indice del software riusabile e open source della pubblica amministrazione nei cataloghi europei, nazionali, regionali e locali: i software e le relative schede (duplicati, mirror, fork, varianti), gli enti che li pubblicano o li utilizzano e lo stato di salute di ciascun catalogo.",
+  "footer": "EU Reuse Software Catalogue · Contenuti con licenza CC BY 4.0 · Codice con licenza AGPL-3.0",
+  "skip": "Vai al contenuto"
+ },
+ "hero": {
+  "lead": "Prima di acquistare un software, una pubblica amministrazione dovrebbe verificare se esiste già una soluzione riusabile. Questo catalogo raccoglie ciò che è censito nei cataloghi europei, nazionali, regionali e locali, riconosce lo stesso software tra un catalogo e l'altro e mostra chi lo pubblica e chi lo utilizza. Le norme sulla valutazione del software prima dell'acquisizione sono oggetto di ricerca nel progetto collegato Open Source First."
+ },
+ "cta": {
+  "h": "Contribuisci a migliorare il catalogo",
+  "p": "Il catalogo è costruito in modo aperto. Funzionari pubblici, gestori di cataloghi, sviluppatori e agenti di intelligenza artificiale: segnalate cataloghi o software mancanti, correggete un abbinamento o indicateci una fonte che non riusciamo a leggere. Proponete modifiche tramite pull request o segnalazioni (issue) su GitHub.",
+  "github": "Contribuisci su GitHub",
+  "agents": "Contribuisci con il tuo agente di intelligenza artificiale",
+  "telegram": "Unisciti al canale Telegram",
+  "changelog": "Ricerca giuridica (Open Source First)",
+  "needs_h": "Dove serve il tuo aiuto",
+  "needs": [
+   "Cataloghi e forge non ancora mappati (livello regionale e locale)",
+   "Correzioni agli abbinamenti del software: duplicati, fork, varianti",
+   "Enti pubblici e società informatiche in house che pubblicano software",
+   "Fonti che non è stato possibile leggere (errori di accesso)",
+   "Riscontri da parte dei gestori dei cataloghi"
+  ]
+ },
+ "home": {
+  "views_h": "Viste",
+  "btn_explore": "Esplora il software",
+  "btn_legal": "Come acquisire software nel tuo Paese",
+  "btn_join": "Partecipa",
+  "two_h": "Due progetti, un unico obiettivo",
+  "two_p": "Le regole sulla valutazione del software prima dell'acquisizione (riuso prima di tutto, valutazione comparativa, consultazione del mercato) sono studiate Paese per Paese in Open Source First; questo catalogo mostra ciò che può essere riusato. Le procedure nazionali saranno pubblicate qui dopo la revisione di un esperto nazionale; hanno valore orientativo e non costituiscono consulenza giuridica.",
+  "lang_note": "Questa pagina è tradotta automaticamente. Le viste di dettaglio e i dati sono in inglese.",
+  "numbers": {
+   "software": "schede software",
+   "catalogues": "cataloghi",
+   "bodies": "enti pubblici e organizzazioni",
+   "legal": "giurisdizioni (norme giuridiche)"
+  },
+  "cards": {
+   "software": [
+    "Esplora il software",
+    "Tutto il software censito nei cataloghi, abbinato tra un catalogo e l'altro: duplicati, mirror, fork, varianti."
+   ],
+   "reuse": [
+    "Evidenze di riuso",
+    "Software open source ed enti pubblici che lo riusano, individuati leggendo ogni URL di partenza, ciascuno con la citazione che lo documenta."
+   ],
+   "stakeholders": [
+    "Portatori di interesse",
+    "Enti pubblici, società informatiche in house e associazioni che pubblicano o utilizzano il software."
+   ],
+   "catalogues": [
+    "Cataloghi",
+    "Dove le amministrazioni pubblicano il software per il riuso e come accedervi."
+   ],
+   "mapping": [
+    "Mappatura",
+    "Regioni, città e società informatiche in house con pubblicazione open source verificata."
+   ],
+   "legal": [
+    "Come acquisire software nel tuo Paese",
+    "Le regole che precedono l'acquisizione in ciascun Paese dell'UE (riuso prima di tutto, valutazione comparativa), sintetizzate da Open Source First."
+   ],
+   "catalogue-health": [
+    "Stato dei cataloghi",
+    "Quanto è facile raccogliere i dati di ciascun catalogo e mantenerli aggiornati."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Che cosa copre l'EU OSS Catalogue, che cosa manca e perché."
+   ],
+   "health": [
+    "Stato della ricerca",
+    "Registro delle operazioni, errori di accesso e questioni aperte."
+   ]
+  },
+  "og": {
+   "kicker": "Dati aperti · software riusabile della pubblica amministrazione",
+   "line": "{software} schede software da {catalogues} cataloghi in {countries} Paesi",
+   "cta": "Verifica che cosa esiste già prima di acquistare"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

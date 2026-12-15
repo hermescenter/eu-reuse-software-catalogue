@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "EU Reuse Software Catalogue"
+message: "If you use these data, please cite them as below. Data: CC BY 4.0; code: AGPL-3.0."
+type: dataset
+authors:
+  - name: "EU Reuse Software Catalogue contributors"
+url: "https://eureuse.eu/"
+repository-code: "https://github.com/hermescenter/eu-reuse-software-catalogue"
+license: CC-BY-4.0
+abstract: "One index of public-sector reusable and open-source software across EU, national, regional and local catalogues: software and its listings (duplicates, mirrors, forks, variants), the bodies that publish or reuse it, with evidence, and the health of every catalogue."
+keywords:
+  - open source
+  - software reuse
+  - public sector
+  - software catalogues
+  - European Union

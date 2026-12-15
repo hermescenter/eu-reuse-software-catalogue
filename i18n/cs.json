@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Opakovaně použitelný software a software s otevřeným kódem veřejné správy napříč katalogy EU, národními, regionálními a místními katalogy",
+  "doc_title": "EU Reuse Software Catalogue — opakovaně použitelný software veřejné správy napříč evropskými katalogy",
+  "description": "Jediný rejstřík opakovaně použitelného software a software s otevřeným kódem veřejné správy napříč katalogy EU, národními, regionálními a místními katalogy: software a jeho záznamy (duplicity, zrcadla, forky, varianty), orgány, které jej zveřejňují nebo používají, a stav každého katalogu.",
+  "footer": "EU Reuse Software Catalogue · Obsah je licencován pod CC BY 4.0 · Kód je licencován pod AGPL-3.0",
+  "skip": "Přeskočit na obsah"
+ },
+ "hero": {
+  "lead": "Před pořízením software by orgán veřejné správy měl ověřit, zda již neexistuje něco, co lze znovu použít. Tento katalog shromažďuje to, co uvádějí katalogy EU, národní, regionální a místní katalogy, propojuje tentýž software napříč nimi a ukazuje, kdo jej zveřejňuje a používá. Právní pravidla pro hodnocení software před zadáním veřejné zakázky jsou zpracována v souvisejícím projektu Open Source First."
+ },
+ "cta": {
+  "h": "Pomozte nám katalog zlepšit",
+  "p": "Katalog vzniká otevřeně. Úředníci veřejné správy, správci katalogů, vývojáři i agenti umělé inteligence: upozorněte nás na chybějící katalogy či software, opravte přiřazení nebo nám sdělte zdroj, který neumíme načíst. Změny navrhujte prostřednictvím pull requestů nebo issues na GitHub.",
+  "github": "Přispějte na GitHub",
+  "agents": "Přispějte se svým agentem umělé inteligence",
+  "telegram": "Připojte se ke kanálu na Telegram",
+  "changelog": "Právní rešerše (Open Source First)",
+  "needs_h": "Kde potřebujeme pomoc",
+  "needs": [
+   "Katalogy a softwarové fora, které jsme dosud nezmapovali (regionální a místní úroveň)",
+   "Opravy přiřazení software: duplicity, forky, varianty",
+   "Orgány veřejné správy a in-house IT společnosti, které software zveřejňují",
+   "Zdroje, které se nepodařilo načíst (selhání přístupu)",
+   "Zpětná vazba od správců katalogů"
+  ]
+ },
+ "home": {
+  "views_h": "Přehledy",
+  "btn_explore": "Prohlížet software",
+  "btn_legal": "Jak pořizovat software ve vaší zemi",
+  "btn_join": "Zapojit se",
+  "two_h": "Dva projekty, jeden cíl",
+  "two_p": "Pravidla pro hodnocení software před zadáním veřejné zakázky (nejprve opakované použití, srovnávací posouzení, předběžné tržní konzultace) jsou zpracována po jednotlivých zemích v projektu Open Source First; tento katalog ukazuje, co lze opakovaně použít. Postupy jednotlivých zemí se zde zobrazí po kontrole národním odborníkem; jde o orientační výklad, nikoli o právní poradenství.",
+  "lang_note": "Tato stránka je přeložena automaticky. Podrobné přehledy a data jsou v angličtině.",
+  "numbers": {
+   "software": "záznamů o software",
+   "catalogues": "katalogů",
+   "bodies": "orgánů veřejné správy a organizací",
+   "legal": "jurisdikcí (právní pravidla)"
+  },
+  "cards": {
+   "software": [
+    "Prohlížet software",
+    "Veškerý software uvedený v katalozích, propojený napříč nimi: duplicity, zrcadla, forky, varianty."
+   ],
+   "reuse": [
+    "Doklady o opakovaném použití",
+    "Software s otevřeným kódem a orgány veřejné správy, které jej opakovaně používají; zjištěno kontrolou každého odkazu, vždy s citací dokladu."
+   ],
+   "stakeholders": [
+    "Zúčastněné strany",
+    "Orgány veřejné správy, in-house IT společnosti a sdružení, které software zveřejňují nebo používají."
+   ],
+   "catalogues": [
+    "Katalogy",
+    "Kde správní orgány zveřejňují software k opakovanému použití a jak se k němu dostat."
+   ],
+   "mapping": [
+    "Mapování",
+    "Regiony, města a in-house IT společnosti s ověřeným zveřejňováním open source."
+   ],
+   "legal": [
+    "Jak pořizovat software ve vaší zemi",
+    "Pravidla před zadáním veřejné zakázky v jednotlivých zemích EU (nejprve opakované použití, srovnávací posouzení), shrnutá z projektu Open Source First."
+   ],
+   "catalogue-health": [
+    "Stav katalogů",
+    "Jak snadno lze každý katalog procházet a udržovat aktuální."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Co EU OSS Catalogue pokrývá, co chybí a proč."
+   ],
+   "health": [
+    "Stav rešerše",
+    "Provozní deník, selhání přístupu a otevřené problémy."
+   ]
+  },
+  "og": {
+   "kicker": "Otevřená data · opakovaně použitelný software veřejné správy",
+   "line": "{software} záznamů o software z {catalogues} katalogů v {countries} zemích",
+   "cta": "Ověřte, co už existuje, než něco pořídíte"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

@@ -23,9 +23,9 @@ def org_node() -> dict:
 
 def graph(lang: str, title: str, desc: str, url: str, modified: str, kind: str, crumbs: list[tuple[str, str]],
           avail: list[str], extra: list[dict] | None = None, in_language: str | None = None,
-          page_extra: dict | None = None) -> dict:
+          page_extra: dict | None = None, image: str | None = None) -> dict:
     """JSON-LD @graph: Organization + WebSite + page + BreadcrumbList (+ extra nodes such as Dataset)."""
-    img = {"@type": "ImageObject", "url": f"{BASE}/{OG_IMAGE}", "width": 1200, "height": 630}
+    img = {"@type": "ImageObject", "url": f"{BASE}/{image or OG_IMAGE}", "width": 1200, "height": 630}
     site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": SITE_NAME,
             "publisher": {"@id": f"{BASE}/#org"}, "inLanguage": avail, "license": LICENSE,
             "isRelatedTo": {"@type": "WebSite", "name": "Open Source First", "url": f"{LEGAL_SITE}/"}}
@@ -42,9 +42,13 @@ def graph(lang: str, title: str, desc: str, url: str, modified: str, kind: str, 
 
 
 def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: dict, md_href: str | None = None,
-              og_lang_alts: bool = True) -> str:
-    """Open Graph, Twitter card, robots, verification, alternates and JSON-LD for one page."""
-    img = f"{BASE}/{OG_IMAGE}"
+              og_lang_alts: bool = True, image: str | None = None, image_alt: str | None = None,
+              alternates: list[tuple[str, str]] | None = None) -> str:
+    """Open Graph, Twitter card, robots, verification, alternates and JSON-LD for one page.
+    ``image``: path under BASE of the page's own 1200x630 card (per language); ``alternates``: (lang, url) hreflang pairs."""
+    img = f"{BASE}/{image or OG_IMAGE}"
+    alt_txt = image_alt or title
+    hl = "".join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in (alternates or []))
     alt_loc = "".join(f'<meta property="og:locale:alternate" content="{LOCALES[c]}">' for c in avail if c != lang and c in LOCALES) \
         if og_lang_alts else ""
     ver = CONFIG.get("verification", {})
@@ -59,10 +63,10 @@ def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: 
             f'<meta property="og:url" content="{url}"><meta property="og:locale" content="{LOCALES.get(lang, lang)}">{alt_loc}'
             f'<meta property="og:image" content="{img}"><meta property="og:image:secure_url" content="{img}">'
             f'<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
-            f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(title)}">'
+            f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(alt_txt)}">'
             f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}">'
             f'<meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{img}">'
-            f'<meta name="twitter:image:alt" content="{e(title)}">{md}'
+            f'<meta name="twitter:image:alt" content="{e(alt_txt)}">{md}{hl}'
             f'<link rel="alternate" type="text/plain" href="{BASE}/llms.txt" title="llms.txt">'
             f'<link rel="apple-touch-icon" href="{BASE}/assets/apple-touch-icon.png">'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
@@ -70,9 +74,13 @@ def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: 
 
 def sitemap(pages: list[dict]) -> str:
     """XML sitemap with real lastmod per page. ``pages``: dicts with ``loc``, ``lastmod``, ``priority``, optional ``freq``."""
+    def extra(p):
+        x = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in p.get("alternates", []))
+        return x + (f"<image:image><image:loc>{p['image']}</image:loc></image:image>" if p.get("image") else "")
     out = [f"<url><loc>{p['loc']}</loc><lastmod>{p['lastmod']}</lastmod><changefreq>{p.get('freq', 'monthly')}</changefreq>"
-           f"<priority>{p['priority']}</priority></url>" for p in pages]
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           f"<priority>{p['priority']}</priority>{extra(p)}</url>" for p in pages]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
             + "\n".join(out) + "\n</urlset>\n")
 
 

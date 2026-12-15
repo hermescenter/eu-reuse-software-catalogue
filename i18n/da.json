@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Genanvendelig software og open source-software i den offentlige sektor på tværs af EU-, nationale, regionale og lokale kataloger",
+  "doc_title": "EU Reuse Software Catalogue — genanvendelig software i den offentlige sektor på tværs af europæiske kataloger",
+  "description": "Ét samlet indeks over genanvendelig software og open source-software i den offentlige sektor på tværs af EU-, nationale, regionale og lokale kataloger: software og dets registreringer (dubletter, spejlinger, forks, varianter), de myndigheder og organer, der udgiver eller bruger det, samt status for hvert katalog.",
+  "footer": "EU Reuse Software Catalogue · Indhold under licensen CC BY 4.0 · Kode under licensen AGPL-3.0",
+  "skip": "Gå til indholdet"
+ },
+ "hero": {
+  "lead": "Før en offentlig myndighed køber software, bør den undersøge, om der allerede findes noget genanvendeligt. Dette katalog samler det, som EU-kataloger og nationale, regionale og lokale kataloger opfører, sammenholder den samme software på tværs af dem og viser, hvem der udgiver og bruger den. De retlige regler for vurdering af software forud for udbud undersøges i det tilhørende projekt Open Source First."
+ },
+ "cta": {
+  "h": "Hjælp med at forbedre kataloget",
+  "p": "Kataloget udvikles åbent. Medarbejdere i den offentlige sektor, katalogansvarlige, udviklere og AI-agenter: meld manglende kataloger eller software, ret en fejlagtig sammenkædning, eller fortæl os om en kilde, vi ikke kan læse. Foreslå ændringer via pull requests eller issues på GitHub.",
+  "github": "Bidrag på GitHub",
+  "agents": "Bidrag med din AI-agent",
+  "telegram": "Deltag i Telegram-kanalen",
+  "changelog": "Juridisk research (Open Source First)",
+  "needs_h": "Hvor vi har brug for hjælp",
+  "needs": [
+   "Kataloger og kodeplatforme, som vi endnu ikke har kortlagt (regionalt og lokalt niveau)",
+   "Rettelser af sammenkædninger af software: dubletter, forks, varianter",
+   "Offentlige myndigheder og in-house it-selskaber, der udgiver software",
+   "Kilder, som vi ikke kunne læse (adgangsfejl)",
+   "Tilbagemeldinger fra katalogansvarlige"
+  ]
+ },
+ "home": {
+  "views_h": "Visninger",
+  "btn_explore": "Udforsk software",
+  "btn_legal": "Sådan indkøber du software i dit land",
+  "btn_join": "Deltag",
+  "two_h": "To projekter, ét mål",
+  "two_p": "Reglerne for vurdering af software forud for udbud (genanvendelse først, komparativ vurdering, markedsdialog) undersøges land for land i Open Source First; dette katalog viser, hvad der kan genanvendes. Nationale procedurer vises her, når en national ekspert har gennemgået dem; de er vejledning og ikke juridisk rådgivning.",
+  "lang_note": "Denne side er oversat automatisk. De detaljerede visninger og data er på engelsk.",
+  "numbers": {
+   "software": "softwareregistreringer",
+   "catalogues": "kataloger",
+   "bodies": "offentlige myndigheder og organisationer",
+   "legal": "jurisdiktioner (retlige regler)"
+  },
+  "cards": {
+   "software": [
+    "Udforsk software",
+    "Al software opført i katalogerne, sammenkædet på tværs af dem: dubletter, spejlinger, forks, varianter."
+   ],
+   "reuse": [
+    "Dokumentation for genanvendelse",
+    "Open source-software og de offentlige myndigheder, der genanvender den, fundet ved gennemgang af hver henvisnings-URL, hver med et uddrag som dokumentation."
+   ],
+   "stakeholders": [
+    "Interessenter",
+    "Offentlige myndigheder, in-house it-selskaber og foreninger, der udgiver eller bruger softwaren."
+   ],
+   "catalogues": [
+    "Kataloger",
+    "Hvor myndigheder udgiver software til genanvendelse, og hvordan man får adgang til den."
+   ],
+   "mapping": [
+    "Kortlægning",
+    "Regioner, byer og in-house it-selskaber med verificeret udgivelse af open source."
+   ],
+   "legal": [
+    "Sådan indkøber du software i dit land",
+    "Reglerne forud for udbud i hvert EU-land (genanvendelse først, komparativ vurdering), sammenfattet fra Open Source First."
+   ],
+   "catalogue-health": [
+    "Katalogstatus",
+    "Hvor nemt det er at gennemsøge og holde de enkelte kataloger ajour."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Hvad EU OSS Catalogue omfatter, hvad der mangler, og hvorfor."
+   ],
+   "health": [
+    "Researchstatus",
+    "Driftslog, adgangsfejl og åbne problemer."
+   ]
+  },
+  "og": {
+   "kicker": "Åbne data · genanvendelig software i den offentlige sektor",
+   "line": "{software} softwareregistreringer fra {catalogues} kataloger i {countries} lande",
+   "cta": "Undersøg, hvad der allerede findes, før du køber"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

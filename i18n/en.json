@@ -25,5 +25,63 @@
    "Sources we could not read (access failures)",
    "Feedback from catalogue maintainers"
   ]
+ },
+ "home": {
+  "views_h": "Views",
+  "btn_explore": "Explore software",
+  "btn_legal": "How to buy software in your country",
+  "btn_join": "Join",
+  "two_h": "Two projects, one goal",
+  "two_p": "The rules on evaluating software before procurement (reuse first, comparative assessment, market consultation) are researched country by country in Open Source First; this catalogue shows what can be reused. Country procedures will be shown here once reviewed by a national expert; they are guidance, not legal advice.",
+  "lang_note": "This page is translated automatically. The detailed views and the data are in English.",
+  "numbers": {
+   "software": "software records",
+   "catalogues": "catalogues",
+   "bodies": "public bodies and organisations",
+   "legal": "jurisdictions (legal rules)"
+  },
+  "cards": {
+   "software": [
+    "Explore software",
+    "Every software listed by the catalogues, matched across them: duplicates, mirrors, forks, variants."
+   ],
+   "reuse": [
+    "Reuse evidence",
+    "Open-source software and the public bodies that reuse it, found by reading every lead URL, each with its evidence quote."
+   ],
+   "stakeholders": [
+    "Stakeholders",
+    "Public bodies, in-house IT companies and associations that publish or use the software."
+   ],
+   "catalogues": [
+    "Catalogues",
+    "Where administrations publish software for reuse, and how to reach it."
+   ],
+   "mapping": [
+    "Mapping",
+    "Regions, cities and in-house IT companies with verified open-source publication."
+   ],
+   "legal": [
+    "How to buy software in your country",
+    "The rules before procurement in each EU country (reuse first, comparative assessment), summarised from Open Source First."
+   ],
+   "catalogue-health": [
+    "Catalogue health",
+    "How easy each catalogue is to crawl and keep up to date."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "What the EU OSS Catalogue covers, what is missing and why."
+   ],
+   "health": [
+    "Research health",
+    "Operations log, access failures and open issues."
+   ]
+  },
+  "og": {
+   "kicker": "Open data · reusable public-sector software",
+   "line": "{software} software records from {catalogues} catalogues in {countries} countries",
+   "cta": "Check what already exists before you buy"
+  }
  }
 }

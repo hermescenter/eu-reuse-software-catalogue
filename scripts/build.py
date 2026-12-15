@@ -22,6 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import BASE, CONFIG, DOMAIN, LEGAL_SITE, OUT, REPO, ROOT, SITE_NAME, e, html_to_text, last_modified  # noqa: E402
 from pages import catalogues_page, mapping_page, shell  # noqa: E402
+LANG_NAMES = {"bg": "Български", "cs": "Čeština", "da": "Dansk", "de": "Deutsch", "el": "Ελληνικά", "en": "English", "es": "Español", "et": "Eesti", "fi": "Suomi", "fr": "Français", "ga": "Gaeilge", "hr": "Hrvatski", "hu": "Magyar", "it": "Italiano", "lt": "Lietuvių", "lv": "Latviešu", "mt": "Malti", "nl": "Nederlands", "pl": "Polski", "pt": "Português", "ro": "Română", "sk": "Slovenčina", "sl": "Slovenščina", "sv": "Svenska"}
 from seo import graph, llms_txt, robots, sitemap  # noqa: E402
 from views import build_views  # noqa: E402
 from legal import legal_view  # noqa: E402
@@ -30,37 +31,75 @@ from activity_log import log_view  # noqa: E402
 from reuse import reuse_view  # noqa: E402
 
 
-def home(en: dict, avail: list[str], modified: str, cards: list[tuple[str, str, str]], numbers: list[tuple[str, object]]) -> str:
-    """Home page: what the catalogue is, the views, the link to the legal research."""
-    s = en["site"]
-    items = "".join(f'<article class="card"><h3><a href="{h}">{e(t)}</a></h3><p>{e(d)}</p></article>' for t, h, d in cards)
-    tiles = "".join(f"<div><b>{v}</b>{e(k)}</div>" for k, v in numbers if v)
+CARD_PATHS = [("software", "en/software/"), ("reuse", "en/reuse/"), ("stakeholders", "en/stakeholders/"), ("catalogues", "en/catalogues/"),
+              ("mapping", "en/mapping/"), ("legal", "en/legal/"), ("catalogue-health", "en/catalogue-health/"), ("eu-oss", "en/eu-oss/"),
+              ("health", "en/health/")]
+
+
+def home_url(lang: str) -> str:
+    return f"{BASE}/" if lang == "en" else f"{BASE}/{lang}/"
+
+
+def home(t: dict, lang: str, langs: list[str], modified: str, nums: dict) -> str:
+    """Home page in one language: what the catalogue is, headline numbers, the views (English), the legal companion."""
+    s, h = t["site"], t["home"]
+    up = "" if lang == "en" else "../"
+    cards = [(h["cards"][k][0], up + path, h["cards"][k][1]) for k, path in CARD_PATHS if (OUT / path / "index.html").exists()]
+    items = "".join(f'<article class="card"><h3><a href="{href}">{e(ti)}</a></h3><p>{e(d)}</p></article>' for ti, href, d in cards)
+    nums = localize(nums, lang)
+    tiles = "".join(f"<div><b>{v}</b>{e(h['numbers'][k])}</div>" for k, v in nums.items() if v and k in h["numbers"])
     tg = CONFIG.get("telegram_url")
-    body = (f'<section class="hero"><h1><img class="logotype" src="assets/logotype.svg" alt="{e(s["title"])}" width="420" height="77"></h1>'
-            f'<p class="lead">{e(s["tagline"])}</p><p>{e(en["hero"]["lead"])}</p><div class="stats">{tiles}</div>'
-            f'<p><a class="btn pri" href="en/software/">Explore software</a> <a class="btn" href="en/legal/">How to buy software in your country</a> '
-            f'<a class="btn" href="en/join/">Join</a>' + (f' <a class="btn tg" href="{e(tg)}" rel="noopener">✈ Telegram</a>' if tg else "") + '</p></section>'
-            f'<section><h2>Views</h2><div class="grid">{items}</div></section>'
-            f'<section><h2>Two projects, one goal</h2><p>The rules on evaluating software before procurement '
-            f'(reuse first, comparative assessment, market consultation) are researched country by country in '
-            f'<a href="{LEGAL_SITE}/" rel="noopener">Open Source First</a>; this catalogue shows what can be reused. '
-            f'Country procedures will be shown here once reviewed by a national expert; they are guidance, not legal advice.</p></section>')
-    ld = graph("en", s["doc_title"], s["description"], f"{BASE}/", modified, "WebPage", [(SITE_NAME, f"{BASE}/")], avail)
-    return shell(s["doc_title"], s["description"], f"{BASE}/", 0, body, en, avail, ld)
+    note = f'<p class="note">{e(h["lang_note"])}</p>' if lang != "en" else ""
+    switch = '<p class="small langs">' + " · ".join(
+        f'<a href="{up}{"" if l == "en" else l + "/"}" hreflang="{l}" lang="{l}">{LANG_NAMES[l]}</a>' for l in langs) + "</p>"
+    body = (f'<section class="hero"><h1><img class="logotype" src="{up}assets/logotype.svg" alt="{e(s["title"])}" width="420" height="77"></h1>'
+            f'<p class="lead">{e(s["tagline"])}</p>{note}<p>{e(t["hero"]["lead"])}</p><div class="stats">{tiles}</div>'
+            f'<p><a class="btn pri" href="{up}en/software/">{e(h["btn_explore"])}</a> <a class="btn" href="{up}en/legal/">{e(h["btn_legal"])}</a> '
+            f'<a class="btn" href="{up}en/join/">{e(h["btn_join"])}</a>' + (f' <a class="btn tg" href="{e(tg)}" rel="noopener">✈ Telegram</a>' if tg else "") + '</p></section>'
+            f'<section><h2>{e(h["views_h"])}</h2><div class="grid">{items}</div></section>'
+            f'<section><h2>{e(h["two_h"])}</h2><p>{e(h["two_p"]).replace("Open Source First", f"<a href=\"{LEGAL_SITE}/\" rel=\"noopener\">Open Source First</a>", 1)}</p></section>'
+            + switch)
+    url = home_url(lang)
+    alts = [(l, home_url(l)) for l in langs] + [("x-default", home_url("en"))]
+    ld = graph(lang, s["doc_title"], s["description"], url, modified, "WebPage", [(SITE_NAME, url)], langs, image=f"assets/og/{lang}.jpg")
+    return shell(s["doc_title"], s["description"], url, 0 if lang == "en" else 1, body, t, langs, ld, lang=lang,
+                 image=f"assets/og/{lang}.jpg", image_alt=h["og"]["line"].format(**nums_raw(nums)), alternates=alts)
 
 
-def numbers() -> list[tuple[str, object]]:
-    """Headline counts for the home page, read from the built JSON (missing files are skipped)."""
+SEP = {"en": ",", "ga": ",", "mt": ",", "de": ".", "it": ".", "es": ".", "nl": ".", "da": ".", "el": ".", "pt": "\u00a0", "ro": ".",
+       "hr": ".", "sl": ".", "fr": "\u202f", "sv": "\u00a0", "fi": "\u00a0", "cs": "\u00a0", "sk": "\u00a0", "pl": "\u00a0",
+       "hu": "\u00a0", "bg": "\u00a0", "et": "\u00a0", "lv": "\u00a0", "lt": "\u00a0"}
+
+
+def localize(nums: dict, lang: str) -> dict:
+    """Thousands separator of the language (34,867 · 34.867 · 34 867)."""
+    return {k: (v.replace(",", SEP.get(lang, ",")) if v else v) for k, v in nums.items()}
+
+
+def nums_raw(nums: dict) -> dict:
+    return {k: (v or "") for k, v in nums.items()}
+
+
+def numbers() -> dict:
+    """Headline counts for the home page and the social cards, read from the built JSON (missing files are skipped)."""
     def n(rel, key):
         try:
             d = json.loads((OUT / rel).read_text("utf-8"))
         except (OSError, ValueError):
             return None
         v = d.get(key) if isinstance(d, dict) else d
-        return f"{len(v):,}" if isinstance(v, list) else None
-    return [("software records", n("api/software.json", "items")), ("catalogues", n("api/catalogues.json", "catalogues")),
-            ("public bodies and organisations", n("api/stakeholders.json", "records")),
-            ("jurisdictions (legal rules)", n("api/legal.json", "countries"))]
+        return v if isinstance(v, list) else None
+    sw, cats, st, lg = n("api/software.json", "items"), n("api/catalogues.json", "catalogues"), n("api/stakeholders.json", "records"), n("api/legal.json", "countries")
+    eu27 = {"AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT",
+            "NL", "PL", "PT", "RO", "SE", "SI", "SK"}
+    countries = len({cc for s in sw or [] for cc in (s.get("c") or s.get("countries") or []) if cc in eu27})
+    try:   # catalogues and forges actually harvested (Track S), not only the curated list
+        harvested = len(json.loads((ROOT / "mapping" / "software" / "build-stats.json").read_text("utf-8"))["listings_per_catalogue"])
+    except (OSError, ValueError, KeyError):
+        harvested = 0
+    f = lambda v: f"{len(v):,}" if v else None
+    return {"software": f(sw), "catalogues": f"{max(harvested, len(cats or [])):,}" if (harvested or cats) else None,
+            "bodies": f(st), "legal": f(lg), "countries": str(countries) if countries else None}
 
 
 def main() -> int:
@@ -102,24 +141,30 @@ def main() -> int:
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views]
 
-    cards = [("Explore software", "en/software/", "Every software listed by the catalogues, matched across them: duplicates, mirrors, forks, variants."),
-             ("Reuse evidence", "en/reuse/", "Open-source software and the public bodies that reuse it, found by reading every lead URL, each with its evidence quote."),
-             ("Stakeholders", "en/stakeholders/", "Public bodies, in-house IT companies and associations that publish or use the software."),
-             ("Catalogues", "en/catalogues/", "Where administrations publish software for reuse, and how to reach it."),
-             ("Mapping", "en/mapping/", "Regions, cities and in-house IT companies with verified open-source publication."),
-             ("How to buy software in your country", "en/legal/", "The rules before procurement in each EU country (reuse first, comparative assessment), summarised from Open Source First."),
-             ("Catalogue health", "en/catalogue-health/", "How easy each catalogue is to crawl and keep up to date."),
-             ("EU OSS Catalogue", "en/eu-oss/", "What the EU OSS Catalogue covers, what is missing and why."),
-             ("Research health", "en/health/", "Operations log, access failures and open issues.")]
-    cards = [c for c in cards if (OUT / c[1] / "index.html").exists()]
-    html = home(en, avail, modified, cards, numbers())
-    (OUT / "index.html").write_text(html, "utf-8")
-    (OUT / "index.md").write_text(f"# {SITE_NAME}\n\nURL: {BASE}/ · Updated: {modified}\n\n{html_to_text(html)}\n", "utf-8")
+    langs = ["en"] + sorted(p.stem for p in (ROOT / "i18n").glob("*.json") if p.stem != "en" and p.stem in LANG_NAMES)
+    nums = numbers()
+    for lang in langs:
+        t = en if lang == "en" else json.loads((ROOT / "i18n" / f"{lang}.json").read_text("utf-8"))
+        html = home(t, lang, langs, modified, nums)
+        d = OUT if lang == "en" else OUT / lang
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(html, "utf-8")
+        (d / "index.md").write_text(f"# {t['site']['title']}\n\nURL: {home_url(lang)} · Language: {lang} · Updated: {modified}\n\n{html_to_text(html)}\n", "utf-8")
+        if lang != "en":
+            pages.append({"loc": home_url(lang), "lastmod": modified, "priority": "0.9", "freq": "weekly",
+                          "alternates": [(l, home_url(l)) for l in langs], "image": f"{BASE}/assets/og/{lang}.jpg"})
+    pages[0].update({"alternates": [(l, home_url(l)) for l in langs], "image": f"{BASE}/assets/og/en.jpg"})
+    (OUT / "api" / "numbers.json").write_text(json.dumps(nums), "utf-8")
     (OUT / "en").mkdir(exist_ok=True)
     (OUT / "en" / "index.html").write_text(  # /en/ existed under opensource1st breadcrumbs; keep it as an alias of home
         f'<!doctype html><meta charset="utf-8"><title>{e(SITE_NAME)}</title><link rel="canonical" href="{BASE}/">'
         f'<meta http-equiv="refresh" content="0; url=../"><a href="../">{e(SITE_NAME)}</a>', "utf-8")
 
+    (OUT / "404.html").write_text(  # GitHub Pages serves it for any missing path; not indexed
+        f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<meta name="robots" content="noindex"><title>Page not found | {e(SITE_NAME)}</title><link rel="stylesheet" href="/assets/style.css">'
+        f'<main class="wrap"><h1>Page not found</h1><p>This page does not exist (any more). Try the <a href="/">home page</a>, '
+        f'<a href="/en/software/">the software</a> or <a href="/en/catalogues/">the catalogues</a>.</p></main></html>', "utf-8")
     if CONFIG.get("indexnow_key"):
         (OUT / f"{CONFIG['indexnow_key']}.txt").write_text(CONFIG["indexnow_key"] + "\n")
     if DOMAIN:

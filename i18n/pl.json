@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Oprogramowanie wielokrotnego użytku i open source sektora publicznego w katalogach unijnych, krajowych, regionalnych i lokalnych",
+  "doc_title": "EU Reuse Software Catalogue — oprogramowanie wielokrotnego użytku sektora publicznego w katalogach europejskich",
+  "description": "Jeden indeks oprogramowania wielokrotnego użytku i open source sektora publicznego z katalogów unijnych, krajowych, regionalnych i lokalnych: oprogramowanie i jego wpisy (duplikaty, kopie lustrzane, forki, warianty), podmioty, które je publikują lub wykorzystują, oraz kondycja każdego katalogu.",
+  "footer": "EU Reuse Software Catalogue · Treści na licencji CC BY 4.0 · Kod na licencji AGPL-3.0",
+  "skip": "Przejdź do treści"
+ },
+ "hero": {
+  "lead": "Przed zakupem oprogramowania administracja publiczna powinna sprawdzić, czy nie istnieje już rozwiązanie nadające się do ponownego wykorzystania. Ten katalog gromadzi wpisy z katalogów unijnych, krajowych, regionalnych i lokalnych, łączy to samo oprogramowanie występujące w różnych katalogach i pokazuje, kto je publikuje i wykorzystuje. Przepisy dotyczące oceny oprogramowania przed zamówieniem publicznym są badane w projekcie towarzyszącym Open Source First."
+ },
+ "cta": {
+  "h": "Pomóż ulepszyć katalog",
+  "p": "Katalog powstaje w sposób otwarty. Pracownicy administracji publicznej, opiekunowie katalogów, programiści i agenci AI: zgłaszajcie brakujące katalogi lub oprogramowanie, poprawiajcie dopasowania i informujcie nas o źródłach, których nie potrafimy odczytać. Zmiany proponujcie przez pull requesty lub zgłoszenia (issues) na GitHub.",
+  "github": "Współtwórz na GitHub",
+  "agents": "Współtwórz ze swoim agentem AI",
+  "telegram": "Dołącz do kanału na Telegramie",
+  "changelog": "Badania prawne (Open Source First)",
+  "needs_h": "W czym potrzebujemy pomocy",
+  "needs": [
+   "Katalogi i platformy kodu, których jeszcze nie zmapowaliśmy (poziom regionalny i lokalny)",
+   "Poprawki dopasowań oprogramowania: duplikaty, forki, warianty",
+   "Podmioty publiczne i spółki informatyczne typu in-house, które publikują oprogramowanie",
+   "Źródła, których nie udało się odczytać (błędy dostępu)",
+   "Opinie opiekunów katalogów"
+  ]
+ },
+ "home": {
+  "views_h": "Widoki",
+  "btn_explore": "Przeglądaj oprogramowanie",
+  "btn_legal": "Jak kupować oprogramowanie w Twoim kraju",
+  "btn_join": "Dołącz",
+  "two_h": "Dwa projekty, jeden cel",
+  "two_p": "Zasady oceny oprogramowania przed zamówieniem publicznym (najpierw ponowne wykorzystanie, ocena porównawcza, konsultacje rynkowe) są badane kraj po kraju w projekcie Open Source First; niniejszy katalog pokazuje, co można ponownie wykorzystać. Procedury krajowe zostaną tu przedstawione po weryfikacji przez krajowego eksperta; stanowią wskazówki, a nie poradę prawną.",
+  "lang_note": "Ta strona została przetłumaczona automatycznie. Szczegółowe widoki i dane są dostępne w języku angielskim.",
+  "numbers": {
+   "software": "rekordów oprogramowania",
+   "catalogues": "katalogów",
+   "bodies": "podmiotów publicznych i organizacji",
+   "legal": "jurysdykcji (przepisy prawne)"
+  },
+  "cards": {
+   "software": [
+    "Przeglądaj oprogramowanie",
+    "Całe oprogramowanie wpisane do katalogów, dopasowane między nimi: duplikaty, kopie lustrzane, forki, warianty."
+   ],
+   "reuse": [
+    "Dowody ponownego wykorzystania",
+    "Oprogramowanie open source i podmioty publiczne, które je ponownie wykorzystują, ustalone na podstawie odczytu każdego adresu URL wskazówki, wraz z cytatem dowodowym."
+   ],
+   "stakeholders": [
+    "Interesariusze",
+    "Podmioty publiczne, spółki informatyczne typu in-house i stowarzyszenia, które publikują lub wykorzystują oprogramowanie."
+   ],
+   "catalogues": [
+    "Katalogi",
+    "Gdzie administracje publikują oprogramowanie do ponownego wykorzystania i jak do niego dotrzeć."
+   ],
+   "mapping": [
+    "Mapowanie",
+    "Regiony, miasta i spółki informatyczne typu in-house ze zweryfikowaną publikacją oprogramowania open source."
+   ],
+   "legal": [
+    "Jak kupować oprogramowanie w Twoim kraju",
+    "Zasady obowiązujące przed zamówieniem publicznym w poszczególnych krajach UE (najpierw ponowne wykorzystanie, ocena porównawcza), opracowane na podstawie Open Source First."
+   ],
+   "catalogue-health": [
+    "Kondycja katalogów",
+    "Jak łatwo każdy katalog można przeszukiwać automatycznie i utrzymywać w aktualności."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Co obejmuje EU OSS Catalogue, czego w nim brakuje i dlaczego."
+   ],
+   "health": [
+    "Kondycja badań",
+    "Dziennik operacji, błędy dostępu i otwarte zagadnienia."
+   ]
+  },
+  "og": {
+   "kicker": "Otwarte dane · oprogramowanie wielokrotnego użytku sektora publicznego",
+   "line": "{software} rekordów oprogramowania z {catalogues} katalogów w {countries} krajach",
+   "cta": "Sprawdź, co już istnieje, zanim kupisz"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Bogearraí in-athúsáidte agus foinse oscailte san earnáil phoiblí ar fud catalóga an Aontais, náisiúnta, réigiúnacha agus áitiúla",
+  "doc_title": "EU Reuse Software Catalogue — bogearraí in-athúsáidte san earnáil phoiblí ar fud catalóga Eorpacha",
+  "description": "Innéacs amháin de bhogearraí in-athúsáidte agus foinse oscailte san earnáil phoiblí ar fud catalóga an Aontais, náisiúnta, réigiúnacha agus áitiúla: bogearraí agus a gcuid liostálacha (dúblaigh, scátháin, forcanna, leaganacha malartacha), na comhlachtaí a fhoilsíonn nó a úsáideann iad, agus sláinte gach catalóige.",
+  "footer": "EU Reuse Software Catalogue · Ábhar ceadaithe faoi CC BY 4.0 · Cód ceadaithe faoi AGPL-3.0",
+  "skip": "Léim go dtí an t-ábhar"
+ },
+ "hero": {
+  "lead": "Sula gceannaíonn sé bogearraí, ba cheart d'riarachán poiblí seiceáil an bhfuil rud éigin in-athúsáidte ann cheana féin. Bailíonn an catalóg seo an méid atá liostaithe ag catalóga an Aontais, náisiúnta, réigiúnacha agus áitiúla, comhoiriúnaíonn sí na bogearraí céanna eatarthu, agus léiríonn sí cé a fhoilsíonn agus cé a úsáideann iad. Déantar taighde ar na rialacha dlíthiúla maidir le bogearraí a mheas roimh sholáthar sa tionscadal comhghafa Open Source First."
+ },
+ "cta": {
+  "h": "Cabhraigh linn an catalóg a fheabhsú",
+  "p": "Tá an catalóg á forbairt go hoscailte. Oifigigh phoiblí, cothaitheoirí catalóg, forbróirí agus gníomhairí AI: tuairiscígí catalóga nó bogearraí atá ar iarraidh, ceartaígí comhoiriúnú, nó inseoidh sibh dúinn faoi fhoinse nach féidir linn a léamh. Mol athruithe trí iarratais tarraingthe nó saincheisteanna ar GitHub.",
+  "github": "Ranníoc ar GitHub",
+  "agents": "Ranníoc le do ghníomhaire AI",
+  "telegram": "Bí linn ar chainéal Telegram",
+  "changelog": "Taighde dlíthiúil (Open Source First)",
+  "needs_h": "Cá bhfuil cabhair uainn",
+  "needs": [
+   "Catalóga agus forgáin nár mapáladh go fóill (leibhéal réigiúnach agus áitiúil)",
+   "Ceartúcháin ar chomhoiriúnuithe bogearraí: dúblaigh, forcanna, leaganacha malartacha",
+   "Comhlachtaí poiblí agus cuideachtaí TF inmheánacha a fhoilsíonn bogearraí",
+   "Foinsí nach bhféadfaimis a léamh (teipeanna rochtana)",
+   "Aiseolas ó chothaitheoirí catalóg"
+  ]
+ },
+ "home": {
+  "views_h": "Radhairc",
+  "btn_explore": "Déan bogearraí a iniúchadh",
+  "btn_legal": "Conas bogearraí a cheannach i do thír",
+  "btn_join": "Glac páirt",
+  "two_h": "Dhá thionscadal, aidhm amháin",
+  "two_p": "Déantar taighde ar na rialacha maidir le bogearraí a mheas roimh sholáthar (athúsáid ar dtús, measúnú comparáideach, comhairliúchán margaidh) tír ar thír in Open Source First; léiríonn an catalóg seo cad is féidir a athúsáid. Taispeánfar nósanna imeachta na dtíortha anseo tar éis do shaineolaí náisiúnta iad a athbhreithniú; is treoir iad, ní comhairle dhlíthiúil.",
+  "lang_note": "Aistrítear an leathanach seo go huathoibríoch. Tá na radhairc mhionsonraithe agus na sonraí i mBéarla.",
+  "numbers": {
+   "software": "taifid bhogearraí",
+   "catalogues": "catalóga",
+   "bodies": "comhlachtaí poiblí agus eagraíochtaí",
+   "legal": "dlínsí (rialacha dlíthiúla)"
+  },
+  "cards": {
+   "software": [
+    "Déan bogearraí a iniúchadh",
+    "Gach bogearra atá liostaithe ag na catalóga, comhoiriúnaithe eatarthu: dúblaigh, scátháin, forcanna, leaganacha malartacha."
+   ],
+   "reuse": [
+    "Fianaise athúsáide",
+    "Bogearraí foinse oscailte agus na comhlachtaí poiblí a athúsáideann iad, aimsithe trí gach URL treorach a léamh, agus sliocht fianaise leis gach ceann."
+   ],
+   "stakeholders": [
+    "Páirtithe leasmhara",
+    "Comhlachtaí poiblí, cuideachtaí TF inmheánacha agus cumainn a fhoilsíonn nó a úsáideann na bogearraí."
+   ],
+   "catalogues": [
+    "Catalóga",
+    "An áit a bhfoilsíonn riaracháin bogearraí lena n-athúsáid, agus conas teacht orthu."
+   ],
+   "mapping": [
+    "Mapáil",
+    "Réigiúin, cathracha agus cuideachtaí TF inmheánacha a bhfuil foilsiú foinse oscailte fíoraithe acu."
+   ],
+   "legal": [
+    "Conas bogearraí a cheannach i do thír",
+    "Na rialacha roimh sholáthar i ngach tír den Aontas (athúsáid ar dtús, measúnú comparáideach), achoimrithe ó Open Source First."
+   ],
+   "catalogue-health": [
+    "Sláinte catalóige",
+    "Cé chomh héasca is atá gach catalóg a chrawláil agus a choinneáil cothrom le dáta."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "An méid a chlúdaíonn an EU OSS Catalogue, cad atá ar iarraidh agus cén fáth."
+   ],
+   "health": [
+    "Sláinte an taighde",
+    "Loga oibríochtaí, teipeanna rochtana agus saincheisteanna oscailte."
+   ]
+  },
+  "og": {
+   "kicker": "Sonraí oscailte · bogearraí in-athúsáidte san earnáil phoiblí",
+   "line": "{software} taifead bogearraí ó {catalogues} catalóg in {countries} tír",
+   "cta": "Seiceáil cad atá ann cheana sula gceannaíonn tú"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

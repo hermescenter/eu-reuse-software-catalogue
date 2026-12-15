@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Softwer riutilizzabbli u open-source tas-settur pubbliku fil-katalogi tal-UE, nazzjonali, reġjonali u lokali",
+  "doc_title": "EU Reuse Software Catalogue — softwer riutilizzabbli tas-settur pubbliku fil-katalogi Ewropej",
+  "description": "Indiċi wieħed tas-softwer riutilizzabbli u open-source tas-settur pubbliku fil-katalogi tal-UE, nazzjonali, reġjonali u lokali: is-softwer u d-dehriet tiegħu (duplikati, mirrors, forks, varjanti), l-entitajiet li jippubblikawh jew jużawh, u l-istat ta' kull katalgu.",
+  "footer": "EU Reuse Software Catalogue · Kontenut b'liċenzja CC BY 4.0 · Kodiċi b'liċenzja AGPL-3.0",
+  "skip": "Aqbeż għall-kontenut"
+ },
+ "hero": {
+  "lead": "Qabel ma tixtri softwer, amministrazzjoni pubblika għandha tivverifika jekk diġà teżistix soluzzjoni riutilizzabbli. Dan il-katalgu jiġbor dak li jelenkaw il-katalogi tal-UE, nazzjonali, reġjonali u lokali, jaqbel l-istess softwer bejniethom, u juri min jippubblikah u min jużah. Ir-regoli legali dwar kif jiġi evalwat is-softwer qabel l-akkwist huma riċerkati fil-proġett sieħeb Open Source First."
+ },
+ "cta": {
+  "h": "Għin biex jitjieb il-katalgu",
+  "p": "Il-katalgu jinbena b'mod miftuħ. Uffiċjali pubbliċi, amministraturi tal-katalogi, żviluppaturi u aġenti tal-IA: irrapportaw katalogi jew softwer neqsin, ikkoreġu tqabbil, jew għarrfuna dwar sors li ma nistgħux naqraw. Ipproponu bidliet permezz ta' pull requests jew issues fuq GitHub.",
+  "github": "Ikkontribwixxi fuq GitHub",
+  "agents": "Ikkontribwixxi bl-aġent tal-IA tiegħek",
+  "telegram": "Ingħaqad mal-kanal Telegram",
+  "changelog": "Riċerka legali (Open Source First)",
+  "needs_h": "Fejn neħtieġu l-għajnuna",
+  "needs": [
+   "Katalogi u forges li għadna ma mmappjajniex (livell reġjonali u lokali)",
+   "Korrezzjonijiet tat-tqabbil tas-softwer: duplikati, forks, varjanti",
+   "Entitajiet pubbliċi u kumpaniji tal-IT interni li jippubblikaw softwer",
+   "Sorsi li ma stajniex naqraw (fallimenti ta' aċċess)",
+   "Feedback mill-amministraturi tal-katalogi"
+  ]
+ },
+ "home": {
+  "views_h": "Veduti",
+  "btn_explore": "Esplora s-softwer",
+  "btn_legal": "Kif tixtri softwer f'pajjiżek",
+  "btn_join": "Ingħaqad",
+  "two_h": "Żewġ proġetti, għan wieħed",
+  "two_p": "Ir-regoli dwar l-evalwazzjoni tas-softwer qabel l-akkwist (riutilizzu qabel xejn, valutazzjoni komparattiva, konsultazzjoni tas-suq) huma riċerkati pajjiż b'pajjiż f'Open Source First; dan il-katalgu juri dak li jista' jerġa' jintuża. Il-proċeduri tal-pajjiżi se jintwerew hawnhekk wara li jiġu rieżaminati minn espert nazzjonali; huma gwida, mhux parir legali.",
+  "lang_note": "Din il-paġna hija tradotta awtomatikament. Il-veduti dettaljati u d-data huma bl-Ingliż.",
+  "numbers": {
+   "software": "rekords ta' softwer",
+   "catalogues": "katalogi",
+   "bodies": "entitajiet pubbliċi u organizzazzjonijiet",
+   "legal": "ġurisdizzjonijiet (regoli legali)"
+  },
+  "cards": {
+   "software": [
+    "Esplora s-softwer",
+    "Is-softwer kollu elenkat mill-katalogi, imqabbel bejniethom: duplikati, mirrors, forks, varjanti."
+   ],
+   "reuse": [
+    "Evidenza ta' riutilizzu",
+    "Softwer open-source u l-entitajiet pubbliċi li jerġgħu jużawh, misjub billi jinqraw l-URLs kollha tal-indikazzjonijiet, kull wieħed bl-ewwel evidenza ċitata."
+   ],
+   "stakeholders": [
+    "Partijiet interessati",
+    "Entitajiet pubbliċi, kumpaniji tal-IT interni u assoċjazzjonijiet li jippubblikaw jew jużaw is-softwer."
+   ],
+   "catalogues": [
+    "Katalogi",
+    "Fejn l-amministrazzjonijiet jippubblikaw softwer għar-riutilizzu, u kif wieħed jaċċessah."
+   ],
+   "mapping": [
+    "Mappatura",
+    "Reġjuni, bliet u kumpaniji tal-IT interni b'pubblikazzjoni open-source ivverifikata."
+   ],
+   "legal": [
+    "Kif tixtri softwer f'pajjiżek",
+    "Ir-regoli qabel l-akkwist f'kull pajjiż tal-UE (riutilizzu qabel xejn, valutazzjoni komparattiva), miġbura minn Open Source First."
+   ],
+   "catalogue-health": [
+    "L-istat tal-katalogi",
+    "Kemm huwa faċli li kull katalgu jiġi skennjat u miżmum aġġornat."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Dak li jkopri l-EU OSS Catalogue, dak li jonqos u għaliex."
+   ],
+   "health": [
+    "L-istat tar-riċerka",
+    "Reġistru tal-operazzjonijiet, fallimenti ta' aċċess u kwistjonijiet miftuħa."
+   ]
+  },
+  "og": {
+   "kicker": "Data miftuħa · softwer riutilizzabbli tas-settur pubbliku",
+   "line": "{software} rekords ta' softwer minn {catalogues} katalogi f'{countries} pajjiżi",
+   "cta": "Iċċekkja x'diġà jeżisti qabel tixtri"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

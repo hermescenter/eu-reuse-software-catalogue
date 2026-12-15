@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Avaliku sektori taaskasutatav ja avatud lähtekoodiga tarkvara ELi, riiklikes, piirkondlikes ja kohalikes kataloogides",
+  "doc_title": "EU Reuse Software Catalogue — avaliku sektori taaskasutatav tarkvara Euroopa kataloogides",
+  "description": "Üks register avaliku sektori taaskasutatavast ja avatud lähtekoodiga tarkvarast ELi, riiklikes, piirkondlikes ja kohalikes kataloogides: tarkvara ja selle kirjed (duplikaadid, peeglid, hargnemised, variandid), seda avaldavad või kasutavad asutused ning iga kataloogi seisukord.",
+  "footer": "EU Reuse Software Catalogue · Sisu litsents CC BY 4.0 · Koodi litsents AGPL-3.0",
+  "skip": "Liigu sisu juurde"
+ },
+ "hero": {
+  "lead": "Enne tarkvara ostmist peaks avaliku sektori asutus kontrollima, kas midagi taaskasutatavat on juba olemas. See kataloog koondab kokku selle, mida ELi, riiklikud, piirkondlikud ja kohalikud kataloogid loetlevad, seostab sama tarkvara eri kataloogide vahel ning näitab, kes seda avaldab ja kasutab. Õigusnorme tarkvara hindamise kohta enne hankimist uuritakse kaasprojektis Open Source First."
+ },
+ "cta": {
+  "h": "Aita kataloogi paremaks muuta",
+  "p": "Kataloogi arendatakse avalikult. Avaliku sektori ametnikud, kataloogide haldajad, arendajad ja tehisintellekti agendid: teavitage meid puuduvatest kataloogidest või tarkvarast, parandage vastavusi või andke teada allikast, mida me lugeda ei suuda. Tehke ettepanekuid GitHubis tõmbepäringute (pull request) või probleemikirjete kaudu.",
+  "github": "Panusta GitHubis",
+  "agents": "Panusta oma tehisintellekti agendiga",
+  "telegram": "Liitu Telegrami kanaliga",
+  "changelog": "Õigusuuring (Open Source First)",
+  "needs_h": "Kus me abi vajame",
+  "needs": [
+   "Kataloogid ja koodihoidlad, mida me pole veel kaardistanud (piirkondlik ja kohalik tasand)",
+   "Tarkvara vastavuste parandused: duplikaadid, hargnemised, variandid",
+   "Avaliku sektori asutused ja asutusesisesed IT-ettevõtted, kes tarkvara avaldavad",
+   "Allikad, mida me ei suutnud lugeda (juurdepääsutõrked)",
+   "Tagasiside kataloogide haldajatelt"
+  ]
+ },
+ "home": {
+  "views_h": "Vaated",
+  "btn_explore": "Sirvi tarkvara",
+  "btn_legal": "Kuidas osta tarkvara teie riigis",
+  "btn_join": "Liitu",
+  "two_h": "Kaks projekti, üks eesmärk",
+  "two_p": "Tarkvara hindamise reegleid enne hankimist (taaskasutus esikohal, võrdlev hindamine, turuuuring) uuritakse riikide kaupa projektis Open Source First; see kataloog näitab, mida saab taaskasutada. Riikide menetlused avaldatakse siin pärast riikliku eksperdi ülevaatust; need on juhised, mitte õigusnõustamine.",
+  "lang_note": "See leht on tõlgitud automaatselt. Üksikasjalikud vaated ja andmed on inglise keeles.",
+  "numbers": {
+   "software": "tarkvarakirjet",
+   "catalogues": "kataloogi",
+   "bodies": "avaliku sektori asutust ja organisatsiooni",
+   "legal": "jurisdiktsiooni (õigusnormid)"
+  },
+  "cards": {
+   "software": [
+    "Sirvi tarkvara",
+    "Kogu kataloogides loetletud tarkvara, seostatuna kataloogide vahel: duplikaadid, peeglid, hargnemised, variandid."
+   ],
+   "reuse": [
+    "Taaskasutuse tõendid",
+    "Avatud lähtekoodiga tarkvara ja seda taaskasutavad avaliku sektori asutused, leitud iga viitelingi läbivaatamisel, igaühel tõendav tsitaat."
+   ],
+   "stakeholders": [
+    "Sidusrühmad",
+    "Avaliku sektori asutused, asutusesisesed IT-ettevõtted ja ühendused, kes tarkvara avaldavad või kasutavad."
+   ],
+   "catalogues": [
+    "Kataloogid",
+    "Kus haldusasutused avaldavad tarkvara taaskasutamiseks ja kuidas sellele ligi pääseda."
+   ],
+   "mapping": [
+    "Kaardistus",
+    "Piirkonnad, linnad ja asutusesisesed IT-ettevõtted, kelle avatud lähtekoodiga avaldamine on kinnitatud."
+   ],
+   "legal": [
+    "Kuidas osta tarkvara teie riigis",
+    "Hankeeelsed reeglid igas ELi riigis (taaskasutus esikohal, võrdlev hindamine), kokkuvõte projektist Open Source First."
+   ],
+   "catalogue-health": [
+    "Kataloogide seisukord",
+    "Kui lihtne on iga kataloogi läbi uurida ja ajakohasena hoida."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Mida EU OSS Catalogue hõlmab, mis puudub ja miks."
+   ],
+   "health": [
+    "Uuringu seisukord",
+    "Tegevuslogi, juurdepääsutõrked ja lahtised probleemid."
+   ]
+  },
+  "og": {
+   "kicker": "Avaandmed · avaliku sektori taaskasutatav tarkvara",
+   "line": "{software} tarkvarakirjet {catalogues} kataloogist {countries} riigis",
+   "cta": "Kontrollige enne ostmist, mis on juba olemas"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

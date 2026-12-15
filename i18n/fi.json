@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Julkisen sektorin uudelleenkäytettävät ja avoimen lähdekoodin ohjelmistot EU:n, kansallisissa, alueellisissa ja paikallisissa luetteloissa",
+  "doc_title": "EU Reuse Software Catalogue — julkisen sektorin uudelleenkäytettävät ohjelmistot eurooppalaisissa luetteloissa",
+  "description": "Yksi hakemisto julkisen sektorin uudelleenkäytettävistä ja avoimen lähdekoodin ohjelmistoista EU:n, kansallisissa, alueellisissa ja paikallisissa luetteloissa: ohjelmistot ja niiden luetteloinnit (kaksoiskappaleet, peilit, haarautumat, variantit), ohjelmistoja julkaisevat tai käyttävät tahot sekä kunkin luettelon tila.",
+  "footer": "EU Reuse Software Catalogue · Sisältö: CC BY 4.0 · Koodi: AGPL-3.0",
+  "skip": "Siirry sisältöön"
+ },
+ "hero": {
+  "lead": "Ennen ohjelmiston hankintaa julkishallinnon organisaation tulisi selvittää, onko olemassa jo uudelleenkäytettävää ratkaisua. Tämä luettelo kokoaa yhteen EU:n, kansallisten, alueellisten ja paikallisten luetteloiden ohjelmistot, yhdistää samat ohjelmistot eri luetteloiden välillä ja näyttää, kuka niitä julkaisee ja käyttää. Ohjelmistojen arviointia ennen hankintaa koskevia oikeussääntöjä tutkitaan rinnakkaishankkeessa Open Source First."
+ },
+ "cta": {
+  "h": "Auta parantamaan luetteloa",
+  "p": "Luetteloa rakennetaan avoimesti. Virkamiehet, luetteloiden ylläpitäjät, kehittäjät ja tekoälyagentit: ilmoita puuttuvista luetteloista tai ohjelmistoista, korjaa yhdistämisvirhe tai kerro lähteestä, jota emme pysty lukemaan. Ehdota muutoksia GitHubissa pull request -pyynnöillä tai issue-ilmoituksilla.",
+  "github": "Osallistu GitHubissa",
+  "agents": "Osallistu tekoälyagentillasi",
+  "telegram": "Liity Telegram-kanavalle",
+  "changelog": "Oikeudellinen tutkimus (Open Source First)",
+  "needs_h": "Missä tarvitsemme apua",
+  "needs": [
+   "Luettelot ja ohjelmistoalustat, joita emme ole vielä kartoittaneet (alueellinen ja paikallinen taso)",
+   "Ohjelmistojen yhdistämisen korjaukset: kaksoiskappaleet, haarautumat, variantit",
+   "Ohjelmistoja julkaisevat julkiset tahot ja julkishallinnon in-house-tietotekniikkayhtiöt",
+   "Lähteet, joita emme pystyneet lukemaan (käyttövirheet)",
+   "Palaute luetteloiden ylläpitäjiltä"
+  ]
+ },
+ "home": {
+  "views_h": "Näkymät",
+  "btn_explore": "Selaa ohjelmistoja",
+  "btn_legal": "Näin hankit ohjelmistoja omassa maassasi",
+  "btn_join": "Osallistu",
+  "two_h": "Kaksi hanketta, yksi tavoite",
+  "two_p": "Ohjelmistojen arviointia ennen hankintaa koskevia sääntöjä (uudelleenkäyttö ensin, vertaileva arviointi, markkinakuuleminen) tutkitaan maakohtaisesti Open Source First -hankkeessa; tämä luettelo osoittaa, mitä voidaan käyttää uudelleen. Maakohtaiset menettelyt julkaistaan täällä, kun kansallinen asiantuntija on tarkastanut ne; ne ovat ohjeistusta, eivät oikeudellista neuvontaa.",
+  "lang_note": "Tämä sivu on käännetty automaattisesti. Yksityiskohtaiset näkymät ja data ovat englanniksi.",
+  "numbers": {
+   "software": "ohjelmistotietuetta",
+   "catalogues": "luetteloa",
+   "bodies": "julkista tahoa ja organisaatiota",
+   "legal": "lainkäyttöaluetta (oikeussäännöt)"
+  },
+  "cards": {
+   "software": [
+    "Selaa ohjelmistoja",
+    "Kaikki luetteloihin kirjatut ohjelmistot yhdistettyinä luetteloiden välillä: kaksoiskappaleet, peilit, haarautumat, variantit."
+   ],
+   "reuse": [
+    "Uudelleenkäytön näyttö",
+    "Avoimen lähdekoodin ohjelmistot ja niitä uudelleen käyttävät julkiset tahot, löydetty lukemalla kukin johtolankana toiminut URL-osoite; jokaisen tueksi on lainaus todisteeksi."
+   ],
+   "stakeholders": [
+    "Sidosryhmät",
+    "Julkiset tahot, in-house-tietotekniikkayhtiöt ja yhdistykset, jotka julkaisevat tai käyttävät ohjelmistoja."
+   ],
+   "catalogues": [
+    "Luettelot",
+    "Missä hallinnot julkaisevat ohjelmistoja uudelleenkäyttöä varten ja miten ne löytää."
+   ],
+   "mapping": [
+    "Kartoitus",
+    "Alueet, kaupungit ja in-house-tietotekniikkayhtiöt, joiden avoimen lähdekoodin julkaiseminen on todennettu."
+   ],
+   "legal": [
+    "Näin hankit ohjelmistoja omassa maassasi",
+    "Ohjelmistohankintoja edeltävät säännöt kussakin EU-maassa (uudelleenkäyttö ensin, vertaileva arviointi) tiivistettynä Open Source First -hankkeesta."
+   ],
+   "catalogue-health": [
+    "Luetteloiden tila",
+    "Kuinka helposti kukin luettelo voidaan käydä läpi ja pitää ajan tasalla."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Mitä EU OSS Catalogue kattaa, mitä siitä puuttuu ja miksi."
+   ],
+   "health": [
+    "Tutkimuksen tila",
+    "Toimintaloki, käyttövirheet ja avoimet ongelmat."
+   ]
+  },
+  "og": {
+   "kicker": "Avoin data · julkisen sektorin uudelleenkäytettävät ohjelmistot",
+   "line": "{software} ohjelmistotietuetta {catalogues} luettelosta {countries} maassa",
+   "cta": "Tarkista, mitä on jo olemassa, ennen kuin ostat"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

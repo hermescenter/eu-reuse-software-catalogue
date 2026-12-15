@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Software reutilizável e de código aberto do setor público em catálogos da UE, nacionais, regionais e locais",
+  "doc_title": "EU Reuse Software Catalogue — software reutilizável do setor público em catálogos europeus",
+  "description": "Um único índice de software reutilizável e de código aberto do setor público em catálogos da UE, nacionais, regionais e locais: o software e as suas entradas (duplicados, réplicas, derivações, variantes), as entidades que o publicam ou utilizam e o estado de cada catálogo.",
+  "footer": "EU Reuse Software Catalogue · Conteúdo sob licença CC BY 4.0 · Código sob licença AGPL-3.0",
+  "skip": "Saltar para o conteúdo"
+ },
+ "hero": {
+  "lead": "Antes de adquirir software, uma administração pública deve verificar se já existe uma solução reutilizável. Este catálogo reúne o que consta dos catálogos da UE, nacionais, regionais e locais, identifica o mesmo software entre eles e mostra quem o publica e quem o utiliza. As regras jurídicas sobre como avaliar o software antes da contratação pública são investigadas no projeto associado Open Source First."
+ },
+ "cta": {
+  "h": "Ajude a melhorar o catálogo",
+  "p": "O catálogo é construído de forma aberta. Trabalhadores da administração pública, responsáveis por catálogos, programadores e agentes de IA: comunique catálogos ou software em falta, corrija uma correspondência ou indique-nos uma fonte que não conseguimos ler. Proponha alterações através de pull requests ou issues no GitHub.",
+  "github": "Contribuir no GitHub",
+  "agents": "Contribuir com o seu agente de IA",
+  "telegram": "Aderir ao canal do Telegram",
+  "changelog": "Investigação jurídica (Open Source First)",
+  "needs_h": "Onde precisamos de ajuda",
+  "needs": [
+   "Catálogos e plataformas de desenvolvimento ainda não mapeados (nível regional e local)",
+   "Correções às correspondências de software: duplicados, derivações, variantes",
+   "Entidades públicas e empresas informáticas internas (in-house) que publicam software",
+   "Fontes que não conseguimos ler (falhas de acesso)",
+   "Comentários dos responsáveis pelos catálogos"
+  ]
+ },
+ "home": {
+  "views_h": "Vistas",
+  "btn_explore": "Explorar software",
+  "btn_legal": "Como adquirir software no seu país",
+  "btn_join": "Participar",
+  "two_h": "Dois projetos, um só objetivo",
+  "two_p": "As regras sobre a avaliação de software antes da contratação pública (reutilização em primeiro lugar, avaliação comparativa, consulta ao mercado) são investigadas país a país no Open Source First; este catálogo mostra o que pode ser reutilizado. Os procedimentos de cada país serão aqui apresentados depois de revistos por um perito nacional; constituem orientações e não aconselhamento jurídico.",
+  "lang_note": "Esta página é traduzida automaticamente. As vistas detalhadas e os dados estão em inglês.",
+  "numbers": {
+   "software": "registos de software",
+   "catalogues": "catálogos",
+   "bodies": "entidades públicas e organizações",
+   "legal": "jurisdições (regras jurídicas)"
+  },
+  "cards": {
+   "software": [
+    "Explorar software",
+    "Todo o software listado pelos catálogos, identificado entre eles: duplicados, réplicas, derivações, variantes."
+   ],
+   "reuse": [
+    "Provas de reutilização",
+    "Software de código aberto e entidades públicas que o reutilizam, identificados pela leitura de cada URL de referência, cada um com a respetiva citação comprovativa."
+   ],
+   "stakeholders": [
+    "Partes interessadas",
+    "Entidades públicas, empresas informáticas internas (in-house) e associações que publicam ou utilizam o software."
+   ],
+   "catalogues": [
+    "Catálogos",
+    "Onde as administrações publicam software para reutilização e como aceder-lhe."
+   ],
+   "mapping": [
+    "Mapeamento",
+    "Regiões, cidades e empresas informáticas internas (in-house) com publicação de código aberto verificada."
+   ],
+   "legal": [
+    "Como adquirir software no seu país",
+    "As regras prévias à contratação pública em cada país da UE (reutilização em primeiro lugar, avaliação comparativa), resumidas a partir do Open Source First."
+   ],
+   "catalogue-health": [
+    "Estado dos catálogos",
+    "Quão fácil é rastrear e manter atualizado cada catálogo."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "O que o EU OSS Catalogue abrange, o que falta e porquê."
+   ],
+   "health": [
+    "Estado da investigação",
+    "Registo de operações, falhas de acesso e questões em aberto."
+   ]
+  },
+  "og": {
+   "kicker": "Dados abertos · software reutilizável do setor público",
+   "line": "{software} registos de software de {catalogues} catálogos em {countries} países",
+   "cta": "Verifique o que já existe antes de adquirir"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

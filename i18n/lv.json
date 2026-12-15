@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Publiskā sektora atkalizmantojamā un atvērtā koda programmatūra ES, valstu, reģionālajos un vietējos katalogos",
+  "doc_title": "EU Reuse Software Catalogue — publiskā sektora atkalizmantojamā programmatūra Eiropas katalogos",
+  "description": "Vienots publiskā sektora atkalizmantojamās un atvērtā koda programmatūras indekss ES, valstu, reģionālajos un vietējos katalogos: programmatūra un tās ieraksti (dublikāti, spoguļi, atzarojumi, varianti), iestādes, kas to publicē vai izmanto, un katra kataloga stāvoklis.",
+  "footer": "EU Reuse Software Catalogue · Saturs licencēts ar CC BY 4.0 · Kods licencēts ar AGPL-3.0",
+  "skip": "Pāriet uz saturu"
+ },
+ "hero": {
+  "lead": "Pirms programmatūras iegādes publiskajai pārvaldei jāpārbauda, vai jau nepastāv kāds atkalizmantojams risinājums. Šis katalogs apkopo to, kas norādīts ES, valstu, reģionālajos un vietējos katalogos, saista vienu un to pašu programmatūru dažādos katalogos un parāda, kas to publicē un izmanto. Tiesiskos noteikumus par programmatūras izvērtēšanu pirms iepirkuma pēta blakusprojekts Open Source First."
+ },
+ "cta": {
+  "h": "Palīdziet uzlabot katalogu",
+  "p": "Katalogs tiek veidots atklāti. Valsts pārvaldes darbinieki, katalogu uzturētāji, izstrādātāji un mākslīgā intelekta aģenti: ziņojiet par trūkstošiem katalogiem vai programmatūru, labojiet sasaisti vai informējiet mūs par avotu, kuru nevaram nolasīt. Izmaiņas iesakiet, izmantojot izmaiņu pieprasījumus (pull requests) vai problēmu pieteikumus platformā GitHub.",
+  "github": "Piedalīties platformā GitHub",
+  "agents": "Piedalīties ar savu MI aģentu",
+  "telegram": "Pievienoties Telegram kanālam",
+  "changelog": "Tiesiskais pētījums (Open Source First)",
+  "needs_h": "Kur mums nepieciešama palīdzība",
+  "needs": [
+   "Katalogi un koda krātuves, ko vēl neesam apzinājuši (reģionālais un vietējais līmenis)",
+   "Programmatūras sasaistes labojumi: dublikāti, atzarojumi, varianti",
+   "Publiskās iestādes un pašu IT uzņēmumi, kas publicē programmatūru",
+   "Avoti, kurus nevarējām nolasīt (piekļuves kļūmes)",
+   "Katalogu uzturētāju atsauksmes"
+  ]
+ },
+ "home": {
+  "views_h": "Skati",
+  "btn_explore": "Izpētīt programmatūru",
+  "btn_legal": "Kā iegādāties programmatūru jūsu valstī",
+  "btn_join": "Pievienoties",
+  "two_h": "Divi projekti, viens mērķis",
+  "two_p": "Noteikumus par programmatūras izvērtēšanu pirms iepirkuma (vispirms atkalizmantošana, salīdzinošais novērtējums, tirgus konsultācija) pēta pa valstīm projektā Open Source First; šis katalogs parāda, ko var atkalizmantot. Valstu procedūras tiks parādītas šeit pēc tam, kad tās būs pārskatījis valsts eksperts; tās ir informatīvs ieteikums, nevis juridisks padoms.",
+  "lang_note": "Šī lapa ir tulkota automātiski. Detalizētie skati un dati ir angļu valodā.",
+  "numbers": {
+   "software": "programmatūras ieraksti",
+   "catalogues": "katalogi",
+   "bodies": "publiskās iestādes un organizācijas",
+   "legal": "jurisdikcijas (tiesību normas)"
+  },
+  "cards": {
+   "software": [
+    "Izpētīt programmatūru",
+    "Visa katalogos norādītā programmatūra, sasaistīta starp katalogiem: dublikāti, spoguļi, atzarojumi, varianti."
+   ],
+   "reuse": [
+    "Atkalizmantošanas pierādījumi",
+    "Atvērtā koda programmatūra un publiskās iestādes, kas to atkalizmanto; atrasts, izlasot katru norādes URL, katram ir pierādījuma citāts."
+   ],
+   "stakeholders": [
+    "Ieinteresētās puses",
+    "Publiskās iestādes, pašu IT uzņēmumi un apvienības, kas programmatūru publicē vai izmanto."
+   ],
+   "catalogues": [
+    "Katalogi",
+    "Kur pārvaldes iestādes publicē programmatūru atkalizmantošanai un kā to atrast."
+   ],
+   "mapping": [
+    "Kartēšana",
+    "Reģioni, pilsētas un pašu IT uzņēmumi ar pārbaudītu atvērtā koda publicēšanu."
+   ],
+   "legal": [
+    "Kā iegādāties programmatūru jūsu valstī",
+    "Noteikumi pirms iepirkuma katrā ES valstī (vispirms atkalizmantošana, salīdzinošais novērtējums), apkopoti no Open Source First."
+   ],
+   "catalogue-health": [
+    "Katalogu stāvoklis",
+    "Cik viegli katru katalogu apstaigāt un uzturēt aktuālu."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Ko aptver EU OSS Catalogue, kā tajā trūkst un kāpēc."
+   ],
+   "health": [
+    "Pētījuma stāvoklis",
+    "Darbības žurnāls, piekļuves kļūmes un atvērtie jautājumi."
+   ]
+  },
+  "og": {
+   "kicker": "Atvērtie dati · publiskā sektora atkalizmantojamā programmatūra",
+   "line": "{software} programmatūras ieraksti no {catalogues} katalogiem {countries} valstīs",
+   "cta": "Pārbaudiet, kas jau pastāv, pirms pērkat"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}

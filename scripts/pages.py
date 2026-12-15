@@ -34,14 +34,16 @@ def cta(t: dict, up: str = "") -> str:
             f'<a class="btn" href="{LEGAL_SITE}/" rel="noopener">{e(c["changelog"])}</a></div></section>')
 
 
-def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail: list[str], ld: dict, md_href: str = "index.md") -> str:
-    """English page chrome (header, main, footer) shared by every page of the catalogue."""
+def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail: list[str], ld: dict, md_href: str = "index.md",
+          lang: str = "en", image: str | None = None, image_alt: str | None = None, alternates: list[tuple[str, str]] | None = None) -> str:
+    """Page chrome (header, main, footer) shared by every page of the catalogue; English unless ``lang`` is given."""
     up = "../" * depth
-    head = head_meta("en", title, desc, url, avail, ld, md_href, og_lang_alts=False)
+    head = head_meta(lang, title, desc, url, avail, ld, md_href, og_lang_alts=bool(alternates), image=image or f"assets/og/{lang}.jpg",
+                     image_alt=image_alt, alternates=alternates)
     nav = "".join(f'<a href="{up}{h}">{e(n)}</a>' for n, h in NAV)
     tg = f' · <a href="{e(CONFIG["telegram_url"])}" rel="noopener">Telegram</a>' if CONFIG.get("telegram_url") else ""
     return f"""<!doctype html>
-<html lang="en" dir="ltr">
+<html lang="{lang}" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>

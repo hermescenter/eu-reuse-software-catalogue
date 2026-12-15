@@ -1,0 +1,93 @@
+{
+ "site": {
+  "title": "EU Reuse Software Catalogue",
+  "tagline": "Wiederverwendbare und quelloffene Software der öffentlichen Hand in EU-, nationalen, regionalen und lokalen Katalogen",
+  "doc_title": "EU Reuse Software Catalogue — wiederverwendbare Software der öffentlichen Hand in europäischen Katalogen",
+  "description": "Ein Index für wiederverwendbare und quelloffene Software der öffentlichen Hand in EU-, nationalen, regionalen und lokalen Katalogen: Software und ihre Einträge (Duplikate, Spiegel, Forks, Varianten), die Stellen, die sie veröffentlichen oder nutzen, sowie der Zustand jedes Katalogs.",
+  "footer": "EU Reuse Software Catalogue · Inhalte lizenziert unter CC BY 4.0 · Code lizenziert unter AGPL-3.0",
+  "skip": "Zum Inhalt springen"
+ },
+ "hero": {
+  "lead": "Bevor eine öffentliche Verwaltung Software beschafft, sollte sie prüfen, ob bereits etwas Wiederverwendbares existiert. Dieser Katalog führt zusammen, was EU-, nationale, regionale und lokale Kataloge auflisten, ordnet dieselbe Software katalogübergreifend zu und zeigt, wer sie veröffentlicht und nutzt. Die rechtlichen Vorgaben zur Bewertung von Software vor der Beschaffung werden im Begleitprojekt Open Source First untersucht."
+ },
+ "cta": {
+  "h": "Helfen Sie mit, den Katalog zu verbessern",
+  "p": "Der Katalog entsteht offen. Beschäftigte der öffentlichen Verwaltung, Katalogbetreiber, Entwicklerinnen und Entwickler sowie KI-Agenten: Melden Sie fehlende Kataloge oder Software, korrigieren Sie eine Zuordnung oder weisen Sie uns auf eine Quelle hin, die wir nicht auslesen können. Schlagen Sie Änderungen über Pull Requests oder Issues auf GitHub vor.",
+  "github": "Auf GitHub mitwirken",
+  "agents": "Mit Ihrem KI-Agenten mitwirken",
+  "telegram": "Dem Telegram-Kanal beitreten",
+  "changelog": "Rechtliche Recherche (Open Source First)",
+  "needs_h": "Wo wir Unterstützung brauchen",
+  "needs": [
+   "Kataloge und Forges, die wir noch nicht erfasst haben (regionale und lokale Ebene)",
+   "Korrekturen bei Software-Zuordnungen: Duplikate, Forks, Varianten",
+   "Öffentliche Stellen und IT-Eigenbetriebe bzw. In-house-IT-Gesellschaften, die Software veröffentlichen",
+   "Quellen, die wir nicht auslesen konnten (Zugriffsfehler)",
+   "Rückmeldungen von Katalogbetreibern"
+  ]
+ },
+ "home": {
+  "views_h": "Ansichten",
+  "btn_explore": "Software erkunden",
+  "btn_legal": "Wie Sie in Ihrem Land Software beschaffen",
+  "btn_join": "Mitmachen",
+  "two_h": "Zwei Projekte, ein Ziel",
+  "two_p": "Die Vorgaben zur Bewertung von Software vor der Beschaffung (Wiederverwendung zuerst, vergleichende Bewertung, Markterkundung) werden in Open Source First Land für Land untersucht; dieser Katalog zeigt, was wiederverwendet werden kann. Die Verfahren der einzelnen Länder werden hier angezeigt, sobald sie von einer nationalen Fachperson geprüft wurden; sie dienen der Orientierung und stellen keine Rechtsberatung dar.",
+  "lang_note": "Diese Seite wurde automatisch übersetzt. Die Detailansichten und die Daten sind auf Englisch.",
+  "numbers": {
+   "software": "Softwareeinträge",
+   "catalogues": "Kataloge",
+   "bodies": "öffentliche Stellen und Organisationen",
+   "legal": "Rechtsordnungen (rechtliche Vorgaben)"
+  },
+  "cards": {
+   "software": [
+    "Software erkunden",
+    "Jede in den Katalogen aufgeführte Software, katalogübergreifend zugeordnet: Duplikate, Spiegel, Forks, Varianten."
+   ],
+   "reuse": [
+    "Nachweise zur Wiederverwendung",
+    "Quelloffene Software und die öffentlichen Stellen, die sie wiederverwenden – ermittelt durch Auswertung jeder Hinweis-URL, jeweils mit Belegzitat."
+   ],
+   "stakeholders": [
+    "Akteure",
+    "Öffentliche Stellen, IT-Eigenbetriebe bzw. In-house-IT-Gesellschaften und Verbände, die Software veröffentlichen oder nutzen."
+   ],
+   "catalogues": [
+    "Kataloge",
+    "Wo Verwaltungen Software zur Wiederverwendung veröffentlichen und wie man darauf zugreift."
+   ],
+   "mapping": [
+    "Kartierung",
+    "Regionen, Städte und IT-Eigenbetriebe bzw. In-house-IT-Gesellschaften mit nachgewiesener Open-Source-Veröffentlichung."
+   ],
+   "legal": [
+    "Wie Sie in Ihrem Land Software beschaffen",
+    "Die Vorgaben vor der Beschaffung in jedem EU-Land (Wiederverwendung zuerst, vergleichende Bewertung), zusammengefasst aus Open Source First."
+   ],
+   "catalogue-health": [
+    "Zustand der Kataloge",
+    "Wie leicht sich jeder Katalog auslesen und aktuell halten lässt."
+   ],
+   "eu-oss": [
+    "EU OSS Catalogue",
+    "Was der EU OSS Catalogue abdeckt, was fehlt und warum."
+   ],
+   "health": [
+    "Zustand der Recherche",
+    "Betriebsprotokoll, Zugriffsfehler und offene Punkte."
+   ]
+  },
+  "og": {
+   "kicker": "Offene Daten · wiederverwendbare Software der öffentlichen Hand",
+   "line": "{software} Softwareeinträge aus {catalogues} Katalogen in {countries} Ländern",
+   "cta": "Prüfen Sie, was es schon gibt, bevor Sie kaufen"
+  }
+ },
+ "_meta": {
+  "source_hash": "260970caeb27",
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-15",
+  "machine_translated": true
+ }
+}
