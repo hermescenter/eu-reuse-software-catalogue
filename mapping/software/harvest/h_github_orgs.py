@@ -73,7 +73,7 @@ def main(refresh=False, only=None):
         if rows is not None: write_listings(cid, rows)
 
 
-PUBLIC_OPS = {"public_body", "inhouse_company", "association_of_public_bodies", "eu_institution"}
+PUBLIC_OPS = {"public_body", "inhouse_company", "association_of_public_bodies", "eu_institution", "university_or_research_public"}
 
 
 def url_review_orgs(refresh=False):
@@ -82,11 +82,16 @@ def url_review_orgs(refresh=False):
     known = {o.lower() for _, o, _ in ORGS}
     path = os.path.join(SW, "..", "data", "url-review-catalogues.jsonl")
     rows, seen, skipped = [], set(), []
+    checked = {}   # operator check of skipped organisations (mapping/url-review/operator_check.py): quote-checked answer wins
+    cp = os.path.join(SW, "..", "data", "operator-check.jsonl")
+    if os.path.exists(cp):
+        for l in open(cp, encoding="utf-8"):
+            r = json.loads(l); checked[r["org"].lower()] = r["operator_type_checked"]
     for line in open(path, encoding="utf-8"):
         c = json.loads(line)
         m = re.match(r"https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/?$", c["url"])
         if not m: continue
-        if c.get("operator_type") not in PUBLIC_OPS: skipped.append((m.group(1), c.get("operator_type"))); continue
+        if checked.get(m.group(1).lower(), c.get("operator_type")) not in PUBLIC_OPS: skipped.append((m.group(1), checked.get(m.group(1).lower(), c.get("operator_type")))); continue
         org = m.group(1)
         if org.lower() in known or org.lower() in seen: continue
         seen.add(org.lower())

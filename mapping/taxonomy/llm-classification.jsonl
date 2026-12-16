@@ -40038,3 +40038,393 @@
 {"sw_id": "sw-c23c9b42fec5", "kind": "component_or_library", "categories": ["dev.cicd-testing", "case.case-management"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
 {"sw_id": "sw-351d65a9bb15", "kind": "data_or_standard", "categories": ["data.registries"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
 {"sw_id": "sw-de3edb21e18c", "kind": "platform_or_service", "categories": ["front.notifications"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d9a3abbf0fe9", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-13a3affe7e73", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3d728b55fd8b", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-50f4b3889275", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-65ef56daf309", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2d0aaddd4b31", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8b9dfc1d29ff", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e3cf1b0e4275", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-43d992120905", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f93f599215aa", "kind": "component_or_library", "categories": ["front.appointments"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7186ff593476", "kind": "documentation_or_guidelines", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9158e3030e2d", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c63004d3f4c2", "kind": "documentation_or_guidelines", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-916cc5af06a5", "kind": "documentation_or_guidelines", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b74368450b1b", "kind": "data_or_standard", "categories": ["ai.language"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fec6a4aed611", "kind": "platform_or_service", "categories": ["iam.sso", "iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3da310ed89a0", "kind": "component_or_library", "categories": ["ai.document-ai"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3a9def8edef5", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-aba8ed0a7831", "kind": "component_or_library", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fb82e92a3d53", "kind": "platform_or_service", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1d9c26aa115a", "kind": "component_or_library", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a43946c0915c", "kind": "platform_or_service", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e998afed3afe", "kind": "component_or_library", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f2b90816df92", "kind": "platform_or_service", "categories": ["trust.seal-timestamp-pki", "trust.esignature"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-38eff9acb7a3", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-83100e601aa7", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-360b8dffaece", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7a09110fb6a5", "kind": "data_or_standard", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fbc753e6aaa5", "kind": "data_or_standard", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2da29ea3d4a1", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-159202a2c4d4", "kind": "component_or_library", "categories": ["trust.seal-timestamp-pki", "sec.secrets"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a13a25c49330", "kind": "data_or_standard", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-afced1215b1a", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f3235e5adb02", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-259ea0a8d32e", "kind": "component_or_library", "categories": ["edu.research", "data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c399de5e2f6e", "kind": "end_user_application", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4c3a6788ba83", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-98fcc1497828", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-da9fe3068c81", "kind": "component_or_library", "categories": ["iam.eid-wallet", "health.clinical"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-13d7a3a59b08", "kind": "data_or_standard", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2fb0b67e08f7", "kind": "platform_or_service", "categories": ["iam.eid-wallet", "iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e3642575a063", "kind": "component_or_library", "categories": ["iam.eid-wallet", "dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1448bad32307", "kind": "platform_or_service", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e975e42bcab1", "kind": "platform_or_service", "categories": ["edu.lms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-421ceb024978", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-aea51adc73cd", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-18bcdb49c5a9", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fbe110013685", "kind": "end_user_application", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d8a07df1bb21", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0f0903218e43", "kind": "platform_or_service", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c043af70840f", "kind": "end_user_application", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4476be3d2096", "kind": "data_or_standard", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6e65679a3153", "kind": "component_or_library", "categories": ["front.eforms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4c0fec8d50ba", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1facac1c95fe", "kind": "component_or_library", "categories": ["front.notifications"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-451d7697047f", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9370a7d230dc", "kind": "component_or_library", "categories": ["iam.eid-wallet", "health.clinical"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f977bb605cbd", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-81ae179a1dd5", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-66b963fa3e29", "kind": "data_or_standard", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c7046314648e", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fd1ed7492eff", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b1300c9f20ff", "kind": "platform_or_service", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8acc782684e2", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-29225a3930a1", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6ccfbe5f9be4", "kind": "template_or_example", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-359da5a82987", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-361e41613d64", "kind": "template_or_example", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-23c369bb5d91", "kind": "end_user_application", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1017e121d375", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-665ea8358112", "kind": "infrastructure_or_config", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2afe350e06dc", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-502b5de00d19", "kind": "website_or_content", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6ee384b96a0d", "kind": "component_or_library", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f248f27dab55", "kind": "component_or_library", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1f1393fe30ef", "kind": "component_or_library", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-930446932c2a", "kind": "component_or_library", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-906705fbd8f0", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3ddaba2f1097", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-92f709e40a14", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0df7d5628747", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-99cea01954fe", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2f5ffcca3de2", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-db6471513422", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d7c4af65c684", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d695fec58520", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-31ef12055086", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4e503d36dc4c", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6a29c693ed31", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ac385d9dfd19", "kind": "component_or_library", "categories": ["iam.directory"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bab0be3f45df", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e405b7c8b0a0", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-05936769c7ea", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5c57c6b240ed", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-506c441cf3c8", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-11309e861be6", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-88f3eccd4678", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-76cfef86022c", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-79e95ded0291", "kind": "component_or_library", "categories": ["mail.chat"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e6a33db623f6", "kind": "component_or_library", "categories": ["mail.chat", "iam.directory"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-35f3ca68af59", "kind": "component_or_library", "categories": ["mail.chat"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7ebc57bb57b9", "kind": "component_or_library", "categories": ["web.outreach"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3e2ea883469a", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ae1d8cfab0a6", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9535e4213805", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-658c936cdad0", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f3c13596b321", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1cff4ab0f200", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-15987791b7fb", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d5df17d6bd63", "kind": "component_or_library", "categories": ["web.outreach"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a75bb0f8561a", "kind": "component_or_library", "categories": ["front.survey"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d9b272d89383", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b6192034943b", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-47bbb3a8f9f7", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-54bea2e0f6a5", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0973e8370501", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-cdafdd0d5bc6", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2def79c6ab39", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-69b95757f2de", "kind": "component_or_library", "categories": ["web.cms", "office.graphics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0a2074b6e95a", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8c9fb750d798", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c5d76cc16fff", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ff26f6e305d5", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f45acb184f48", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d36513fee5be", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f8e0a7f2e97b", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ca3deceaf622", "kind": "component_or_library", "categories": ["web.search", "itsm.servicedesk"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2984f0384ace", "kind": "component_or_library", "categories": ["collab.wiki", "ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-708a7c0b115c", "kind": "component_or_library", "categories": ["collab.wiki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4f5cec892828", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9ee779d783f4", "kind": "component_or_library", "categories": ["collab.wiki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7e4746f2d387", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1faa86de80a7", "kind": "template_or_example", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-49bc4b29aa8e", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-806a01af4881", "kind": "infrastructure_or_config", "categories": ["ai.assistants", "dev.tools"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a673d15da623", "kind": "component_or_library", "categories": ["dev.tools", "ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-19f88b5ed420", "kind": "component_or_library", "categories": ["gis.server-webmap"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-092cb943f865", "kind": "component_or_library", "categories": ["docs.output"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-62978cff38bf", "kind": "component_or_library", "categories": ["docs.archiving"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b9a7fe322ef6", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7057ac3a51ee", "kind": "component_or_library", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9e9572550d0f", "kind": "component_or_library", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-108a9bb120c7", "kind": "component_or_library", "categories": ["pay.epayment"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c93922ba1670", "kind": "component_or_library", "categories": ["pay.epayment"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fa753c304430", "kind": "component_or_library", "categories": ["web.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4845e2920cf9", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4199944f6211", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fc800f0c6747", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fc396dbc5e40", "kind": "component_or_library", "categories": ["web.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3db47ab99bde", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5a59f3e8b9af", "kind": "component_or_library", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5d3b8756eb60", "kind": "component_or_library", "categories": ["front.eforms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9c0cd4a65f43", "kind": "component_or_library", "categories": ["front.eforms", "gis.server-webmap"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-686bdf15a411", "kind": "component_or_library", "categories": ["front.eforms", "front.survey"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a195aeb1c408", "kind": "component_or_library", "categories": ["front.eforms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a49bdf5c3f67", "kind": "component_or_library", "categories": ["front.eforms", "gis.server-webmap"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-48dd265c365c", "kind": "component_or_library", "categories": ["front.eforms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-36dfd09480c9", "kind": "documentation_or_guidelines", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5267eb27eb7a", "kind": "documentation_or_guidelines", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7c14c0df6e34", "kind": "data_or_standard", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d616df15e77d", "kind": "component_or_library", "categories": ["front.portal"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-70b8cdc0dff2", "kind": "component_or_library", "categories": ["front.portal"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-452b2bb2cc2e", "kind": "component_or_library", "categories": ["front.portal"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bd86c417641d", "kind": "platform_or_service", "categories": ["web.cms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7cb210087a6f", "kind": "component_or_library", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-19f6be577634", "kind": "component_or_library", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-39ddc5c38f7f", "kind": "component_or_library", "categories": ["itsm.monitoring"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bfcd6aea3853", "kind": "component_or_library", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6e968fcfe444", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b90982f3c755", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a480f7a5619d", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7c890386657b", "kind": "component_or_library", "categories": ["web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9d64a65b83db", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-64c94fdb21ad", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e3f69529bc5e", "kind": "component_or_library", "categories": ["web.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6eec8c835141", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b21f169ab4e3", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0cdb911218c9", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ec3f816731cd", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-94d3654fc24d", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e9b127640285", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6d4226cbffa2", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0a62ff2fb1f1", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e3039fcb06a9", "kind": "component_or_library", "categories": ["ai.ml"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2754b43d5139", "kind": "component_or_library", "categories": ["ai.ml"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-09103bebb87a", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f190db706c51", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d78294d9830b", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f4d896e6db72", "kind": "component_or_library", "categories": ["gis.registers"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4d579c589784", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-63ce4ba3d431", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-df6beb469c4e", "kind": "component_or_library", "categories": ["gis.server-webmap"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c3458dbb8c49", "kind": "component_or_library", "categories": ["gis.registers"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b15ef03195c0", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8f2c0c1439b9", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e46cd7ae524e", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9ca9e6abb579", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-459bceffad7b", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7f93c8640b20", "kind": "component_or_library", "categories": ["data.exchange"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fdc468a9b0ab", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-68c3ae2d1642", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b1f5ab77ecba", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7ed8906768a7", "kind": "component_or_library", "categories": ["itsm.config-deploy"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ece11108d78b", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-de5156095930", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b4d9f6242699", "kind": "component_or_library", "categories": ["web.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5c5cce96d340", "kind": "component_or_library", "categories": ["gis.server-webmap"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-192cefb6093d", "kind": "component_or_library", "categories": ["itsm.monitoring"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c68740c28473", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1848a4c80d86", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b0a413d8e4b9", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7e76f892d52e", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-134128aa1063", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4b814c67ace5", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5d1985b36782", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-070dad2e1c1e", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5c04dee2aed6", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-dcca957711f6", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e7671a7b5729", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-930e0cd0a1a0", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-70f7ed1735d5", "kind": "component_or_library", "categories": ["case.bpm", "docs.output"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-896961be973b", "kind": "component_or_library", "categories": ["case.bpm", "web.search"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e839d6e82db8", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0533d6d6b521", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-dc5a240c7917", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-efbf62c3dfc2", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0305ea48652b", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5cccd6476e69", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4f1d388180b4", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1c46556298c5", "kind": "component_or_library", "categories": ["case.bpm", "front.notifications"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fb0f50fb5aa8", "kind": "component_or_library", "categories": ["case.bpm", "front.notifications"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c604e461d786", "kind": "component_or_library", "categories": ["case.bpm", "front.notifications"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1cd62108712f", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-456d91e072c0", "kind": "component_or_library", "categories": ["case.bpm"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2de7bf972101", "kind": "data_or_standard", "categories": ["data.opendata", "data.etl-quality"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e79442e1099e", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ce2203817b3b", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7cbb4452162f", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9c36695481e0", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fd6ede6a2621", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d77e14d154cd", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-078c91a7c523", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-cfc4ee6b58e0", "kind": "other", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8596f3a62826", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-aaa5de2f58d8", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-fdcd7978e319", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-74b869709565", "kind": "component_or_library", "categories": ["iam.sso", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9ef9ad264a60", "kind": "component_or_library", "categories": ["iam.sso", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-53c3ae7f074b", "kind": "platform_or_service", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a268540521cc", "kind": "platform_or_service", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e6dd7518de13", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-77bf12ffb39d", "kind": "component_or_library", "categories": ["iam.sso", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4c58a119661c", "kind": "component_or_library", "categories": ["iam.eid-wallet", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-40dafb094c8b", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d9ec88137b44", "kind": "component_or_library", "categories": ["iam.eid-wallet", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7c826cbed465", "kind": "end_user_application", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-37ba6c4ec37f", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e95ee9efc835", "kind": "documentation_or_guidelines", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-cdbe0045ae8a", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0fe6b23dda18", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d463c2f513d8", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a97a333e7075", "kind": "other", "categories": ["ai.document-ai"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-691ce4f30516", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-dd58b2a9cfdb", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6a86e74e4809", "kind": "website_or_content", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0674fa413f68", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-da37085e7263", "kind": "other", "categories": ["ai.assistants"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-432c0adeca02", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a3010ad451e8", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-27242b638c78", "kind": "documentation_or_guidelines", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a8895755b923", "kind": "component_or_library", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-30c1bc5e2e0a", "kind": "infrastructure_or_config", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1af231010c30", "kind": "infrastructure_or_config", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-dd0fefc49459", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-244e96b171ef", "kind": "end_user_application", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7d14c0b18fbc", "kind": "component_or_library", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-048597e83234", "kind": "infrastructure_or_config", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b1dc5a459060", "kind": "platform_or_service", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7ac9957efa29", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f1b5b700b720", "kind": "component_or_library", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0e802e94fd77", "kind": "data_or_standard", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-84ea5b3dc994", "kind": "component_or_library", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-95b3ebe289d4", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0f4d1760de10", "kind": "component_or_library", "categories": ["trust.esignature"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e61f90594862", "kind": "platform_or_service", "categories": ["trust.esignature"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8e67a37b42bb", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d2a6452527a0", "kind": "platform_or_service", "categories": ["data.opendata", "data.etl-quality"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-886c8d18b3ff", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-941a2c0b11b9", "kind": "component_or_library", "categories": ["iam.sso"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3c10c5811e95", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-edbff8654177", "kind": "component_or_library", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8318ffa4acbd", "kind": "component_or_library", "categories": ["ai.language"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-087bc010d2bc", "kind": "platform_or_service", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f2e5be2cf9e6", "kind": "component_or_library", "categories": ["trust.esignature"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0de4e2bb2c1b", "kind": "end_user_application", "categories": ["iam.sso", "dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3bc4bf0043bd", "kind": "platform_or_service", "categories": ["iam.sso", "iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-5ba175e0fd89", "kind": "component_or_library", "categories": ["iam.eid-wallet", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-245fa5060ed4", "kind": "component_or_library", "categories": ["dev.frameworks", "trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-54b4ee7fa21d", "kind": "data_or_standard", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0dc61093edc1", "kind": "component_or_library", "categories": ["collab.projects"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7cd550691707", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6b47dd0d1956", "kind": "template_or_example", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a1201e1e96a5", "kind": "template_or_example", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-60f34785fc1d", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2f25b8d77e4a", "kind": "platform_or_service", "categories": ["iam.eid-wallet", "dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9d34d2e729ae", "kind": "component_or_library", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ce7dda9fe099", "kind": "other", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6dd67f71a640", "kind": "platform_or_service", "categories": ["sec.siem-vuln", "dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-28b789331233", "kind": "component_or_library", "categories": ["itsm.config-deploy"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bb3e2f248faa", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-33b02f9e6ada", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-880f689a805d", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-46bbbb262682", "kind": "component_or_library", "categories": ["dev.tools"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-46ad281c6003", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-aa8d999b718d", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9ceac07fd699", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4645859ff1c7", "kind": "infrastructure_or_config", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9271ac479d41", "kind": "platform_or_service", "categories": ["trust.seal-timestamp-pki"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6ec256e2b7c0", "kind": "documentation_or_guidelines", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-11209ab091cf", "kind": "component_or_library", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2b75447c8b83", "kind": "component_or_library", "categories": ["sec.secrets"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-3d0784a110de", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-37768c5f01ef", "kind": "website_or_content", "categories": ["edu.lms", "data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-34f5ce8770ca", "kind": "end_user_application", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2c845434b139", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6ee5374e838f", "kind": "infrastructure_or_config", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-70e8cc9ba72b", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-cdfabaffe995", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-21465162df0b", "kind": "end_user_application", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-7221f206b112", "kind": "documentation_or_guidelines", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-cef5350afebf", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-27fa780801f6", "kind": "documentation_or_guidelines", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bf1972eeb30b", "kind": "data_or_standard", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e93e912be221", "kind": "data_or_standard", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b30cb0796e9c", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-96d939681823", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0bd709e6f4b9", "kind": "end_user_application", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bded089be517", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c5dbe5a6af4a", "kind": "end_user_application", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9facec85db84", "kind": "end_user_application", "categories": ["front.eforms"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6022d0c966af", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c0b3e94b2823", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d7d1fa26a50f", "kind": "data_or_standard", "categories": ["trust.esignature"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-1bed6b80ba52", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-085d79575baf", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-94b4db1ba0bc", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-057381bf5151", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-955e758644a3", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2b316cc3fc4b", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-45cdf2a3bca3", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ef7156a3dd97", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-932a35cf6824", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-136d7971828d", "kind": "documentation_or_guidelines", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-55b465e498e9", "kind": "infrastructure_or_config", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ab55d670e79f", "kind": "infrastructure_or_config", "categories": ["dev.cicd-testing"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-98fe7dc682ff", "kind": "infrastructure_or_config", "categories": ["infra.cloud"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-56135c5f6e42", "kind": "component_or_library", "categories": ["data.analytics"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a9567f1332ff", "kind": "template_or_example", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-bb0c27427978", "kind": "component_or_library", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-05d51088ee15", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-24dd9eeab7e2", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-89abf28382cd", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4eb58a221242", "kind": "other", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-46943e360522", "kind": "data_or_standard", "categories": ["data.opendata"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-8cfd546e1a1f", "kind": "component_or_library", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2079e5912d8b", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-d1661aaf38fa", "kind": "documentation_or_guidelines", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-08237e327800", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-c83bdaa8a6ea", "kind": "component_or_library", "categories": ["ai.language"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-428a913e0316", "kind": "component_or_library", "categories": ["ai.ml"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-2246afab9695", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-0217946e7182", "kind": "website_or_content", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4ebdb48e7a96", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-9d44427689a1", "kind": "documentation_or_guidelines", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-b432af0c2003", "kind": "documentation_or_guidelines", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-a1cc8bcfc67f", "kind": "end_user_application", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-570ff2ae0140", "kind": "template_or_example", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-ec87ca09151c", "kind": "template_or_example", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-50a4066db566", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-95ee30314528", "kind": "documentation_or_guidelines", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-39b9470ed073", "kind": "component_or_library", "categories": ["iam.sso", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-38396a213d0e", "kind": "component_or_library", "categories": ["iam.sso", "dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e13b8e07b43b", "kind": "component_or_library", "categories": ["web.design-system"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-45084b4c78e7", "kind": "other", "categories": ["edu.research"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-4713e4599475", "kind": "template_or_example", "categories": ["proc.contracts"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-6b02380e49f9", "kind": "end_user_application", "categories": ["sec.privacy-compliance"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e6e1f2654bde", "kind": "platform_or_service", "categories": [], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-72d602511cf7", "kind": "template_or_example", "categories": ["iam.eid-wallet"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-f8d4094a65f1", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
+{"sw_id": "sw-e53e19825cf9", "kind": "component_or_library", "categories": ["dev.frameworks"], "rejected": null, "model": "claude-sonnet-5-5", "date": "2026-12-16"}
