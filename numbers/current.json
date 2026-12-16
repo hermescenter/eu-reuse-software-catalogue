@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-16",
+ "numbers": {
+  "software": 42958,
+  "catalogues": 54,
+  "bodies": 1870,
+  "legal": 28,
+  "countries": 27
+ },
+ "definitions": {
+  "software": "software records in mapping/software/software.jsonl (one per software, listings in several catalogues merged)",
+  "catalogues": "catalogues and forges actually harvested (Track S), or the curated list if longer; url-review* not counted",
+  "bodies": "public bodies, in-house companies and associations in the stakeholder register",
+  "legal": "jurisdictions with a legal summary imported from Open Source First",
+  "countries": "EU Member States with at least one software record"
+ },
+ "site": "https://eureuse.eu/api/numbers.json"
+}

@@ -14,7 +14,7 @@ Standalone: no file of the legal research (countries/, data.json, i18n/<lang>) i
 """
 from __future__ import annotations
 
-import json
+import json, time
 import shutil
 import sys
 from pathlib import Path
@@ -103,6 +103,33 @@ def numbers() -> dict:
             "bodies": f(st), "legal": f(lg), "countries": str(countries) if countries else None}
 
 
+NUM_DEFS = {   # the headline numbers: one definition each, used by the home, the social cards and the pinned Telegram post
+    "software": "software records in mapping/software/software.jsonl (one per software, listings in several catalogues merged)",
+    "catalogues": "catalogues and forges actually harvested (Track S), or the curated list if longer; url-review* not counted",
+    "bodies": "public bodies, in-house companies and associations in the stakeholder register",
+    "legal": "jurisdictions with a legal summary imported from Open Source First",
+    "countries": "EU Member States with at least one software record",
+}
+
+
+def record_numbers(nums: dict, modified: str) -> None:
+    """numbers/current.json (raw integers + definitions) and numbers/history.jsonl (one line per change).
+    The single place the headline numbers live; brand/og.py and tools/telegram_pinned.py read it."""
+    d = ROOT / "numbers"; d.mkdir(exist_ok=True)
+    raw = {k: int(str(v).replace(",", "")) if v else None for k, v in nums.items()}
+    cur = {"updated": modified, "numbers": raw, "definitions": NUM_DEFS, "site": "https://eureuse.eu/api/numbers.json"}
+    hist = d / "history.jsonl"
+    last = None
+    if hist.exists():
+        lines = [l for l in hist.read_text("utf-8").splitlines() if l.strip()]
+        last = json.loads(lines[-1])["numbers"] if lines else None
+    if raw != last:
+        with hist.open("a", encoding="utf-8") as f:
+            f.write(json.dumps({"date": time.strftime("%Y-%m-%d"), "numbers": raw}) + "\n")
+    (d / "current.json").write_text(json.dumps(cur, indent=1) + "\n", "utf-8")
+    shutil.copy(hist, OUT / "api" / "numbers-history.jsonl")
+
+
 def main() -> int:
     en = json.loads((ROOT / "i18n" / "en.json").read_text("utf-8"))
     avail = ["en"]
@@ -156,6 +183,7 @@ def main() -> int:
                           "alternates": [(l, home_url(l)) for l in langs], "image": f"{BASE}/assets/og/{lang}.jpg"})
     pages[0].update({"alternates": [(l, home_url(l)) for l in langs], "image": f"{BASE}/assets/og/en.jpg"})
     (OUT / "api" / "numbers.json").write_text(json.dumps(nums), "utf-8")
+    record_numbers(nums, modified)
     (OUT / "en").mkdir(exist_ok=True)
     (OUT / "en" / "index.html").write_text(  # /en/ existed under opensource1st breadcrumbs; keep it as an alias of home
         f'<!doctype html><meta charset="utf-8"><title>{e(SITE_NAME)}</title><link rel="canonical" href="{BASE}/">'

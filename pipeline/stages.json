@@ -460,6 +460,7 @@
         "brand/og.py"
       ],
       "reads": [
+        "numbers/current.json",
         "_site/api/numbers.json",
         "i18n/*.json",
         "mapping/software/software.jsonl"
@@ -470,7 +471,26 @@
       ],
       "network": false,
       "kind": "offline",
-      "manual": "needs google-chrome and ImageMagick"
+      "manual": "needs google-chrome and ImageMagick or Pillow; also runs in the Pages workflow after the build"
+    },
+    {
+      "id": "telegram-pinned",
+      "track": "site",
+      "cmd": [
+        "python3",
+        "tools/telegram_pinned.py"
+      ],
+      "reads": [
+        "numbers/current.json",
+        "site.json"
+      ],
+      "writes": [
+        "Telegram pinned post (edited in place)",
+        "~/.local/share/eu-reuse-bot/pinned-state.json"
+      ],
+      "network": true,
+      "kind": "publish",
+      "manual": "Runs hourly in tools/registro/server.sh ciclo. Rule in the script docstring: one pinned message edited in place, numbers only from numbers/current.json, at most once a day when numbers or text change."
     },
     {
       "id": "check-seo",

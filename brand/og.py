@@ -7,7 +7,8 @@ the number of software records per country (mapping/software/software.jsonl); th
 language is spoken are outlined. Every text comes from i18n/<lang>.json.
 
     python3 scripts/build.py && python3 brand/og.py [--only it,el] [--keep-html]
-Needs google-chrome and ImageMagick `convert`.
+Needs google-chrome and ImageMagick `convert` (or Pillow). Runs in the Pages workflow after the build, so the cards
+always carry the numbers of the deployed site (numbers/current.json, _site/api/numbers.json).
 """
 from __future__ import annotations
 
@@ -113,7 +114,11 @@ def main() -> int:
             png = Path(tmp) / f"{lang}.png"
             subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                             "--window-size=1200,630", f"--screenshot={png}", page.as_uri()], check=True, capture_output=True)
-            subprocess.run(["convert", str(png), "-strip", "-quality", "86", "-sampling-factor", "4:2:0", str(OUT / f"{lang}.jpg")], check=True)
+            if shutil.which("convert"):
+                subprocess.run(["convert", str(png), "-strip", "-quality", "86", "-sampling-factor", "4:2:0", str(OUT / f"{lang}.jpg")], check=True)
+            else:   # CI runners without ImageMagick
+                from PIL import Image
+                Image.open(png).convert("RGB").save(OUT / f"{lang}.jpg", "JPEG", quality=86, optimize=True, subsampling=2)
             if a.keep_html: shutil.copy(page, OUT / f"{lang}.html")
             print(lang, (OUT / f"{lang}.jpg").stat().st_size // 1024, "KB")
             built = ROOT / "_site" / "assets" / "og"

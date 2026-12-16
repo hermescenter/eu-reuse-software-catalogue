@@ -43,16 +43,10 @@ BOT_LONG = (f"{NAME} — one index of public-sector reusable and open-source sof
             f"group. Site: {B}/{TMP}. Code and data: {G}")
 GROUP = (f"Community of the {NAME}: reusable public-sector software across European catalogues + rules before procurement "
          f"per country. Site: {HOST}{TMP}")
-WELCOME = f"""🔁 <b>Welcome to the {NAME} community</b>
-
-One index of public-sector reusable and open-source software across EU, national, regional and local catalogues, the bodies that publish and use it, and the rules a public buyer must follow before procuring software in each country.
-
-🌐 <a href="{B}/">Site</a> · 🔎 <a href="{B}/en/software/">Explore software</a> · ⚖️ <a href="{B}/en/legal/">Rules per country</a>
-🤝 <a href="{B}/en/join/">Join and badges</a> · 📋 <a href="{B}/en/log/">Activity log</a>
-💻 <a href="{G}">Code and data on GitHub</a> · 🤖 <a href="{G}/blob/main/AGENT-QUICKSTART.md">Contribute with your AI agent</a>
-
-The bot posts progress here: relevant news live, a daily summary at 8:30 (CET) and a weekly one on Mondays.""" + (
-    " The site is on GitHub Pages for now and will move to its own .eu domain." if TEMPORARY else "")
+# The pinned welcome is owned by tools/telegram_pinned.py (text + live numbers + update rule); one writer only.
+sys.path.insert(0, str(ROOT / "tools"))
+from telegram_pinned import numbers as _numbers, pinned_text  # noqa: E402
+WELCOME = pinned_text(*_numbers())
 
 
 def env() -> dict:
