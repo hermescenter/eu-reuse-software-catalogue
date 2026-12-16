@@ -2,7 +2,7 @@
  "data": "2026-12-16",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "14f7ad57c691936a"
+  "eu-reuse": "ea104244bdfa2947"
  },
  "voci": [
   {
@@ -11,21 +11,24 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Revisione automatica degli URL: 1.483 software open source non presenti in alcun catalogo",
-    "en": "Automated URL review: 1,483 open-source software items not in any catalogue"
+    "it": "Revisione automatica degli URL: 1.483 software open source nuovi, fuori da ogni catalogo",
+    "en": "Automated URL review: 1,483 new open-source software items not in any catalogue"
    },
    "sintesi": {
-    "it": "È stata completata la revisione automatica di 1.786 URL (1.736 letti): ne risultano 2.395 software open source con evidenza verificata, di cui 1.483 non presenti in alcun catalogo e aggiunti come nuovi record, oltre a 417 collegamenti di riuso e 202 possibili nuovi cataloghi. Il sito sale a 36.303 software in 27 paesi; la fonte «url-review» non viene contata come catalogo.",
-    "en": "The automated review of 1,786 URLs (1,736 read) has been completed: it yields 2,395 open-source software items with checked evidence, of which 1,483 are not in any catalogue and have been added as new records, plus 417 reuse links and 202 possible new catalogues. The site rises to 36,303 software items in 27 countries; the «url-review» source is not counted as a catalogue."
+    "it": "Sono stati esaminati 1.786 URL (1.736 letti): ne risultano 2.395 software open source con prove verificate, di cui 1.483 non presenti in alcun catalogo e ora aggiunti come nuovi record, oltre a 417 collegamenti di riuso e 202 possibili cataloghi da valutare. Un controllo incrociato con un secondo modello su 60 URL ha confermato il 79% dei software trovati dal primo, con lo stesso giudizio sulla pagina in 52 casi su 60. Il sito sale a 36.303 software in 27 paesi; la revisione degli URL non viene contata come catalogo.",
+    "en": "1,786 URLs were examined (1,736 read): they yield 2,395 open-source software items with checked evidence, of which 1,483 were not in any catalogue and have now been added as new records, plus 417 reuse links and 202 possible catalogues to assess. A cross-check with a second model on 60 URLs confirmed 79% of the software found by the first, with the same page verdict in 52 of 60 cases. The site rises to 36,303 software items in 27 countries; the URL review is not counted as a catalogue."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@9b00e0a93e"
+    "hermescenter/eu-reuse-software-catalogue@9b00e0a93e",
+    "hermescenter/eu-reuse-software-catalogue@8b01924e4c",
+    "hermescenter/eu-reuse-software-catalogue@77786a7440"
    ],
-   "n_commit": 1,
+   "n_commit": 3,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#21",
     "hermescenter/eu-reuse-software-catalogue#23",
-    "hermescenter/eu-reuse-software-catalogue#25"
+    "hermescenter/eu-reuse-software-catalogue#25",
+    "hermescenter/eu-reuse-software-catalogue#26"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/",
@@ -35,37 +38,15 @@
   {
    "id": "2026-12-16-eu-reuse-2",
    "contesto": "eu-reuse",
-   "tipo": "metodo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Verifica incrociata con un secondo modello: confermato il 79% del software trovato",
-    "en": "Cross-check with a second model: 79% of the software found is confirmed"
-   },
-   "sintesi": {
-    "it": "Per controllare l'affidabilità della revisione automatica, un secondo modello ha riesaminato 60 URL campione sullo stesso materiale. Ha confermato il 79% del software individuato dal primo modello e concorda sul giudizio della pagina in 52 casi su 60.",
-    "en": "To check the reliability of the automated review, a second model re-examined 60 sample URLs on the same material. It confirmed 79% of the software identified by the first model and agrees on the page verdict in 52 of 60 cases."
-   },
-   "commit": [
-    "hermescenter/eu-reuse-software-catalogue@8b01924e4c"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/eu-reuse-software-catalogue#21"
-   ],
-   "link": []
-  },
-  {
-   "id": "2026-12-16-eu-reuse-3",
-   "contesto": "eu-reuse",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Raccolti i repository di 115 organizzazioni pubbliche su GitHub e GitLab: sito a 42.566 software",
-    "en": "Repositories of 115 public organisations on GitHub and GitLab harvested: site at 42,566 software"
+    "it": "Raccolti i repository di 115 organizzazioni pubbliche su GitHub e due gruppi su gitlab.com",
+    "en": "Repositories of 115 public organisations on GitHub and two gitlab.com groups harvested"
    },
    "sintesi": {
-    "it": "Sono stati raccolti i repository di 106 organizzazioni GitHub di enti pubblici individuate dalla revisione degli URL (8.434 repository) e dei gruppi gitlab.com di Bordeaux Métropole e openMairie, con 6.197 nuovi record classificati: il sito arriva a 42.566 software. Delle 45 organizzazioni inizialmente escluse perché non era dimostrato che fossero pubbliche, un controllo automatico su profilo GitHub e sito web, che accetta la risposta del modello solo se accompagnata da una citazione trovata nel materiale, ne ha riconosciute 9 come pubbliche (tra cui ITZBund, Città di Parigi, Rennes Métropole, DIGG e NASK), aggiungendo 390 record; le altre 36 restano escluse.",
-    "en": "The repositories of 106 GitHub organisations of public bodies identified by the URL review (8,434 repositories) and of the gitlab.com groups of Bordeaux Métropole and openMairie have been harvested, with 6,197 new records classified: the site reaches 42,566 software items. Of the 45 organisations initially skipped because they were not shown to be public, an automated check of the GitHub profile and website, which accepts the model's answer only when backed by a quote found in the material, recognised 9 as public (including ITZBund, the City of Paris, Rennes Métropole, DIGG and NASK), adding 390 records; the other 36 stay out."
+    "it": "Dalle organizzazioni individuate dalla revisione degli URL sono stati raccolti 8.434 repository di 106 organizzazioni GitHub di enti pubblici e i gruppi gitlab.com di Bordeaux Métropole e openMairie, con 6.197 nuovi record classificati: il sito arriva a 42.566 software. Per le 45 organizzazioni escluse perché non era dimostrata la natura pubblica, un controllo automatico (accettato solo con una citazione trovata nel materiale letto) ne ha riconosciute 9 come pubbliche, tra cui ITZBund, Città di Parigi, Rennes Métropole e DIGG, aggiungendo altri 390 record; le altre 36 restano escluse.",
+    "en": "From the organisations identified by the URL review, 8,434 repositories of 106 GitHub organisations of public bodies were harvested, together with the gitlab.com groups of Bordeaux Métropole and openMairie, giving 6,197 new classified records: the site reaches 42,566 software items. For the 45 organisations left out because their public nature was not shown, an automated check (accepted only with a quote found in the material read) recognised 9 as public, including ITZBund, the City of Paris, Rennes Métropole and DIGG, adding a further 390 records; the other 36 remain excluded."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@6f3b08aed8",
@@ -81,25 +62,49 @@
    ]
   },
   {
-   "id": "2026-12-16-eu-reuse-4",
+   "id": "2026-12-16-eu-reuse-3",
    "contesto": "eu-reuse",
-   "tipo": "bugfix",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "La revisione degli URL ora segue i reindirizzamenti delle pagine",
-    "en": "The URL review now follows page redirects"
+    "it": "Definita la tabella di marcia: dati replicabili, portale europeo e contatti con le fonti",
+    "en": "Roadmap set: replicable data, European portal and contact with sources"
    },
    "sintesi": {
-    "it": "Lo strumento che legge le pagine segue ora i reindirizzamenti automatici (fino a due passaggi), così i link vengono risolti rispetto alla pagina reale. Ad esempio dev.egov.bg ora viene letto correttamente insieme ai suoi link.",
-    "en": "The tool that reads the pages now follows automatic redirects (up to two hops), so links are resolved against the real page. For example, dev.egov.bg is now read correctly together with its links."
+    "it": "Il percorso del progetto è ora fissato in tappe: analisi e importazione, un insieme di dati replicabile, una linea di lavoro per il portale europeo e infine un dialogo con ogni fonte sulle modifiche minime necessarie per la federazione dei cataloghi.",
+    "en": "The project path is now set in stages: analysis and import, a replicable dataset, a line of work for the European portal and finally a dialogue with each source on the minimum changes needed for catalogue federation."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@77786a7440"
+    "hermescenter/eu-reuse-software-catalogue@36db62eff8"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#21",
-    "hermescenter/eu-reuse-software-catalogue#26"
+    "hermescenter/eu-reuse-software-catalogue#27",
+    "hermescenter/eu-reuse-software-catalogue#28"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-16-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Numeri principali in un unico file, con storico e aggiornamento automatico dei canali",
+    "en": "Headline numbers in a single file, with history and automatic channel updates"
+   },
+   "sintesi": {
+    "it": "I numeri principali del progetto sono ora raccolti in un unico file con storico e definizioni; da lì si rigenerano le immagini per i social e il messaggio fissato sul canale Telegram, aggiornato al massimo una volta al giorno, insieme a una presentazione del progetto pubblicata una sola volta.",
+    "en": "The project's headline numbers are now kept in a single file with history and definitions; from it the social media images and the pinned post on the Telegram channel are regenerated, updated at most once a day, together with a one-time project presentation."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@f5d7e1aaa6"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#29"
    ],
    "link": []
   }
