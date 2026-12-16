@@ -86,6 +86,31 @@ def harvest(cid, base, country, refresh=False):
     print(cid, "projects", len(d["projects"]), "personal excluded", personal)
     write_listings(cid, rows)
 
+GROUPS = [  # gitlab.com groups of public bodies found by the URL review (#21, #26): one catalogue id per group
+    ("fr-bordeaux-metropole-gitlab", "https://gitlab.com", "bordeaux-metropole-public", "FR"),
+    ("fr-openmairie-gitlab", "https://gitlab.com", "openmairie", "FR"),
+]
+
+def harvest_group(cid, base, group, country, refresh=False):
+    cp = cache_path("gitlab", cid + ".json")
+    if refresh or not os.path.exists(cp):
+        out, page = [], 1
+        while True:
+            u = "%s/api/v4/groups/%s/projects?per_page=100&page=%d&include_subgroups=true&with_shared=false" % (base, urllib.parse.quote(group, safe=""), page)
+            st, b = fetch(u, pace=5, timeout=120, retries=4)
+            if st != 200:
+                add_unreadable(u, "HTTP %s" % st, "projects of the group (track S listing)", country); return
+            items = json.loads(b); out.extend(items)
+            if len(items) < 100: break
+            page += 1
+        save_json(cp, {"projects": out})
+    d = load_json(cp)
+    gname = {group: (d["projects"][0].get("namespace") or {}).get("name", group) if d["projects"] else group}
+    rows = [row(cid, country, p, gname, p.get("archived")) for p in d["projects"]]
+    for r in rows: r["extra"] = {"found_by": "url-review"}
+    print(cid, "projects", len(rows), flush=True)
+    write_listings(cid, rows)
+
 def harvest_opencode(refresh=False):
     cid, base, country = OPENCODE
     projects = load_json(os.path.join(REPO, "mapping/data/opencode/projects.json"))
@@ -106,3 +131,5 @@ if __name__ == "__main__":
     for cid, base, c in FORGES:
         if not only or cid in only: harvest(cid, base, c, "--refresh" in sys.argv)
     if not only or "de-opencode" in only: harvest_opencode("--refresh" in sys.argv)
+    for cid, base, g, c in GROUPS:
+        if not only or cid in only: harvest_group(cid, base, g, c, "--refresh" in sys.argv)

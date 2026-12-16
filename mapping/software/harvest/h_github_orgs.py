@@ -20,9 +20,9 @@ ORGS = [  # catalogue_id, org, country
     ("nl-open-webconcept", "OpenWebconcept", "NL"), ("nl-design-system", "nl-design-system", "NL"),
 ]
 
-def main(refresh=False, only=None):
-    for cid, org, country in ORGS:
-        if only and cid not in only: continue
+def org_rows(cid, org, country, refresh=False):
+    """Listings for every public repository of one GitHub organisation (or user); None if unreadable."""
+    if True:
         cp = cache_path("github", org + ".json")
         if refresh or not os.path.exists(cp):
             try:
@@ -30,7 +30,7 @@ def main(refresh=False, only=None):
             except Exception as e:
                 try: info = gh_api("users/%s" % org)
                 except Exception as e2:
-                    add_unreadable("https://github.com/" + org, "GitHub API: " + str(e2)[:150], "repository list of the organisation (track S)", country); continue
+                    add_unreadable("https://github.com/" + org, "GitHub API: " + str(e2)[:150], "repository list of the organisation (track S)", country); return None
             repos = gh_api("%s/%s/repos?per_page=100&type=public" % ("orgs" if info.get("type") == "Organization" else "users", org))
             parents = {}
             for r in repos:
@@ -63,7 +63,41 @@ def main(refresh=False, only=None):
                 forked_from=par.get("source") or par.get("parent"), stars=r.get("stargazers_count"), language=r.get("language"),
                 created=r.get("created_at"), raw_hash=sha({k: r.get(k) for k in ("full_name", "description", "pushed_at", "license", "archived", "topics")}),
             ))
-        write_listings(cid, rows)
+        return rows
+
+
+def main(refresh=False, only=None):
+    for cid, org, country in ORGS:
+        if only and cid not in only: continue
+        rows = org_rows(cid, org, country, refresh)
+        if rows is not None: write_listings(cid, rows)
+
+
+PUBLIC_OPS = {"public_body", "inhouse_company", "association_of_public_bodies", "eu_institution"}
+
+
+def url_review_orgs(refresh=False):
+    """GitHub organisations found by the automated URL review (#21, #26): one catalogue id for all of them,
+    skipping organisations already harvested above and those whose operator the review could not show to be public."""
+    known = {o.lower() for _, o, _ in ORGS}
+    path = os.path.join(SW, "..", "data", "url-review-catalogues.jsonl")
+    rows, seen, skipped = [], set(), []
+    for line in open(path, encoding="utf-8"):
+        c = json.loads(line)
+        m = re.match(r"https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/?$", c["url"])
+        if not m: continue
+        if c.get("operator_type") not in PUBLIC_OPS: skipped.append((m.group(1), c.get("operator_type"))); continue
+        org = m.group(1)
+        if org.lower() in known or org.lower() in seen: continue
+        seen.add(org.lower())
+        r = org_rows("url-review-orgs", org, c["country"], refresh)
+        for x in r or []:
+            x["extra"] = {"found_by": "url-review", "source_url": c["url"]}
+        rows += r or []
+    print("url-review-orgs:", len(seen), "organisations,", len(rows), "repositories; skipped (operator not shown public):",
+          ", ".join(f"{o} ({t})" for o, t in skipped), flush=True)
+    write_listings("url-review-orgs", rows)
 
 if __name__ == "__main__":
-    main("--refresh" in sys.argv, [a for a in sys.argv[1:] if not a.startswith("--")])
+    if "--url-review" in sys.argv: url_review_orgs("--refresh" in sys.argv)
+    else: main("--refresh" in sys.argv, [a for a in sys.argv[1:] if not a.startswith("--")])

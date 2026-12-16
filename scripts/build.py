@@ -95,7 +95,7 @@ def numbers() -> dict:
     countries = len({cc for s in sw or [] for cc in (s.get("c") or s.get("countries") or []) if cc in eu27})
     try:   # catalogues and forges actually harvested (Track S), not only the curated list
         harvested = len([c for c in json.loads((ROOT / "mapping" / "software" / "build-stats.json").read_text("utf-8"))["listings_per_catalogue"]
-                         if c != "url-review"])   # url-review is automated page reading, not a catalogue
+                         if not c.startswith("url-review")])   # url-review*: automated page reading and the forge orgs it found, not catalogues
     except (OSError, ValueError, KeyError):
         harvested = 0
     f = lambda v: f"{len(v):,}" if v else None
