@@ -98,8 +98,9 @@ def allowed(url):
     return rp.can_fetch(common.UA, url)
 
 
-def get_page(url, residential_first=False):
-    """Returns dict(url, status, via, title, text, links) or dict with error."""
+def get_page(url, residential_first=False, _hops=0):
+    """Returns dict(url, status, via, title, text, links) or dict with error. Follows a meta-refresh or
+    script redirect once, so relative links resolve against the real page (e.g. dev.egov.bg/ -> /PDev/)."""
     if not allowed(url):
         return {"url": url, "status": "robots_disallow"}
     host = urllib.parse.urlsplit(url).hostname
@@ -114,6 +115,12 @@ def get_page(url, residential_first=False):
         else:
             return {"url": url, "status": last}
     raw = body.decode("utf-8", "ignore")
+    m = re.search(r"<meta[^>]+http-equiv=[\"\x27]?refresh[\"\x27]?[^>]*url=([^\"\x27>\s]+)", raw, re.I) or \
+        re.search(r"window\.location(?:\.href)?\s*=\s*[\"\x27]([^\"\x27]+)[\"\x27]", raw)
+    if m and _hops < 2 and len(raw) < 3000:
+        nxt = urllib.parse.urljoin(url, m.group(1).strip())
+        if nxt != url:
+            return get_page(nxt, residential_first, _hops + 1)
     e = Extract(url)
     try: e.feed(raw)
     except Exception: pass
