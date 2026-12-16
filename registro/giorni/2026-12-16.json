@@ -1,14 +1,66 @@
 {
  "data": "2026-12-16",
  "settimana": "2026-W51",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "8e6cc6a0a0525f6f"
+ },
+ "voci": [
+  {
+   "id": "2026-12-16-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Revisione automatica di 1.786 URL: 1.483 software open source nuovi nell'indice",
+    "en": "Automated review of 1,786 URLs: 1,483 new open-source software items in the index"
+   },
+   "sintesi": {
+    "it": "Conclusa la revisione automatica di 1.786 URL (1.736 lette): emergono 2.395 software open source con evidenze verificate, di cui 1.483 assenti da qualsiasi catalogo e ora aggiunti come nuovi record classificati, oltre a 417 collegamenti di riuso e 202 possibili nuovi cataloghi. Il sito sale così a 36.303 software in 27 paesi; la fonte «url-review» non viene conteggiata come catalogo.",
+    "en": "The automated review of 1,786 URLs (1,736 read) is complete: it found 2,395 open-source software items with checked evidence, 1,483 of which were not in any catalogue and have now been added as new classified records, plus 417 reuse links and 202 possible new catalogues. The site now counts 36,303 software items in 27 countries; the “url-review” source is not counted as a catalogue."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@9b00e0a93e"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#21",
+    "hermescenter/eu-reuse-software-catalogue#23",
+    "hermescenter/eu-reuse-software-catalogue#25"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-16-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Verifica incrociata della revisione URL con un secondo modello su 60 URL",
+    "en": "Cross-check of the URL review with a second model on 60 URLs"
+   },
+   "sintesi": {
+    "it": "Per misurare l'affidabilità della revisione automatica, un secondo modello ha riesaminato un campione di 60 URL sullo stesso materiale. Il 79% dei software individuati dal primo modello è stato confermato e il giudizio sulla pagina coincide in 52 casi su 60.",
+    "en": "To measure the reliability of the automated review, a second model re-examined a sample of 60 URLs using the same material. 79% of the software found by the first model was confirmed, and the page verdict agrees in 52 out of 60 cases."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@8b01924e4c"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#21"
+   ],
+   "link": []
+  }
+ ],
  "kpi": {
-  "software": 34820,
+  "software": 36303,
   "cataloghi": 40,
   "enti": 1017,
   "delta": {
-   "software": 0,
+   "software": 1483,
    "cataloghi": 0,
    "enti": 0
   }
