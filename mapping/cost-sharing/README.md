@@ -13,6 +13,7 @@
 | `id` | `csb-<cc>-<slug>` |
 | `type` | `cost_sharing_body` (several public bodies own, fund or govern it, or the subtype is one of the five below) · `in_house_it_company` (single public owner) · `public_it_agency` |
 | `subtype` | `consortium` · `inter-municipal-association` · `in-house-shared-service-company` · `co-development-community` · `joint-procurement-body` · `single-owner-in-house-company` · `public-it-agency` |
+| `public_basis` | why the body counts as public: `MEF census`, `is a public body or publicly owned` (quote), or `jointly owned or governed by several public bodies` (quote) |
 | `legal_form` | as written on the body's site (quote checked); `legal_form_declared` as declared to the MEF (Italy) |
 | `members` | `count` and `count_source`. For Italy: the holding administrations in the MEF census, with `bodies[]` (name, category, direct share), `kinds`, `public_direct_share_pct`, `control_types`, `source_url`, `source_file` and `date`. Otherwise: the count and named member bodies stated on the site (`count_on_site`, `named_on_site`). Organisations only. |
 | `scope` | `development` · `maintenance` · `hosting-infrastructure` · `network-connectivity` · `procurement` · `consulting-training` · `data-services`. Each comes from a quote. |
@@ -29,18 +30,22 @@
    - `leads.py`: adds the in-house IT providers and IT/procurement associations already in `mapping/data` (tracks E and A), plus the agent-proposed leads logged in `mapping/data/llm-log/cost-sharing-seed-*.json`, and removes duplicates by domain or name.
 2. **Read** (`bodies.py`).
    - A lead without a website gets a web-search lookup by a small model. The site found is accepted only if its home page shows the tax code or most words of the registered name.
-   - The URL-review scraper then reads the home page and up to 4 about, members, owners, statute or transparency pages: robots.txt, ≥ 5 s per host, residential line only when blocked, e-mails and phone numbers masked.
+   - The URL-review scraper then reads the home page and up to 5 about, members, owners, statute, transparency or legal-notice (Impressum, mentions légales, aviso legal, colofon) pages: robots.txt, ≥ 5 s per host, residential line only when blocked, e-mails and phone numbers masked.
    - An LLM answers only from that material, with a verbatim quote for each fact.
 3. **Check in code.**
    - Every quote must occur in the fetched text. A fact without a found quote is dropped.
    - Forge URLs must be among the fetched links.
-   - A body is accepted only if "public" (or MEF-controlled) and "IT for public administrations" both have found quotes, and it is not just a representative association.
-4. **Export** (`export.py`) writes the dataset, `summary.json` (counts per country, type and status, and cost) and `GAPS.md` (every lead not accepted, with the reason and the URLs tried).
+   - A body is accepted only if two things have found quotes: that it is public, and that it does IT for public administrations. "Public" means a public body, publicly owned, MEF-controlled, or jointly owned or governed by several public bodies. A body that only represents its members (an association or network) is not accepted.
+   - A page that is an anti-robot wall (CAPTCHA, Incapsula, Cloudflare) counts as not read. Servers with an incomplete TLS chain are read once more without chain verification, marked `tls-unverified`.
+4. **Second pass** (`--ids … --force`): leads where the reader found IT work but no public control, or hit a wall, are read again with the legal-notice pages.
+5. **Second-model check** (`crosscheck.py`, track Q): a different model rereads the cached material of a fixed random sample (seed 30, n 40). Agreement is in `crosscheck.json`, and the second model's answers are in `crosscheck-answers.jsonl`.
+6. **Export** (`export.py`) writes the dataset, `summary.json` (counts per country, type and status, and cost) and `GAPS.md` (every lead not accepted, with the reason and the URLs tried).
 
 ```bash
 python3 mapping/cost-sharing/mef_it.py          # Italian leads from the MEF census (downloads the CSV once, ~35 MB, cached outside git)
 python3 mapping/cost-sharing/leads.py           # existing + seed leads, duplicates removed
 python3 mapping/cost-sharing/bodies.py --country IT --workers 3   # resumable; network + LLM
+python3 mapping/cost-sharing/crosscheck.py --n 40 --seed 30   # second model on a sample
 python3 mapping/cost-sharing/export.py          # offline, seconds
 ```
 

@@ -26,6 +26,19 @@ TYPE = lambda st, shared: ("cost_sharing_body" if st in COST_SHARING or (shared 
                            "public_it_agency" if st == "public-it-agency" else "in_house_it_company")
 OUT_OF_SCOPE = {"association-network", "not-applicable"}
 WALL = re.compile(r"captcha|anti-?bot|bot wall|incapsula|cloudflare|not accessible|access denied|could not be extracted|no information", re.I)
+NEXT_REGISTER = {
+    "*": "national list of general-government units (ESA 2010 sector S.13, published by the statistical office) crossed with NACE 62/63",
+    "IT": "ISTAT list of S.13 units (bodies without company form, e.g. unions of municipalities, health support agencies)",
+    "ES": "INVENTE, the inventory of public-sector entities (IGAE), filtered by NACE 62/63 and medio propio status",
+    "DE": "member list of Vitako (municipal IT providers) and the Länder registers of Zweckverbände",
+    "FR": "members of the Déclic network and the BANATIC register of syndicats mixtes (competence: informatique)",
+    "NL": "the register of gemeenschappelijke regelingen (Wgr) filtered on ICT",
+    "BE": "the Crossroads Bank for Enterprises (KBO/BCE) filtered on intercommunales with NACE 62/63",
+    "AT": "Statistik Austria list of public units and the Gemeindeverbände register",
+    "FI": "the in-house company register of Hansel/KL and the Statistics Finland list of public units",
+    "SE": "SCB list of public-sector units (kommunala bolag, kommunalförbund) with SNI 62/63",
+    "DK": "the CVR register filtered on public ownership and NACE 62/63",
+}
 EU = "AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK".split()
 
 
@@ -102,7 +115,8 @@ def main():
             gaps.append((lead, r["status"] + ": " + (r.get("reason") or ""), r)); stat[r["status"]] += 1; continue
         a, ck = r.get("answer") or {}, r.get("checks") or {}
         mef = lid.startswith("it-mef-")
-        public = (a.get("is_public") and ck.get("is_public")) or mef
+        public = (a.get("is_public") and ck.get("is_public")) or mef \
+            or (a.get("shared_by_several_public_bodies") and ck.get("shared_by_several_public_bodies"))   # jointly owned/governed by public bodies
         doesit = a.get("does_it_for_pa") and ck.get("does_it_for_pa")
         st = a.get("subtype")
         if st in OUT_OF_SCOPE or not public or not doesit:
@@ -128,7 +142,9 @@ def main():
             ev.append({"field": field, "quote": quote, "url_any_of": pages, "date": date, "method": f"site read by {r['model']}, quote found in fetched text"})
         shared = bool(a.get("shared_by_several_public_bodies") and ck.get("shared_by_several_public_bodies"))
         if mef and (lead.get("member_count") or 0) > 1: shared = True
-        if public and not mef: q("is_public", a.get("is_public_quote"))
+        if a.get("is_public") and ck.get("is_public") and not mef: q("is_public", a.get("is_public_quote"))
+        public_basis = ("MEF census" if mef else "is a public body or publicly owned" if a.get("is_public") and ck.get("is_public")
+                        else "jointly owned or governed by several public bodies")
         q("does_it_for_pa", a.get("does_it_for_pa_quote"))
         if shared and ck.get("shared_by_several_public_bodies"): q("shared", a.get("shared_quote"))
         legal = a.get("legal_form") if ck.get("legal_form") else None
@@ -191,7 +207,7 @@ def main():
                "region": a.get("region") or lead.get("region"), "name": name, "name_registered": lead["name"] if mef else None,
                "tax_code": lead.get("tax_code"), "legal_form": legal, "legal_form_declared": lead.get("legal_form_declared"),
                "ateco_division": lead.get("ateco_division"), "staff_declared": lead.get("staff"),
-               "shared_by_several_public_bodies": shared, "members": members or None, "scope": scope,
+               "shared_by_several_public_bodies": shared, "public_basis": public_basis, "members": members or None, "scope": scope,
                "website": url, "forges": forges, "summary_en": a.get("summary_en"),
                "successor_or_merged_into": a.get("successor_or_merged_into"),
                "software": {"count": len(sw), "matched_by": dict(how), "sw_ids": sorted(sw)[:500]} if sw else None,
@@ -226,16 +242,23 @@ def main():
                "bodies": len(out), "by_type": dict(collections.Counter(x["type"] for x in out)),
                "by_subtype": dict(collections.Counter(x["subtype"] for x in out)),
                "by_country": {cc: {"leads": leads_cc.get(cc, 0), **per.get(cc, {}), "total": sum(per.get(cc, {}).values())} for cc in EU + ["EU"]},
-               "with_software": sum(1 for x in out if x.get("software")), "cost_usd": round(sum(r.get("cost_usd") or 0 for r in rows.values()), 2)}
+               "with_software": sum(1 for x in out if x.get("software")), "cost_usd_all_runs": round(sum(r.get("cost_usd") or 0 for r in jl(os.path.join(HERE, "review.jsonl"))), 2)}
     json.dump(summary, open(os.path.join(HERE, "summary.json"), "w"), indent=1, ensure_ascii=False)
     with open(os.path.join(HERE, "GAPS.md"), "w", encoding="utf-8") as f:
-        f.write("# Cost-sharing bodies: leads not accepted (#30)\n\nGenerated by `export.py`. A lead listed here is a **research gap**, not proof that the body "
-                "is out of scope: the site may block robots, be built by scripts, or not say it in words the check could find.\n\n"
+        f.write("# Cost-sharing bodies: coverage and leads not accepted (#30)\n\nGenerated by `export.py`.\n\n## Coverage per country\n\n"
+                "Only Italy is enumerated from a register. Elsewhere the leads come from tracks E/A and one model, so a body none of them knows is "
+                "missing: that is the main research gap. *Next register* is a suggestion for the next pass and has not been checked yet.\n\n"
+                "| Country | Leads | Accepted | Enumeration used | Next register to try |\n|---|---|---|---|---|\n")
+        for cc in EU + ["EU"]:
+            v = summary["by_country"][cc]
+            f.write(f"| {cc} | {v['leads']} | {v['total']} | {'MEF census of public holdings 2023 (ATECO 62/63, public control)' if cc == 'IT' else 'none (tracks E/A + seed)'} | {NEXT_REGISTER.get(cc, NEXT_REGISTER['*'])} |\n")
+        f.write("\n## Leads not accepted\n\nA lead listed here is a **research gap**, not proof that the body is out of scope. The site may block robots or be built "
+                "by scripts, or it may not say it in words the check could find.\n\n"
                 "| Country | Lead | Source | Reason | URLs tried |\n|---|---|---|---|---|\n")
         for lead, why, r in sorted(gaps, key=lambda g: (g[0]["country"], g[0]["name"])):
             tried = ", ".join(r.get("candidate_urls") or []) if r else ""
             f.write(f"| {lead['country']} | {lead['name'].replace('|', '/')} | {lead.get('proposed_by')} | {why.replace('|', '/')[:200]} | {tried} |\n")
-    print(f"{len(out)} bodies accepted of {len(leads)} leads; {dict(stat)}; cost ${summary['cost_usd']}")
+    print(f"{len(out)} bodies accepted of {len(leads)} leads; {dict(stat)}; cost of all runs ${summary['cost_usd_all_runs']}")
 
 
 if __name__ == "__main__":

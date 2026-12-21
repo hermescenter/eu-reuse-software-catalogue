@@ -1,0 +1,169 @@
+{
+ "issue": 30,
+ "first_model": "claude-sonnet-5-5",
+ "second_model": "claude-haiku-5-5",
+ "seed": 30,
+ "n": 40,
+ "agree_pct": {
+  "accepted": 92.5,
+  "type": 85.0,
+  "subtype": 82.5,
+  "shared": 85.0
+ },
+ "type_agree_when_both_accept_pct": 88.5,
+ "scope_mean_jaccard": 0.79,
+ "disagreements": [
+  {
+   "lead_id": "ent-fr-inhouse-okantis-ex-gip-silpc",
+   "name": "Okantis (ex GIP SILPC)",
+   "first": {
+    "accepted": true,
+    "type": "public_it_agency",
+    "subtype": "public-it-agency",
+    "shared": false,
+    "scope": [
+     "consulting-training",
+     "development",
+     "hosting-infrastructure",
+     "maintenance"
+    ]
+   },
+   "second": {
+    "accepted": true,
+    "type": "cost_sharing_body",
+    "subtype": "consortium",
+    "shared": false,
+    "scope": [
+     "consulting-training",
+     "development",
+     "hosting-infrastructure",
+     "maintenance"
+    ]
+   },
+   "scope_jaccard": 1.0
+  },
+  {
+   "lead_id": "ent-de-inhouse-govtech-campus",
+   "name": "GovTech Campus Deutschland e.V.",
+   "first": {
+    "accepted": true,
+    "type": "cost_sharing_body",
+    "subtype": "in-house-shared-service-company",
+    "shared": true,
+    "scope": [
+     "consulting-training",
+     "development"
+    ]
+   },
+   "second": {
+    "accepted": true,
+    "type": "public_it_agency",
+    "subtype": "public-it-agency",
+    "shared": false,
+    "scope": [
+     "development"
+    ]
+   },
+   "scope_jaccard": 0.5
+  },
+  {
+   "lead_id": "assoc-assoc-pt-porto-digital",
+   "name": "Associação Porto Digital",
+   "first": {
+    "accepted": true,
+    "type": "in_house_it_company",
+    "subtype": "single-owner-in-house-company",
+    "shared": false,
+    "scope": [
+     "development"
+    ]
+   },
+   "second": {
+    "accepted": false,
+    "type": null,
+    "subtype": "not-applicable",
+    "shared": false,
+    "scope": [
+     "development"
+    ]
+   },
+   "scope_jaccard": 1.0
+  },
+  {
+   "lead_id": "seed-fr-adullact",
+   "name": "ADULLACT",
+   "first": {
+    "accepted": true,
+    "type": "cost_sharing_body",
+    "subtype": "co-development-community",
+    "shared": true,
+    "scope": [
+     "development",
+     "hosting-infrastructure"
+    ]
+   },
+   "second": {
+    "accepted": false,
+    "type": null,
+    "subtype": "co-development-community",
+    "shared": false,
+    "scope": [
+     "development",
+     "hosting-infrastructure",
+     "maintenance"
+    ]
+   },
+   "scope_jaccard": 0.67
+  },
+  {
+   "lead_id": "seed-es-izfe-informatika-zerbitzuen-foru-elkartea",
+   "name": "IZFE - Informatika Zerbitzuen Foru Elkartea",
+   "first": {
+    "accepted": true,
+    "type": "public_it_agency",
+    "subtype": "public-it-agency",
+    "shared": false,
+    "scope": [
+     "consulting-training",
+     "development",
+     "hosting-infrastructure"
+    ]
+   },
+   "second": {
+    "accepted": true,
+    "type": "cost_sharing_body",
+    "subtype": "in-house-shared-service-company",
+    "shared": true,
+    "scope": [
+     "development"
+    ]
+   },
+   "scope_jaccard": 0.33
+  },
+  {
+   "lead_id": "seed-fi-hansel",
+   "name": "Hansel",
+   "first": {
+    "accepted": true,
+    "type": "cost_sharing_body",
+    "subtype": "joint-procurement-body",
+    "shared": false,
+    "scope": [
+     "procurement"
+    ]
+   },
+   "second": {
+    "accepted": false,
+    "type": null,
+    "subtype": "joint-procurement-body",
+    "shared": false,
+    "scope": [
+     "consulting-training",
+     "procurement"
+    ]
+   },
+   "scope_jaccard": 0.5
+  }
+ ],
+ "cost_usd": 0.1
+}
