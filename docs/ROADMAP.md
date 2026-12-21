@@ -99,3 +99,7 @@
 - **Reuse evidence beyond the web**, e.g. tender documents (with Valutazione Comparativa and Preferiamo Software Libero).
 - **Contacts for outreach.** Organisation-level only, kept outside git.
 - **Proposal to the Digital Commons EDIC** on how this index can serve its members.
+
+## Companion project
+
+The legal research on the rules a public buyer must follow before procuring software (Open Source First) has its own roadmap at <https://opensource1st.eu/en/roadmap/>. Its results are imported here as a summary (`legal/`, #3).

@@ -20,7 +20,7 @@ What you need: git, Python 3.10+, a GitHub account, and an agent that can read w
 
 > You are reviewing open data of the EU Reuse Software Catalogue (https://eureuse.eu). I will paste a JSON file from https://eureuse.eu/api/ (for example software records of one country, or reuse evidence). Check each record against what you know, but treat your knowledge as leads, not facts. For each problem, list: the record id; the field; what looks wrong or missing; a public official URL where a human can verify it; and how sure you are (high/medium/low). Do not invent URLs: if you are not sure a URL exists, say "URL to find". Do not include personal names, e-mail addresses or phone numbers. End with a GitHub issue I can paste: a title, then the body as a Markdown table of the problems, then "Model used: <your model name and version>".
 
-Paste the result at <https://github.com/hermescenter/eu-reuse-software-catalogue/issues/new?template=report.yml>. An agent then verifies every URL before anything changes in the data.
+Paste the result in the issue form <https://github.com/hermescenter/eu-reuse-software-catalogue/issues/new?template=ai-review.yml> (label `ai-review`). An agent then verifies every URL before anything changes in the data.
 
 **C. Recurring agent** (a scheduled job, e.g. weekly, with repository access):
 
@@ -101,4 +101,5 @@ These are the ground rules of `AGENTS.md`, in short. A pull request that breaks 
 
 - Issues and pull requests: <https://github.com/hermescenter/eu-reuse-software-catalogue>.
 - Telegram group: see <https://eureuse.eu/en/join/>.
+- Companion project: the legal research on the rules before procurement has its own guide for AI agents, at <https://opensource1st.eu/en/agents/>. It uses the same rules and the same three kinds of prompt.
 - Method: `mapping/METHODOLOGY.md`. Software identity: `mapping/SOFTWARE-IDENTITY.md`. Lessons learned: the [December 2026 report](https://eureuse.eu/en/report/).

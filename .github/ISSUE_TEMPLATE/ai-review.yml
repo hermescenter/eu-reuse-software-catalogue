@@ -1,0 +1,35 @@
+name: AI-assisted review of catalogue data
+description: Paste the answer your AI assistant gave with prompt B in CONTRIBUTING-WITH-AI.md (chat LLM without tools)
+title: "[AI review] XX: "
+labels: [ai-review]
+body:
+  - type: markdown
+    attributes:
+      value: "Prompt and rules: [CONTRIBUTING-WITH-AI.md](https://github.com/hermescenter/eu-reuse-software-catalogue/blob/main/CONTRIBUTING-WITH-AI.md) (https://eureuse.eu/en/contribute/). An agent verifies every URL before anything changes in the data. No personal names, e-mail addresses or phone numbers, please."
+  - type: input
+    id: scope
+    attributes: {label: "What you reviewed (country ISO code, catalogue, or API file)", placeholder: "e.g. IT, or api/software.json filtered on DK, or api/reuse.json"}
+    validations: {required: true}
+  - type: input
+    id: model
+    attributes: {label: Model and version, placeholder: "e.g. Mistral Large 3, ChatGPT 5.5, Qwen3 32B local"}
+    validations: {required: true}
+  - type: dropdown
+    id: web
+    attributes:
+      label: Did the model open web pages?
+      options: ["Yes, it opened the sources", "No, it answered from memory", "Not sure"]
+    validations: {required: true}
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Did you check the cited sources yourself?
+      options: ["Yes, all", "Some", "No"]
+    validations: {required: true}
+  - type: textarea
+    id: answer
+    attributes: {label: "The answer (table of problems: record id, field, issue, official URL, confidence)", render: markdown}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Your notes, description: "Anything you know as a practitioner, and any conflict of interest."}
