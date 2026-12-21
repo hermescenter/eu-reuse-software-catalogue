@@ -13,7 +13,7 @@ from seo import graph, head_meta
 
 NAV = [("Explore", "en/software/"), ("Stakeholders", "en/stakeholders/"), ("Reuse", "en/reuse/"), ("Catalogues", "en/catalogues/"),
        ("Mapping", "en/mapping/"), ("Legal rules", "en/legal/"), ("Health", "en/health/"),
-       ("Catalogue health", "en/catalogue-health/"), ("EU OSS", "en/eu-oss/"), ("Log", "en/log/"), ("Join", "en/join/")]
+       ("Catalogue health", "en/catalogue-health/"), ("EU OSS", "en/eu-oss/"), ("Log", "en/log/"), ("Roadmap", "en/roadmap/"), ("Report", "en/report/"), ("Contribute", "en/contribute/"), ("Join", "en/join/")]
 
 
 def stats_snippet() -> str:

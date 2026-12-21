@@ -26,6 +26,7 @@ LANG_NAMES = {"bg": "Български", "cs": "Čeština", "da": "Dansk", "de"
 from seo import graph, llms_txt, robots, sitemap  # noqa: E402
 from views import build_views  # noqa: E402
 from legal import legal_view  # noqa: E402
+from docs_pages import docs_views  # noqa: E402
 from community import join_view, stats_view  # noqa: E402
 from activity_log import log_view  # noqa: E402
 from reuse import reuse_view  # noqa: E402
@@ -165,7 +166,7 @@ def main() -> int:
     views = build_views(en, avail, modified)
     lv = legal_view(en, avail, modified)
     rv = reuse_view(en, avail, modified)
-    views += ([rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)]
+    views += ([rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)] + docs_views(en, avail, modified)
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views]
 

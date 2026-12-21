@@ -1,6 +1,6 @@
 # AGENTS.md — instructions for AI agents (and humans) contributing to the EU Reuse Software Catalogue
 
-The EU Reuse Software Catalogue is a living, **agent-assisted** index of public-sector reusable and open-source software across EU, national, regional and local catalogues: the software and its listings (duplicates, mirrors, forks, variants), the bodies that publish or use it, and the health of every source. Humans review every change; agents harvest, match, verify and draft. This file is the entry point for any agent (Claude Code, Codex, Gemini CLI, Cursor, Copilot, …).
+The EU Reuse Software Catalogue is a living, **agent-assisted** index of public-sector reusable and open-source software across EU, national, regional and local catalogues: the software and its listings (duplicates, mirrors, forks, variants), the bodies that publish or use it, and the health of every source. Humans set the rules and review pull requests; agents harvest, match, verify and draft, and every machine-made fact is checked in code against its source. This file is the entry point for any agent (Claude Code, Codex, Gemini CLI, Cursor, Copilot, …).
 
 Companion project: [Open Source First](https://github.com/hermescenter/opensource1st) researches the **legal rules** (what a public buyer must do before procuring software). Legal corrections go there; this repository only imports a summary (`legal/`).
 
@@ -17,6 +17,11 @@ Companion project: [Open Source First](https://github.com/hermescenter/opensourc
 9. **Nothing is sent to third parties** (catalogue owners, institutions, upstream trackers) without the maintainers' OK: outreach and upstream tickets stay drafts.
 10. **Improve the method, not only the data.** If you find a better way to do a task (a source, a script, a check, a prompt), add it as a pipeline stage or track rule and update this file, `pipeline/stages.json` and `pipeline/PIPELINE.md` in the same pull request.
 11. **One GitHub issue per piece of work**, every commit cites it (`#n`).
+12. **Keep the roadmap true.** Opening, closing or substantially changing an issue updates `docs/ROADMAP.md` (published at /en/roadmap/) in the same pull request.
+13. **Mark machine output.** LLM-produced fields carry `model`, `date` and method (e.g. `taxonomy_source: llm`), never overwrite catalogue facts, and every LLM step has a code check of its answer and a second-model sample check.
+14. **Run safely.** LLM CLIs (`claude -p`, `codex exec`…) only in an empty working directory; long jobs as supervised, resumable processes with a memory limit that stop after three runs without progress; never automate web chat UIs (official APIs only).
+
+Third parties contributing with their own LLM: start from `CONTRIBUTING-WITH-AI.md` (published at https://eureuse.eu/en/contribute/).
 
 ## Repository map
 
@@ -55,7 +60,7 @@ Catalogues (**C**), public bodies and publicly owned IT companies (**E**), assoc
 - Work queue: `research/queue/QUEUE.md` and `tasks.jsonl`; claim a task with a file in `research/queue/claims/` (`research/queue/README.md`).
 - Method and verification ladder: `mapping/METHODOLOGY.md`; software identity: `mapping/SOFTWARE-IDENTITY.md`.
 
-Quick start for any agent: `AGENT-QUICKSTART.md` (one prompt).
+Quick start for any agent: `AGENT-QUICKSTART.md` (one prompt); full guide: `CONTRIBUTING-WITH-AI.md`; roadmap: `docs/ROADMAP.md`; lessons learned: `docs/REPORT-2026-12.md`.
 
 ## Definition of done
 
@@ -65,4 +70,4 @@ Quick start for any agent: `AGENT-QUICKSTART.md` (one prompt).
 
 ## Where to talk
 
-Issues and pull requests on GitHub (https://github.com/hermescenter/eu-reuse-software-catalogue); join page and Telegram: https://hermescenter.github.io/eu-reuse-software-catalogue/en/join/
+Issues and pull requests on GitHub (https://github.com/hermescenter/eu-reuse-software-catalogue); join page and Telegram: https://eureuse.eu/en/join/
