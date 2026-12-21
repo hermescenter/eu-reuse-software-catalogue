@@ -1,8 +1,84 @@
 {
  "data": "2026-12-21",
  "settimana": "2026-W52",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "5d37165de0110ae8"
+ },
+ "voci": [
+  {
+   "id": "2026-12-21-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Organismi di condivisione dei costi e società informatiche in-house: primi elenchi",
+    "en": "Cost-sharing bodies and public in-house IT companies: first lists"
+   },
+   "sintesi": {
+    "it": "Nuova rilevazione degli organismi pubblici che condividono i costi del software e delle società informatiche in-house: per l'Italia 76 enti attivi a controllo pubblico tratti dal censimento MEF delle partecipazioni 2023, ciascuno con le amministrazioni socie; in totale 597 candidati da verificare, dopo la rimozione dei duplicati, per i 27 Stati membri e il livello UE. Ogni ente viene letto dal proprio sito con l'aiuto di un modello linguistico e ogni citazione è controllata in automatico; la pagina degli enti ha ora la tipologia «Organismo di condivisione dei costi» con una scheda per paese, e i dati sono pubblicati in /api/cost-sharing.json.",
+    "en": "New survey of public bodies that share software costs and of public in-house IT companies: for Italy, 76 active publicly controlled bodies taken from the MEF census of public holdings 2023, each with its member administrations; in total 597 candidates to be verified, after de-duplication, for the 27 Member States and the EU level. Each body is read from its own website with the help of a language model and every quote is checked automatically; the stakeholders page now has a 'Cost-sharing body' type with a per-country card, and the data are published at /api/cost-sharing.json."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#30"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pubblicati roadmap, report di dicembre 2026 e guida per contribuire",
+    "en": "Roadmap, December 2026 report and contribution guide published"
+   },
+   "sintesi": {
+    "it": "Il sito ha tre nuove pagine: la roadmap (lavori conclusi con le date, in corso, programmati e da pianificare), il report di dicembre 2026 (che cosa è stato costruito, qualità misurata, lezioni apprese, costi) e una guida per chi vuole contribuire usando modelli linguistici propri, con tre prompt pronti all'uso e regole non negoziabili. Rendono il progetto più trasparente e aperto a contributi esterni.",
+    "en": "The site has three new pages: the roadmap (completed work with dates, in progress, scheduled and to be planned), the December 2026 report (what was built, measured quality, lessons learned, costs) and a guide for those who want to contribute using their own language models, with three ready-to-use prompts and non-negotiable rules. They make the project more transparent and open to outside contributions."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c667a261f4"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#32"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuovi cataloghi da raccogliere in coda e abbinamento tra cataloghi più robusto",
+    "en": "New catalogues queued for harvesting and more robust cross-catalogue matching"
+   },
+   "sintesi": {
+    "it": "Sono stati aperti 9 compiti per raccogliere i cataloghi emersi dalla revisione degli indirizzi e non ancora letti da alcun raccoglitore. Il processo che decide gli abbinamenti dello stesso software tra cataloghi ora regge risposte non valide delle piattaforme di codice e un host non raggiungibile: tra il 16 e il 21 dicembre si era interrotto e riavviato senza che venisse notato.",
+    "en": "Nine tasks were opened to harvest the catalogues found by the URL review that no harvester reads yet. The process that decides matches of the same software across catalogues now withstands invalid answers from code platforms and an unreachable host: between 16 and 21 December it had stopped and restarted without being noticed."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@5f57c49102"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#24",
+    "hermescenter/eu-reuse-software-catalogue#26"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
+   ]
+  }
+ ],
  "kpi": {
   "software": 42958,
   "cataloghi": 40,
