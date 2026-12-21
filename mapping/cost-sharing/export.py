@@ -192,12 +192,14 @@ def main():
                 k = f"{fh}/{comp}"
                 if len(comp) >= 6 and by_forge.get(k) and k not in {forge_key(f) for f in known_forges}:
                     sw |= by_forge[k]; how["repository owner = name"] += len(by_forge[k])
-        btoks = set()
-        for nm in (name, lead["name"], lead.get("name_en") or ""):
-            btoks |= set(name_tokens(nm))
-        for mt, ids_ in by_name.items():
-            if mt <= btoks and (len(mt) >= 2 or len(next(iter(mt))) >= 5):
-                sw |= ids_; how["maintainer name"] += len(ids_)
+        # maintainer name ⊆ one of the body's names AND containing that name's first distinctive word
+        # ("CSI Piemonte" matches "CSI Piemonte - Consorzio…"; "Schleswig-Holstein", the Land, does not match "IT-Verbund Schleswig-Holstein")
+        for nm in {name, lead["name"], lead.get("name_en") or ""}:
+            nt_ = set(name_tokens(nm)); d = distinctive(name_tokens(nm))
+            if not d: continue
+            for mt, ids_ in by_name.items():
+                if d[0] in mt and mt <= nt_ and (len(mt) >= 2 or len(d[0]) >= 5) and not ids_ <= sw:
+                    sw |= ids_; how["maintainer name"] += len(ids_)
         h = host(url)
         if h and by_host.get(h) and h.count(".") >= 1: sw |= by_host[h]; how["homepage domain"] += len(by_host[h])
         if mef and st == "single-owner-in-house-company" and (lead.get("member_count") or 0) > 1:
