@@ -11,9 +11,29 @@ import re
 from common import BASE, CONFIG, LEGAL_SITE, LICENSE, REPO, ROOT, SITE_NAME, e, md_inline, paras, table
 from seo import graph, head_meta
 
-NAV = [("Explore", "en/software/"), ("Stakeholders", "en/stakeholders/"), ("Reuse", "en/reuse/"), ("Catalogues", "en/catalogues/"),
-       ("Mapping", "en/mapping/"), ("Legal rules", "en/legal/"), ("Health", "en/health/"),
-       ("Catalogue health", "en/catalogue-health/"), ("EU OSS", "en/eu-oss/"), ("Log", "en/log/"), ("Roadmap", "en/roadmap/"), ("Report", "en/report/"), ("Contribute", "en/contribute/"), ("Join", "en/join/")]
+# Navigation (#33): 5 sections in the top bar; inside a section, tabs for its pages. Every page keeps its URL.
+SECTIONS = [
+    ("Software", [("Explore", "en/software/"), ("Reuse evidence", "en/reuse/")]),
+    ("Who", [("Stakeholders", "en/stakeholders/"), ("Who publishes", "en/mapping/")]),
+    ("Sources", [("Catalogues", "en/catalogues/"), ("Catalogue health", "en/catalogue-health/"), ("EU OSS Catalogue", "en/eu-oss/")]),
+    ("Rules", [("Before procurement", "en/legal/")]),
+    ("Project", [("Roadmap", "en/roadmap/"), ("Report", "en/report/"), ("Contribute", "en/contribute/"), ("Activity log", "en/log/"),
+                 ("Research progress", "en/health/"), ("Statistics", "en/stats/")]),
+]
+NAV = [(name, pages[0][1]) for name, pages in SECTIONS]
+
+
+def nav_html(url: str, up: str) -> tuple[str, str]:
+    """Top bar links and, when the page belongs to a section with several pages, the section tabs."""
+    path = url.replace(BASE + "/", "", 1)
+    cur = next((s for s in SECTIONS for _, h in s[1] if path.startswith(h)), None)
+    top = "".join(f'<a href="{up}{p[0][1]}"' + (' aria-current="true"' if cur and cur[0] == n else "") + f'>{e(n)}</a>' for n, p in SECTIONS)
+    top += f'<a class="join" href="{up}en/join/">Join</a>'
+    tabs = ""
+    if cur and len(cur[1]) > 1:
+        tabs = ('<nav class="tabs wrap" aria-label="' + e(cur[0]) + '">' + "".join(
+            f'<a href="{up}{h}"' + (' aria-current="page"' if path.startswith(h) else "") + f'>{e(n)}</a>' for n, h in cur[1]) + "</nav>")
+    return top, tabs
 
 
 def stats_snippet() -> str:
@@ -40,7 +60,7 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
     up = "../" * depth
     head = head_meta(lang, title, desc, url, avail, ld, md_href, og_lang_alts=bool(alternates), image=image or f"assets/og/{lang}.jpg",
                      image_alt=image_alt, alternates=alternates)
-    nav = "".join(f'<a href="{up}{h}">{e(n)}</a>' for n, h in NAV)
+    nav, tabs = nav_html(url, up)
     tg = f' · <a href="{e(CONFIG["telegram_url"])}" rel="noopener">Telegram</a>' if CONFIG.get("telegram_url") else ""
     return f"""<!doctype html>
 <html lang="{lang}" dir="ltr">
@@ -55,8 +75,8 @@ def shell(title: str, desc: str, url: str, depth: int, body: str, t: dict, avail
 <a class="skip" href="#main">{e(t['site']['skip'])}</a>
 <header class="top"><div class="wrap row">
 <a class="brand" href="{up or './'}"><img src="{up}assets/symbol.svg" alt="" width="32" height="32"><span>{e(t['site']['title'])}</span></a>
-<nav class="topnav">{nav}</nav>
-</div></header>
+<nav class="topnav" aria-label="Sections">{nav}</nav>
+</div>{tabs}</header>
 <main id="main" class="wrap">
 {body}
 {cta(t, up)}

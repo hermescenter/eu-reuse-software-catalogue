@@ -72,6 +72,10 @@
   - A project explainer post.
 - **13–14/12 — Licences and governance.** Code under AGPL-3.0 (#18), data under CC BY 4.0, CITATION.cff. The project became standalone after its split from Open Source First (#1).
 
+- **21/12 — Simpler navigation (#33).** The 14 menu entries became 5 sections (Software, Who, Sources, Rules, Project) with tabs inside each section, and every URL was kept.
+  - Heavy pages were split without losing content: reuse evidence now has one page per country (was 1.7 MB), and catalogue health one page per catalogue (was 860 KB).
+  - No page is over 300 KB.
+
 ### Method
 
 - **Ground rules for agents (AGENTS.md).** One issue per piece of work; polite crawling (5 seconds per host); organisation-level data only; neutrality; nothing sent to third parties without OK.

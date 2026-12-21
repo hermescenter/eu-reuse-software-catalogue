@@ -11,6 +11,7 @@ import collections
 
 from common import BASE, REPO, e
 from seo import graph
+from eu_oss import write_page
 from views import MAP, bars, dump, load, tiles, write
 
 AUD = MAP / "catalogue-audit"
@@ -32,7 +33,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
     aud = load(AUD / "audit.json", None)
     url = f"{BASE}/en/catalogue-health/"
     title = "Catalogue health: how easy is each software catalogue to crawl and keep up to date | EU Reuse Software Catalogue"
-    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../health/">Health</a> › Catalogue health</nav>'
+    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../catalogues/">Sources</a> › Catalogue health</nav>'
     if not aud or not aud.get("catalogues"):
         body = crumbs + "<h1>Catalogue health</h1><p class=\"note\">The catalogue audit has not been generated yet (stage <code>catalogue-audit</code>).</p>"
         desc = "Audit of public-sector software catalogues: not generated yet."
@@ -54,7 +55,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
         v = r["group_scores"].get(g)
         return f'<td data-v="{-1 if v is None else v}">{"–" if v is None else v}</td>'
     sc_rows = "".join(
-        f'<tr><th scope=row data-v="{e(r["name"])}"><a href="#c-{e(r["id"])}">{e(r["name"])}</a><br><span class="small" style="font-weight:400">{e(r["maintainer"])}</span></th>'
+        f'<tr><th scope=row data-v="{e(r["name"])}"><a href="{e(r["id"])}/">{e(r["name"])}</a><br><span class="small" style="font-weight:400">{e(r["maintainer"])}</span></th>'
         f'<td>{e(r["country"])}</td><td>{e(r["kind"])}</td><td data-v="{r["metrics"]["listings"]}">{r["metrics"]["listings"]:,}{" *" if r.get("partial") else ""}</td>'
         f'<td data-v="{r["score"] or 0}"><b>{r["score"]}</b> <span class="st {BAND.get(r["band"], "")}">{e(r["band"] or "")}</span></td>'
         + "".join(gs(r, g) for g in groups)
@@ -70,10 +71,10 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
     # 2. heatmap: catalogues x criteria (0/1/2 printed in every cell)
     th = "".join(f'<th scope=col title="{e(c["label"])}">{e(SHORT.get(c["id"], c["id"]))}</th>' for c in crit)
     hm_rows = "".join(
-        f'<tr><th scope=row><a href="#c-{e(r["id"])}">{e(r["id"])}</a></th>'
+        f'<tr><th scope=row><a href="{e(r["id"])}/">{e(r["id"])}</a></th>'
         + "".join(cell(r["criteria"][c["id"]]["score"], f'{r["name"]} · {c["label"]}: {SCORE_TXT.get(r["criteria"][c["id"]]["score"])} — {r["criteria"][c["id"]]["evidence"][:140]}') for c in crit)
         + f'<td><b>{r["score"]}</b></td></tr>' for r in rows)
-    legend = ('<p class="small">Cells: <b>2</b> good · <b>1</b> partial · <b>0</b> missing or blocking · <b>·</b> not applicable or not measured. Darker = better; the value is printed in every cell and the evidence is in the tooltip and in each catalogue’s details below. Columns: '
+    legend = ('<p class="small">Cells: <b>2</b> good · <b>1</b> partial · <b>0</b> missing or blocking · <b>·</b> not applicable or not measured. Darker = better; the value is printed in every cell and the evidence is in the tooltip and on each catalogue’s page. Columns: '
               + " · ".join(f'<b>{e(SHORT.get(c["id"], c["id"]))}</b> {e(c["label"])}' for c in crit) + ".</p>")
     heat = (f'<div class="tw"><table class="hm"><caption>Score per criterion and catalogue ({len(rows)} catalogues × {len(crit)} criteria)</caption>'
             f'<thead><tr><th scope=col>Catalogue</th>{th}<th scope=col>Score</th></tr></thead><tbody>{hm_rows}</tbody></table></div>' + legend)
@@ -101,8 +102,8 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
                        f'{e(x["action"])}<br><span class="small">Why: {e(x["why_now"])} Benefit: {e(x["benefit"])}</span></li>' for x in r["recommendations"])
         langs = ", ".join(r["languages"]) or "en"
         draft = f'{REPO}/blob/main/outreach/catalogue-recommendations/{r["id"]}.en.md'
-        return (f'<details class="card" id="c-{e(r["id"])}"><summary><b>{e(r["name"])}</b> · {e(r["country"])} · score <b>{r["score"]}</b> '
-                f'<span class="st {BAND.get(r["band"], "")}">{e(r["band"] or "")}</span> · {len(r["recommendations"])} recommendations</summary>'
+        return (f'<p class="lead">{e(r["country"])} · score <b>{r["score"]}</b>/100 '
+                f'<span class="st {BAND.get(r["band"], "")}">{e(r["band"] or "")}</span> · {len(r["recommendations"])} recommendations</p>'
                 f'<dl class="facts"><div><dt>Maintainer</dt><dd>{e(r["maintainer"])}</dd></div><div><dt>Catalogue</dt><dd><a href="{e(r["url"])}" rel="noopener">{e(r["url"])}</a></dd></div>'
                 f'<div><dt>Kind</dt><dd>{e(r["kind"])} ({e(r["platform"])})</dd></div><div><dt>Listings read</dt><dd>{r["metrics"]["listings"]:,} (harvest {e(r.get("harvest_date") or "n/a")})</dd></div>'
                 + (f'<div><dt>Contact page</dt><dd><a href="{e(r["contact_page"])}" rel="noopener">{e(r["contact_page"])}</a></dd></div>' if r.get("contact_page") else "")
@@ -111,8 +112,23 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
                 + f'<h4>Recommendations (prioritised)</h4><ol>{recs or "<li>None: every measured criterion is good.</li>"}</ol>'
                 + (f'<h4>Other findings</h4><ul>{extra}</ul>' if extra else "")
                 + '<h4>Evidence per criterion</h4><div class="tw"><table><thead><tr><th scope=col>Criterion</th><th scope=col>Score</th><th scope=col>Evidence</th><th scope=col>Date</th><th scope=col>Source</th></tr></thead>'
-                f'<tbody>{fr}</tbody></table></div></details>')
-    details = "".join(det(r) for r in sorted(rows, key=lambda r: r["name"].lower()))
+                f'<tbody>{fr}</tbody></table></div>')
+    pages = []
+    for r in rows:
+        u = f"{url}{r['id']}/"
+        t_ = f"{r['name']}: catalogue health | EU Reuse Software Catalogue"
+        d_ = (f"{r['name']} ({r['country']}): machine-reuse score {r['score']}/100 on {len(crit)} criteria, with dated evidence and "
+              f"{len(r['recommendations'])} prioritised recommendations.")
+        b_ = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">EU Reuse Software Catalogue</a> › <a href="../../catalogues/">Sources</a> › '
+              f'<a href="../">Catalogue health</a> › {e(r["name"])}</nav><h1>{e(r["name"])}</h1>' + det(r)
+              + f'<p class="small">All catalogues: <a href="../#scorecard">scorecard</a> · <a href="../#heatmap">heatmap</a> · data: <a href="{BASE}/api/catalogue-audit.json">JSON</a>.</p>')
+        ld_ = graph("en", t_, d_, u, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Catalogue health", url), (r["name"], u)], avail)
+        pages.append(write_page(f"catalogue-health/{r['id']}", 3, t_, d_, u, b_, en, avail, ld_, "0.4", ""))
+    # the old in-page anchors (#c-<id>, used by outreach drafts) stay, as a list linking to each catalogue's page
+    details = '<ul class="cols">' + "".join(
+        f'<li id="c-{e(r["id"])}"><a href="{e(r["id"])}/">{e(r["name"])}</a> · {e(r["country"])} · <b>{r["score"]}</b> '
+        f'<span class="st {BAND.get(r["band"], "")}">{e(r["band"] or "")}</span> · {len(r["recommendations"])} recommendations</li>'
+        for r in sorted(rows, key=lambda r: r["name"].lower())) + "</ul>"
 
     best, worst = rows[0], rows[-1]
     body = (crumbs + '<h1>Catalogue health: how easy is each software catalogue to crawl and keep up to date?</h1>'
@@ -124,7 +140,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
             'GitHub organisations are scored only on what the organisation controls (metadata, licences, links, federation); the GitHub platform itself is not scored.</p>'
             + tiles([("catalogues audited", len(rows)), ("median score", f"{sc[len(sc) // 2]}/100"), ("good (≥ 75)", bands.get("good", 0)), ("fair (50–74)", bands.get("fair", 0)),
                      ("needs work (< 50)", bands.get("needs work", 0)), ("recommendations", nrec), ("high priority", nhigh)])
-            + f'<p>Highest score: <a href="#c-{e(best["id"])}">{e(best["name"])}</a> ({best["score"]}). Lowest: <a href="#c-{e(worst["id"])}">{e(worst["name"])}</a> ({worst["score"]}).</p>'
+            + f'<p>Highest score: <a href="{e(best["id"])}/">{e(best["name"])}</a> ({best["score"]}). Lowest: <a href="{e(worst["id"])}/">{e(worst["name"])}</a> ({worst["score"]}).</p>'
             + eu_oss_section()
             + '<section id="areas"><h2>Most common improvement areas</h2><div class="grid2">'
             f'<div class="card"><h3>Recommended to how many catalogues</h3>{areas}</div><div class="card"><h3>High-priority recommendations</h3>{high}</div></div>'
@@ -132,7 +148,7 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
             f'<tbody>{crit_tab}</tbody></table></div></section>'
             f'<section id="scorecard"><h2>Scorecard</h2>{scorecard}</section>'
             f'<section id="heatmap"><h2>Criteria heatmap</h2>{heat}</section>'
-            f'<section id="catalogues"><h2>Findings and recommendations per catalogue</h2><p class="small">Each entry lists the evidence (with date and source file) behind every score, and the recommendations in priority order.</p>{details}</section>')
+            f'<section id="catalogues"><h2>Findings and recommendations per catalogue</h2><p class="small">Each catalogue has its own page with the evidence (with date and source file) behind every score, and the recommendations in priority order.</p>{details}</section>')
     desc = (f"Audit of {len(rows)} public-sector software catalogues and forges: {len(crit)} criteria (API, bulk export, rate limits, bot blocks, change feeds, SPDX licences, "
             f"repository links, federation with the EU OSS Catalogue…), median score {sc[len(sc) // 2]}/100, {nrec} evidence-based recommendations.")
     ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail,
@@ -141,8 +157,8 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
                        "creator": {"@id": f"{BASE}/#org"}, "publisher": {"@id": f"{BASE}/#org"},
                        "variableMeasured": [c["label"] for c in crit],
                        "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/api/catalogue-audit.json"}]}])
-    return write("catalogue-health", title, desc, url, body, en, avail, ld, "0.5",
-                 f"- [Catalogue health]({url}) · [Markdown]({url}index.md) · [JSON]({BASE}/api/catalogue-audit.json): crawlability and freshness audit of {len(rows)} software catalogues, scores, evidence and recommendations")
+    return [write("catalogue-health", title, desc, url, body, en, avail, ld, "0.5",
+                 f"- [Catalogue health]({url}) · [Markdown]({url}index.md) · [JSON]({BASE}/api/catalogue-audit.json): crawlability and freshness audit of {len(rows)} software catalogues, scores, evidence and recommendations")] + pages
 
 
 def eu_oss_section() -> str:

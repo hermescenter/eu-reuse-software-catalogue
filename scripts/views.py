@@ -1125,7 +1125,8 @@ def build_views(en: dict, avail: list[str], modified: str) -> list[dict]:
     out.append(health_view(en, avail, modified, stake, sw, cidx))
     try:
         from catalogue_health import catalogue_health_view
-        out.append(catalogue_health_view(en, avail, modified))
+        ch = catalogue_health_view(en, avail, modified)
+        out += ch if isinstance(ch, list) else [ch]
     except Exception as ex:  # an in-progress audit file must not break the site build
         import traceback
         traceback.print_exc()

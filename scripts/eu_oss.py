@@ -143,7 +143,7 @@ def eu_oss_view(en: dict, avail: list[str], modified: str) -> list[dict]:
     cov = load(EUD / "coverage.json", None)
     url = f"{BASE}/en/eu-oss/"
     title = "EU OSS Catalogue: what is covered, what is missing and why | EU Reuse Software Catalogue"
-    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../health/">Health</a> › EU OSS Catalogue coverage</nav>'
+    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">EU Reuse Software Catalogue</a> › <a href="../catalogues/">Sources</a> › EU OSS Catalogue coverage</nav>'
     if not cov:
         body = crumbs + '<h1>EU OSS Catalogue coverage</h1><p class="note">Not generated yet (stage <code>eu-oss-coverage</code>).</p>'
         ld = graph("en", title, "Not generated yet.", url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("EU OSS coverage", url)], avail)

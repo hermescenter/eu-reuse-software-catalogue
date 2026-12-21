@@ -32,9 +32,10 @@ from activity_log import log_view  # noqa: E402
 from reuse import reuse_view  # noqa: E402
 
 
-CARD_PATHS = [("software", "en/software/"), ("reuse", "en/reuse/"), ("stakeholders", "en/stakeholders/"), ("catalogues", "en/catalogues/"),
-              ("mapping", "en/mapping/"), ("legal", "en/legal/"), ("catalogue-health", "en/catalogue-health/"), ("eu-oss", "en/eu-oss/"),
-              ("health", "en/health/")]
+CARD_PATHS = [("software", "en/software/"), ("reuse", "en/reuse/"),            # Software
+              ("stakeholders", "en/stakeholders/"), ("mapping", "en/mapping/"),  # Who
+              ("catalogues", "en/catalogues/"), ("catalogue-health", "en/catalogue-health/"), ("eu-oss", "en/eu-oss/"),  # Sources
+              ("legal", "en/legal/"), ("health", "en/health/")]                # Rules, Project (same order as the menu, #33)
 
 
 def home_url(lang: str) -> str:
@@ -166,9 +167,9 @@ def main() -> int:
     views = build_views(en, avail, modified)
     lv = legal_view(en, avail, modified)
     rv = reuse_view(en, avail, modified)
-    views += ([rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)] + docs_views(en, avail, modified)
+    views += (rv if isinstance(rv, list) else [rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)] + docs_views(en, avail, modified)
     pages += [v["page"] for v in views]
-    llms += [v["llms"] for v in views]
+    llms += [v["llms"] for v in views if v.get("llms")]
 
     langs = ["en"] + sorted(p.stem for p in (ROOT / "i18n").glob("*.json") if p.stem != "en" and p.stem in LANG_NAMES)
     nums = numbers()
