@@ -96,6 +96,7 @@
 | **Replicable dataset:** data dictionary (JSON Schema for every file, checked in CI), provenance on every record, `REPRODUCE.md`, dated releases with a DOI, a download page, a benchmark page against the EU OSS Catalogue | #28 |
 | **Federation readiness of every source:** a minimum federation profile (API export, publiccode.yml, DCAT-AP/ADMS-AP, SPDX, stable IDs, incremental sync); the audit extended to all sources; a gap list per source; a recommendation paper for the European portal | #27 |
 | **Outreach to every source**, sent only after the analysis is complete and with the maintainers' OK: drafts exist for 57 catalogues (109 drafts) and will be regenerated for all sources | #27, #12 |
+| **What each software does, in 24 languages:** a functional and semantic profile per software (description, features, users, standards, categories, EuroVoc), with every field checked against its source. It is translated from the source text with a controlled glossary and reviewed by native speakers. It is published here and offered back to each project (publiccode.yml `description.<lang>`, national catalogues, Wikidata) only with OK, starting with a pilot of 10 projects. Plan: [MULTILINGUAL-PLAN.md](MULTILINGUAL-PLAN.md) | #34 |
 | Finish the multi-LLM sweep: Grok needs a new login, DeepSeek needs an API key | #19 |
 | Harvesters for 9 catalogues found by the review (work queue, track C); dev.egov.bg needs a headless reader | queue |
 | EU OSS Catalogue epic: federation, sync and gaps, towards one EU-wide index | #6, #10, #16 |
@@ -105,7 +106,7 @@
 - **Consensus classification.** Keep only the categories that two models agree on.
 - **A union pass of the URL review** with a second model, which finds about 30% more items on long list pages.
 - **Per-country and per-software pages and cards,** e.g. "1,234 reusable software records from Spain".
-- **Translated detailed views.** Today only the homes exist in 24 languages.
+- **Translated detailed views.** Today only the homes exist in 24 languages; they follow the profiles of #34.
 - **Change feed.** A weekly diff of new, updated and disappeared software per catalogue, posted to Telegram and published as RSS.
 - **Reuse evidence beyond the web**, e.g. tender documents (with Valutazione Comparativa and Preferiamo Software Libero).
 - **Contacts for outreach.** Organisation-level only, kept outside git.
