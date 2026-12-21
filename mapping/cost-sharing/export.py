@@ -12,7 +12,7 @@ says it is publicly controlled) and "does IT for public administrations" are eac
 fetched text, and the subtype is not association-network / not-applicable. Facts whose quote was not found are left out.
 Run: python3 mapping/cost-sharing/export.py
 """
-import collections, json, os, re, sys, urllib.parse
+import collections, glob, json, os, re, sys, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -47,13 +47,25 @@ def forge_key(u):
     return (host(u) + "/" + segs[0].lower()) if segs else None
 
 
+GENERIC = set("""consorzio sistema sistemi informativo informativi informatica informatico regione regionale provincia comune citta
+metropolitana digitale digital societa servizi service services agenzia agency innovazione innovation software open source pubblica
+public amministrazione administration italia italiana nazionale national ente enti azienda gruppo group data dati team project
+progetto community comunita ministero ministry department dipartimento office ufficio state stato federal bund land stadt gemeinde
+ville region departement commune municipality municipal kommune gemeente""".split())
+
+
+def distinctive(tokens):
+    return [t for t in tokens if t not in GENERIC and len(t) >= 4]
+
+
 def software_index():
     """maintainer entity ids, maintainer names, repo owners and homepage hosts → sw_ids"""
     by_ent, by_name, by_forge, by_host = (collections.defaultdict(set) for _ in range(4))
     for s in jl(SW):
         for m in s.get("maintainers") or []:
             if m.get("entity_id"): by_ent[m["entity_id"]].add(s["sw_id"])
-            if m.get("name") and len(m["name"]) > 3: by_name[" ".join(name_tokens(m["name"]))].add(s["sw_id"])
+            t = name_tokens(m.get("name") or "")
+            if distinctive(t): by_name[frozenset(t)].add(s["sw_id"])
         k = forge_key(s.get("upstream_repo"))
         if k: by_forge[k].add(s["sw_id"])
         h = host(s.get("homepage"))
@@ -61,8 +73,20 @@ def software_index():
     return by_ent, by_name, by_forge, by_host
 
 
+def entity_forges():
+    """forge accounts already recorded for track E/A records (entities overridden by deep files)"""
+    out = collections.defaultdict(set)
+    for pat in ("entities-*.jsonl", "deep-*.jsonl"):
+        for f in sorted(glob.glob(os.path.join(ROOT, "mapping", "data", pat))):
+            for x in jl(f):
+                for u in (x.get("forge_urls") or []):
+                    if isinstance(u, str): out[x.get("id")].add(u)
+    return out
+
+
 def main():
     leads = {x["lead_id"]: x for x in load_leads()}
+    eforges = entity_forges()
     rows = {}
     for r in jl(os.path.join(HERE, "review.jsonl")):
         rows[r["lead_id"]] = r           # last row per lead wins (retries)
@@ -128,13 +152,28 @@ def main():
         how = collections.Counter()
         for e in related:
             if by_ent.get(e): sw |= by_ent[e]; how["maintainer entity id"] += len(by_ent[e])
-        for f in forges:
+        known_forges = sorted(set(forges) | {u for e in related for u in eforges.get(e, ())})
+        for f in known_forges:
             k = forge_key(f)
-            if k and by_forge.get(k): sw |= by_forge[k]; how["repository owner"] += len(by_forge[k])
-        nk = " ".join(name_tokens(name))
-        if len(nk) >= 6 and by_name.get(nk): sw |= by_name[nk]; how["maintainer name"] += len(by_name[nk])
+            if k and by_forge.get(k): sw |= by_forge[k]; how["repository owner = forge of the body"] += len(by_forge[k])
+        # repository owner spelled as the body's name (e.g. github.com/csipiemonte for "CSI Piemonte")
+        nt = name_tokens(name)
+        for n in (2, 1, 3):
+            comp = "".join(nt[:n])
+            for fh in ("github.com", "gitlab.com"):
+                k = f"{fh}/{comp}"
+                if len(comp) >= 6 and by_forge.get(k) and k not in {forge_key(f) for f in known_forges}:
+                    sw |= by_forge[k]; how["repository owner = name"] += len(by_forge[k])
+        btoks = set()
+        for nm in (name, lead["name"], lead.get("name_en") or ""):
+            btoks |= set(name_tokens(nm))
+        for mt, ids_ in by_name.items():
+            if mt <= btoks and (len(mt) >= 2 or len(next(iter(mt))) >= 5):
+                sw |= ids_; how["maintainer name"] += len(ids_)
         h = host(url)
         if h and by_host.get(h) and h.count(".") >= 1: sw |= by_host[h]; how["homepage domain"] += len(by_host[h])
+        if mef and st == "single-owner-in-house-company" and (lead.get("member_count") or 0) > 1:
+            st = "in-house-shared-service-company"      # the MEF census lists several public holders
         typ = TYPE(st, shared)
         rec = {"id": bid, "type": typ, "subtype": st, "country": cc,
                "region": a.get("region") or lead.get("region"), "name": name, "name_registered": lead["name"] if mef else None,
@@ -149,6 +188,21 @@ def main():
                               "site_match": r.get("site_match"), "located_by": r.get("located_by"), "reviewed": date, "reader_model": r["model"]}}
         out.append({k: v for k, v in rec.items() if v not in (None, "", [], {})})
         stat["accepted"] += 1
+    # one body reached through two leads (e.g. MEF census and track E): keep one record, the MEF one first
+    merged, by_site = [], {}
+    for x in sorted(out, key=lambda x: (not x["provenance"]["lead_id"].startswith("it-mef-"), x["provenance"]["lead_id"])):
+        k = (x["country"], host(x["website"]).split(".", 1)[-1] if host(x["website"]).count(".") >= 2 and host(x["website"]).split(".")[0] in ("cloud", "portal", "portale", "home") else host(x["website"]))
+        if k in by_site:
+            keep = by_site[k]
+            keep["related_ids"] = sorted(set(keep.get("related_ids", [])) | set(x.get("related_ids", [])))
+            keep["provenance"].setdefault("also_from_leads", []).append(x["provenance"]["lead_id"])
+            for f in ("legal_form", "summary_en", "region"):
+                if not keep.get(f) and x.get(f): keep[f] = x[f]
+            if x.get("software") and not keep.get("software"): keep["software"] = x["software"]
+            ids.discard(x["id"]); stat["accepted"] -= 1; stat["merged into another record"] += 1
+            continue
+        by_site[k] = x; merged.append(x)
+    out = merged
     out.sort(key=lambda x: (x["country"], x["type"], x["name"].lower()))
     with open(OUT, "w", encoding="utf-8") as f:
         for x in out: f.write(json.dumps(x, ensure_ascii=False) + "\n")

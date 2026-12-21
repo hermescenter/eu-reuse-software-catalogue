@@ -55,6 +55,8 @@ ABOUT = re.compile(
     r"despre|membri|za.?nas|[čc]lanov|apie.?mus|nariai|par.?mums|biedri|meist|liikmed|"
     r"σχετικά|μέλη|за.?нас|членове", re.I)
 
+WALL = re.compile(r"incapsula|captcha|cloudflare|access denied|request unsuccessful|are you a robot|attention required|"
+                  r"just a moment|enable javascript and cookies|bot protection|ddos protection", re.I)
 _lock = threading.Lock()
 
 
@@ -70,7 +72,7 @@ STOP = set("spa s.p.a srl s.r.l scarl scrl soc cons consortile societa societa' 
 
 
 def name_tokens(name):
-    t = re.findall(r"[a-z0-9]{3,}", norm(re.sub(r"[-.'’]", " ", name)))
+    t = re.findall(r"[a-z0-9]{3,}", norm(re.sub(r"[-.]", " ", re.sub(r"(?<=\w)['’](?=\w)", "", name))))
     return [w for w in t if w not in STOP]
 
 
@@ -86,8 +88,17 @@ def site_matches(lead, page):
         if hit / len(toks) >= 0.6:
             return f"name {hit}/{len(toks)}"
     host = (urllib.parse.urlsplit(page.get("url", "")).hostname or "").removeprefix("www.")
-    if toks and any(len(w) >= 4 and w in host.replace("-", "") for w in toks[:3]):
+    hc = host.replace("-", "").replace(".", "")
+    if toks and any(len(w) >= 4 and w in hc for w in toks):
         return "host"
+    # dotted acronyms (IN.VA., C.S.A.): letters before the legal form, compacted, in the host or the text
+    head = re.split(r"\s[-–]\s|\bS\.?P\.?A\b|\bS\.?R\.?L\b|\bSOC", lead["name"], flags=re.I)[0]
+    acr = re.sub(r"[^a-z0-9]", "", norm(head))
+    acr_re = r"\b" + r"[.\s-]*".join(map(re.escape, acr)) + r"\b" if acr else None
+    if 2 <= len(acr) <= 8 and hc.startswith(acr) and re.search(acr_re, txt):
+        return "acronym+host"
+    if 4 <= len(acr) <= 8 and (acr in hc or re.search(acr_re, txt)):
+        return "acronym"
     return None
 
 
@@ -127,11 +138,40 @@ def locate(lead):
               "one of its owners. If it was merged or renamed, give the site of the successor and say so in alternatives. "
               "Use null if you cannot find it.")
     ans, cost = claude(prompt, LOCATE_SCHEMA, LOCATE_MODEL, tools="WebSearch")
-    urls = [u for u in [ans.get("website")] + list(ans.get("alternatives") or []) if u and u.startswith("http")]
+    urls = []
+    for u in [ans.get("website")] + list(ans.get("alternatives") or []):
+        m = re.match(r"https?://[^\s()<>\"']+", (u or "").strip())
+        if m and m.group(0) not in urls: urls.append(m.group(0))
     return urls[:3], cost
 
 
 # ------------------------------------------------------------------ 2. gather
+def get_page(url, residential_first=False):
+    """URL-review fetch; when it fails at connection level (status 0, typically a server that does not send its
+    intermediate TLS certificate), read the public page once more with curl without chain verification, marked
+    `tls-unverified` in `via`. Same pacing, robots.txt already honoured by the first attempt."""
+    p = UR.get_page(url, residential_first)
+    if p.get("status") not in (0, None) or p.get("text"):
+        return p
+    host = urllib.parse.urlsplit(url).hostname
+    common.wait(host)
+    try:
+        r = subprocess.run(["curl", "-s", "-k", "-L", "--max-redirs", "5", "-m", "40", "-A", common.UA, "-w", "\n%{http_code} %{url_effective}", url],
+                           capture_output=True, timeout=60)
+        body, _, tail = r.stdout.rpartition(b"\n")
+        code, _, eff = tail.decode(errors="ignore").partition(" ")
+        st = int(code or 0)
+    except Exception:
+        return p
+    if not (200 <= st < 300) or not body:
+        return {**p, "status": st or p.get("status")}
+    e = UR.Extract(eff or url)
+    try: e.feed(body.decode("utf-8", "ignore"))
+    except Exception: pass
+    return {"url": url, "status": st, "via": "datacenter+tls-unverified", "title": UR.clean(e.title.strip())[:200],
+            "text": UR.clean(e.text()), "links": [(u, UR.clean(t)) for u, t in e.links if u.startswith("http")]}
+
+
 def pick_about(page, start):
     sh = (urllib.parse.urlsplit(start).hostname or "").removeprefix("www.")
     seen, scored = {start.rstrip("/")}, []
@@ -149,11 +189,11 @@ def pick_about(page, start):
 def gather(urls):
     pages = []
     for u in urls:
-        p = UR.get_page(u)
+        p = get_page(u)
         pages.append(p)
         if p.get("text"):
             for v in pick_about(p, p["url"]):
-                pages.append(UR.get_page(v, residential_first=(p.get("via") or "").startswith("residential")))
+                pages.append(get_page(v, residential_first=(p.get("via") or "").startswith("residential")))
             break
     return pages
 
@@ -272,9 +312,13 @@ def review(lead):
     os.makedirs(RAW, exist_ok=True)
     with open(os.path.join(RAW, key + ".json"), "w", encoding="utf-8") as f: json.dump(pages, f, ensure_ascii=False)
     row["fetched"] = [{"url": p["url"], "status": p.get("status"), "via": p.get("via")} for p in pages]
+    home = next((p for p in pages if p.get("text")), None)
+    if match and home and len(home["text"]) < 2500 and WALL.search(home.get("title", "") + " " + home["text"]):
+        match = None
+        row["bot_wall"] = True
     if not match:
-        row["status"] = ("site_not_found" if not urls else "site_not_matched" if any(p.get("text") for p in pages) else "not_read")
-        row["reason"] = "no candidate site" if not urls else "; ".join(f"{p['url']}: {p.get('status') if not p.get('text') else 'read, does not match the lead'}" for p in pages)
+        row["status"] = ("not_read" if row.get("bot_wall") else "site_not_found" if not urls else "site_not_matched" if any(p.get("text") for p in pages) else "not_read")
+        row["reason"] = "bot wall (anti-robot page), not bypassed" if row.get("bot_wall") else "no candidate site" if not urls else "; ".join(f"{p['url']}: {p.get('status') if not p.get('text') else 'read, does not match the lead'}" for p in pages)
     else:
         row["website"] = next(p["url"] for p in pages if p.get("text"))
         row["site_match"] = match
@@ -314,10 +358,11 @@ def main():
     ap.add_argument("--country", nargs="*"); ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=3); ap.add_argument("--ids", nargs="*")
     ap.add_argument("--retry", action="store_true", help="re-run leads whose last row is not 'reviewed'")
+    ap.add_argument("--force", action="store_true", help="with --ids: re-run those leads even if reviewed")
     a = ap.parse_args()
     done = load_done()
     todo = [x for x in load_leads() if (not a.country or x["country"] in a.country) and (not a.ids or x["lead_id"] in a.ids)
-            and (x["lead_id"] not in done or (a.retry and done[x["lead_id"]]["status"] != "reviewed"))]
+            and (x["lead_id"] not in done or (a.retry and done[x["lead_id"]]["status"] != "reviewed") or (a.force and a.ids))]
     todo.sort(key=lambda x: (x["country"] != "IT", x["country"]))
     if a.limit: todo = todo[:a.limit]
     print(f"{len(todo)} leads to review with {MODEL}", flush=True)
