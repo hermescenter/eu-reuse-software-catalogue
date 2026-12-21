@@ -38,7 +38,7 @@ CWD = os.path.expanduser("~/.cache/eu-reuse-claude-cwd")      # empty dir: claud
 MODEL = os.environ.get("COSTSHARING_MODEL", "claude-sonnet-5-5")
 LOCATE_MODEL = os.environ.get("COSTSHARING_LOCATE_MODEL", "claude-haiku-5-5")
 TODAY = time.strftime("%Y-%m-%d")
-FOLLOW = 4
+FOLLOW = 5
 MAX_TEXT = 12000
 MAX_MATERIAL = 40000
 ABOUT = re.compile(
@@ -53,7 +53,8 @@ ABOUT = re.compile(
     r"tietoa|meist[äa]|omistaj|j[äa]sen|"
     r"o.?nas|cz[łl]onk|o.?n[áa]s|[čc]lenov|[čc]len|r[óo]lunk|tagja|tagok|"
     r"despre|membri|za.?nas|[čc]lanov|apie.?mus|nariai|par.?mums|biedri|meist|liikmed|"
-    r"σχετικά|μέλη|за.?нас|членове", re.I)
+    r"σχετικά|μέλη|за.?нас|членове|"
+    r"impressum|imprint|legal.?notice|mentions.?l[ée]gales|aviso.?legal|colofon|note.?legali|informazioni.?societarie", re.I)
 
 WALL = re.compile(r"incapsula|captcha|cloudflare|access denied|request unsuccessful|are you a robot|attention required|"
                   r"just a moment|enable javascript and cookies|bot protection|ddos protection", re.I)
@@ -181,7 +182,7 @@ def pick_about(page, start):
         seen.add(u.rstrip("/"))
         s = urllib.parse.unquote(u) + " " + t
         if ABOUT.search(s):
-            pri = 0 if re.search(r"soci|members|mitglied|leden|membres|socios|medlem|j[äa]sen|cz[łl]onk|compagine|azionist|gesellschafter|tr[äa]ger|owners|deelnemer|adh[ée]rent", s, re.I) else 1
+            pri = 0 if re.search(r"impressum|imprint|mentions.?l[ée]gales|aviso.?legal|colofon|soci|members|mitglied|leden|membres|socios|medlem|j[äa]sen|cz[łl]onk|compagine|azionist|gesellschafter|tr[äa]ger|owners|deelnemer|adh[ée]rent", s, re.I) else 1
             scored.append((pri, len(u), u))
     return [u for _, _, u in sorted(scored)[:FOLLOW]]
 

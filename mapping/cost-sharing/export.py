@@ -25,6 +25,7 @@ COST_SHARING = {"consortium", "inter-municipal-association", "in-house-shared-se
 TYPE = lambda st, shared: ("cost_sharing_body" if st in COST_SHARING or (shared and st != "public-it-agency") else
                            "public_it_agency" if st == "public-it-agency" else "in_house_it_company")
 OUT_OF_SCOPE = {"association-network", "not-applicable"}
+WALL = re.compile(r"captcha|anti-?bot|bot wall|incapsula|cloudflare|not accessible|access denied|could not be extracted|no information", re.I)
 EU = "AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK".split()
 
 
@@ -105,9 +106,20 @@ def main():
         doesit = a.get("does_it_for_pa") and ck.get("does_it_for_pa")
         st = a.get("subtype")
         if st in OUT_OF_SCOPE or not public or not doesit:
-            why = ("out of scope: " + st if st in OUT_OF_SCOPE else "public status not shown by a found quote" if not public
-                   else "IT for public administrations not shown by a found quote")
-            gaps.append((lead, why, r)); stat["rejected: " + why.split(":")[0]] += 1; continue
+            if WALL.search(a.get("summary_en") or ""):
+                why = "not read: anti-robot page (CAPTCHA / bot wall) instead of content"
+            elif st == "association-network":
+                why = "out of scope: association-network (represents members, does not itself build, host or buy IT)"
+            elif not public and a.get("does_it_for_pa"):
+                why = "public control not shown on the pages read (IT for public administrations is shown)"
+            elif not public:
+                why = "public status not shown by a found quote"
+            elif not doesit:
+                why = "IT for public administrations not shown by a found quote"
+            else:
+                why = "out of scope: " + st
+            why += " — reader: " + (a.get("summary_en") or "")[:160]
+            gaps.append((lead, why, r)); stat["rejected: " + why.split(" — ")[0].split(":")[0].split(" (")[0]] += 1; continue
         url, date = r["website"], r["reviewed"]
         pages = [f["url"] for f in r.get("fetched", [])]
         ev = []
