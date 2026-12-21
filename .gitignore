@@ -6,3 +6,4 @@ pipeline/snapshot.log
 mapping/llm-sweep/sweep_verify_cache.json
 mapping/url-review/raw/
 mapping/llm-sweep/pending.lock
+mapping/cost-sharing/raw/

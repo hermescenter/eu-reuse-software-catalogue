@@ -377,6 +377,71 @@
       "status": "ok"
     },
     {
+      "id": "cost-sharing-leads",
+      "track": "E",
+      "cmd": [
+        "bash",
+        "-c",
+        "python3 mapping/cost-sharing/mef_it.py && python3 mapping/cost-sharing/leads.py"
+      ],
+      "reads": [
+        "mapping/data/entities-*.jsonl",
+        "mapping/data/deep-*.jsonl",
+        "mapping/data/associations-*.jsonl",
+        "mapping/data/llm-log/cost-sharing-seed-*.json"
+      ],
+      "writes": [
+        "mapping/cost-sharing/leads-it-mef.jsonl",
+        "mapping/cost-sharing/leads-existing.jsonl",
+        "mapping/cost-sharing/leads-seed.jsonl",
+        "mapping/cost-sharing/hints-it-mef.jsonl"
+      ],
+      "network": true,
+      "kind": "harvest",
+      "issue": 30
+    },
+    {
+      "id": "cost-sharing-review",
+      "track": "E",
+      "cmd": [
+        "python3",
+        "mapping/cost-sharing/bodies.py",
+        "--workers",
+        "3"
+      ],
+      "reads": [
+        "mapping/cost-sharing/leads-*.jsonl"
+      ],
+      "writes": [
+        "mapping/cost-sharing/review.jsonl"
+      ],
+      "network": true,
+      "llm": true,
+      "kind": "review",
+      "issue": 30
+    },
+    {
+      "id": "cost-sharing-export",
+      "track": "E",
+      "cmd": [
+        "python3",
+        "mapping/cost-sharing/export.py"
+      ],
+      "reads": [
+        "mapping/cost-sharing/review.jsonl",
+        "mapping/cost-sharing/leads-*.jsonl",
+        "mapping/software/software.jsonl"
+      ],
+      "writes": [
+        "mapping/data/cost-sharing-bodies.jsonl",
+        "mapping/cost-sharing/summary.json",
+        "mapping/cost-sharing/GAPS.md"
+      ],
+      "network": false,
+      "kind": "build",
+      "issue": 30
+    },
+    {
       "id": "access-index",
       "track": "X",
       "cmd": [
@@ -509,6 +574,7 @@
   ],
   "default_offline": [
     "url-review-export",
+    "cost-sharing-export",
     "access-index",
     "queue",
     "catalogue-audit",

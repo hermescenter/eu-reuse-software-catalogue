@@ -44,7 +44,7 @@ def fetch(url, residential=False, accept="application/json", timeout=60, pace=No
     for attempt in range(retries):
         wait(host, pace)
         if residential:
-            cmd = ["curl", "-s", "-m", str(timeout), "--socks5-hostname", "127.0.0.1:1080", "-A", ua, "-H", "Accept: " + accept, "-w", "\n%{http_code}", url]
+            cmd = ["curl", "-s", "-L", "--max-redirs", "5", "-m", str(timeout), "--socks5-hostname", "127.0.0.1:1080", "-A", ua, "-H", "Accept: " + accept, "-w", "\n%{http_code}", url]
             try:
                 out = subprocess.run(cmd, capture_output=True, timeout=timeout + 10).stdout
                 body, _, code = out.rpartition(b"\n")

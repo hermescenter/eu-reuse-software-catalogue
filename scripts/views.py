@@ -681,8 +681,9 @@ SKIP_LEVELS = {"city-stat", "region-stat", "meta", "initiative"}
 ASSOC_CAT = {"a-public-it-providers": "Associations of public IT providers", "b-local-regional-gov": "Local and regional government associations",
              "c-oss-public-sector": "Open-source / public-sector communities", "d-public-cio": "Public CIO networks",
              "e-procurement": "Central purchasing and aggregation bodies", "f-standards-interop": "Standards and interoperability bodies"}
-KIND_LABEL = {"public-body": "Public body", "in-house": "In-house IT company", "aggregation": "Aggregation / central purchasing",
-              "association": "Association / network"}
+KIND_LABEL = {"public-body": "Public body", "in-house": "In-house IT company", "cost-sharing": "Cost-sharing body (shared IT)",
+              "aggregation": "Aggregation / central purchasing", "association": "Association / network"}
+CS_TYPE = {"cost_sharing_body": "Cost-sharing body", "in_house_it_company": "Single-owner in-house IT company", "public_it_agency": "Public IT agency"}
 
 
 def build_stakeholders() -> tuple[list[dict], dict]:
@@ -745,6 +746,33 @@ def build_stakeholders() -> tuple[list[dict], dict]:
                          "member_types": x.get("member_types"), "pa_services": x.get("pa_services"), "oss_status": oss, "oss_stance": st,
                          "catalogues": as_list(x.get("has_catalogue")), "outreach": orr, "related_ids": x.get("related_ids"),
                          "offers": offers.get(x["id"], []), "evidence": x.get("evidence", []), "notes": x.get("notes"), "sources": [f.name]})
+    # cost-sharing bodies and in-house IT companies read from their own sites (#30): enrich the record they relate to, else add one
+    by_id = {r["id"]: r for r in recs}
+    for x in jsonl(DATA / "cost-sharing-bodies.jsonl"):
+        cs = {k: x.get(k) for k in ("id", "type", "subtype", "legal_form", "scope", "shared_by_several_public_bodies", "summary_en")}
+        m = x.get("members") or {}
+        cs["members"] = {k: m.get(k) for k in ("count", "count_source", "count_on_site", "kinds", "kinds_on_site", "named_on_site", "source_url", "date")}
+        cs["member_names"] = [b["name"] for b in m.get("bodies", [])][:60]
+        cs["software_count"] = (x.get("software") or {}).get("count")
+        cs = {k: v for k, v in cs.items() if v not in (None, "", [], {})}
+        kind = "cost-sharing" if x["type"] == "cost_sharing_body" else "in-house" if x["type"] == "in_house_it_company" else "public-body"
+        tgt = next((by_id[i] for i in x.get("related_ids", []) if i in by_id), None)
+        if tgt:
+            tgt["cost_sharing"] = cs
+            if kind == "cost-sharing" and tgt["kind"] in ("in-house", "aggregation", "association"): tgt["kind"] = kind
+            tgt["evidence"] = list(tgt.get("evidence") or []) + [{"url": e["url_any_of"][0], "type": "web", "date": e["date"], "quote": e["quote"],
+                                                                  "field": e["field"]} for e in x.get("evidence", []) if e.get("url_any_of")]
+            tgt["sources"] = list(tgt.get("sources") or []) + ["cost-sharing-bodies.jsonl"]
+            tgt.setdefault("website", x.get("website")); tgt.setdefault("legal_form", x.get("legal_form"))
+        else:
+            recs.append({"id": x["id"], "kind": kind, "type": x.get("subtype"), "type_label": CS_TYPE.get(x["type"]), "name": x.get("name"),
+                         "name_local": x.get("name_registered"), "country": x.get("country"), "region": x.get("region"),
+                         "legal_form": x.get("legal_form") or x.get("legal_form_declared"), "website": x.get("website"),
+                         "forges": [{"url": u} for u in x.get("forges", [])], "oss_status": "unknown", "cost_sharing": cs,
+                         "evidence": [{"url": e["url_any_of"][0], "type": "web", "date": e["date"], "quote": e["quote"], "field": e["field"]}
+                                      for e in x.get("evidence", []) if e.get("url_any_of")]
+                                     + ([{"url": m["source_url"], "type": "register", "date": m.get("date"), "field": "members"}] if m.get("source_url") else []),
+                         "sources": ["cost-sharing-bodies.jsonl"]})
     recs = [mask({k: v for k, v in r.items() if v not in (None, "", [], {})}) for r in recs]
     recs.sort(key=lambda r: (r.get("country") or "", KIND_LABEL.get(r["kind"], ""), str(r.get("name") or "").lower()))
     names = {r["id"]: (r.get("name", r["id"]), r.get("country", "")) for r in recs}
@@ -774,6 +802,22 @@ def stakeholders_view(recs: list[dict], en: dict, avail: list[str], modified: st
     oss = collections.Counter(r.get("oss_status") for r in bodies)
     outreach = collections.Counter((r.get("outreach") or {}).get("level") or "n/a" for r in recs if r["kind"] in ("association", "aggregation"))
     with_offers = sum(1 for r in recs if r.get("offers"))
+    csr = [r for r in recs if r.get("cost_sharing")]
+    cs_by = collections.Counter((r.get("country", "?"), r["cost_sharing"].get("type")) for r in csr)
+    cs_cc = sorted({c for c, _ in cs_by}, key=lambda c: (-sum(v for (cc, _), v in cs_by.items() if cc == c), c))
+    cs_full = jsonl(DATA / "cost-sharing-bodies.jsonl")
+    if cs_full:
+        dump("api/cost-sharing.json", {"generated": gen, "license": "CC BY 4.0", "issue": "https://github.com/hermescenter/eu-reuse-software-catalogue/issues/30",
+                                       "types": CS_TYPE, "note": "Organisations only. Italian member lists from the MEF census of public holdings; "
+                                       "every other fact has a quote found on the body's own site.",
+                                       "count_by_country": {c: sum(v for (cc, _), v in cs_by.items() if cc == c) for c in cs_cc},
+                                       "records": [mask(x) for x in cs_full]})
+    cs_card = ('<div class="card"><h3>Cost-sharing bodies and in-house IT companies per country</h3>'
+               '<p class="small">Consortia, inter-municipal and shared-service IT companies, co-development communities and joint-procurement bodies, '
+               f'plus single-owner in-house IT companies and public IT agencies, each read from its own site (<a href="{BASE}/api/cost-sharing.json">JSON</a>, '
+               f'<a href="{REPO}/tree/main/mapping/cost-sharing" rel="noopener">method and gaps</a>).</p>'
+               + heat(cs_cc, list(CS_TYPE), lambda c, k: cs_by[(c, k)], "Cost-sharing bodies and in-house IT companies per country", "Country", col_labels=CS_TYPE)
+               + "</div>") if csr else ""
     stats = (tiles([("records", n), ("countries", len(ccs)), ("public bodies", sum(1 for r in recs if r["kind"] == "public-body")),
                     ("in-house IT companies", sum(inh.values())), ("associations and aggregations", sum(assoc.values())),
                     ("publishing open source (verified)", oss.get("publishes", 0))])
@@ -787,6 +831,7 @@ def stakeholders_view(recs: list[dict], en: dict, avail: list[str], modified: st
              + f'<p class="small">Of which publishing open source: {e(", ".join(f"{c} {v}" for c, v in inh_pub.most_common()))}.</p></div>'
              + f'<div class="card"><h3>Associations and aggregations by category</h3>{bars(assoc.most_common(), "Associations by category")}</div>'
              + f'<div class="card"><h3>Outreach relevance (associations)</h3><p class="small">Editorial estimate of how useful the body is as an entry point to many administrations.</p>{bars(outreach.most_common(), "Associations by outreach relevance")}</div>'
+             + cs_card
              + f'<div class="card"><h3>Software offers</h3><p>{with_offers:,} organisations with at least one recorded software offer '
              f'(develops, maintains, deploys/hosts, operates as a service) — see each record.</p></div></div>')
     url = f"{BASE}/en/stakeholders/"
