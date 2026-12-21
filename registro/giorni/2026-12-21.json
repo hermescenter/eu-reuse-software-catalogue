@@ -2,21 +2,71 @@
  "data": "2026-12-21",
  "settimana": "2026-W52",
  "fonte": {
-  "eu-reuse": "80a0962c50383c34"
+  "eu-reuse": "d686ad98ec902cc9"
  },
  "voci": [
   {
    "id": "2026-12-21-eu-reuse-1",
    "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Consorzi pubblici e società in-house informatiche: 48 enti italiani censiti",
+    "en": "Public consortia and in-house IT companies: 48 Italian bodies mapped"
+   },
+   "sintesi": {
+    "it": "Nasce una nuova rilevazione degli enti con cui le amministrazioni condividono i costi del software: in Italia 48 enti accettati su 100 segnalazioni (29 consorzi di condivisione dei costi, 17 società informatiche in-house con un solo socio, 2 agenzie informatiche pubbliche). I soci vengono dal censimento MEF delle partecipazioni pubbliche 2023 (ad esempio Lepida 435 soci, Asmenet 233, Asmenet Calabria 213, Trentino Digitale 181, CSI Piemonte 96). Ogni ente è stato letto sul proprio sito e ogni citazione verificata con un controllo automatico. I casi non risolti sono elencati in GAPS.md. La pagina degli enti ha ora la categoria «ente di condivisione dei costi» e una scheda per paese, e i dati sono pubblicati in /api/cost-sharing.json.",
+    "en": "A new survey begins of the bodies through which administrations share software costs: in Italy, 48 bodies were accepted from 100 leads (29 cost-sharing bodies, 17 single-owner in-house IT companies, 2 public IT agencies). Members come from the MEF census of public holdings 2023 (for example Lepida 435 holders, Asmenet 233, Asmenet Calabria 213, Trentino Digitale 181, CSI Piemonte 96). Each body was read on its own site and every quote verified by an automated check. Unresolved cases are listed in GAPS.md. The stakeholders page now has a 'cost-sharing body' category and a per-country card, and the data are published at /api/cost-sharing.json."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6",
+    "hermescenter/eu-reuse-software-catalogue@844bfc31dd"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#30"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Enti di condivisione dei costi: primo passaggio su 27 Stati membri e livello UE, 304 enti",
+    "en": "Cost-sharing bodies: first pass over 27 Member States and EU level, 304 bodies"
+   },
+   "sintesi": {
+    "it": "Il primo passaggio sui 27 Stati membri e sul livello europeo ha accettato 304 enti su 597 segnalazioni. Per ogni segnalazione non accettata, GAPS.md indica ora il motivo preciso: controllo pubblico non dimostrato, attività non informatica, blocco anti-bot o rete associativa. Per trovare l'assetto proprietario, la lettura dei siti include ora le pagine delle note legali (Impressum, mentions légales, aviso legal, colofon). Si tratta di un primo passaggio, quindi i numeri possono ancora cambiare.",
+    "en": "The first pass over the 27 Member States and the EU level accepted 304 bodies out of 597 leads. For each lead not accepted, GAPS.md now gives the precise reason: public control not shown, not IT, bot wall, or association network. To find ownership, site reading now includes the legal-notice pages (Impressum, mentions légales, aviso legal, colofon). This is a first pass, so the figures may still change."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@b0bc95ae66",
+    "hermescenter/eu-reuse-software-catalogue@0bafc98f13"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#30"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-reuse-3",
+   "contesto": "eu-reuse",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicati roadmap, rapporto di dicembre 2026 e guida per contribuire con un LLM",
-    "en": "Roadmap, December 2026 report and guide to contributing with an LLM published"
+    "it": "Pubblicati roadmap, rapporto di dicembre 2026 e guida per chi contribuisce con un LLM",
+    "en": "Roadmap, December 2026 report and guide for contributing with an LLM published"
    },
    "sintesi": {
-    "it": "Il sito ha tre nuove pagine: la roadmap (lavori conclusi con date, in corso, programmati e da pianificare), il rapporto di dicembre 2026 (che cosa è stato costruito, qualità misurata, lezioni apprese, costi) e una guida per chi vuole contribuire usando un proprio modello linguistico, con tre prompt pronti all'uso e regole non negoziabili. Le pagine rimandano alle corrispondenti di Open Source First ed è disponibile un modulo per segnalare revisioni fatte con un LLM in chat senza strumenti.",
-    "en": "The site has three new pages: the roadmap (work completed with dates, in progress, scheduled and to be planned), the December 2026 report (what was built, measured quality, lessons learned, costs) and a guide for anyone who wants to contribute using their own language model, with three ready-to-use prompts and non-negotiable rules. The pages link to their Open Source First counterparts, and a form is available for submitting reviews done with a chat LLM without tools."
+    "it": "Il sito pubblica tre nuove pagine. La roadmap distingue il lavoro concluso (con le date), quello in corso, quello programmato e quello da pianificare. Il rapporto di dicembre 2026 riassume che cosa è stato costruito, la qualità misurata, le lezioni apprese e i costi. La guida al contributo spiega come usare un LLM esterno, con tre prompt pronti da incollare e regole non negoziabili. Le pagine rimandano alle sezioni corrispondenti di Open Source First, e un nuovo modulo per le segnalazioni «ai-review» è allineato al loro.",
+    "en": "The site publishes three new pages. The roadmap separates work that is done (with dates), in progress, scheduled and still to plan. The December 2026 report summarises what was built, the quality measured, lessons learned and costs. The contribution guide explains how to use a third-party LLM, with three ready-to-paste prompts and non-negotiable rules. The pages link to the matching sections of Open Source First, and a new 'ai-review' issue form is aligned with theirs."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@c667a261f4",
@@ -31,43 +81,17 @@
    ]
   },
   {
-   "id": "2026-12-21-eu-reuse-2",
-   "contesto": "eu-reuse",
-   "tipo": "dati",
-   "rilevante": true,
-   "titolo": {
-    "it": "Consorzi e società in-house informatiche: 48 enti italiani censiti, rilevazione UE in corso",
-    "en": "Cost-sharing bodies and in-house IT companies: 48 Italian bodies mapped, EU survey in progress"
-   },
-   "sintesi": {
-    "it": "Nasce una mappatura degli enti attraverso cui le amministrazioni condividono i costi dell'informatica: per l'Italia 48 enti su 100 candidati (29 enti di condivisione dei costi, 17 società in-house informatiche con un solo socio, 2 agenzie informatiche pubbliche), con i soci ricavati dal censimento MEF delle partecipazioni pubbliche 2023 (ad esempio Lepida 435 soci, Asmenet 233, Trentino Digitale 181, CSI Piemonte 96). Ogni ente è stato letto sul proprio sito con l'aiuto di un modello linguistico e ogni citazione verificata automaticamente; i casi non riusciti sono elencati in modo trasparente. La rilevazione sugli altri 26 Stati membri e sul livello UE (597 candidati in totale dopo la deduplicazione) è in corso e il dato salvato oggi è un punto intermedio; i risultati sono consultabili nella pagina degli enti e in /api/cost-sharing.json.",
-    "en": "A new mapping covers the bodies through which administrations share IT costs: for Italy, 48 bodies out of 100 candidates (29 cost-sharing bodies, 17 single-owner in-house IT companies, 2 public IT agencies), with members taken from the MEF census of public holdings 2023 (for example Lepida 435 members, Asmenet 233, Trentino Digitale 181, CSI Piemonte 96). Each body was read on its own site with the help of a language model and every quote was checked automatically; unsuccessful cases are listed transparently. The survey of the other 26 Member States and the EU level (597 candidates in total after de-duplication) is in progress and the data saved today is an interim checkpoint; results can be consulted on the stakeholders page and in /api/cost-sharing.json."
-   },
-   "commit": [
-    "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6",
-    "hermescenter/eu-reuse-software-catalogue@844bfc31dd",
-    "hermescenter/eu-reuse-software-catalogue@b0bc95ae66"
-   ],
-   "n_commit": 3,
-   "issue": [
-    "hermescenter/eu-reuse-software-catalogue#30"
-   ],
-   "link": [
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
-   ]
-  },
-  {
-   "id": "2026-12-21-eu-reuse-3",
+   "id": "2026-12-21-eu-reuse-4",
    "contesto": "eu-reuse",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Nove nuovi cataloghi in coda di raccolta e abbinamento tra cataloghi reso più robusto",
-    "en": "Nine new catalogues queued for harvesting and cross-catalogue matching made more robust"
+    "it": "Nuovi compiti per i cataloghi non ancora letti e abbinamento più robusto",
+    "en": "New tasks for catalogues not yet read and a more robust matching step"
    },
    "sintesi": {
-    "it": "Per ognuno dei 9 cataloghi individuati dalla revisione degli URL e non ancora letti è stato aperto un compito di raccolta. Il processo che abbina lo stesso software tra cataloghi ora tollera risposte anomale delle piattaforme di sviluppo e singoli server non raggiungibili: tra il 16 e il 21 dicembre si era interrotto e riavviato più volte senza che ce ne accorgessimo.",
-    "en": "A harvesting task was opened for each of the 9 catalogues identified by the URL review and not yet read. The process that matches the same software across catalogues now tolerates anomalous answers from development platforms and single unreachable servers: between 16 and 21 December it had stopped and restarted several times without being noticed."
+    "it": "La coda di lavoro ha ora un compito di raccolta (9 in tutto) per ogni catalogo emerso dalla revisione degli URL e non ancora letto da nessun raccoglitore. La fase che decide se due voci sono lo stesso software non si ferma più per risposte non JSON delle forge o per un singolo host non raggiungibile. Tra il 16 e il 21/12 si era bloccata e riavviata più volte senza che nessuno se ne accorgesse.",
+    "en": "The work queue now has one harvesting task (9 in total) for each catalogue found by the URL review that no harvester reads yet. The step that decides whether two records are the same software no longer stops on non-JSON answers from forges or on a single unreachable host. Between 16 and 21/12 it had crashed and restarted several times without anyone noticing."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@5f57c49102"
@@ -77,9 +101,7 @@
     "hermescenter/eu-reuse-software-catalogue#24",
     "hermescenter/eu-reuse-software-catalogue#26"
    ],
-   "link": [
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
-   ]
+   "link": []
   }
  ],
  "kpi": {
