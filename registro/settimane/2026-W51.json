@@ -1,0 +1,30 @@
+{
+ "settimana": "2026-W51",
+ "dal": "2026-12-14",
+ "al": "2026-12-20",
+ "fonte": "2ce2f6192d2c90a0",
+ "titolo": {
+  "it": "Il catalogo diventa autonomo su eureuse.eu e sale a 42.958 software",
+  "en": "The catalogue becomes independent at eureuse.eu and grows to 42,958 software"
+ },
+ "sintesi": {
+  "it": "Il catalogo del software pubblico riusabile è uscito dalla ricerca Open Source First. Ora ha un repository proprio, il dominio eureuse.eu, una home nelle 24 lingue ufficiali dell'UE, strumenti per partecipare e un'istantanea settimanale dei dati. I record software sono passati da 34.820 a 42.958 (+8.138), con 40 cataloghi e 1.017 enti invariati. Il grosso dell'aumento viene dalla revisione automatica degli URL e dalla raccolta dei repository di organizzazioni pubbliche su GitHub e gitlab.com. Un modello linguistico ha classificato 17.447 voci prive di categoria e la nuova pagina /en/reuse/ riunisce le prove di riuso.",
+  "en": "The catalogue of reusable public software has moved out of the Open Source First research. It now has its own repository, the eureuse.eu domain, a home page in the 24 official EU languages, tools for taking part and a weekly data snapshot. Software records rose from 34,820 to 42,958 (+8,138), while the 40 catalogues and 1,017 organisations stayed the same. Most of the increase comes from the automated URL review and from collecting the repositories of public organisations on GitHub and gitlab.com. A language model classified 17,447 entries that had no category, and the new /en/reuse/ page brings the evidence of reuse together."
+ },
+ "punti": [
+  {
+   "contesto": "eu-reuse",
+   "testo": {
+    "it": "Il catalogo ha ora un repository, un sito e un dominio propri (eureuse.eu), con la home nelle 24 lingue dell'UE, la pagina «Join», un gruppo Telegram, il registro attività e un'istantanea settimanale dei dati. La revisione automatica degli URL ha aggiunto 1.483 software che non comparivano in nessun catalogo. La raccolta dei repository di organizzazioni pubbliche su GitHub e gitlab.com ha aggiunto 6.197 record, più altri 390 da 9 organizzazioni riconosciute come pubbliche con un controllo successivo. In tutto i record sono passati da 34.820 a 42.958. Un modello linguistico ha classificato 17.447 delle 32.320 voci senza categoria. Su un campione di 400 voci, un secondo modello concorda nel 78,5% dei casi sul tipo e nel 71,8% sulle categorie.",
+    "en": "The catalogue now has its own repository, website and domain (eureuse.eu), with the home page in the 24 EU languages, a «Join» page, a Telegram group, the activity log and a weekly data snapshot. The automated URL review added 1,483 software that did not appear in any catalogue. Collecting the repositories of public organisations on GitHub and gitlab.com added 6,197 records, plus 390 more from 9 organisations recognised as public in a later check. In total, records rose from 34,820 to 42,958. A language model classified 17,447 of the 32,320 entries without a category. On a sample of 400 entries, a second model agrees in 78.5% of cases on the type and in 71.8% on the categories."
+   },
+   "voci": [
+    "2026-12-14-eu-reuse-1",
+    "2026-12-15-eu-reuse-1",
+    "2026-12-16-eu-reuse-1",
+    "2026-12-16-eu-reuse-2"
+   ]
+  }
+ ],
+ "n_voci": 17
+}
