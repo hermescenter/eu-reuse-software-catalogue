@@ -1,15 +1,15 @@
 # EU OSS Catalogue: coverage and gaps
 
-Generated 2026-12-14 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-coverage`) from our harvest of 51 catalogues/forges and the EU OSS Catalogue (1,286 listings, harvest of 2026-12-13). Machine-readable: [`coverage.json`](coverage.json). How the catalogue works: [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md); its sources: [`federation.json`](federation.json).
+Generated 2026-12-16 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-coverage`) from our harvest of 55 catalogues/forges and the EU OSS Catalogue (1,286 listings, harvest of 2026-12-13). Machine-readable: [`coverage.json`](coverage.json). How the catalogue works: [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md); its sources: [`federation.json`](federation.json).
 
 "Not listed" is a research gap, not proof of absence. Shares are on *software records* (one per upstream repository), not on catalogue entries.
 
 ## Headline
 
-- 1,286 EU OSS listings resolve to 1,286 software records; 1,134 of them are also in another catalogue we read.
-- Of our 34,820 software records, 3.7 % are in the EU OSS Catalogue (most of ours are plain forge repositories).
+- 1,286 EU OSS listings resolve to 1,286 software records; 1,141 of them are also in another catalogue we read.
+- Of our 42,958 software records, 3.0 % are in the EU OSS Catalogue (most of ours are plain forge repositories).
 - **1,713** active software records listed in a curated catalogue (SILL, Comptoir du Libre, Developers Italia, OpenCatalogi, offentligkod, OS2, DPG; not the repository-level code.gouv.fr dump and NL OSS register) are **not** in the EU OSS Catalogue; 62 of them already have a publiccode.yml-based listing.
-- 8 of the 51 catalogues/forges we read are federated (wholly or a selection), 12 more are reached indirectly; the EU OSS Catalogue has 13 providers, 8 of which match a catalogue we harvest.
+- 8 of the 55 catalogues/forges we read are federated (wholly or a selection), 14 more are reached indirectly; the EU OSS Catalogue has 13 providers, 8 of which match a catalogue we harvest.
 - 272 EU OSS entries (21.2 %) do not show 'publiccode.yml is valid': per the module's code such entries are no longer updated.
 
 ## Per catalogue
@@ -17,9 +17,11 @@ Generated 2026-12-14 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-cov
 | Catalogue | Country | Kind | Federation | Software | In EU OSS | Share | Active software share |
 |---|---|---|---|---:|---:|---:|---:|
 | `fr-code-gouv` code.gouv.fr - public-sector source code repositories | FR | aggregator | federated (selection only) (Awesome CodeGouvFr) | 17,847 | 14 | 0.1 % | 0.7 % |
+| `url-review-orgs` url-review-orgs | AT |  | indirect (entries reach it through other providers) | 9,160 | 179 | 2.0 % | 2.3 % |
 | `de-opencode` openCode (Open CoDE) | DE | forge | federated (whole source) (Open Code) | 3,542 | 463 | 13.1 % | 13.9 % |
 | `nl-oss-register` Open Source Register (developer.overheid.nl) | NL | registry | federated (whole source) (Developer Overheid) | 3,235 | 7 | 0.2 % | 0.3 % |
 | `code-europa-eu` code.europa.eu | EU | forge | federated (whole source) (Code Europa EU) | 2,305 | 24 | 1.0 % | 1.2 % |
+| `url-review` url-review | IE |  | indirect (entries reach it through other providers) | 2,060 | 103 | 5.0 % | 4.7 % |
 | `nl-opencatalogi` OpenCatalogi | NL | aggregator | indirect (entries reach it through other providers) | 1,511 | 180 | 11.9 % | 20.0 % |
 | `fr-comptoir` Comptoir du Libre | FR | catalogue | indirect (entries reach it through other providers) | 811 | 23 | 2.8 % | 3.2 % |
 | `fr-sill` SILL - Socle interministériel de logiciels libres | FR | catalogue | indirect (entries reach it through other providers) | 669 | 22 | 3.3 % | 3.4 % |
@@ -48,6 +50,7 @@ Generated 2026-12-14 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-cov
 | `uk-gchq` gchq on GitHub | GB | forge-org | not federated | 72 | 0 | 0.0 % | 0.0 % |
 | `nl-open-webconcept` OpenWebconcept on GitHub | NL | forge-org | not federated | 60 | 0 | 0.0 % | 0.0 % |
 | `ch-swiss` swiss on GitHub | CH | forge-org | not federated | 59 | 0 | 0.0 % | 0.0 % |
+| `fr-bordeaux-metropole-gitlab` fr-bordeaux-metropole-gitlab | FR |  | not federated | 56 | 0 | 0.0 % | 0.0 % |
 | `nl-design-system` nl-design-system on GitHub | NL | forge-org | not federated | 50 | 0 | 0.0 % | 0.0 % |
 | `dk-digst-github` digst on GitHub | DK | forge-org | not federated | 46 | 0 | 0.0 % | 0.0 % |
 | `es-ctt-github` ctt-gob-es on GitHub | ES | forge-org | not federated | 46 | 0 | 0.0 % | 0.0 % |
@@ -55,6 +58,7 @@ Generated 2026-12-14 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-cov
 | `fr-lasuite` suitenumerique on GitHub | FR | forge-org | not federated | 44 | 0 | 0.0 % | 0.0 % |
 | `be-belgif` belgif on GitHub | BE | forge-org | not federated | 41 | 0 | 0.0 % | 0.0 % |
 | `dk-os2` OS2 product portfolio (OS2 IT-løsninger) | DK | catalogue | not federated | 36 | 0 | 0.0 % | 0.0 % |
+| `fr-openmairie-gitlab` fr-openmairie-gitlab | FR |  | not federated | 32 | 0 | 0.0 % | 0.0 % |
 | `cy-gov-cy` gov-cy on GitHub | CY | forge-org | federated (whole source) (Dept. of IT Services) | 31 | 1 | 3.2 % | 10.0 % |
 | `cz-code-gov-cz` Portál otevřeného kódu (code.gov.cz) | CZ | forge | not federated | 29 | 0 | 0.0 % | 0.0 % |
 | `sk-slovak-egov` slovak-egov on GitHub | SK | forge-org | not federated | 28 | 0 | 0.0 % | 0.0 % |
@@ -76,28 +80,35 @@ Software records by the country of their publisher/catalogue. *Curated* = listed
 
 | Country | Software | In EU OSS | Share | Curated software | Curated share | Our catalogues | EU OSS providers |
 |---|---:|---:|---:|---:|---:|---:|---|
-| FR | 19,067 | 32 | 0.2 % | 1,088 | 2.3 % | 5 | Awesome CodeGouvFr |
-| NL | 4,461 | 8 | 0.2 % | 1,275 | 0.2 % | 5 | Developer Overheid |
-| DE | 3,879 | 572 | 14.7 % | 0 | – % | 2 | Open Code |
-| EU | 2,335 | 54 | 2.3 % | 1 | 100.0 % | 1 | Code Europa EU |
-| IT | 1,107 | 588 | 53.1 % | 660 | 88.8 % | 6 | Developers Italia |
-| BE | 779 | 9 | 1.2 % | 0 | – % | 3 | City of Ghent, Open Code Belgium |
-| EE | 653 | 0 | 0.0 % | 0 | – % | 2 | **none** |
-| GR | 651 | 0 | 0.0 % | 0 | – % | 5 | **none** |
-| SE | 641 | 29 | 4.5 % | 166 | 17.5 % | 3 | Offentligkod.se |
-| PT | 264 | 1 | 0.4 % | 0 | – % | 5 | ARTE |
-| BG | 200 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| FI | 118 | 1 | 0.8 % | 1 | 100.0 % | 1 | Avoinkoodi.fi |
-| HR | 87 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| DK | 82 | 0 | 0.0 % | 36 | 0.0 % | 2 | **none** |
+| FR | 19,971 | 32 | 0.2 % | 1,090 | 2.3 % | 7 | Awesome CodeGouvFr |
+| NL | 4,803 | 8 | 0.2 % | 1,202 | 0.2 % | 5 | Developer Overheid |
+| DE | 4,205 | 572 | 13.6 % | 9 | 0.0 % | 2 | Open Code |
+| EU | 3,072 | 69 | 2.2 % | 29 | 55.2 % | 1 | Code Europa EU |
+| FI | 1,931 | 1 | 0.1 % | 1 | 100.0 % | 1 | Avoinkoodi.fi |
+| IT | 1,592 | 588 | 36.9 % | 722 | 81.2 % | 6 | Developers Italia |
+| SE | 1,077 | 29 | 2.7 % | 166 | 17.5 % | 3 | Offentligkod.se |
+| BE | 1,001 | 9 | 0.9 % | 0 | – % | 3 | City of Ghent, Open Code Belgium |
+| DK | 979 | 0 | 0.0 % | 36 | 0.0 % | 2 | **none** |
+| AT | 877 | 1 | 0.1 % | 0 | – % | 1 | **none** |
+| EE | 761 | 1 | 0.1 % | 1 | 100.0 % | 2 | **none** |
+| GR | 657 | 0 | 0.0 % | 0 | – % | 5 | **none** |
+| LU | 411 | 1 | 0.2 % | 1 | 100.0 % | 0 | **none** |
+| PT | 272 | 1 | 0.4 % | 0 | – % | 5 | ARTE |
+| ES | 221 | 1 | 0.5 % | 1 | 100.0 % | 1 | **none** |
+| BG | 215 | 0 | 0.0 % | 0 | – % | 1 | **none** |
+| CZ | 214 | 0 | 0.0 % | 0 | – % | 1 | **none** |
+| CY | 187 | 1 | 0.5 % | 0 | – % | 1 | Dept. of IT Services |
+| IE | 162 | 2 | 1.2 % | 0 | – % | 1 | OGCIO Building Blocks |
+| LT | 132 | 1 | 0.8 % | 0 | – % | 0 | **none** |
+| HR | 124 | 0 | 0.0 % | 0 | – % | 1 | **none** |
 | GB | 72 | 0 | 0.0 % | 0 | – % | 1 | **none** |
 | CH | 59 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| ES | 46 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| CY | 31 | 1 | 3.2 % | 0 | – % | 1 | Dept. of IT Services |
-| CZ | 29 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| SK | 28 | 0 | 0.0 % | 0 | – % | 1 | **none** |
+| SK | 50 | 0 | 0.0 % | 0 | – % | 1 | **none** |
+| HU | 30 | 1 | 3.3 % | 0 | – % | 0 | **none** |
+| PL | 30 | 0 | 0.0 % | 0 | – % | 1 | **none** |
+| LV | 22 | 0 | 0.0 % | 0 | – % | 0 | **none** |
+| RO | 14 | 0 | 0.0 % | 0 | – % | 0 | **none** |
 | MT | 8 | 0 | 0.0 % | 0 | – % | 1 | **none** |
-| IE | 2 | 2 | 100.0 % | 0 | – % | 0 | OGCIO Building Blocks |
 
 ## Status of every software record
 
@@ -105,18 +116,18 @@ Per record in [`software-status.jsonl`](software-status.jsonl) (one line per sof
 
 | Status | All records | Active records in a curated catalogue |
 |---|---:|---:|
-| covered | 1,273 | 406 |
-| indirect | 13 | 11 |
-| missing | 33,534 | 1,713 |
+| covered | 1,266 | 406 |
+| indirect | 20 | 11 |
+| missing | 41,672 | 1,713 |
 
 Why records are missing (first blocker):
 
 | Reason | All records | Active, curated |
 |---|---:|---:|
 | not in the provider's selection (only part of the source is federated) | 17,941 | 144 |
-| not federated (no provider lists it) | 6,813 | 1,419 |
-| no publiccode.yml on the default branch (inferred: the forge scan takes only repositories with one) | 5,466 | 0 |
-| no publiccode.yml in the repository (checked, or the provider passes only entries with one) | 3,033 | 97 |
+| not federated (no provider lists it) | 14,894 | 1,419 |
+| no publiccode.yml on the default branch (inferred: the forge scan takes only repositories with one) | 5,508 | 0 |
+| no publiccode.yml in the repository (checked, or the provider passes only entries with one) | 3,048 | 97 |
 | publiccode.yml present but not in the catalogue (invalid file or sync failure) | 143 | 40 |
 | unsupported forge (no hosting-platform plugin: Forgejo/Gitea/other) | 104 | 0 |
 | repository gone or private | 22 | 5 |
@@ -125,7 +136,7 @@ Why records are missing (first blocker):
 
 ## Catalogues not federated
 
-`nl-opencatalogi` (1,511 sw, 11.9 % reached through other providers), `fr-comptoir` (811 sw, 2.8 % reached through other providers), `fr-sill` (669 sw, 3.3 % reached through other providers), `ee-koodivaramu` (561 sw, 0.0 % reached through other providers), `it-italia-github` (442 sw, 4.5 % reached through other providers), `be-imio` (394 sw, 0.3 % reached through other providers), `fr-adullact-forge` (390 sw, 0.0 % reached through other providers), `se-helsingborg` (382 sw, 0.0 % reached through other providers), `be-vlaanderen` (336 sw, 0.0 % reached through other providers), `dpga` (259 sw, 3.5 % reached through other providers), `nl-code-overheid` (248 sw, 0.4 % reached through other providers), `de-muenchen-opensource` (228 sw, 0.0 % reached through other providers), `gr-eellak` (216 sw, 0.0 % reached through other providers), `gr-grnet` (208 sw, 0.0 % reached through other providers), `bg-egov` (200 sw, 0.0 % reached through other providers), `gr-grnet-gitlab` (139 sw, 0.0 % reached through other providers), `pt-fccn` (125 sw, 0.0 % reached through other providers), `fi-dvv` (117 sw, 0.0 % reached through other providers), `se-digg` (95 sw, 2.1 % reached through other providers), `ee-egov` (92 sw, 0.0 % reached through other providers), `gr-ellak-ma` (87 sw, 0.0 % reached through other providers), `hr-codeforcroatia` (87 sw, 0.0 % reached through other providers), `uk-gchq` (72 sw, 0.0 % reached through other providers), `nl-open-webconcept` (60 sw, 0.0 % reached through other providers), `ch-swiss` (59 sw, 0.0 % reached through other providers), `nl-design-system` (50 sw, 0.0 % reached through other providers), `dk-digst-github` (46 sw, 0.0 % reached through other providers), `es-ctt-github` (46 sw, 0.0 % reached through other providers), `it-bz-fuss-gitlab` (46 sw, 2.2 % reached through other providers), `fr-lasuite` (44 sw, 0.0 % reached through other providers), `be-belgif` (41 sw, 0.0 % reached through other providers), `dk-os2` (36 sw, 0.0 % reached through other providers), `cz-code-gov-cz` (29 sw, 0.0 % reached through other providers), `sk-slovak-egov` (28 sw, 0.0 % reached through other providers), `it-puglia-oros-git` (23 sw, 47.8 % reached through other providers), `pt-dgt` (23 sw, 0.0 % reached through other providers), `it-italia-software` (13 sw, 76.9 % reached through other providers), `pt-azores` (12 sw, 0.0 % reached through other providers), `pt-tml` (10 sw, 0.0 % reached through other providers), `mt-govmt-mita` (8 sw, 0.0 % reached through other providers), `it-umbria-rcb` (4 sw, 100.0 % reached through other providers), `pl-mc-github` (3 sw, 0.0 % reached through other providers), `gr-govgr` (1 sw, 0.0 % reached through other providers).
+`url-review-orgs` (9,160 sw, 2.0 % reached through other providers), `url-review` (2,060 sw, 5.0 % reached through other providers), `nl-opencatalogi` (1,511 sw, 11.9 % reached through other providers), `fr-comptoir` (811 sw, 2.8 % reached through other providers), `fr-sill` (669 sw, 3.3 % reached through other providers), `ee-koodivaramu` (561 sw, 0.0 % reached through other providers), `it-italia-github` (442 sw, 4.5 % reached through other providers), `be-imio` (394 sw, 0.3 % reached through other providers), `fr-adullact-forge` (390 sw, 0.0 % reached through other providers), `se-helsingborg` (382 sw, 0.0 % reached through other providers), `be-vlaanderen` (336 sw, 0.0 % reached through other providers), `dpga` (259 sw, 3.5 % reached through other providers), `nl-code-overheid` (248 sw, 0.4 % reached through other providers), `de-muenchen-opensource` (228 sw, 0.0 % reached through other providers), `gr-eellak` (216 sw, 0.0 % reached through other providers), `gr-grnet` (208 sw, 0.0 % reached through other providers), `bg-egov` (200 sw, 0.0 % reached through other providers), `gr-grnet-gitlab` (139 sw, 0.0 % reached through other providers), `pt-fccn` (125 sw, 0.0 % reached through other providers), `fi-dvv` (117 sw, 0.0 % reached through other providers), `se-digg` (95 sw, 2.1 % reached through other providers), `ee-egov` (92 sw, 0.0 % reached through other providers), `gr-ellak-ma` (87 sw, 0.0 % reached through other providers), `hr-codeforcroatia` (87 sw, 0.0 % reached through other providers), `uk-gchq` (72 sw, 0.0 % reached through other providers), `nl-open-webconcept` (60 sw, 0.0 % reached through other providers), `ch-swiss` (59 sw, 0.0 % reached through other providers), `fr-bordeaux-metropole-gitlab` (56 sw, 0.0 % reached through other providers), `nl-design-system` (50 sw, 0.0 % reached through other providers), `dk-digst-github` (46 sw, 0.0 % reached through other providers), `es-ctt-github` (46 sw, 0.0 % reached through other providers), `it-bz-fuss-gitlab` (46 sw, 2.2 % reached through other providers), `fr-lasuite` (44 sw, 0.0 % reached through other providers), `be-belgif` (41 sw, 0.0 % reached through other providers), `dk-os2` (36 sw, 0.0 % reached through other providers), `fr-openmairie-gitlab` (32 sw, 0.0 % reached through other providers), `cz-code-gov-cz` (29 sw, 0.0 % reached through other providers), `sk-slovak-egov` (28 sw, 0.0 % reached through other providers), `it-puglia-oros-git` (23 sw, 47.8 % reached through other providers), `pt-dgt` (23 sw, 0.0 % reached through other providers), `it-italia-software` (13 sw, 76.9 % reached through other providers), `pt-azores` (12 sw, 0.0 % reached through other providers), `pt-tml` (10 sw, 0.0 % reached through other providers), `mt-govmt-mita` (8 sw, 0.0 % reached through other providers), `it-umbria-rcb` (4 sw, 100.0 % reached through other providers), `pl-mc-github` (3 sw, 0.0 % reached through other providers), `gr-govgr` (1 sw, 0.0 % reached through other providers).
 
 Indirect = not a provider, but some of its entries reach the EU catalogue because the same repository is also in a provider (mostly Developers Italia, which aggregates Italian forges, or openCoDE).
 
@@ -180,15 +191,15 @@ active software listed in at least one curated catalogue (kind catalogue/registr
 | Open Notificaties | https://github.com/open-zaak/open-notificaties | nl-opencatalogi | GitHub |
 | Open Zaak | https://github.com/open-zaak/open-zaak | nl-opencatalogi | GitHub |
 | Open Zaakbrug | https://github.com/sudwest-fryslan/openzaakbrug | nl-opencatalogi | GitHub |
+| RM_DCIM | https://github.com/regione-marche/dcimrm | it-developers-italia | GitHub |
+| Temporeale Backend | https://github.com/regione-marche/temporeale-backend | it-developers-italia | GitHub |
+| Temporeale Frontend | https://github.com/regione-marche/temporeale-frontend | it-developers-italia | GitHub |
 | Utilità per Ambiente e Territorio (inactive in the source catalogue) | https://oros-git.regione.puglia.it/regione-puglia/aet/dipendenze | it-developers-italia | other host |
 | WebformulierenVerwerker | https://github.com/sudwest-fryslan/webformulierenverwerker | nl-opencatalogi | GitHub |
+| redmine password packer | https://github.com/regione-marche/redmine-password-packer | it-developers-italia | GitHub |
 | ANNCSU-PostgreSQL-PDND-sync | https://github.com/comunemontelupofiorentino/anncsu-postgresql-pdnd-sync | it-developers-italia | GitHub |
 | EMMA | https://github.com/5tsrl/emma-backend | it-developers-italia | GitHub |
 | GTE-Abruzzo | https://github.com/provincia-di-pescara/gte-abruzzo | it-developers-italia | GitHub |
-| Geleiding | https://github.com/geleiding/.github | nl-opencatalogi | GitHub |
-| IRIS | https://bitbucket.org/comune_venezia/iris | it-developers-italia | Bitbucket |
-| Objects API | https://github.com/maykinmedia/open-object | nl-opencatalogi | GitHub |
-| Objecttypes API | https://github.com/maykinmedia/objecttypes-api | nl-opencatalogi | GitHub |
 
 ### Listed in the most curated catalogues
 
@@ -208,6 +219,7 @@ active software listed in at least one curated catalogue (kind catalogue/registr
 | SonarQube | https://github.com/sonarsource/sonarqube | fr-comptoir, fr-sill, se-offentligkod | no | FR, SE |
 | joomla! | https://github.com/joomla/joomla-cms | dpga, fr-comptoir, fr-sill | no | FR |
 | podman | https://github.com/podman-container-tools/podman | fr-comptoir, fr-sill, se-offentligkod | no | FR, SE |
+| SDK Géoportail | https://github.com/ignf/geoportal-sdk | fr-comptoir, fr-sill | no | FR |
 | madis | https://gitlab.adullact.net/soluris/madis | fr-comptoir, fr-sill | no | FR |
 | pr_prodige | https://gitlab.adullact.net/prodige/pr_prodige | fr-comptoir, fr-sill | no | FR |
 | Agent OCS | https://github.com/ocsinventory-ng/windowsagent | fr-comptoir, fr-sill | no | FR |
@@ -222,7 +234,6 @@ active software listed in at least one curated catalogue (kind catalogue/registr
 | Mes Adresses | https://github.com/baseadressenationale/mes-adresses | fr-comptoir, fr-sill | no | FR |
 | OCS Inventory | https://github.com/ocsinventory-ng/ocsinventory-server | fr-comptoir, fr-sill | no | FR |
 | OCaml | https://github.com/ocaml/ocaml | fr-comptoir, fr-sill | no | FR |
-| SDK Géoportail | https://github.com/ignf/geoportal-sdk | fr-comptoir, fr-sill | no | FR |
 | geOrchestra | https://github.com/georchestra/georchestra | fr-comptoir, fr-sill | no | FR |
 | GISA Campania | https://github.com/regione-campania/gisa | it-developers-italia, nl-opencatalogi | yes | IT |
 | Gateway Federa SPID | https://github.com/comunedirimini/gatewayfederaspid | it-developers-italia, nl-opencatalogi | yes | IT |
@@ -235,7 +246,7 @@ active software listed in at least one curated catalogue (kind catalogue/registr
 | AgentJ | https://github.com/probesys/agentj | fr-comptoir, fr-sill | no | FR |
 | AlmaLinux |  | fr-comptoir, fr-sill | no | FR |
 
-Missing curated software by country: FR 920, NL 384, ? 206, SE 132, IT 44, DK 34.
+Missing curated software by country: FR 921, NL 373, ? 206, SE 132, IT 47, DK 34, EU 8, DE 7.
 
 ## Stale entries
 
@@ -243,7 +254,7 @@ Missing curated software by country: FR 920, NL 384, ? 206, SE 132, IT 44, DK 34
 - Repository gone or private (our repo-health check, 2026-12-13): **0**; archived on the forge but listed: **7**.
 - Development status 'obsolete': 10. Still listed although inactive in Developers Italia: 22.
 - Typed differences with other listings of the same software (stale/error): version/stale 87, status/stale 6.
-- Age of the latest release shown: < 1 year 503, > 5 years 201, 1-3 years 286, 3-5 years 212, no release date 84.
+- Age of the latest release shown: < 1 year 503, > 5 years 202, 1-3 years 285, 3-5 years 212, no release date 84.
 
 ## Metadata loss
 

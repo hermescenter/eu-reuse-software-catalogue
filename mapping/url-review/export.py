@@ -78,7 +78,7 @@ def main():
     dump(os.path.join(D, "url-review-software.jsonl"), software)
     dump(os.path.join(D, "url-review-catalogues.jsonl"), sorted(catalogues, key=lambda x: (x["country"], x["url"])))
     date = max((r["reviewed"] for r in rows), default="")
-    for old in glob.glob(os.path.join(SW, "listings-url-review-*.jsonl")): os.remove(old)
+    for old in glob.glob(os.path.join(SW, "listings-url-review-2*.jsonl")): os.remove(old)
     if listings: dump(os.path.join(SW, f"listings-url-review-{date}.jsonl"), sorted(listings, key=lambda x: x["listing_id"]))
     summ = {"date": date, **dict(st), "distinct_repos": len({s["repo_key"] for s in software if s["repo_key"]}),
             "catalogue_candidates": len(catalogues), "software_by_country": dict(by_cc.most_common()), "page_types": dict(by_type.most_common()),

@@ -147,19 +147,18 @@ Listings appearing twice in the same catalogue for one software (catalogue dupli
 
 | Software → software relation (status) | Count |
 |---|---:|
-| fork (confirmed) | 2,409 |
+| fork (confirmed) | 2,909 |
 | variant (confirmed) | 86 |
 | depends-on (confirmed) | 771 |
 | component-of (confirmed) | 101 |
 | deployment (confirmed) | 126 |
 | distribution (confirmed) | 12 |
 | successor-of (confirmed) | 1 |
-| same (confirmed) | 286 |
-| mirror (confirmed) | 533 |
-| mirror (candidate) | 6 |
-| same-name-different-software (confirmed) | 159 |
-| same (candidate) | 2,865 |
-| same-name-different-software (candidate) | 86 |
+| same (confirmed) | 1,325 |
+| mirror (confirmed) | 732 |
+| same-name-different-software (confirmed) | 913 |
+| same (candidate) | 461 |
+| same-name-different-software (candidate) | 4 |
 
 Listing → software: same 49,104, mirror 59.
 

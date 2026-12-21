@@ -44,35 +44,35 @@ These are compared against a TCO estimate, which covers customisation, maintenan
 - the **share of entries** that carry it, per catalogue, measured on our harvest of 2026-12-13.
 
 <!-- coverage:start -->
-*Generated 2026-12-13 by `premarket.py`. Columns 2-4: ● present, ◐ partial, ○ missing in the standard. Numbers: % of entries that carry the capability (– = no field in that catalogue/our listing model). 'DI pc' = Developers Italia records measured on their full publiccode.yml.*
+*Generated 2026-12-16 by `premarket.py`. Columns 2-4: ● present, ◐ partial, ○ missing in the standard. Numbers: % of entries that carry the capability (– = no field in that catalogue/our listing model). 'DI pc' = Developers Italia records measured on their full publiccode.yml.*
 
 | Capability | publiccode.yml | ADMS-AP | EU OSS | DI pc | `eu-oss-catalogue` | `it-developers-italia` | `fr-sill` | `fr-comptoir` | `nl-opencatalogi` | `se-offentligkod` | `dpga` | `dk-os2` | `nl-oss-register` | `de-opencode` | `code-europa-eu` | `fr-code-gouv` | all |
 |---|:-:|:-:|:-:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Function and features (what it does) | ● | ◐ | ● | 96 | 93 | 96 | 92 | 96 | 4 | 91 | 100 | 100 | 1 | 7 | 4 | 0 | 14 |
-| Licence (OSI/SPDX) and its obligations | ● | ◐ | ● | 99 | 99 | 98 | 100 | 100 | 16 | 0 | 100 | 0 | 0 | 0 | 0 | 32 | 31 |
-| Owner / publishing administration (titolarità) | ● | ● | ◐ | 91 | 53 | 100 | 0 | 0 | 98 | 0 | 100 | 100 | 100 | 100 | 100 | 100 | 94 |
-| Other administrations using it | ◐ | ○ | ◐ | 52 | 44 | 52 | 90 | 0 | 7 | 100 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| Maintainer and maintenance model | ● | ◐ | ● | 99 | 98 | 100 | 0 | 0 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
-| Support, installation and training providers | ◐ | ○ | ◐ | 31 | 27 | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| Project vitality (activity, releases, contributors, longevity) | ○ | ◐ | ● | – | 100 | 100 | 100 | 100 | 100 | 0 | 0 | 0 | 100 | 100 | 100 | 100 | 99 |
-| Maturity, version and release date | ● | ● | ● | 97 | 99 | 98 | 100 | 0 | 26 | 0 | 100 | 0 | 0 | 0 | 0 | 0 | 11 |
+| Licence (OSI/SPDX) and its obligations | ● | ◐ | ● | 99 | 99 | 98 | 100 | 100 | 16 | 0 | 100 | 0 | 0 | 0 | 0 | 32 | 37 |
+| Owner / publishing administration (titolarità) | ● | ● | ◐ | 91 | 53 | 100 | 0 | 0 | 98 | 0 | 100 | 100 | 100 | 100 | 100 | 100 | 95 |
+| Other administrations using it | ◐ | ○ | ◐ | 52 | 44 | 52 | 90 | 0 | 7 | 100 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Maintainer and maintenance model | ● | ◐ | ● | 99 | 98 | 100 | 0 | 0 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Support, installation and training providers | ◐ | ○ | ◐ | 31 | 27 | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Project vitality (activity, releases, contributors, longevity) | ○ | ◐ | ● | – | 100 | 100 | 100 | 100 | 100 | 0 | 0 | 0 | 100 | 100 | 100 | 100 | 94 |
+| Maturity, version and release date | ● | ● | ● | 97 | 99 | 98 | 100 | 0 | 26 | 0 | 100 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Interoperability standards supported | ◐ | ◐ | ○ | 23 | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Open data formats and open interfaces/APIs | ◐ | ◐ | ○ | 18 | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Data portability and exit (migration away) | ○ | ○ | ○ | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Security posture | ◐ | ○ | ○ | 38 | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Personal-data protection (GDPR) | ◐ | ○ | ○ | 36 | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Accessibility | ◐ | ○ | ○ | 21 | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| Deployment and hosting options (on-premise, cloud, SaaS) | ◐ | ◐ | ◐ | 99 | 99 | 98 | 69 | 0 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
+| Deployment and hosting options (on-premise, cloud, SaaS) | ◐ | ◐ | ◐ | 99 | 99 | 98 | 69 | 0 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 |
 | Mandatory dependencies (open, proprietary, hardware) | ● | ◐ | ○ | 43 | 0 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Total cost of ownership elements | ○ | ○ | ○ | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| Technology stack and required skills | ○ | ○ | ○ | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 22 |
-| Languages available (UI and documentation) | ● | ● | ● | 96 | 98 | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |
-| User, admin and API documentation | ● | ● | ◐ | 39 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Technology stack and required skills | ○ | ○ | ○ | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 32 |
+| Languages available (UI and documentation) | ● | ● | ● | 96 | 98 | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |
+| User, admin and API documentation | ● | ● | ◐ | 39 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Integration with national platforms and regulations | ◐ | ○ | ○ | 27 | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | Source code publicly available and reachable | ● | ● | ● | 99 | 100 | 100 | 84 | 100 | 100 | 34 | 100 | 31 | 100 | 100 | 100 | 100 | 99 |
 | Stable identifier and provenance of the record | ◐ | ● | ◐ | – | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 
-Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 37,520. Developers Italia publiccode.yml records: 647.
+Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 49,163. Developers Italia publiccode.yml records: 647.
 Additional Developers Italia key-level figures: dependencies_proprietary 9 %, it_section 86 %, multilingual_description 8 %, owner_identifier 82 %, supports_key 1 %.
 <!-- coverage:end -->
 
