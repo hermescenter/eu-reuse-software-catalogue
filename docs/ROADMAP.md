@@ -1,6 +1,6 @@
 # Roadmap
 
-*Updated 21 December 2026. Dates are 2026, day/month. Every line points to a GitHub issue, and the issue is the source of truth. This page is published at <https://eureuse.eu/en/roadmap/>.*
+*Updated 21 December 2026 (evening). Dates are 2026, day/month. Every line points to a GitHub issue, and the issue is the source of truth. This page is published at <https://eureuse.eu/en/roadmap/>.*
 
 **Goal.** One open, multilingual, machine-readable index of the software that European public administrations publish and reuse. It covers every catalogue and public forge, the same software matched across them, who publishes and who reuses it, and how ready each source is to federate. The data is replicable and well documented, so that it can show how the European portal (the EU OSS Catalogue of Interoperable Europe) should integrate every source. We also aim to be faster and more complete than the portal ourselves.
 
@@ -13,7 +13,8 @@
 | Software records | **42,958** (from 49,163 listings) |
 | Catalogues and forges harvested | **54**, plus 115 public-sector forge organisations found by the automated URL review |
 | EU Member States covered | **27 of 27** |
-| Public bodies, in-house companies and associations | **1,870** |
+| Public bodies, in-house companies and associations | **1,900** |
+| In-house IT companies and cost-sharing bodies for IT (consortia, shared companies, joint procurement) | **318** in 26 Member States and EU level |
 | Jurisdictions with rules before procurement | **28** |
 | Reuse links with evidence (who reuses what) | **417** |
 | Catalogues audited for machine reuse | **56** (median score 50/100) |
@@ -41,6 +42,13 @@
 - **15–16/12 — Functional categories (#25).**
   - Every record has a *kind*; 17,447+ records have categories, assigned by an LLM on the shared taxonomy and checked in code.
   - A second model agrees on 72% of the categories.
+- **21/12 — Adjudication of candidate matches (#24).** All 4,351 pairs decided without human review.
+  - 1,520 by shared commits and 115 by the forge's fork parent; 2,716 by an LLM judgement with a reason.
+  - Result: 1,325 same software, 903 fork, 732 mirror, 928 different software, 463 unclear (kept as candidates).
+- **21/12 — In-house IT companies and cost-sharing bodies (#30).** 318 bodies from 597 leads.
+  - 164 cost-sharing bodies (consortia, shared in-house companies, joint procurement, inter-municipal associations, co-development communities), 60 single-owner in-house IT companies, 94 public IT agencies.
+  - Italy from the MEF census of public shareholdings; other countries from leads, so small Member States are thin (`mapping/cost-sharing/GAPS.md`).
+  - Every fact has a quote found on the body's own site; a second model agrees on 92.5% of acceptances.
 - **15/12 — Crosswalk with the Valutazione Comparativa categories (#20).** Valutazione Comparativa uses it today, and Preferiamo Software Libero will use it.
 
 ### Analysis
@@ -74,8 +82,7 @@
 
 | Work | Issue | Status |
 |---|---|---|
-| Automated adjudication of candidate matches (shared commits → mirror or fork; otherwise an LLM judgement with a reason) | #24 | 1,763 of about 4,350 pairs decided. Restarted on 21/12 after a crash that went unnoticed; finishes within days |
-| Map every European in-house IT company and every cost-sharing body for IT (consortia, inter-municipal associations, co-development communities), Italy first | #30 | **started Mon 21/12/2026 09:00** (scheduled agent run) |
+| In-house IT companies and cost-sharing bodies: first run done (318 bodies). Open: national registers outside Italy, 79 unreadable sites, a few judgements to recheck (VNG Realisatie, Inera, ANCI Digitale) | #30 | first run done 21/12; issue open for review |
 | OpenTechHub (opentechhub.io): reuse or integrate the open-source alternatives, if the licence allows | #31 | **scheduled: Tue 22/12/2026 09:00** (one-shot agent run) |
 
 ## Planned (issue open, plan written; dates set when the analysis runs above finish)

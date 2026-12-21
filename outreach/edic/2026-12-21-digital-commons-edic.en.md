@@ -10,7 +10,7 @@ I would like to introduce the **EU Reuse Software Catalogue** (<https://eureuse.
 In three weeks of work with AI agents under strict, published rules, we have built:
 
 - **42,958 software records** from **54 catalogues and forges** and 115 public-sector forge organisations, covering **all 27 Member States**. The same software is matched across sources (mirrors, forks, the same product published twice).
-- **Who publishes and who reuses what:** 1,870 public bodies, in-house IT companies and associations, and 417 documented cases of one administration reusing another's software, each with the source page and the date.
+- **Who publishes and who reuses what:** 1,900 public bodies, in-house IT companies and associations (including 318 in-house IT companies and cost-sharing bodies for IT in 26 Member States), and 417 documented cases of one administration reusing another's software, each with the source page and the date.
 - **A health check of every source:** how easily machines can read and reuse each catalogue (API, exports, standard metadata, licences, federation).
 - **The rules a public buyer must follow** before procuring software, in 28 jurisdictions.
 
