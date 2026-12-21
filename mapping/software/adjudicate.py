@@ -72,7 +72,8 @@ def repo_info(url):
             if st in (0, 403, 429, 503):
                 res = True; st, b = common.fetch(f"{base}/api/v4/projects/{enc}", timeout=40, retries=1, residential=True)
             if st != 200: return {"forge": "gitlab", "error": f"HTTP {st}"}
-            r = json.loads(b)
+            try: r = json.loads(b)
+            except ValueError: return {"forge": None, "error": "not a GitLab API (HTML answer)"}   # e.g. forge.* hosts that are not GitLab
             st, b = common.fetch(f"{base}/api/v4/projects/{r['id']}/repository/commits?per_page=100", timeout=40, retries=2, residential=res)
             c = json.loads(b) if st == 200 else []
             return {"forge": "gitlab", "full_name": r.get("path_with_namespace"), "description": r.get("description"),
@@ -152,7 +153,11 @@ def main():
     print(f"{len(todo)} candidate pairs to adjudicate", flush=True)
 
     def facts(r):
-        return r, repo_info(sw[r["from"]].get("upstream_repo")), repo_info(sw[r["to"]].get("upstream_repo"))
+        out = [r]
+        for side in ("from", "to"):
+            try: out.append(repo_info(sw[r[side]].get("upstream_repo")))
+            except Exception as ex: out.append({"forge": None, "error": f"{type(ex).__name__}: {str(ex)[:80]}"})   # one bad host must not stop the run
+        return tuple(out)
     pending = []
     def write(row):
         with open(OUT, "a", encoding="utf-8") as f: f.write(json.dumps(row, ensure_ascii=False) + "\n")

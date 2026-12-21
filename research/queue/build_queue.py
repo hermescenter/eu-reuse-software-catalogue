@@ -80,6 +80,29 @@ for r in access:
 for h, us in sorted(hosts.items()):
     T(f"X-{h}", "X", None, f"Retry {len(us)} unreadable URL(s) on {h}", "see mapping/ACCESS-FAILURES.md", 2, ["mapping/data/access-checks/<date>-<method>-<you>.json"])
 
+# Catalogue candidates found by the automated URL review (#21) that no harvester reads yet (#26): one task each.
+_rc = ROOT / "mapping" / "data" / "url-review-catalogues.jsonl"
+if _rc.exists():
+    import re as _re, urllib.parse as _up
+    _known = {(_up.urlsplit(x.get("url") or "").hostname or "") for x in cats}
+    for _f in glob.glob(str(ROOT / "mapping" / "software" / "listings-*.jsonl")):   # hosts some harvester already reads
+        if "url-review" in _f: continue
+        for _l in open(_f, encoding="utf-8"):
+            _x = json.loads(_l)
+            for _u in (_x.get("catalogue_entry_url"), _x.get("homepage")):
+                if _u: _known.add((_up.urlsplit(_u).hostname or "").removeprefix("www."))
+    _known |= {"developers.italia.it", "ecosystem.code.gouv.fr", "dev.lutece.paris.fr"}   # read via their APIs/orgs: h_developers_italia, h_code_gouv_fr, lutece-platform (#26)
+    _seen = set()
+    for x in (json.loads(l) for l in open(_rc, encoding="utf-8") if l.strip()):
+        host = _up.urlsplit(x["url"]).hostname or ""
+        if host in ("github.com", "gitlab.com", "huggingface.co") or host in _known or host.removeprefix("www.") in _known or host in _seen: continue
+        if x.get("page_type") not in ("catalogue", "forge_organisation"): continue
+        _seen.add(host)
+        T(f"C-{x['country']}-{_re.sub(r'[^a-z0-9]+', '-', host)}", "C", x["country"],
+          f"{x['country']}: harvester for {host} ({x.get('operator') or 'operator n/a'}, ~{x.get('approx_items')} items, {x.get('machine_readable')})",
+          "catalogue found by the automated URL review (#21, #26); not harvested yet", 2, ["mapping/software/listings-<id>-<date>.jsonl"])
+
+
 claims = {}
 for f in glob.glob(str(ROOT / "research" / "queue" / "claims" / "*.md")):
     t = Path(f).read_text("utf-8")
@@ -87,6 +110,7 @@ for f in glob.glob(str(ROOT / "research" / "queue" / "claims" / "*.md")):
     claims[Path(f).stem] = m.group(1) if m else "claimed"
 for t in tasks:
     t["status"] = claims.get(t["id"], "open")
+
 
 tasks.sort(key=lambda t: (t["status"] != "open", t["priority"], t["track"], str(t["country"])))
 (ROOT / "research" / "queue" / "tasks.jsonl").write_text("".join(json.dumps(t, ensure_ascii=False) + "\n" for t in tasks), "utf-8")
