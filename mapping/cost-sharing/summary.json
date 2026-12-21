@@ -3,80 +3,109 @@
  "issue": 30,
  "leads": 597,
  "status": {
-  "accepted": 48,
-  "rejected: out of scope": 28,
-  "not_read": 8,
+  "accepted": 247,
+  "rejected: out of scope": 125,
+  "not_read": 54,
   "site_not_found": 9,
-  "rejected: IT for public administrations not shown by a found quote": 2,
+  "rejected: IT for public administrations not shown by a found quote": 10,
   "site_not_matched": 1,
-  "rejected: public status not shown by a found quote": 1,
-  "pending": 497,
-  "merged into another record": 3
+  "rejected: public status not shown by a found quote": 5,
+  "pending": 142,
+  "merged into another record": 4
  },
- "bodies": 48,
+ "bodies": 247,
  "by_type": {
-  "cost_sharing_body": 29,
-  "in_house_it_company": 17,
-  "public_it_agency": 2
+  "cost_sharing_body": 132,
+  "in_house_it_company": 50,
+  "public_it_agency": 65
  },
  "by_subtype": {
-  "in-house-shared-service-company": 19,
-  "consortium": 10,
-  "single-owner-in-house-company": 17,
-  "public-it-agency": 2
+  "joint-procurement-body": 7,
+  "in-house-shared-service-company": 49,
+  "single-owner-in-house-company": 50,
+  "inter-municipal-association": 5,
+  "public-it-agency": 65,
+  "co-development-community": 3,
+  "consortium": 68
  },
  "by_country": {
   "AT": {
    "leads": 19,
-   "total": 0
+   "cost_sharing_body": 5,
+   "in_house_it_company": 5,
+   "total": 10
   },
   "BE": {
    "leads": 14,
-   "total": 0
+   "cost_sharing_body": 3,
+   "in_house_it_company": 2,
+   "public_it_agency": 2,
+   "total": 7
   },
   "BG": {
    "leads": 9,
-   "total": 0
+   "in_house_it_company": 1,
+   "total": 1
   },
   "CY": {
    "leads": 6,
-   "total": 0
+   "public_it_agency": 1,
+   "total": 1
   },
   "CZ": {
    "leads": 12,
-   "total": 0
+   "cost_sharing_body": 2,
+   "in_house_it_company": 5,
+   "public_it_agency": 1,
+   "total": 8
   },
   "DE": {
    "leads": 102,
-   "total": 0
+   "cost_sharing_body": 33,
+   "in_house_it_company": 10,
+   "public_it_agency": 25,
+   "total": 68
   },
   "DK": {
    "leads": 9,
-   "total": 0
+   "cost_sharing_body": 3,
+   "in_house_it_company": 1,
+   "public_it_agency": 1,
+   "total": 5
   },
   "EE": {
    "leads": 12,
-   "total": 0
+   "public_it_agency": 8,
+   "total": 8
   },
   "ES": {
    "leads": 36,
-   "total": 0
+   "cost_sharing_body": 3,
+   "in_house_it_company": 8,
+   "public_it_agency": 7,
+   "total": 18
   },
   "FI": {
    "leads": 14,
-   "total": 0
+   "cost_sharing_body": 6,
+   "total": 6
   },
   "FR": {
    "leads": 100,
-   "total": 0
+   "cost_sharing_body": 46,
+   "public_it_agency": 15,
+   "total": 61
   },
   "GR": {
    "leads": 11,
-   "total": 0
+   "cost_sharing_body": 1,
+   "in_house_it_company": 1,
+   "total": 2
   },
   "HR": {
    "leads": 8,
-   "total": 0
+   "public_it_agency": 2,
+   "total": 2
   },
   "HU": {
    "leads": 9,
@@ -139,9 +168,11 @@
   },
   "EU": {
    "leads": 7,
-   "total": 0
+   "cost_sharing_body": 1,
+   "public_it_agency": 1,
+   "total": 2
   }
  },
- "with_software": 9,
- "cost_usd": 8.76
+ "with_software": 62,
+ "cost_usd": 29.88
 }
