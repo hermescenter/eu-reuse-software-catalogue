@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 CROSSWALK = ROOT / "mapping/taxonomy/crosswalk-opentechhub.json"
 SOFTWARE = ROOT / "mapping/software/software.jsonl"
 OUT = ROOT / "mapping/opentechhub/coverage.json"
+REUSE = ROOT / "mapping/data/url-review-software.jsonl"
 
 # Hosts that are forges or generic: a homepage on them identifies nothing.
 GENERIC_HOSTS = {"github.com", "gitlab.com", "codeberg.org", "bitbucket.org", "sourceforge.net",
@@ -130,11 +131,25 @@ def main():
         if nr and nr in by_repo:
             sid, method = by_repo[nr], "repo-url"
         elif host(d["homepage"]) in by_host and len(by_host[host(d["homepage"])]) == 1:
-            sid, method = next(iter(by_host[host(d["homepage"])])), "homepage-host"
+            cand = next(iter(by_host[host(d["homepage"])]))
+            ours = norm_repo(sw[cand].get("upstream_repo"))
+            # same homepage but a different repo (e.g. a public body's deployment repo) is not "same"
+            if not ours or not nr or ours.split("/")[1] == nr.split("/")[1] or ours.split("/")[2] == nr.split("/")[2]:
+                sid, method = cand, "homepage-host"
         cands = sorted(by_name.get(norm_name(it["name"]), set()) - ({sid} if sid else set()))
         matches.append({**it, **d, "sw_id": sid, "method": method,
                         "name_candidates": cands[:5] if not sid else [],
                         "url": f"https://www.opentechhub.io/{it['slug']}/"})
+
+    reuse = collections.defaultdict(set)  # repo key -> countries of public-sector reusers (#21)
+    if REUSE.exists():
+        for line in open(REUSE):
+            r = json.loads(line)
+            if r.get("reusers") and r.get("repo_key"):
+                reuse[norm_repo(r["repo_key"])].add(r.get("country") or "?")
+    for m in matches:
+        keys = {norm_repo(m["repo"]), norm_repo((sw.get(m["sw_id"]) or {}).get("upstream_repo"))} - {None}
+        m["reuse_countries"] = sorted(set().union(*(reuse.get(k, set()) for k in keys)))
 
     n = len(matches)
     matched = [m for m in matches if m["sw_id"]]
@@ -164,16 +179,19 @@ def main():
             "with_named_proprietary_incumbent": sum(1 for m in matches if m["incumbents"]),
             "distinct_proprietary_incumbents": len(incumbents),
             "vendor_jurisdiction_eu_eea": sum(v for k, v in countries.items() if k in EU_EEA),
-            "vendor_jurisdiction_us": countries.get("United States", 0),
-            "vendor_jurisdiction_other_or_unknown": sum(v for k, v in countries.items() if k not in EU_EEA and k != "United States"),
+            "vendor_jurisdiction_us": countries.get("United States", 0) + countries.get("USA", 0),
+            "vendor_jurisdiction_other_or_unknown": sum(v for k, v in countries.items() if k not in EU_EEA and k not in ("United States", "USA")),
             "service_providers": len(set(re.findall(r'href="/service-providers/([^"/]+)/"', (cache / "raw/sp_1").read_text()))) if (cache / "raw/sp_1").exists() else None,
         },
         "theirs_in_ours": {
             "matched": len(matched), "share": round(len(matched) / n, 3) if n else None,
             "by_method": dict(collections.Counter(m["method"] for m in matched)),
-            "unmatched_with_name_candidate": sum(1 for m in matches if not m["sw_id"] and m["name_candidates"]),
+            "unmatched_with_same_name_record_unadjudicated": sum(1 for m in matches if not m["sw_id"] and m["name_candidates"]),
             "matched_listed_in_2plus_public_catalogues": len(multi_cat),
             "matched_with_public_body_maintainer_or_publisher": len(with_public_body),
+            "matched_by_catalogue_country": dict(collections.Counter(k for r in pub_matched for k in r.get("countries") or []).most_common()),
+            "matched_by_catalogue": dict(collections.Counter(k for r in pub_matched for k in r.get("catalogues") or []).most_common()),
+            "with_public_sector_reuse_evidence": sum(1 for m in matches if m["reuse_countries"]),
         },
         "ours_in_theirs": {
             "our_software_records": len(sw),

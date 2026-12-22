@@ -87,7 +87,7 @@
 | Work | Issue | Status |
 |---|---|---|
 | In-house IT companies and cost-sharing bodies: first run done (318 bodies). Open: national registers outside Italy, 79 unreadable sites, a few judgements to recheck (VNG Realisatie, Inera, ANCI Digitale) | #30 | first run done 21/12; issue open for review |
-| OpenTechHub (opentechhub.io): reuse or integrate the open-source alternatives, if the licence allows | #31 | **scheduled: Tue 22/12/2026 09:00** (one-shot agent run) |
+| OpenTechHub (opentechhub.io): assessed 22/12. It publishes no data licence, terms or API, so we keep only links, aggregate coverage numbers and a crosswalk of its 57 categories to our taxonomy; no service providers. Open: a licence/export request (draft, not sent) and Fabio's decision on links and on an "instead of X" view | #31 | analysis done 22/12; issue open for Fabio |
 
 ## Planned (issue open, plan written; dates set when the analysis runs above finish)
 
