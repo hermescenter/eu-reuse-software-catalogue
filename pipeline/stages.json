@@ -377,6 +377,29 @@
       "status": "ok"
     },
     {
+      "id": "opentechhub-coverage",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "-I",
+        "mapping/opentechhub/analyse.py"
+      ],
+      "reads": [
+        "network (before, on demand): mapping/opentechhub/hub_index.py then mapping/opentechhub/crawl.sh, >= 7 s per request, cache outside git",
+        "mapping/software/software.jsonl",
+        "mapping/taxonomy/crosswalk-opentechhub.json"
+      ],
+      "writes": [
+        "mapping/opentechhub/coverage.json (aggregate numbers only)",
+        "~/.cache/eu-reuse-oth/matches.jsonl (per item, never committed: no data licence)"
+      ],
+      "network": true,
+      "kind": "harvest",
+      "issue": 31,
+      "status": "ok (about 30 min, polite crawl of about 240 pages)",
+      "manual": true
+    },
+    {
       "id": "cost-sharing-leads",
       "track": "E",
       "cmd": [

@@ -1,0 +1,314 @@
+{
+ "format": "eu-reuse.crosswalk/1",
+ "source": "OpenTechHub hub category filter (https://www.opentechhub.io/hub/), 57 category slugs read on 2026-12-22",
+ "target": "mapping/taxonomy/taxonomy.json (EU Reuse unified taxonomy)",
+ "version": "0.1",
+ "date": "2026-12-22",
+ "issue": "hermescenter/eu-reuse-software-catalogue#31",
+ "method": "manual mapping by Claude Opus 5.5 from the category labels; every target id checked in code against taxonomy.json",
+ "note": "Only category slugs are kept (no OpenTechHub content). Empty list = no public-sector functional category (e.g. e-commerce, PIM, legal tech for private firms).",
+ "categories": {
+  "ai-agents": {
+   "taxonomy": [
+    "ai.assistants"
+   ]
+  },
+  "analytics": {
+   "taxonomy": [
+    "data.analytics",
+    "web.analytics"
+   ]
+  },
+  "api-dev": {
+   "taxonomy": [
+    "dev.tools"
+   ]
+  },
+  "backup": {
+   "taxonomy": [
+    "itsm.backup"
+   ]
+  },
+  "bi": {
+   "taxonomy": [
+    "data.analytics"
+   ]
+  },
+  "browser-extensions": {
+   "taxonomy": [
+    "infra.browsers"
+   ]
+  },
+  "cloud-os": {
+   "taxonomy": [
+    "collab.files",
+    "infra.cloud"
+   ]
+  },
+  "cms": {
+   "taxonomy": [
+    "web.cms"
+   ]
+  },
+  "collaboration": {
+   "taxonomy": [
+    "collab.workspace",
+    "collab.files"
+   ]
+  },
+  "communication": {
+   "taxonomy": [
+    "mail.chat",
+    "conf.video"
+   ]
+  },
+  "compliance": {
+   "taxonomy": [
+    "sec.privacy-compliance"
+   ]
+  },
+  "containers": {
+   "taxonomy": [
+    "infra.cloud"
+   ]
+  },
+  "crm": {
+   "taxonomy": [
+    "front.crm"
+   ]
+  },
+  "customer-feedback": {
+   "taxonomy": [
+    "front.survey"
+   ]
+  },
+  "customer-support": {
+   "taxonomy": [
+    "itsm.servicedesk",
+    "front.crm"
+   ]
+  },
+  "data-warehouse": {
+   "taxonomy": [
+    "infra.databases",
+    "data.analytics"
+   ]
+  },
+  "databases": {
+   "taxonomy": [
+    "infra.databases"
+   ]
+  },
+  "design-tools": {
+   "taxonomy": [
+    "office.graphics"
+   ]
+  },
+  "docs-as-code": {
+   "taxonomy": [
+    "dev.tools",
+    "collab.wiki"
+   ]
+  },
+  "document-management": {
+   "taxonomy": [
+    "docs.dms"
+   ]
+  },
+  "e-commerce": {
+   "taxonomy": []
+  },
+  "erp": {
+   "taxonomy": [
+    "erp.finance",
+    "erp.assets"
+   ]
+  },
+  "etl": {
+   "taxonomy": [
+    "data.etl-quality"
+   ]
+  },
+  "finance": {
+   "taxonomy": [
+    "erp.finance"
+   ]
+  },
+  "generative-ai": {
+   "taxonomy": [
+    "ai.assistants",
+    "ai.language"
+   ]
+  },
+  "git-devops": {
+   "taxonomy": [
+    "dev.forge",
+    "dev.cicd-testing"
+   ]
+  },
+  "hrm": {
+   "taxonomy": [
+    "erp.hr"
+   ]
+  },
+  "iam": {
+   "taxonomy": [
+    "iam.sso",
+    "iam.directory"
+   ]
+  },
+  "knowledge-management": {
+   "taxonomy": [
+    "collab.wiki"
+   ]
+  },
+  "legal-tech": {
+   "taxonomy": []
+  },
+  "llmops": {
+   "taxonomy": [
+    "ai.ml"
+   ]
+  },
+  "llms-models": {
+   "taxonomy": [
+    "ai.language",
+    "ai.ml"
+   ]
+  },
+  "local-ai": {
+   "taxonomy": [
+    "ai.assistants",
+    "ai.ml"
+   ]
+  },
+  "localization": {
+   "taxonomy": [
+    "dev.tools"
+   ]
+  },
+  "marketing-automation": {
+   "taxonomy": [
+    "web.outreach"
+   ]
+  },
+  "media-management": {
+   "taxonomy": [
+    "office.graphics"
+   ]
+  },
+  "networking": {
+   "taxonomy": [
+    "infra.network",
+    "sec.network"
+   ]
+  },
+  "no-code-automation": {
+   "taxonomy": [
+    "case.lowcode",
+    "case.bpm"
+   ]
+  },
+  "observability": {
+   "taxonomy": [
+    "itsm.monitoring"
+   ]
+  },
+  "office-suites": {
+   "taxonomy": [
+    "office.suite",
+    "office.online"
+   ]
+  },
+  "paas": {
+   "taxonomy": [
+    "infra.cloud"
+   ]
+  },
+  "passwords": {
+   "taxonomy": [
+    "sec.secrets"
+   ]
+  },
+  "personal-productivity": {
+   "taxonomy": [
+    "office.utilities"
+   ]
+  },
+  "pim": {
+   "taxonomy": []
+  },
+  "privacy-tools": {
+   "taxonomy": [
+    "sec.privacy-compliance"
+   ]
+  },
+  "project-management": {
+   "taxonomy": [
+    "collab.projects"
+   ]
+  },
+  "secrets": {
+   "taxonomy": [
+    "sec.secrets"
+   ]
+  },
+  "self-hosting": {
+   "taxonomy": [
+    "infra.cloud",
+    "itsm.config-deploy"
+   ]
+  },
+  "storage": {
+   "taxonomy": [
+    "infra.storage",
+    "collab.files"
+   ]
+  },
+  "testing-qa": {
+   "taxonomy": [
+    "dev.cicd-testing"
+   ]
+  },
+  "threat-detection": {
+   "taxonomy": [
+    "sec.siem-vuln"
+   ]
+  },
+  "time-tracking": {
+   "taxonomy": [
+    "collab.projects",
+    "erp.hr"
+   ]
+  },
+  "utilities": {
+   "taxonomy": [
+    "office.utilities"
+   ]
+  },
+  "vector-databases": {
+   "taxonomy": [
+    "infra.databases",
+    "ai.ml"
+   ]
+  },
+  "virtualization": {
+   "taxonomy": [
+    "infra.cloud",
+    "infra.server-os"
+   ]
+  },
+  "vpn": {
+   "taxonomy": [
+    "infra.network",
+    "itsm.remote"
+   ]
+  },
+  "whiteboarding": {
+   "taxonomy": [
+    "office.diagram",
+    "collab.workspace"
+   ]
+  }
+ }
+}
