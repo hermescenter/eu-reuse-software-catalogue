@@ -1,8 +1,35 @@
 {
  "data": "2026-12-22",
  "settimana": "2026-W52",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "e94d902e41ec54ba"
+ },
+ "voci": [
+  {
+   "id": "2026-12-22-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "analisi",
+   "rilevante": false,
+   "titolo": {
+    "it": "OpenTechHub: avviata un'analisi di copertura, solo aggregata, in attesa di una licenza sui dati",
+    "en": "OpenTechHub: coverage analysis started, aggregates only, pending a data licence"
+   },
+   "sintesi": {
+    "it": "Per il catalogo OpenTechHub non sono state trovate una licenza dei dati né condizioni d'uso, quindi per ora i suoi contenuti vengono solo analizzati e non ripubblicati. Sono stati preparati l'indice del catalogo, una raccolta a ritmo moderato conservata fuori dal repository, uno script di abbinamento che produce solo dati aggregati, la corrispondenza tra le sue 57 categorie e la tassonomia del progetto e una nuova fase di calcolo della copertura. È pronta anche una bozza di richiesta di licenza ai gestori, non ancora inviata.",
+    "en": "No data licence or terms of use were found for the OpenTechHub catalogue, so for now its content is only analysed and not republished. The work so far includes the catalogue index, a collection run at a moderate pace and stored outside the repository, a matching script that produces aggregate data only, a mapping of its 57 categories to the project's taxonomy and a new stage that calculates coverage. A draft licence request to the catalogue's managers has also been prepared but not yet sent."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c99360f765"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#31"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  }
+ ],
  "kpi": {
   "software": 42958,
   "cataloghi": 40,
