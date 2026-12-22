@@ -2,7 +2,7 @@
  "data": "2026-12-22",
  "settimana": "2026-W52",
  "fonte": {
-  "eu-reuse": "6a6dab33dafabe45"
+  "eu-reuse": "4354bc11113ad50a"
  },
  "voci": [
   {
@@ -15,13 +15,14 @@
     "en": "OpenTechHub: 62 of 231 open source alternatives are already in the catalogue"
    },
    "sintesi": {
-    "it": "Abbiamo confrontato tutte le 231 alternative elencate da OpenTechHub con il nostro indice, senza errori di elaborazione: 62 (27%) sono già presenti, per lo più tramite i cataloghi francesi SILL e Comptoir, e altre 22 hanno fork, mirror o immagini gestiti da enti pubblici e sono quindi candidate all'inserimento. Si pubblicano solo dati aggregati, accompagnati da idee di integrazione e da un prototipo grafico.",
-    "en": "We compared all 231 alternatives listed by OpenTechHub with our index, with no processing failures: 62 (27%) are already present, mostly via the French SILL and Comptoir catalogues, and a further 22 have forks, mirrors or images maintained by public bodies, making them candidates for inclusion. Only aggregate data is published, together with integration ideas and a design mock-up."
+    "it": "Abbiamo confrontato le 231 alternative elencate da OpenTechHub con il nostro indice: 62 (27%) sono già presenti, soprattutto tramite SILL/Comptoir, e altre 22 hanno fork, mirror o immagini curati dal settore pubblico e sono candidate all'inclusione. Poiché non abbiamo trovato una licenza o condizioni d'uso per i dati, pubblichiamo solo aggregati; le 57 categorie di OpenTechHub sono state ricondotte alla nostra tassonomia ed è pronta, non ancora inviata, una richiesta di licenza ai gestori.",
+    "en": "We compared the 231 alternatives listed by OpenTechHub with our index: 62 (27%) are already present, mostly via SILL/Comptoir, and 22 more have public-sector forks, mirrors or images and are candidates for inclusion. Since we found no licence or terms of use for the data, we publish aggregates only; OpenTechHub's 57 categories have been mapped to our taxonomy, and a licence request to the maintainers is drafted but not yet sent."
    },
    "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c99360f765",
     "hermescenter/eu-reuse-software-catalogue@248a86c354"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#31"
    ],
@@ -32,22 +33,22 @@
   {
    "id": "2026-12-22-eu-reuse-2",
    "contesto": "eu-reuse",
-   "tipo": "metodo",
+   "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "OpenTechHub trattato solo come oggetto di analisi, in attesa di chiarire la licenza dei dati",
-    "en": "OpenTechHub handled as analysis only, pending clarification of the data licence"
+    "it": "Bozze di contatto per il team dell'EU OSS Catalogue e per Developers Italia",
+    "en": "Outreach drafts for the EU OSS Catalogue team and Developers Italia"
    },
    "sintesi": {
-    "it": "Non avendo trovato una licenza o condizioni d'uso per i dati di OpenTechHub, abbiamo scelto di non importarli: li raccogliamo con una lettura rispettosa del sito in una cache esterna al repository e ne pubblichiamo solo aggregati. Le 57 categorie di OpenTechHub sono state ricondotte alla nostra tassonomia, ed è pronta, ma non ancora inviata, una richiesta di chiarimento sulla licenza.",
-    "en": "As we found no licence or terms of use for OpenTechHub's data, we chose not to import it: we collect it through a polite crawl of the site into a cache kept outside the repository and publish aggregates only. OpenTechHub's 57 categories have been mapped to our taxonomy, and a request for clarification on the licence has been drafted but not yet sent."
+    "it": "Sono state preparate, non ancora inviate, una nota per il team dell'EU OSS Catalogue con numeri, cause e tre proposte, un messaggio su Forum Italia per Developers Italia e l'elenco dei canali di contatto con gli enti, con un ordine suggerito.",
+    "en": "Drafts have been prepared, not yet sent: a note for the EU OSS Catalogue team with numbers, causes and three proposals, a Forum Italia post for Developers Italia, and the list of contact channels with organisations, with a suggested order."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@c99360f765"
+    "hermescenter/eu-reuse-software-catalogue@11ac504913"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#31"
+    "hermescenter/eu-reuse-software-catalogue#12"
    ],
    "link": []
   }
