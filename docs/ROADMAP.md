@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Software records | **42,958** (from 49,163 listings) |
+| Software records | **42,990** |
 | Catalogues and forges harvested | **54**, plus 115 public-sector forge organisations found by the automated URL review |
 | EU Member States covered | **27 of 27** |
 | Public bodies, in-house companies and associations | **1,900** |
@@ -91,14 +91,14 @@
 | Work | Issue | Status |
 |---|---|---|
 | In-house IT companies and cost-sharing bodies: first run done (318 bodies). Open: national registers outside Italy, 79 unreadable sites, a few judgements to recheck (VNG Realisatie, Inera, ANCI Digitale) | #30 | first run done 21/12; issue open for review |
-| Standing discovery agent: one supervised run a week, one country per run (fewest records first: Slovenia has 2), leads verified by the automated URL review, budget cap per run | #36 | first run 24/12 |
+| Standing discovery agent: one supervised run a week, one country per run (fewest records first), leads verified by the automated URL review, budget cap per run | #36 | first run 24/12, Slovenia: 20 leads, 32 verified software items, 7 public forge organisations, 2 catalogue candidates, about $4. Next: Malta |
 | OpenTechHub (opentechhub.io): assessed 22/12. It publishes no data licence, terms or API, so we keep only links, aggregate coverage numbers and a crosswalk of its 57 categories to our taxonomy; no service providers. Open: a licence/export request (draft, not sent) and Fabio's decision on links and on an "instead of X" view | #31 | analysis done 22/12; issue open for Fabio |
 
 ## Planned (issue open, plan written; dates set when the analysis runs above finish)
 
 | Work | Issue |
 |---|---|
-| **Replicable dataset:** data dictionary (JSON Schema for every file, checked in CI), provenance on every record, `REPRODUCE.md`, dated releases with a DOI, a download page, a benchmark page against the EU OSS Catalogue | #28 |
+| **Replicable dataset:** data dictionary done 24/12 (16 JSON Schemas, checked in CI and in the pipeline; [/en/data/](https://eureuse.eu/en/data/)) and [REPRODUCE.md](REPRODUCE.md) (three levels: offline, re-harvest, LLM stages with costs and agreement). Next: provenance on every record, dated releases with a DOI, a benchmark page against the EU OSS Catalogue | #28 |
 | **Federation readiness of every source:** profile and readiness of the 56 audited sources done 24/12 ([FEDERATION-PROFILE.md](FEDERATION-PROFILE.md)); next: the audit extended to the forge organisations of #26 and the new catalogues, the drafts regenerated from the gap list, a recommendation paper for the European portal | #27 |
 | **Deep analysis of every published software from a local mirror:** licences in the files, SBOM and shared dependencies, known vulnerabilities (aggregate), stack, tests and CI, who commits (organisations), standards implemented, a reuse-readiness score. Sizing done 24/12: GitHub alone is 843 GB as full clones, so the mirror goes on the secondary server with full clones up to 100 MB and blobless clones above (~150–200 GB) | #35 |
 | **Outreach to every source**, sent only after the analysis is complete and with the maintainers' OK: drafts exist for 57 catalogues (109 drafts) and will be regenerated for all sources | #27, #12 |

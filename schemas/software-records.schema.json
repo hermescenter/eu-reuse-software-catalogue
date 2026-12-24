@@ -1,0 +1,269 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/software-records.schema.json",
+ "title": "Software records, full form",
+ "x-file": "mapping/software/software.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "sw_id": {
+    "type": "string",
+    "description": "Software id, stable across builds"
+   },
+   "canonical_name": {
+    "type": "string",
+    "description": "Name chosen from the primary listing"
+   },
+   "upstream_repo": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Repository of the original project (after mirror and fork resolution)"
+   },
+   "homepage": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Project homepage"
+   },
+   "licence_spdx": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Licences as SPDX ids, from every listing"
+   },
+   "licence_families": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Licences grouped by family"
+   },
+   "primary_listing_id": {
+    "type": "string",
+    "description": "The listing whose data is preferred"
+   },
+   "taxonomy_categories": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Functional categories of the shared taxonomy"
+   },
+   "taxonomy_source": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "How the categories were assigned: `catalogues` (crosswalk from catalogue categories) or `llm` (model, checked in code)"
+   },
+   "kind": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Kind of item (product, library, component, configuration, documentation…); null when not classified"
+   },
+   "taxonomy_domains": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Domains of the categories"
+   },
+   "used_in_sectors": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Sectors declared by catalogues"
+   },
+   "substitutes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "product": {
+       "type": "string"
+      },
+      "wikidata": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "basis": {
+       "type": "string"
+      },
+      "category": {
+       "type": "string"
+      },
+      "evidence": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "source": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         }
+        }
+       }
+      }
+     }
+    },
+    "description": "Proprietary products the software can replace, with Wikidata id and basis"
+   },
+   "maintainers": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "name": {
+       "type": [
+        "null",
+        "string"
+       ],
+       "description": "Name"
+      },
+      "id": {
+       "type": [
+        "null",
+        "string"
+       ],
+       "description": "Identifier"
+      },
+      "entity_id": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "source": {
+       "type": "string"
+      }
+     }
+    },
+    "description": "Publishers and maintainers as listed, linked to stakeholder ids (`entity_id`) when known"
+   },
+   "status": {
+    "type": "string",
+    "description": "Activity status from the repository health check and catalogues"
+   },
+   "first_seen": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Earliest date seen in any listing"
+   },
+   "last_checked": {
+    "type": "string",
+    "description": "Date of the last repository check"
+   },
+   "countries": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Countries of the listing catalogues"
+   },
+   "listing_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "All listings matched into this record"
+   },
+   "catalogues": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Catalogue ids"
+   },
+   "n_catalogues": {
+    "type": "integer",
+    "description": "Number of distinct catalogues"
+   },
+   "wikidata": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Wikidata items"
+   },
+   "last_activity": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Date of the last commit or release seen"
+   },
+   "repo_health": {
+    "type": [
+     "null",
+     "object"
+    ],
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "scope": {
+      "type": "string"
+     },
+     "archived": {
+      "type": [
+       "boolean",
+       "null"
+      ]
+     }
+    },
+    "description": "Result of the repository check (reachable, archived, licence detected)"
+   },
+   "duplicate_listings_in": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Catalogues that list this software more than once"
+   }
+  },
+  "required": [
+   "canonical_name",
+   "catalogues",
+   "countries",
+   "duplicate_listings_in",
+   "first_seen",
+   "homepage",
+   "kind",
+   "last_activity",
+   "last_checked",
+   "licence_families",
+   "licence_spdx",
+   "listing_ids",
+   "maintainers",
+   "n_catalogues",
+   "primary_listing_id",
+   "repo_health",
+   "status",
+   "substitutes",
+   "sw_id",
+   "taxonomy_categories",
+   "taxonomy_domains",
+   "taxonomy_source",
+   "upstream_repo",
+   "used_in_sectors",
+   "wikidata"
+  ],
+  "description": "One line per software record. Facts from catalogues are kept as listed; derived fields say how they were made (`taxonomy_source`)."
+ }
+}

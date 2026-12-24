@@ -1,0 +1,1011 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/eu-oss-coverage.schema.json",
+ "title": "Coverage of the EU OSS Catalogue",
+ "x-file": "_site/api/eu-oss-coverage.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "stage": {
+   "type": "string"
+  },
+  "script": {
+   "type": "string"
+  },
+  "inputs": {
+   "type": "object",
+   "properties": {
+    "listings": {
+     "type": "object",
+     "properties": {
+      "eu-oss-catalogue": {
+       "type": "string"
+      }
+     }
+    },
+    "software": {
+     "type": "string"
+    },
+    "federation": {
+     "type": "string"
+    },
+    "sources": {
+     "type": "string"
+    }
+   }
+  },
+  "about": {
+   "type": "string",
+   "description": "What the file contains"
+  },
+  "summary": {
+   "type": "object",
+   "properties": {
+    "eu_oss_listings": {
+     "type": "integer"
+    },
+    "eu_oss_software": {
+     "type": "integer"
+    },
+    "eu_oss_software_also_elsewhere": {
+     "type": "integer"
+    },
+    "our_software_total": {
+     "type": "integer"
+    },
+    "our_software_in_eu_oss_pct": {
+     "type": "number"
+    },
+    "our_active_software": {
+     "type": "integer"
+    },
+    "our_curated_active_software": {
+     "type": "integer"
+    },
+    "curated_active_missing": {
+     "type": "integer"
+    },
+    "curated_active_missing_with_publiccode": {
+     "type": "integer"
+    },
+    "catalogues_harvested": {
+     "type": "integer"
+    },
+    "catalogues_federated": {
+     "type": "integer"
+    },
+    "catalogues_indirect": {
+     "type": "integer"
+    },
+    "providers": {
+     "type": "integer"
+    },
+    "providers_matching_our_catalogues": {
+     "type": "integer"
+    }
+   },
+   "description": "Totals"
+  },
+  "software_status": {
+   "type": "object",
+   "properties": {
+    "definitions": {
+     "type": "object",
+     "properties": {
+      "covered": {
+       "type": "string"
+      },
+      "indirect": {
+       "type": "string"
+      },
+      "missing": {
+       "type": "string"
+      }
+     }
+    },
+    "by_status": {
+     "type": "object",
+     "properties": {
+      "missing": {
+       "type": "integer"
+      },
+      "covered": {
+       "type": "integer"
+      },
+      "indirect": {
+       "type": "integer"
+      }
+     }
+    },
+    "reasons": {
+     "type": "object",
+     "properties": {
+      "nofed": {
+       "type": "string"
+      },
+      "selection": {
+       "type": "string"
+      },
+      "norepo": {
+       "type": "string"
+      },
+      "gone": {
+       "type": "string"
+      },
+      "forge": {
+       "type": "string"
+      },
+      "org": {
+       "type": "string"
+      },
+      "dropped": {
+       "type": "string"
+      },
+      "nopc": {
+       "type": "string"
+      },
+      "nopc_scan": {
+       "type": "string"
+      },
+      "invalid": {
+       "type": "string"
+      },
+      "unexplained": {
+       "type": "string"
+      }
+     }
+    },
+    "flags": {
+     "type": "object",
+     "properties": {
+      "archived": {
+       "type": "string"
+      },
+      "di-inactive": {
+       "type": "string"
+      },
+      "frozen": {
+       "type": "string"
+      }
+     }
+    },
+    "eu_url": {
+     "type": "string"
+    },
+    "missing_by_reason": {
+     "type": "object",
+     "properties": {
+      "selection": {
+       "type": "integer"
+      },
+      "nofed": {
+       "type": "integer"
+      },
+      "nopc_scan": {
+       "type": "integer"
+      },
+      "nopc": {
+       "type": "integer"
+      },
+      "invalid": {
+       "type": "integer"
+      },
+      "forge": {
+       "type": "integer"
+      },
+      "gone": {
+       "type": "integer"
+      },
+      "dropped": {
+       "type": "integer"
+      },
+      "unexplained": {
+       "type": "integer"
+      }
+     }
+    },
+    "curated_active": {
+     "type": "object",
+     "properties": {
+      "missing": {
+       "type": "integer"
+      },
+      "covered": {
+       "type": "integer"
+      },
+      "indirect": {
+       "type": "integer"
+      }
+     }
+    },
+    "curated_active_missing_by_reason": {
+     "type": "object",
+     "properties": {
+      "nofed": {
+       "type": "integer"
+      },
+      "selection": {
+       "type": "integer"
+      },
+      "nopc": {
+       "type": "integer"
+      },
+      "invalid": {
+       "type": "integer"
+      },
+      "dropped": {
+       "type": "integer"
+      },
+      "gone": {
+       "type": "integer"
+      },
+      "unexplained": {
+       "type": "integer"
+      }
+     }
+    },
+    "frozen": {
+     "type": "integer"
+    },
+    "archived_on_forge_but_listed": {
+     "type": "integer"
+    },
+    "file": {
+     "type": "string"
+    }
+   }
+  },
+  "catalogues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "kind": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "listings": {
+      "type": "integer"
+     },
+     "software": {
+      "type": "integer"
+     },
+     "in_eu_oss": {
+      "type": "integer"
+     },
+     "share_pct": {
+      "type": "number"
+     },
+     "software_active": {
+      "type": "integer"
+     },
+     "in_eu_oss_active": {
+      "type": "integer"
+     },
+     "share_active_pct": {
+      "type": [
+       "null",
+       "number"
+      ]
+     },
+     "federation": {
+      "type": "string"
+     },
+     "providers": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "publiccode_software": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "publiccode_in_eu_oss": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "reached_via": {
+      "type": "object",
+      "properties": {
+       "Awesome CodeGouvFr": {
+        "type": "integer"
+       },
+       "Other": {
+        "type": "integer"
+       },
+       "Developers Italia": {
+        "type": "integer"
+       },
+       "Open Code Belgium": {
+        "type": "integer"
+       },
+       "Developer Overheid": {
+        "type": "integer"
+       },
+       "OGCIO Building Blocks": {
+        "type": "integer"
+       },
+       "City of Ghent": {
+        "type": "integer"
+       },
+       "Code Europa EU": {
+        "type": "integer"
+       },
+       "Open Code": {
+        "type": "integer"
+       },
+       "Offentligkod.se": {
+        "type": "integer"
+       },
+       "ARTE": {
+        "type": "integer"
+       },
+       "Avoinkoodi.fi": {
+        "type": "integer"
+       },
+       "Dept. of IT Services": {
+        "type": "integer"
+       }
+      }
+     },
+     "status_counts": {
+      "type": "object",
+      "properties": {
+       "missing": {
+        "type": "integer"
+       },
+       "indirect": {
+        "type": "integer"
+       },
+       "covered": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "countries": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "software": {
+      "type": "integer"
+     },
+     "in_eu_oss": {
+      "type": "integer"
+     },
+     "share_pct": {
+      "type": "number"
+     },
+     "software_active": {
+      "type": "integer"
+     },
+     "share_active_pct": {
+      "type": [
+       "null",
+       "number"
+      ]
+     },
+     "software_in_curated_catalogues": {
+      "type": "integer"
+     },
+     "share_curated_pct": {
+      "type": [
+       "null",
+       "number"
+      ]
+     },
+     "our_catalogues": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "eu_oss_providers": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "status_counts": {
+      "type": "object",
+      "properties": {
+       "covered": {
+        "type": "integer"
+       },
+       "indirect": {
+        "type": "integer"
+       },
+       "missing": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "sync_loss": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "provider_id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "source_list_size": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "fetched": {
+      "type": "string"
+     },
+     "in_eu_oss": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "missing": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "missing_reasons": {
+      "type": "object",
+      "properties": {
+       "publiccode.yml present but not in the catalogue (invalid file or sync failure)": {
+        "type": "integer"
+       },
+       "no publiccode.yml in the repository (checked)": {
+        "type": "integer"
+       },
+       "not a repository URL / unknown host": {
+        "type": "integer"
+       },
+       "organisation URL, not a repository": {
+        "type": "integer"
+       },
+       "forge without a hosting-platform plugin": {
+        "type": "integer"
+       },
+       "unexplained (publiccode.yml not checked: invalid file, missing file or fetch failure)": {
+        "type": "integer"
+       },
+       "not a repository URL": {
+        "type": "integer"
+       },
+       "repository archived": {
+        "type": "integer"
+       },
+       "repository gone or private (repo-health)": {
+        "type": "integer"
+       }
+      }
+     },
+     "missing_examples": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "reason": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "note": {
+      "type": "string",
+      "description": "Notes on scope and limits"
+     },
+     "unique_urls": {
+      "type": "integer"
+     },
+     "share_pct": {
+      "type": "number"
+     }
+    }
+   }
+  },
+  "missing_important": {
+   "type": "object",
+   "properties": {
+    "rule": {
+     "type": "string"
+    },
+    "total": {
+     "type": "integer"
+    },
+    "with_publiccode_listing": {
+     "type": "integer"
+    },
+    "top": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "sw_id": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string",
+        "description": "Name"
+       },
+       "repo": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "countries": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "curated_catalogues": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "n_catalogues": {
+        "type": "integer"
+       },
+       "has_publiccode_listing": {
+        "type": "boolean"
+       },
+       "repo_health": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "inactive_in_source": {
+        "type": "boolean"
+       },
+       "host": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "top_with_publiccode": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "sw_id": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string",
+        "description": "Name"
+       },
+       "repo": {
+        "type": "string"
+       },
+       "countries": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "curated_catalogues": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "n_catalogues": {
+        "type": "integer"
+       },
+       "has_publiccode_listing": {
+        "type": "boolean"
+       },
+       "repo_health": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "inactive_in_source": {
+        "type": "boolean"
+       },
+       "host": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "by_country": {
+     "type": "object",
+     "properties": {
+      "FR": {
+       "type": "integer"
+      },
+      "NL": {
+       "type": "integer"
+      },
+      "?": {
+       "type": "integer"
+      },
+      "SE": {
+       "type": "integer"
+      },
+      "IT": {
+       "type": "integer"
+      },
+      "DK": {
+       "type": "integer"
+      },
+      "EU": {
+       "type": "integer"
+      },
+      "DE": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  "stale": {
+   "type": "object",
+   "properties": {
+    "publiccode_invalid": {
+     "type": "integer"
+    },
+    "publiccode_invalid_pct": {
+     "type": "number"
+    },
+    "publiccode_invalid_note": {
+     "type": "string"
+    },
+    "repo_gone_or_private": {
+     "type": "integer"
+    },
+    "repo_gone_examples": {
+     "type": "array"
+    },
+    "repo_archived_on_forge": {
+     "type": "integer"
+    },
+    "repo_archived_examples": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "listing": {
+        "type": "string"
+       },
+       "repo": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "development_status_obsolete": {
+     "type": "integer"
+    },
+    "still_listed_but_inactive_in_developers_italia": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "di_listing": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string",
+        "description": "Name"
+       },
+       "repo": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "stale_or_error_diffs_with_other_listings": {
+     "type": "object",
+     "properties": {
+      "version/stale": {
+       "type": "integer"
+      },
+      "status/stale": {
+       "type": "integer"
+      }
+     }
+    },
+    "version_diffs_examples": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "string"
+       },
+       "b": {
+        "type": "string"
+       },
+       "a_value": {
+        "type": "string"
+       },
+       "b_value": {
+        "type": "string"
+       },
+       "comparison": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "latest_release_age": {
+     "type": "object",
+     "properties": {
+      "< 1 year": {
+       "type": "integer"
+      },
+      "> 5 years": {
+       "type": "integer"
+      },
+      "1-3 years": {
+       "type": "integer"
+      },
+      "3-5 years": {
+       "type": "integer"
+      },
+      "no release date": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  "metadata_loss": {
+   "type": "object",
+   "properties": {
+    "pairs_compared": {
+     "type": "object",
+     "properties": {
+      "it-developers-italia": {
+       "type": "integer"
+      },
+      "nl-oss-register": {
+       "type": "integer"
+      },
+      "nl-opencatalogi": {
+       "type": "integer"
+      }
+     }
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "field": {
+        "type": "string"
+       },
+       "source_has": {
+        "type": "integer"
+       },
+       "missing_in_eu_oss": {
+        "type": "integer"
+       },
+       "loss_pct": {
+        "type": "number"
+       }
+      },
+      "description": "Meaning of the compact keys"
+     },
+     "description": "Meaning of the compact keys"
+    },
+    "source_description_languages": {
+     "type": "object",
+     "properties": {
+      "0": {
+       "type": "integer"
+      },
+      "1": {
+       "type": "integer"
+      },
+      "2": {
+       "type": "integer"
+      },
+      "3": {
+       "type": "integer"
+      }
+     }
+    },
+    "structural": {
+     "type": "object",
+     "properties": {
+      "mapped": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "not_mapped": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "evidence": {
+       "type": "string"
+      },
+      "consulted": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "languages": {
+   "type": "object",
+   "properties": {
+    "available_languages_count": {
+     "type": "object",
+     "properties": {
+      "0": {
+       "type": "integer"
+      },
+      "1": {
+       "type": "integer"
+      },
+      "2": {
+       "type": "integer"
+      },
+      "3": {
+       "type": "integer"
+      },
+      "4": {
+       "type": "integer"
+      },
+      "5": {
+       "type": "integer"
+      },
+      "6": {
+       "type": "integer"
+      },
+      "7": {
+       "type": "integer"
+      },
+      "8": {
+       "type": "integer"
+      },
+      "9": {
+       "type": "integer"
+      },
+      "10": {
+       "type": "integer"
+      }
+     }
+    },
+    "top_languages": {
+     "type": "object",
+     "properties": {
+      "German": {
+       "type": "integer"
+      },
+      "English": {
+       "type": "integer"
+      },
+      "Italian": {
+       "type": "integer"
+      },
+      "French": {
+       "type": "integer"
+      },
+      "Spanish": {
+       "type": "integer"
+      },
+      "it-IT": {
+       "type": "integer"
+      },
+      "Dutch": {
+       "type": "integer"
+      },
+      "Czech": {
+       "type": "integer"
+      },
+      "Arabic": {
+       "type": "integer"
+      },
+      "Danish": {
+       "type": "integer"
+      },
+      "Bulgarian": {
+       "type": "integer"
+      },
+      "Swedish": {
+       "type": "integer"
+      },
+      "Finnish": {
+       "type": "integer"
+      },
+      "Russian": {
+       "type": "integer"
+      },
+      "Portuguese, International": {
+       "type": "integer"
+      },
+      "Greek": {
+       "type": "integer"
+      },
+      "zh": {
+       "type": "integer"
+      },
+      "Catalan": {
+       "type": "integer"
+      },
+      "Polish": {
+       "type": "integer"
+      },
+      "Estonian": {
+       "type": "integer"
+      },
+      "Japanese": {
+       "type": "integer"
+      },
+      "IT": {
+       "type": "integer"
+      },
+      "Afrikaans": {
+       "type": "integer"
+      },
+      "Turkish": {
+       "type": "integer"
+      },
+      "Ukrainian": {
+       "type": "integer"
+      }
+     }
+    },
+    "note": {
+     "type": "string",
+     "description": "Notes on scope and limits"
+    }
+   }
+  }
+ }
+}

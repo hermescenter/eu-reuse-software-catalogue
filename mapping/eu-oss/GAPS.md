@@ -1,6 +1,6 @@
 # EU OSS Catalogue: coverage and gaps
 
-Generated 2026-12-16 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-coverage`) from our harvest of 55 catalogues/forges and the EU OSS Catalogue (1,286 listings, harvest of 2026-12-13). Machine-readable: [`coverage.json`](coverage.json). How the catalogue works: [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md); its sources: [`federation.json`](federation.json).
+Generated 2026-12-24 by `mapping/eu-oss/coverage.py` (pipeline stage `eu-oss-coverage`) from our harvest of 55 catalogues/forges and the EU OSS Catalogue (1,286 listings, harvest of 2026-12-13). Machine-readable: [`coverage.json`](coverage.json). How the catalogue works: [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md); its sources: [`federation.json`](federation.json).
 
 "Not listed" is a research gap, not proof of absence. Shares are on *software records* (one per upstream repository), not on catalogue entries.
 
@@ -254,7 +254,7 @@ Missing curated software by country: FR 921, NL 373, ? 206, SE 132, IT 47, DK 34
 - Repository gone or private (our repo-health check, 2026-12-13): **0**; archived on the forge but listed: **7**.
 - Development status 'obsolete': 10. Still listed although inactive in Developers Italia: 22.
 - Typed differences with other listings of the same software (stale/error): version/stale 87, status/stale 6.
-- Age of the latest release shown: < 1 year 503, > 5 years 202, 1-3 years 285, 3-5 years 212, no release date 84.
+- Age of the latest release shown: < 1 year 501, > 5 years 203, 1-3 years 287, 3-5 years 211, no release date 84.
 
 ## Metadata loss
 

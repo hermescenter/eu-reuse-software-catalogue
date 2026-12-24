@@ -1,0 +1,322 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/cost-sharing.schema.json",
+ "title": "In-house IT companies and cost-sharing bodies (#30)",
+ "x-file": "_site/api/cost-sharing.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "issue": {
+   "type": "string"
+  },
+  "types": {
+   "type": "object",
+   "properties": {
+    "cost_sharing_body": {
+     "type": "string"
+    },
+    "in_house_it_company": {
+     "type": "string"
+    },
+    "public_it_agency": {
+     "type": "string"
+    }
+   }
+  },
+  "note": {
+   "type": "string",
+   "description": "Notes on scope and limits"
+  },
+  "count_by_country": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "integer"
+   }
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Body id"
+     },
+     "type": {
+      "type": "string",
+      "description": "cost-sharing, inhouse-single-owner or public-it-agency"
+     },
+     "subtype": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "legal_form": {
+      "type": "string"
+     },
+     "shared_by_several_public_bodies": {
+      "type": "boolean",
+      "description": "True when more than one public body owns or funds it"
+     },
+     "public_basis": {
+      "type": "string"
+     },
+     "members": {
+      "type": "object",
+      "properties": {
+       "named_on_site": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "kinds_on_site": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "count_on_site": {
+        "type": "integer"
+       },
+       "count": {
+        "type": "integer"
+       },
+       "count_source": {
+        "type": "string"
+       },
+       "public_direct_share_pct": {
+        "type": "number"
+       },
+       "kinds": {
+        "type": "object",
+        "properties": {
+         "Enti Nazionali pubblici di previdenza e assistenza": {
+          "type": "integer"
+         },
+         "Altre Amministrazioni Centrali": {
+          "type": "integer"
+         },
+         "Comuni": {
+          "type": "integer"
+         },
+         "Unioni di Comuni e Comunita' Montane": {
+          "type": "integer"
+         },
+         "Altre Amministrazioni locali": {
+          "type": "integer"
+         },
+         "Citta' Metropolitane e Province": {
+          "type": "integer"
+         },
+         "Camere di Commercio, Industria, Artigianato e Agricoltura e Unioni delle Camere di Commercio regionali": {
+          "type": "integer"
+         },
+         "Universita'": {
+          "type": "integer"
+         },
+         "Enti locali del Servizio Sanitario": {
+          "type": "integer"
+         },
+         "Regioni": {
+          "type": "integer"
+         },
+         "Autorita' portuali": {
+          "type": "integer"
+         },
+         "AUTOMOBILE CLUB D'ITALIA": {
+          "type": "integer"
+         },
+         "Ministeri e Presidenza del Consiglio dei Ministri": {
+          "type": "integer"
+         }
+        }
+       },
+       "bodies": {
+        "type": "array",
+        "items": {
+         "type": "object"
+        }
+       },
+       "source_url": {
+        "type": "string"
+       },
+       "source_file": {
+        "type": "string"
+       },
+       "date": {
+        "type": "string"
+       },
+       "control_types": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "scope": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "website": {
+      "type": "string"
+     },
+     "summary_en": {
+      "type": "string"
+     },
+     "related_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "field": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "url_any_of": {
+         "type": "array"
+        },
+        "date": {
+         "type": "string"
+        },
+        "method": {
+         "type": "string"
+        }
+       }
+      },
+      "description": "Quotes found on the body's own site, with URL and date"
+     },
+     "provenance": {
+      "type": "object",
+      "properties": {
+       "lead_id": {
+        "type": "string"
+       },
+       "proposed_by": {
+        "type": "string"
+       },
+       "llm_log": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "site_match": {
+        "type": "string"
+       },
+       "located_by": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "reviewed": {
+        "type": "string"
+       },
+       "reader_model": {
+        "type": "string"
+       },
+       "also_from_leads": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "description": "How the record was made (lead source, model, checks)"
+     },
+     "region": {
+      "type": "string"
+     },
+     "software": {
+      "type": "object",
+      "properties": {
+       "count": {
+        "type": "integer"
+       },
+       "matched_by": {
+        "type": "object",
+        "properties": {
+         "repository owner = forge of the body": {
+          "type": "integer"
+         },
+         "maintainer name": {
+          "type": "integer"
+         },
+         "maintainer entity id": {
+          "type": "integer"
+         },
+         "homepage domain": {
+          "type": "integer"
+         },
+         "repository owner = name": {
+          "type": "integer"
+         }
+        }
+       },
+       "sw_ids": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "forges": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "successor_or_merged_into": {
+      "type": "string"
+     },
+     "name_registered": {
+      "type": "string"
+     },
+     "tax_code": {
+      "type": "string"
+     },
+     "legal_form_declared": {
+      "type": "string"
+     },
+     "ateco_division": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "evidence",
+     "id",
+     "provenance",
+     "shared_by_several_public_bodies",
+     "type"
+    ]
+   }
+  }
+ }
+}

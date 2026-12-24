@@ -4,12 +4,14 @@
     docs/REPORT-2026-12.md   -> /en/report/
     CONTRIBUTING-WITH-AI.md  -> /en/contribute/
     docs/FEDERATION-PROFILE.md -> /en/federation/
+    docs/DATA-DICTIONARY.md  -> /en/data/ ; docs/REPRODUCE.md -> /en/reproduce/
 A small Markdown subset: headings, paragraphs, lists (two levels, numbered or not), tables, block quotes, code
 fences, **bold**, *italic*, `code`, links (absolute, repository-relative, site-relative) and issue refs (#12).
 """
 from __future__ import annotations
 
 import html
+import posixpath
 import re
 
 from common import BASE, REPO, ROOT
@@ -20,6 +22,8 @@ DOCS = [  # slug, source, priority
     ("report", "docs/REPORT-2026-12.md", "0.8"),
     ("contribute", "CONTRIBUTING-WITH-AI.md", "0.8"),
     ("federation", "docs/FEDERATION-PROFILE.md", "0.8"),
+    ("data", "docs/DATA-DICTIONARY.md", "0.7"),
+    ("reproduce", "docs/REPRODUCE.md", "0.6"),
 ]
 
 
@@ -34,7 +38,7 @@ def inline(s: str, src_dir: str) -> str:
             url = url[len(BASE):] or "/"
             url = "../.." + url if url.startswith("/") else url
         elif not re.match(r"https?://", url):   # repository file
-            path = re.sub(r"^\./", "", (src_dir + "/" + url) if src_dir else url)
+            path = posixpath.normpath(re.sub(r"^\./", "", (src_dir + "/" + url) if src_dir else url))
             url = f"{REPO}/blob/main/{path}"
         return f'<a href="{url}" rel="noopener">{text}</a>'
     x = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, x)

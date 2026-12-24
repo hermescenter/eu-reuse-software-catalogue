@@ -1,0 +1,211 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/mapping.schema.json",
+ "title": "Who publishes open source (public bodies by level)",
+ "x-file": "_site/api/mapping.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "entities": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "level": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "name_local": {
+      "type": "string"
+     },
+     "population_or_rank": {
+      "type": "null"
+     },
+     "parent_id": {
+      "type": "null"
+     },
+     "website": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "oss_status": {
+      "type": "string"
+     },
+     "forge_urls": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "catalogue_refs": {
+      "type": "array"
+     },
+     "inhouse_operator": {
+      "type": [
+       "array",
+       "null",
+       "object"
+      ],
+      "properties": {
+       "name": {
+        "type": "string",
+        "description": "Name"
+       },
+       "legal_form": {
+        "type": "string"
+       },
+       "term_local": {
+        "type": "string"
+       },
+       "url": {
+        "type": [
+         "null",
+         "string"
+        ],
+        "description": "URL"
+       },
+       "owners": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "serves": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string",
+         "description": "Name"
+        },
+        "legal_form": {
+         "type": "string"
+        },
+        "term_local": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "oss_urls": {
+         "type": "array"
+        },
+        "found_by": {
+         "type": "array"
+        }
+       }
+      }
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "type": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "confidence": {
+         "type": "string"
+        },
+        "http": {
+         "type": "integer"
+        },
+        "exists": {
+         "type": "boolean"
+        },
+        "source": {
+         "type": "string"
+        },
+        "ownership": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string",
+         "description": "Notes on scope and limits"
+        },
+        "found_by": {
+         "type": "string"
+        },
+        "public_repos": {
+         "type": "integer"
+        },
+        "blog": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "llm_runs": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "urls_proposed": {
+         "type": "integer"
+        },
+        "proposed": {
+         "type": "integer"
+        },
+        "resolved_200": {
+         "type": "integer"
+        },
+        "inhouse_named": {
+         "type": "array"
+        },
+        "urls_ok": {
+         "type": "integer"
+        },
+        "urls_dead": {
+         "type": "integer"
+        },
+        "agreed": {
+         "type": "null"
+        }
+       }
+      }
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

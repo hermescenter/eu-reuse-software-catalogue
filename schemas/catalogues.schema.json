@@ -1,0 +1,101 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/catalogues.schema.json",
+ "title": "Catalogues, forges and registries",
+ "x-file": "_site/api/catalogues.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "version": {
+   "type": "string"
+  },
+  "consulted": {
+   "type": "string"
+  },
+  "note": {
+   "type": "string",
+   "description": "Notes on scope and limits"
+  },
+  "catalogues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Catalogue id used in every other file"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "owner": {
+      "type": "string"
+     },
+     "level": {
+      "type": "string",
+      "description": "eu, national, regional, local or sector"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "url": {
+      "type": "string",
+      "description": "URL"
+     },
+     "access": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "How it can be read (API, export, HTML…)"
+     },
+     "lists": {
+      "type": "string"
+     },
+     "count": {
+      "type": "string",
+      "description": "Number of entries, as observed"
+     },
+     "count_basis": {
+      "type": "string",
+      "description": "How the count was obtained"
+     },
+     "metadata": {
+      "type": "string",
+      "description": "Metadata standard used"
+     },
+     "catalogue_licence": {
+      "type": "string",
+      "description": "Licence of the catalogue data"
+     },
+     "policy": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "notes": {
+      "type": "string"
+     },
+     "consulted": {
+      "type": "string",
+      "description": "Date consulted"
+     }
+    },
+    "required": [
+     "access",
+     "catalogue_licence",
+     "consulted",
+     "count",
+     "count_basis",
+     "id",
+     "level",
+     "metadata"
+    ]
+   }
+  }
+ },
+ "description": "Every catalogue, forge and registry we know of, harvested or not."
+}

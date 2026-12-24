@@ -1,0 +1,261 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/reuse.schema.json",
+ "title": "Reuse evidence from the automated URL review (#21)",
+ "x-file": "_site/api/reuse.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "summary": {
+   "type": "object",
+   "properties": {
+    "date": {
+     "type": "string"
+    },
+    "urls": {
+     "type": "integer"
+    },
+    "reviewed": {
+     "type": "integer"
+    },
+    "leads_to_open_source_yes": {
+     "type": "integer"
+    },
+    "software_items": {
+     "type": "integer"
+    },
+    "software_no_public_link": {
+     "type": "integer"
+    },
+    "software_not_shown_open_source": {
+     "type": "integer"
+    },
+    "leads_to_open_source_unclear": {
+     "type": "integer"
+    },
+    "software_exported": {
+     "type": "integer"
+    },
+    "software_with_reusers": {
+     "type": "integer"
+    },
+    "reuse_links": {
+     "type": "integer"
+    },
+    "leads_to_open_source_no": {
+     "type": "integer"
+    },
+    "software_on_page_judged_off_topic": {
+     "type": "integer"
+    },
+    "software_private_publisher_not_exported": {
+     "type": "integer"
+    },
+    "not_read": {
+     "type": "integer"
+    },
+    "software_unsupported": {
+     "type": "integer"
+    },
+    "distinct_repos": {
+     "type": "integer"
+    },
+    "catalogue_candidates": {
+     "type": "integer"
+    },
+    "software_by_country": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "integer"
+     }
+    },
+    "page_types": {
+     "type": "object",
+     "properties": {
+      "organisation_home": {
+       "type": "integer"
+      },
+      "forge_organisation": {
+       "type": "integer"
+      },
+      "software_repository": {
+       "type": "integer"
+      },
+      "initiative_or_policy": {
+       "type": "integer"
+      },
+      "other": {
+       "type": "integer"
+      },
+      "error_or_empty": {
+       "type": "integer"
+      },
+      "news_or_article": {
+       "type": "integer"
+      },
+      "community_or_association": {
+       "type": "integer"
+      },
+      "catalogue": {
+       "type": "integer"
+      },
+      "software_page": {
+       "type": "integer"
+      }
+     }
+    },
+    "cost_usd": {
+     "type": "number"
+    }
+   },
+   "description": "Totals"
+  },
+  "software": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "what_it_does": {
+      "type": "string"
+     },
+     "repo_url": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "repo_key": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "homepage_url": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "licence": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "publisher": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "publisher_type": {
+      "type": "string"
+     },
+     "reusers": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "organisation": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string",
+         "description": "ISO 3166 alpha-2 country code, or EU"
+        },
+        "role": {
+         "type": "string"
+        },
+        "evidence_quote": {
+         "type": "string"
+        },
+        "evidence_url": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "open_source_evidence": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "evidence_quote": {
+      "type": "string"
+     },
+     "evidence_url": {
+      "type": "string"
+     },
+     "source_url": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "page_type": {
+      "type": "string"
+     },
+     "checks": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "model": {
+      "type": "string"
+     },
+     "reviewed": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "catalogues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "url": {
+      "type": "string",
+      "description": "URL"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "operator": {
+      "type": "string"
+     },
+     "operator_type": {
+      "type": "string"
+     },
+     "page_type": {
+      "type": "string"
+     },
+     "approx_items": {
+      "type": "integer"
+     },
+     "listing_url": {
+      "type": "string"
+     },
+     "machine_readable": {
+      "type": "string"
+     },
+     "summary": {
+      "type": "string",
+      "description": "Totals"
+     },
+     "reviewed": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

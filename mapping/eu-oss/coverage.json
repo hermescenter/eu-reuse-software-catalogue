@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-24",
  "stage": "eu-oss-coverage",
  "script": "mapping/eu-oss/coverage.py",
  "inputs": {
@@ -232,7 +232,7 @@
    "name": "url-review",
    "country": "IE",
    "kind": null,
-   "listings": 2395,
+   "listings": 2427,
    "software": 2060,
    "in_eu_oss": 103,
    "share_pct": 5.0,
@@ -5655,10 +5655,10 @@
    }
   ],
   "latest_release_age": {
-   "< 1 year": 503,
-   "> 5 years": 202,
-   "1-3 years": 285,
-   "3-5 years": 212,
+   "< 1 year": 501,
+   "> 5 years": 203,
+   "1-3 years": 287,
+   "3-5 years": 211,
    "no release date": 84
   }
  },

@@ -1,0 +1,188 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/federation-readiness.schema.json",
+ "title": "Readiness of each source against the federation profile (#27)",
+ "x-file": "_site/api/federation-readiness.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "about": {
+   "type": "string",
+   "description": "What the file contains"
+  },
+  "profile": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "level": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "criteria": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "change": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "summary": {
+   "type": "object",
+   "properties": {
+    "sources": {
+     "type": "integer"
+    },
+    "levels": {
+     "type": "object",
+     "properties": {
+      "ready": {
+       "type": "integer"
+      },
+      "to-verify": {
+       "type": "integer"
+      },
+      "close": {
+       "type": "integer"
+      },
+      "far": {
+       "type": "integer"
+      }
+     }
+    },
+    "sources_missing_each_must": {
+     "type": "object",
+     "properties": {
+      "F1": {
+       "type": "integer"
+      },
+      "F2": {
+       "type": "integer"
+      },
+      "F3": {
+       "type": "integer"
+      },
+      "F4": {
+       "type": "integer"
+      },
+      "F5": {
+       "type": "integer"
+      },
+      "F6": {
+       "type": "integer"
+      },
+      "F7": {
+       "type": "integer"
+      },
+      "F8": {
+       "type": "integer"
+      }
+     }
+    }
+   },
+   "description": "Totals"
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "maintainer": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "platform": {
+      "type": "string"
+     },
+     "audit_score": {
+      "type": "integer"
+     },
+     "federated_eu_oss": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "level": {
+      "type": "string",
+      "description": "ready, to-verify, close (1–2 must gaps) or far (3 or more)"
+     },
+     "must_gaps": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Must items partly or not met"
+     },
+     "must_unknown": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Must items not measured"
+     },
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "string",
+         "description": "Identifier"
+        },
+        "level": {
+         "type": "string"
+        },
+        "status": {
+         "type": "string"
+        },
+        "change": {
+         "type": "string"
+        }
+       }
+      },
+      "description": "Each profile item: met, partial, missing or unknown, with the smallest change"
+     }
+    },
+    "required": [
+     "items",
+     "level",
+     "must_gaps",
+     "must_unknown"
+    ]
+   }
+  }
+ }
+}

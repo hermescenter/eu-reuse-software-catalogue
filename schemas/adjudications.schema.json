@@ -1,0 +1,66 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/adjudications.schema.json",
+ "title": "Decisions on candidate matches (#24)",
+ "x-file": "mapping/software/adjudications.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "from": {
+    "type": "string",
+    "description": "Software id"
+   },
+   "to": {
+    "type": "string",
+    "description": "Software id"
+   },
+   "candidate_type": {
+    "type": "string",
+    "description": "What the matcher suspected"
+   },
+   "candidate_method": {
+    "type": "string",
+    "description": "Why the pair was a candidate"
+   },
+   "decision": {
+    "type": "string",
+    "description": "same_software, fork, mirror, different_software or unclear"
+   },
+   "method": {
+    "type": "string",
+    "description": "What decided it"
+   },
+   "evidence": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "URLs read"
+   },
+   "date": {
+    "type": "string",
+    "description": "Date decided"
+   },
+   "reason": {
+    "type": "string",
+    "description": "The model's reason, when an LLM decided"
+   },
+   "model": {
+    "type": "string",
+    "description": "Model, when an LLM decided"
+   }
+  },
+  "required": [
+   "candidate_method",
+   "candidate_type",
+   "date",
+   "decision",
+   "from",
+   "method",
+   "to"
+  ],
+  "description": "Each candidate pair of software records decided without human review (#24): shared commits first, then the forge's fork parent, then an LLM judgement with a reason."
+ }
+}

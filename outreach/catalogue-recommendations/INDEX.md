@@ -1,6 +1,6 @@
 # Catalogue outreach drafts (index)
 
-Generated 2026-12-21 by `mapping/catalogue-audit/drafts.py` from `mapping/catalogue-audit/audit.json`. One draft per audited catalogue: English reference (`<id>.en.md`, regenerated with the audit) and the catalogue's native language (`<id>.<lang>.md`, machine-drafted translation, **needs native review**). EU-level and international catalogues: English only.
+Generated 2026-12-24 by `mapping/catalogue-audit/drafts.py` from `mapping/catalogue-audit/audit.json`. One draft per audited catalogue: English reference (`<id>.en.md`, regenerated with the audit) and the catalogue's native language (`<id>.<lang>.md`, machine-drafted translation, **needs native review**). EU-level and international catalogues: English only.
 
 **Nothing has been sent.** Sending waits for the decisions in `docs/OUTREACH-PLAN.md` (legal basis per country, sender identity, tool, approval of each batch). Addressees are organisations and their public contact pages only; no personal names or e-mail addresses are stored in this repository.
 

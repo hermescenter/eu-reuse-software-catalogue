@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-24",
  "stage": "eu-oss-premarket",
  "script": "mapping/eu-oss/premarket.py",
  "about": "Share of catalogue entries (%) that carry each pre-market capability, measured on the listings as published (proxies in premarket.py) and, for Developers Italia, on the full publiccode.yml. None = no field in our listing model that could carry it.",
@@ -1542,10 +1542,10 @@
    }
   },
   "url-review": {
-   "listings": 2395,
+   "listings": 2427,
    "pct": {
     "functional_fit": 0.0,
-    "licence": 71.1,
+    "licence": 71.4,
     "owner": 98.4,
     "adopters": 0.0,
     "maintainer": 0.0,
@@ -1565,7 +1565,7 @@
     "localisation": 0.0,
     "documentation": 0.0,
     "national_platforms": null,
-    "source_code": 89.5,
+    "source_code": 89.6,
     "identity_provenance": 100.0
    }
   },
@@ -1599,7 +1599,7 @@
   }
  },
  "all_listings": {
-  "listings": 49163,
+  "listings": 49195,
   "pct": {
    "functional_fit": 13.5,
    "licence": 36.9,
@@ -1607,7 +1607,7 @@
    "adopters": 3.6,
    "maintainer": 4.5,
    "support_providers": 1.1,
-   "vitality": 94.2,
+   "vitality": 94.1,
    "maturity": 10.3,
    "interoperability": null,
    "open_formats_apis": null,

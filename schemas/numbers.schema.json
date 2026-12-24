@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/numbers.schema.json",
+ "title": "Headline numbers (one source: numbers/current.json)",
+ "x-file": "_site/api/numbers.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "software": {
+   "type": "string"
+  },
+  "catalogues": {
+   "type": "string"
+  },
+  "bodies": {
+   "type": "string"
+  },
+  "legal": {
+   "type": "string"
+  },
+  "countries": {
+   "type": "string"
+  }
+ },
+ "description": "The headline numbers shown on the site and social cards. Single source: numbers/current.json."
+}

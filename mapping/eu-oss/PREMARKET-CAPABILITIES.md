@@ -44,7 +44,7 @@ These are compared against a TCO estimate, which covers customisation, maintenan
 - the **share of entries** that carry it, per catalogue, measured on our harvest of 2026-12-13.
 
 <!-- coverage:start -->
-*Generated 2026-12-16 by `premarket.py`. Columns 2-4: ● present, ◐ partial, ○ missing in the standard. Numbers: % of entries that carry the capability (– = no field in that catalogue/our listing model). 'DI pc' = Developers Italia records measured on their full publiccode.yml.*
+*Generated 2026-12-24 by `premarket.py`. Columns 2-4: ● present, ◐ partial, ○ missing in the standard. Numbers: % of entries that carry the capability (– = no field in that catalogue/our listing model). 'DI pc' = Developers Italia records measured on their full publiccode.yml.*
 
 | Capability | publiccode.yml | ADMS-AP | EU OSS | DI pc | `eu-oss-catalogue` | `it-developers-italia` | `fr-sill` | `fr-comptoir` | `nl-opencatalogi` | `se-offentligkod` | `dpga` | `dk-os2` | `nl-oss-register` | `de-opencode` | `code-europa-eu` | `fr-code-gouv` | all |
 |---|:-:|:-:|:-:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -72,7 +72,7 @@ These are compared against a TCO estimate, which covers customisation, maintenan
 | Source code publicly available and reachable | ● | ● | ● | 99 | 100 | 100 | 84 | 100 | 100 | 34 | 100 | 31 | 100 | 100 | 100 | 100 | 99 |
 | Stable identifier and provenance of the record | ◐ | ● | ◐ | – | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 
-Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 49,163. Developers Italia publiccode.yml records: 647.
+Listings: `eu-oss-catalogue` 1,286, `it-developers-italia` 648, `fr-sill` 672, `fr-comptoir` 816, `nl-opencatalogi` 1,611, `se-offentligkod` 166, `dpga` 259, `dk-os2` 36, `nl-oss-register` 3,238, `de-opencode` 3,542, `code-europa-eu` 2,305, `fr-code-gouv` 17,851; all 49,195. Developers Italia publiccode.yml records: 647.
 Additional Developers Italia key-level figures: dependencies_proprietary 9 %, it_section 86 %, multilingual_description 8 %, owner_identifier 82 %, supports_key 1 %.
 <!-- coverage:end -->
 

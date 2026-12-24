@@ -611,6 +611,22 @@
       "writes": [],
       "network": false,
       "kind": "offline"
+    },
+    {
+      "id": "check-schemas",
+      "track": "site",
+      "cmd": [
+        "python3",
+        "scripts/check_schemas.py"
+      ],
+      "reads": [
+        "schemas/*.schema.json",
+        "_site/api/*.json",
+        "mapping/software/*.jsonl"
+      ],
+      "writes": [],
+      "network": false,
+      "kind": "offline"
     }
   ],
   "default_offline": [

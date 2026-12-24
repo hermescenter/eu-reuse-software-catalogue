@@ -1,0 +1,212 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/eu-oss-status.schema.json",
+ "title": "Per software: is it in the EU OSS Catalogue, and why not",
+ "x-file": "_site/api/eu-oss-status.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "source": {
+   "type": "string"
+  },
+  "fields": {
+   "type": "object",
+   "properties": {
+    "i": {
+     "type": "string"
+    },
+    "n": {
+     "type": "string"
+    },
+    "r": {
+     "type": "string"
+    },
+    "c": {
+     "type": "string"
+    },
+    "k": {
+     "type": "string"
+    },
+    "s": {
+     "type": "string"
+    },
+    "w": {
+     "type": "string"
+    },
+    "b": {
+     "type": "string"
+    },
+    "e": {
+     "type": "string"
+    },
+    "v": {
+     "type": "string"
+    },
+    "f": {
+     "type": "string"
+    },
+    "p": {
+     "type": "string"
+    },
+    "u": {
+     "type": "string"
+    },
+    "a": {
+     "type": "string"
+    }
+   },
+   "description": "Meaning of the compact keys"
+  },
+  "definitions": {
+   "type": "object",
+   "properties": {
+    "covered": {
+     "type": "string"
+    },
+    "indirect": {
+     "type": "string"
+    },
+    "missing": {
+     "type": "string"
+    }
+   }
+  },
+  "reasons": {
+   "type": "object",
+   "properties": {
+    "nofed": {
+     "type": "string"
+    },
+    "selection": {
+     "type": "string"
+    },
+    "norepo": {
+     "type": "string"
+    },
+    "gone": {
+     "type": "string"
+    },
+    "forge": {
+     "type": "string"
+    },
+    "org": {
+     "type": "string"
+    },
+    "dropped": {
+     "type": "string"
+    },
+    "nopc": {
+     "type": "string"
+    },
+    "nopc_scan": {
+     "type": "string"
+    },
+    "invalid": {
+     "type": "string"
+    },
+    "unexplained": {
+     "type": "string"
+    }
+   }
+  },
+  "flags": {
+   "type": "object",
+   "properties": {
+    "archived": {
+     "type": "string"
+    },
+    "di-inactive": {
+     "type": "string"
+    },
+    "frozen": {
+     "type": "string"
+    }
+   }
+  },
+  "catalogues": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   }
+  },
+  "eu_url": {
+   "type": "string"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "i": {
+      "type": "string"
+     },
+     "n": {
+      "type": "string"
+     },
+     "r": {
+      "type": "string"
+     },
+     "c": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "k": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "s": {
+      "type": "string"
+     },
+     "w": {
+      "type": "string"
+     },
+     "u": {
+      "type": "integer"
+     },
+     "a": {
+      "type": "integer"
+     },
+     "b": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "p": {
+      "type": "string"
+     },
+     "f": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "e": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "v": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

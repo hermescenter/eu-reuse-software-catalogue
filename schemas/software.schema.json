@@ -1,0 +1,586 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/software.schema.json",
+ "title": "Software records (compact form used by the Explore page)",
+ "x-file": "_site/api/software.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "mode": {
+   "type": "string",
+   "description": "Form of the records"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "catalogues": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   }
+  },
+  "domains": {
+   "type": "object",
+   "properties": {
+    "office": {
+     "type": "string"
+    },
+    "collab": {
+     "type": "string"
+    },
+    "conf": {
+     "type": "string"
+    },
+    "docs": {
+     "type": "string"
+    },
+    "trust": {
+     "type": "string"
+    },
+    "iam": {
+     "type": "string"
+    },
+    "front": {
+     "type": "string"
+    },
+    "pay": {
+     "type": "string"
+    },
+    "case": {
+     "type": "string"
+    },
+    "erp": {
+     "type": "string"
+    },
+    "proc": {
+     "type": "string"
+    },
+    "gov": {
+     "type": "string"
+    },
+    "data": {
+     "type": "string"
+    },
+    "gis": {
+     "type": "string"
+    },
+    "web": {
+     "type": "string"
+    },
+    "edu": {
+     "type": "string"
+    },
+    "health": {
+     "type": "string"
+    },
+    "lob": {
+     "type": "string"
+    },
+    "smart": {
+     "type": "string"
+    },
+    "itsm": {
+     "type": "string"
+    },
+    "sec": {
+     "type": "string"
+    },
+    "infra": {
+     "type": "string"
+    },
+    "dev": {
+     "type": "string"
+    },
+    "ai": {
+     "type": "string"
+    }
+   }
+  },
+  "categories": {
+   "type": "object",
+   "properties": {
+    "office.suite": {
+     "type": "string"
+    },
+    "office.online": {
+     "type": "string"
+    },
+    "office.utilities": {
+     "type": "string"
+    },
+    "office.graphics": {
+     "type": "string"
+    },
+    "office.cad": {
+     "type": "string"
+    },
+    "office.diagram": {
+     "type": "string"
+    },
+    "collab.workspace": {
+     "type": "string"
+    },
+    "collab.files": {
+     "type": "string"
+    },
+    "collab.wiki": {
+     "type": "string"
+    },
+    "collab.intranet": {
+     "type": "string"
+    },
+    "collab.projects": {
+     "type": "string"
+    },
+    "mail.groupware": {
+     "type": "string"
+    },
+    "mail.client": {
+     "type": "string"
+    },
+    "mail.chat": {
+     "type": "string"
+    },
+    "mail.scheduling": {
+     "type": "string"
+    },
+    "conf.video": {
+     "type": "string"
+    },
+    "conf.events-video": {
+     "type": "string"
+    },
+    "conf.telephony": {
+     "type": "string"
+    },
+    "docs.dms": {
+     "type": "string"
+    },
+    "docs.mail-registry": {
+     "type": "string"
+    },
+    "docs.output": {
+     "type": "string"
+    },
+    "docs.archiving": {
+     "type": "string"
+    },
+    "trust.esignature": {
+     "type": "string"
+    },
+    "trust.seal-timestamp-pki": {
+     "type": "string"
+    },
+    "trust.edelivery": {
+     "type": "string"
+    },
+    "iam.sso": {
+     "type": "string"
+    },
+    "iam.directory": {
+     "type": "string"
+    },
+    "iam.eid-wallet": {
+     "type": "string"
+    },
+    "front.portal": {
+     "type": "string"
+    },
+    "front.eforms": {
+     "type": "string"
+    },
+    "front.survey": {
+     "type": "string"
+    },
+    "front.appointments": {
+     "type": "string"
+    },
+    "front.crm": {
+     "type": "string"
+    },
+    "front.notifications": {
+     "type": "string"
+    },
+    "pay.epayment": {
+     "type": "string"
+    },
+    "pay.einvoicing": {
+     "type": "string"
+    },
+    "case.case-management": {
+     "type": "string"
+    },
+    "case.bpm": {
+     "type": "string"
+    },
+    "case.lowcode": {
+     "type": "string"
+    },
+    "erp.finance": {
+     "type": "string"
+    },
+    "erp.hr": {
+     "type": "string"
+    },
+    "erp.assets": {
+     "type": "string"
+    },
+    "erp.grants": {
+     "type": "string"
+    },
+    "proc.eprocurement": {
+     "type": "string"
+    },
+    "proc.contracts": {
+     "type": "string"
+    },
+    "gov.decisions": {
+     "type": "string"
+    },
+    "gov.participation": {
+     "type": "string"
+    },
+    "gov.elections": {
+     "type": "string"
+    },
+    "gov.transparency": {
+     "type": "string"
+    },
+    "gov.legislation": {
+     "type": "string"
+    },
+    "data.opendata": {
+     "type": "string"
+    },
+    "data.analytics": {
+     "type": "string"
+    },
+    "data.exchange": {
+     "type": "string"
+    },
+    "data.registries": {
+     "type": "string"
+    },
+    "data.etl-quality": {
+     "type": "string"
+    },
+    "gis.desktop": {
+     "type": "string"
+    },
+    "gis.server-webmap": {
+     "type": "string"
+    },
+    "gis.registers": {
+     "type": "string"
+    },
+    "gis.planning-3d": {
+     "type": "string"
+    },
+    "web.cms": {
+     "type": "string"
+    },
+    "web.design-system": {
+     "type": "string"
+    },
+    "web.analytics": {
+     "type": "string"
+    },
+    "web.search": {
+     "type": "string"
+    },
+    "web.accessibility": {
+     "type": "string"
+    },
+    "web.outreach": {
+     "type": "string"
+    },
+    "edu.lms": {
+     "type": "string"
+    },
+    "edu.school": {
+     "type": "string"
+    },
+    "edu.research": {
+     "type": "string"
+    },
+    "edu.library-heritage": {
+     "type": "string"
+    },
+    "health.clinical": {
+     "type": "string"
+    },
+    "health.public-health": {
+     "type": "string"
+    },
+    "health.social": {
+     "type": "string"
+    },
+    "lob.civil-registry": {
+     "type": "string"
+    },
+    "lob.permits": {
+     "type": "string"
+    },
+    "lob.local-tax": {
+     "type": "string"
+    },
+    "lob.cemeteries": {
+     "type": "string"
+    },
+    "lob.public-space": {
+     "type": "string"
+    },
+    "lob.safety-justice": {
+     "type": "string"
+    },
+    "smart.iot": {
+     "type": "string"
+    },
+    "smart.urban-data": {
+     "type": "string"
+    },
+    "smart.mobility": {
+     "type": "string"
+    },
+    "smart.energy-climate": {
+     "type": "string"
+    },
+    "itsm.servicedesk": {
+     "type": "string"
+    },
+    "itsm.monitoring": {
+     "type": "string"
+    },
+    "itsm.backup": {
+     "type": "string"
+    },
+    "itsm.config-deploy": {
+     "type": "string"
+    },
+    "itsm.remote": {
+     "type": "string"
+    },
+    "sec.network": {
+     "type": "string"
+    },
+    "sec.antimalware": {
+     "type": "string"
+    },
+    "sec.siem-vuln": {
+     "type": "string"
+    },
+    "sec.secrets": {
+     "type": "string"
+    },
+    "sec.privacy-compliance": {
+     "type": "string"
+    },
+    "infra.server-os": {
+     "type": "string"
+    },
+    "infra.desktop-os": {
+     "type": "string"
+    },
+    "infra.cloud": {
+     "type": "string"
+    },
+    "infra.storage": {
+     "type": "string"
+    },
+    "infra.databases": {
+     "type": "string"
+    },
+    "infra.web-servers": {
+     "type": "string"
+    },
+    "infra.browsers": {
+     "type": "string"
+    },
+    "infra.network": {
+     "type": "string"
+    },
+    "infra.endpoint": {
+     "type": "string"
+    },
+    "dev.forge": {
+     "type": "string"
+    },
+    "dev.cicd-testing": {
+     "type": "string"
+    },
+    "dev.tools": {
+     "type": "string"
+    },
+    "dev.frameworks": {
+     "type": "string"
+    },
+    "ai.assistants": {
+     "type": "string"
+    },
+    "ai.language": {
+     "type": "string"
+    },
+    "ai.ml": {
+     "type": "string"
+    },
+    "ai.document-ai": {
+     "type": "string"
+    }
+   }
+  },
+  "fields": {
+   "type": "object",
+   "properties": {
+    "i": {
+     "type": "string"
+    },
+    "n": {
+     "type": "string"
+    },
+    "a": {
+     "type": "string"
+    },
+    "c": {
+     "type": "string"
+    },
+    "k": {
+     "type": "string"
+    },
+    "d": {
+     "type": "string"
+    },
+    "g": {
+     "type": "string"
+    },
+    "l": {
+     "type": "string"
+    },
+    "m": {
+     "type": "string"
+    },
+    "s": {
+     "type": "string"
+    },
+    "t": {
+     "type": "string"
+    },
+    "v": {
+     "type": "string"
+    },
+    "r": {
+     "type": "string"
+    },
+    "x": {
+     "type": "string"
+    }
+   },
+   "description": "Meaning of the compact keys"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "i": {
+      "type": "string",
+      "description": "Software id (`sw-` + hash), stable across builds"
+     },
+     "n": {
+      "type": "string",
+      "description": "Canonical name"
+     },
+     "a": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Other names as listed by catalogues"
+     },
+     "c": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Countries (ISO 3166 alpha-2, or EU) of the catalogues that list it"
+     },
+     "k": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Ids of the catalogues that list it (see catalogues)"
+     },
+     "d": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Taxonomy domains"
+     },
+     "g": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Taxonomy categories (#25)"
+     },
+     "l": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Licence families"
+     },
+     "m": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Maintainers or publishers as listed"
+     },
+     "s": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Proprietary products it can substitute (by taxonomy category)"
+     },
+     "t": {
+      "type": "string",
+      "description": "Status: active, maintained-by-community, archived, unmaintained, unknown…"
+     },
+     "r": {
+      "type": "string",
+      "description": "Repository URL"
+     },
+     "x": {
+      "type": "integer",
+      "description": "Number of listings matched into this record"
+     },
+     "v": {
+      "type": "integer",
+      "description": "Has forks, variants or distributions"
+     }
+    },
+    "required": [
+     "i",
+     "n",
+     "t"
+    ]
+   },
+   "description": "One software record per item."
+  }
+ },
+ "required": [
+  "items"
+ ],
+ "description": "Compact form: one-letter keys, explained in `fields`. The full record is in software-records."
+}

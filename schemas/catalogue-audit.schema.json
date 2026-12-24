@@ -1,0 +1,1410 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/catalogue-audit.schema.json",
+ "title": "Machine-reuse audit of each catalogue (18 criteria)",
+ "x-file": "_site/api/catalogue-audit.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "stage": {
+   "type": "string"
+  },
+  "about": {
+   "type": "string",
+   "description": "What the file contains"
+  },
+  "checks_file": {
+   "type": "string"
+  },
+  "criteria": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "group": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "good": {
+      "type": "string"
+     },
+     "partial": {
+      "type": "string"
+     },
+     "missing": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "groups": {
+   "type": "object",
+   "properties": {
+    "access": {
+     "type": "string"
+    },
+    "freshness": {
+     "type": "string"
+    },
+    "quality": {
+     "type": "string"
+    },
+    "openness": {
+     "type": "string"
+    }
+   }
+  },
+  "catalogues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "maintainer": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2 country code, or EU"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "platform": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string",
+      "description": "URL"
+     },
+     "languages": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "contact_page": {
+      "type": "string"
+     },
+     "contact_method": {
+      "type": "string"
+     },
+     "score": {
+      "type": "integer"
+     },
+     "band": {
+      "type": "string"
+     },
+     "group_scores": {
+      "type": "object",
+      "properties": {
+       "access": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "freshness": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "quality": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "openness": {
+        "type": "integer"
+       }
+      }
+     },
+     "criteria": {
+      "type": "object",
+      "properties": {
+       "api": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "bulk": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "pagination": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "rate_limits": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "bot_access": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "server_rendered": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "discovery": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "incremental": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "stable_ids": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "std_metadata": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         },
+         "publiccode_repos": {
+          "type": "integer"
+         }
+        }
+       },
+       "repo_urls": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         },
+         "gone": {
+          "type": "integer"
+         },
+         "auth_or_blocked": {
+          "type": "integer"
+         },
+         "dc_blocked": {
+          "type": "integer"
+         }
+        }
+       },
+       "licences": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         },
+         "mismatches": {
+          "type": "integer"
+         }
+        }
+       },
+       "maintainer": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "categories": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "multilingual": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "metadata_licence": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": [
+           "null",
+           "string"
+          ],
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "federation": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       },
+       "contact": {
+        "type": "object",
+        "properties": {
+         "score": {
+          "type": "integer"
+         },
+         "evidence": {
+          "type": "string"
+         },
+         "url": {
+          "type": "string",
+          "description": "URL"
+         },
+         "date": {
+          "type": "string"
+         },
+         "source": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     },
+     "metrics": {
+      "type": "object",
+      "properties": {
+       "listings": {
+        "type": "integer"
+       },
+       "listings_file": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "repo_url_pct": {
+        "type": "number"
+       },
+       "repos_distinct": {
+        "type": "integer"
+       },
+       "repos_checked": {
+        "type": "integer"
+       },
+       "repo_scope": {
+        "type": "object",
+        "properties": {
+         "ok": {
+          "type": "integer"
+         },
+         "auth-required": {
+          "type": "integer"
+         },
+         "blocked_everywhere": {
+          "type": "integer"
+         },
+         "gone": {
+          "type": "integer"
+         },
+         "unknown": {
+          "type": "integer"
+         },
+         "datacenter_blocked": {
+          "type": "integer"
+         }
+        }
+       },
+       "repos_archived": {
+        "type": "integer"
+       },
+       "repo_ok_pct": {
+        "type": "number"
+       },
+       "licence_declared_pct": {
+        "type": "number"
+       },
+       "licence_spdx_pct": {
+        "type": "number"
+       },
+       "licence_deprecated_ids": {
+        "type": "integer"
+       },
+       "licence_detected_pct": {
+        "type": "number"
+       },
+       "licence_compared": {
+        "type": "integer"
+       },
+       "licence_mismatch": {
+        "type": "integer"
+       },
+       "licence_conflict_diffs": {
+        "type": "integer"
+       },
+       "maintainer_pct": {
+        "type": "number"
+       },
+       "categories_shared_pct": {
+        "type": "number"
+       },
+       "categories_any_pct": {
+        "type": "number"
+       },
+       "last_update_pct": {
+        "type": "number"
+       },
+       "multilingual_pct": {
+        "type": "number"
+       }
+      }
+     },
+     "findings": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "criterion": {
+         "type": "string"
+        },
+        "score": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "text": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "date": {
+         "type": "string"
+        },
+        "source": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "recommendations": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "criterion": {
+         "type": "string"
+        },
+        "priority": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "action": {
+         "type": "string"
+        },
+        "why_now": {
+         "type": "string"
+        },
+        "benefit": {
+         "type": "string"
+        },
+        "rank": {
+         "type": "integer"
+        }
+       }
+      }
+     },
+     "partial": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "harvest_date": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "unreadable": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "reason": {
+         "type": "string"
+        },
+        "checked": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "aggregate": {
+   "type": "object",
+   "properties": {
+    "api": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "bulk": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "pagination": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "rate_limits": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "bot_access": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "server_rendered": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "discovery": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "incremental": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "stable_ids": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "std_metadata": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "repo_urls": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "licences": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "maintainer": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "categories": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "multilingual": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "metadata_licence": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "federation": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    },
+    "contact": {
+     "type": "object",
+     "properties": {
+      "label": {
+       "type": "string"
+      },
+      "group": {
+       "type": "string"
+      },
+      "measured": {
+       "type": "integer"
+      },
+      "good": {
+       "type": "integer"
+      },
+      "partial": {
+       "type": "integer"
+      },
+      "missing": {
+       "type": "integer"
+      },
+      "mean": {
+       "type": "integer"
+      },
+      "recommended_to": {
+       "type": "integer"
+      },
+      "high_priority_for": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  }
+ }
+}

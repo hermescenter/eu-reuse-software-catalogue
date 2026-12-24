@@ -16,6 +16,7 @@ jobs:
       - run: python3 scripts/build.py
       - run: pip install pillow && python3 brand/og.py   # social cards from the numbers just built (numbers/current.json)
       - run: python3 scripts/check_seo.py
+      - run: pip install jsonschema && python3 scripts/check_schemas.py   # every data file matches its schema (#28)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: _site}

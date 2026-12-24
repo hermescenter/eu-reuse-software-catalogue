@@ -1,0 +1,98 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/relations.schema.json",
+ "title": "Relations between listings and software records",
+ "x-file": "mapping/software/relations.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "from": {
+    "type": "string",
+    "description": "Listing id or software id"
+   },
+   "to": {
+    "type": "string",
+    "description": "Software id"
+   },
+   "type": {
+    "type": "string",
+    "description": "Relation type"
+   },
+   "evidence_url": {
+    "type": "string",
+    "description": "Page or repository that proves it"
+   },
+   "method": {
+    "type": "string",
+    "description": "How it was found (repo-url, shared commits, forge parent, adjudication…)"
+   },
+   "confidence": {
+    "type": "string",
+    "description": "high, medium or low"
+   },
+   "status": {
+    "type": "string",
+    "description": "confirmed or candidate"
+   },
+   "primary": {
+    "type": "boolean",
+    "description": "True for the listing that gives the record its data"
+   },
+   "version_min": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "optional": {
+    "type": [
+     "boolean",
+     "null"
+    ]
+   },
+   "to_resolved": {
+    "type": "string"
+   },
+   "note": {
+    "type": "string",
+    "description": "Notes on scope and limits"
+   },
+   "entity_id": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "target_audience": {
+    "type": "string"
+   },
+   "function": {
+    "type": "string"
+   },
+   "candidate_method": {
+    "type": "string"
+   },
+   "model": {
+    "type": "string"
+   },
+   "adjudicated": {
+    "type": "string"
+   },
+   "evidence_url_to": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "confidence",
+   "evidence_url",
+   "from",
+   "method",
+   "status",
+   "to",
+   "type"
+  ],
+  "description": "One line per relation. Types: same, mirror, fork, variant, distribution, depends-on and others (SOFTWARE-IDENTITY.md)."
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/listings.schema.json",
+ "title": "One catalogue entry as harvested (same shape for every listings-*.jsonl)",
+ "x-file": "mapping/software/listings-it-developers-italia-*.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "listing_id": {
+    "type": "string",
+    "description": "`<catalogue_id>:<entry id>`, stable"
+   },
+   "catalogue_id": {
+    "type": "string",
+    "description": "Catalogue id (see catalogues)"
+   },
+   "catalogue_entry_id": {
+    "type": "string",
+    "description": "The catalogue's own id"
+   },
+   "catalogue_entry_url": {
+    "type": "string",
+    "description": "Where the entry was read"
+   },
+   "name_as_listed": {
+    "type": "string",
+    "description": "Name"
+   },
+   "description_as_listed": {
+    "type": "object",
+    "properties": {
+     "it-IT": {
+      "type": "string"
+     },
+     "it": {
+      "type": "string"
+     },
+     "en": {
+      "type": "string"
+     },
+     "fr": {
+      "type": "string"
+     },
+     "nl": {
+      "type": "string"
+     },
+     "IT": {
+      "type": "string"
+     },
+     "en-US": {
+      "type": "string"
+     },
+     "EN": {
+      "type": "string"
+     }
+    },
+    "description": "Descriptions by language tag"
+   },
+   "repo_url": {
+    "type": "string",
+    "description": "Repository URL as listed"
+   },
+   "repo_key": {
+    "type": "string",
+    "description": "Normalised repository key used for matching (host/path)"
+   },
+   "licence_as_listed": {
+    "type": "string",
+    "description": "Licence as listed"
+   },
+   "publisher_as_listed": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "id": {
+      "type": "string",
+      "description": "Identifier"
+     },
+     "catalogue_publisher_id": {
+      "type": "string"
+     }
+    },
+    "description": "Publisher as listed, with the catalogue's identifier"
+   },
+   "maintainer_as_listed": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": [
+       "null",
+       "string"
+      ]
+     },
+     "contractors": {
+      "type": [
+       "array",
+       "null"
+      ],
+      "items": {
+       "type": "string"
+      }
+     },
+     "copyright_owner": {
+      "type": [
+       "null",
+       "string"
+      ]
+     }
+    },
+    "description": "Maintenance information as listed"
+   },
+   "categories_as_listed": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Categories in the catalogue's own vocabulary"
+   },
+   "taxonomy_categories": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Categories mapped to the shared taxonomy"
+   },
+   "taxonomy_domains": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "metadata_format": {
+    "type": "string",
+    "description": "Format the entry came in (publiccode.yml, API JSON, HTML…)"
+   },
+   "status_as_listed": {
+    "type": "string"
+   },
+   "last_update_as_listed": {
+    "type": "string"
+   },
+   "release_date": {
+    "type": "string"
+   },
+   "maintenance_type": {
+    "type": "string"
+   },
+   "software_type": {
+    "type": "string"
+   },
+   "platforms": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "languages": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "used_by": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "Bodies listed as users"
+   },
+   "country": {
+    "type": "string",
+    "description": "Country of the catalogue"
+   },
+   "retrieved": {
+    "type": "string",
+    "description": "Date harvested"
+   },
+   "raw_hash": {
+    "type": "string",
+    "description": "Hash of the raw entry, to detect changes"
+   },
+   "extra": {
+    "type": "object",
+    "properties": {
+     "pc_url": {
+      "type": "string"
+     },
+     "created": {
+      "type": "string"
+     },
+     "organisation_uri": {
+      "type": "string"
+     },
+     "publiccode_version": {
+      "type": "string"
+     },
+     "aliases": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "description": "Other catalogue fields kept as they are"
+   },
+   "homepage": {
+    "type": "string"
+   },
+   "version_as_listed": {
+    "type": "string"
+   },
+   "used_in_sectors": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "is_based_on": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "depends_on": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "name": {
+       "type": "string",
+       "description": "Name"
+      },
+      "versionMin": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "version": {
+       "type": [
+        "null",
+        "string"
+       ]
+      },
+      "optional": {
+       "type": [
+        "boolean",
+        "null"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "required": [
+   "catalogue_entry_id",
+   "catalogue_entry_url",
+   "catalogue_id",
+   "country",
+   "extra",
+   "listing_id",
+   "maintainer_as_listed",
+   "metadata_format",
+   "raw_hash",
+   "repo_key",
+   "repo_url",
+   "retrieved"
+  ],
+  "description": "Fields with `_as_listed` are copied from the catalogue without change."
+ }
+}

@@ -150,6 +150,9 @@ def main() -> int:
     (OUT / "en" / "catalogues" / "index.md").write_text(f"# {ktitle}\n\nURL: {kurl} · Language: en · Consulted: {cat['consulted']}\n\n{html_to_text(khtml)}\n", "utf-8")
     shutil.copy(ROOT / "catalogues" / "catalogues.json", OUT / "api" / "catalogues.json")
     shutil.copy(ROOT / "catalogues" / "catalogues.csv", OUT / "api" / "catalogues.csv")
+    (OUT / "schemas").mkdir(exist_ok=True)   # data dictionary (#28): JSON Schemas served at their $id
+    for f in (ROOT / "schemas").glob("*.schema.json"):
+        shutil.copy(f, OUT / "schemas" / f.name)
     pages.append({"loc": kurl, "lastmod": cat["consulted"], "priority": "0.8"})
     llms.append(f"- [Catalogues]({kurl}) · [Markdown]({kurl}index.md) · [JSON]({BASE}/api/catalogues.json) · [CSV]({BASE}/api/catalogues.csv): {kdesc}")
 

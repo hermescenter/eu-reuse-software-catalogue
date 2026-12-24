@@ -1,0 +1,877 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/stakeholders.schema.json",
+ "title": "Public bodies, in-house companies and associations",
+ "x-file": "_site/api/stakeholders.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "kinds": {
+   "type": "object",
+   "properties": {
+    "public-body": {
+     "type": "string"
+    },
+    "in-house": {
+     "type": "string"
+    },
+    "cost-sharing": {
+     "type": "string"
+    },
+    "aggregation": {
+     "type": "string"
+    },
+    "association": {
+     "type": "string"
+    }
+   }
+  },
+  "association_categories": {
+   "type": "object",
+   "properties": {
+    "a-public-it-providers": {
+     "type": "string"
+    },
+    "b-local-regional-gov": {
+     "type": "string"
+    },
+    "c-oss-public-sector": {
+     "type": "string"
+    },
+    "d-public-cio": {
+     "type": "string"
+    },
+    "e-procurement": {
+     "type": "string"
+    },
+    "f-standards-interop": {
+     "type": "string"
+    }
+   }
+  },
+  "categories": {
+   "type": "object",
+   "properties": {
+    "office.suite": {
+     "type": "string"
+    },
+    "office.online": {
+     "type": "string"
+    },
+    "office.utilities": {
+     "type": "string"
+    },
+    "office.graphics": {
+     "type": "string"
+    },
+    "office.cad": {
+     "type": "string"
+    },
+    "office.diagram": {
+     "type": "string"
+    },
+    "collab.workspace": {
+     "type": "string"
+    },
+    "collab.files": {
+     "type": "string"
+    },
+    "collab.wiki": {
+     "type": "string"
+    },
+    "collab.intranet": {
+     "type": "string"
+    },
+    "collab.projects": {
+     "type": "string"
+    },
+    "mail.groupware": {
+     "type": "string"
+    },
+    "mail.client": {
+     "type": "string"
+    },
+    "mail.chat": {
+     "type": "string"
+    },
+    "mail.scheduling": {
+     "type": "string"
+    },
+    "conf.video": {
+     "type": "string"
+    },
+    "conf.events-video": {
+     "type": "string"
+    },
+    "conf.telephony": {
+     "type": "string"
+    },
+    "docs.dms": {
+     "type": "string"
+    },
+    "docs.mail-registry": {
+     "type": "string"
+    },
+    "docs.output": {
+     "type": "string"
+    },
+    "docs.archiving": {
+     "type": "string"
+    },
+    "trust.esignature": {
+     "type": "string"
+    },
+    "trust.seal-timestamp-pki": {
+     "type": "string"
+    },
+    "trust.edelivery": {
+     "type": "string"
+    },
+    "iam.sso": {
+     "type": "string"
+    },
+    "iam.directory": {
+     "type": "string"
+    },
+    "iam.eid-wallet": {
+     "type": "string"
+    },
+    "front.portal": {
+     "type": "string"
+    },
+    "front.eforms": {
+     "type": "string"
+    },
+    "front.survey": {
+     "type": "string"
+    },
+    "front.appointments": {
+     "type": "string"
+    },
+    "front.crm": {
+     "type": "string"
+    },
+    "front.notifications": {
+     "type": "string"
+    },
+    "pay.epayment": {
+     "type": "string"
+    },
+    "pay.einvoicing": {
+     "type": "string"
+    },
+    "case.case-management": {
+     "type": "string"
+    },
+    "case.bpm": {
+     "type": "string"
+    },
+    "case.lowcode": {
+     "type": "string"
+    },
+    "erp.finance": {
+     "type": "string"
+    },
+    "erp.hr": {
+     "type": "string"
+    },
+    "erp.assets": {
+     "type": "string"
+    },
+    "erp.grants": {
+     "type": "string"
+    },
+    "proc.eprocurement": {
+     "type": "string"
+    },
+    "proc.contracts": {
+     "type": "string"
+    },
+    "gov.decisions": {
+     "type": "string"
+    },
+    "gov.participation": {
+     "type": "string"
+    },
+    "gov.elections": {
+     "type": "string"
+    },
+    "gov.transparency": {
+     "type": "string"
+    },
+    "gov.legislation": {
+     "type": "string"
+    },
+    "data.opendata": {
+     "type": "string"
+    },
+    "data.analytics": {
+     "type": "string"
+    },
+    "data.exchange": {
+     "type": "string"
+    },
+    "data.registries": {
+     "type": "string"
+    },
+    "data.etl-quality": {
+     "type": "string"
+    },
+    "gis.desktop": {
+     "type": "string"
+    },
+    "gis.server-webmap": {
+     "type": "string"
+    },
+    "gis.registers": {
+     "type": "string"
+    },
+    "gis.planning-3d": {
+     "type": "string"
+    },
+    "web.cms": {
+     "type": "string"
+    },
+    "web.design-system": {
+     "type": "string"
+    },
+    "web.analytics": {
+     "type": "string"
+    },
+    "web.search": {
+     "type": "string"
+    },
+    "web.accessibility": {
+     "type": "string"
+    },
+    "web.outreach": {
+     "type": "string"
+    },
+    "edu.lms": {
+     "type": "string"
+    },
+    "edu.school": {
+     "type": "string"
+    },
+    "edu.research": {
+     "type": "string"
+    },
+    "edu.library-heritage": {
+     "type": "string"
+    },
+    "health.clinical": {
+     "type": "string"
+    },
+    "health.public-health": {
+     "type": "string"
+    },
+    "health.social": {
+     "type": "string"
+    },
+    "lob.civil-registry": {
+     "type": "string"
+    },
+    "lob.permits": {
+     "type": "string"
+    },
+    "lob.local-tax": {
+     "type": "string"
+    },
+    "lob.cemeteries": {
+     "type": "string"
+    },
+    "lob.public-space": {
+     "type": "string"
+    },
+    "lob.safety-justice": {
+     "type": "string"
+    },
+    "smart.iot": {
+     "type": "string"
+    },
+    "smart.urban-data": {
+     "type": "string"
+    },
+    "smart.mobility": {
+     "type": "string"
+    },
+    "smart.energy-climate": {
+     "type": "string"
+    },
+    "itsm.servicedesk": {
+     "type": "string"
+    },
+    "itsm.monitoring": {
+     "type": "string"
+    },
+    "itsm.backup": {
+     "type": "string"
+    },
+    "itsm.config-deploy": {
+     "type": "string"
+    },
+    "itsm.remote": {
+     "type": "string"
+    },
+    "sec.network": {
+     "type": "string"
+    },
+    "sec.antimalware": {
+     "type": "string"
+    },
+    "sec.siem-vuln": {
+     "type": "string"
+    },
+    "sec.secrets": {
+     "type": "string"
+    },
+    "sec.privacy-compliance": {
+     "type": "string"
+    },
+    "infra.server-os": {
+     "type": "string"
+    },
+    "infra.desktop-os": {
+     "type": "string"
+    },
+    "infra.cloud": {
+     "type": "string"
+    },
+    "infra.storage": {
+     "type": "string"
+    },
+    "infra.databases": {
+     "type": "string"
+    },
+    "infra.web-servers": {
+     "type": "string"
+    },
+    "infra.browsers": {
+     "type": "string"
+    },
+    "infra.network": {
+     "type": "string"
+    },
+    "infra.endpoint": {
+     "type": "string"
+    },
+    "dev.forge": {
+     "type": "string"
+    },
+    "dev.cicd-testing": {
+     "type": "string"
+    },
+    "dev.tools": {
+     "type": "string"
+    },
+    "dev.frameworks": {
+     "type": "string"
+    },
+    "ai.assistants": {
+     "type": "string"
+    },
+    "ai.language": {
+     "type": "string"
+    },
+    "ai.ml": {
+     "type": "string"
+    },
+    "ai.document-ai": {
+     "type": "string"
+    }
+   }
+  },
+  "note": {
+   "type": "string",
+   "description": "Notes on scope and limits"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Stakeholder id (`B-<CC>-n` bodies, `A-` associations…)"
+     },
+     "kind": {
+      "type": "string",
+      "description": "body, inhouse, association…"
+     },
+     "type": {
+      "type": "string"
+     },
+     "type_label": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string",
+      "description": "Name"
+     },
+     "name_local": {
+      "type": "string"
+     },
+     "acronym": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string",
+      "description": "ISO 3166 alpha-2, or EU"
+     },
+     "website": {
+      "type": "string"
+     },
+     "member_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pa_services": {
+      "type": "string"
+     },
+     "oss_status": {
+      "type": "string"
+     },
+     "oss_stance": {
+      "type": "object",
+      "properties": {
+       "summary": {
+        "type": "string",
+        "description": "Totals"
+       },
+       "urls": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "catalogues": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "outreach": {
+      "type": "object",
+      "properties": {
+       "level": {
+        "type": "string"
+       },
+       "reason": {
+        "type": "string"
+       }
+      }
+     },
+     "related_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "type": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "confidence": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string",
+         "description": "Notes on scope and limits"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "field": {
+         "type": "string"
+        },
+        "http": {
+         "type": "integer"
+        },
+        "exists": {
+         "type": "boolean"
+        },
+        "source": {
+         "type": "string"
+        },
+        "ownership": {
+         "type": "string"
+        },
+        "found_by": {
+         "type": "string"
+        },
+        "public_repos": {
+         "type": "integer"
+        },
+        "blog": {
+         "type": "string"
+        }
+       }
+      },
+      "description": "Quotes with the URL and date they were read"
+     },
+     "notes": {
+      "type": "string"
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "URLs consulted"
+     },
+     "legal_form": {
+      "type": "string"
+     },
+     "secondary": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "members_count": {
+      "type": "string"
+     },
+     "term_local": {
+      "type": "string"
+     },
+     "parent_id": {
+      "type": "string"
+     },
+     "forges": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "repos": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        }
+       }
+      }
+     },
+     "repos": {
+      "type": "integer"
+     },
+     "cost_sharing": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "description": "Identifier"
+       },
+       "type": {
+        "type": "string"
+       },
+       "subtype": {
+        "type": "string"
+       },
+       "legal_form": {
+        "type": "string"
+       },
+       "scope": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "shared_by_several_public_bodies": {
+        "type": "boolean"
+       },
+       "summary_en": {
+        "type": "string"
+       },
+       "members": {
+        "type": "object",
+        "properties": {
+         "count": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "count_source": {
+          "type": [
+           "null",
+           "string"
+          ]
+         },
+         "count_on_site": {
+          "type": [
+           "integer",
+           "null"
+          ]
+         },
+         "kinds": {
+          "type": [
+           "null",
+           "object"
+          ]
+         },
+         "kinds_on_site": {
+          "type": [
+           "array",
+           "null"
+          ]
+         },
+         "named_on_site": {
+          "type": [
+           "array",
+           "null"
+          ]
+         },
+         "source_url": {
+          "type": [
+           "null",
+           "string"
+          ]
+         },
+         "date": {
+          "type": [
+           "null",
+           "string"
+          ]
+         }
+        }
+       },
+       "software_count": {
+        "type": "integer"
+       },
+       "member_names": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "owners": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "initiatives": {
+      "type": "array",
+      "items": {
+       "type": [
+        "object",
+        "string"
+       ],
+       "properties": {
+        "name": {
+         "type": "string",
+         "description": "Name"
+        },
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "type": {
+         "type": "string"
+        },
+        "year": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "summary": {
+         "type": "string",
+         "description": "Totals"
+        },
+        "status": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "llm_runs": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "model": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "urls_proposed": {
+         "type": "integer"
+        },
+        "urls_ok": {
+         "type": "integer"
+        },
+        "urls_dead": {
+         "type": "integer"
+        },
+        "agreed": {
+         "type": "null"
+        },
+        "proposed": {
+         "type": "integer"
+        },
+        "resolved_200": {
+         "type": "integer"
+        },
+        "inhouse_named": {
+         "type": "array"
+        }
+       }
+      },
+      "description": "LLM runs that proposed or checked the record (model, date)"
+     },
+     "inhouse_operator": {
+      "type": [
+       "array",
+       "object"
+      ],
+      "properties": {
+       "name": {
+        "type": "string",
+        "description": "Name"
+       },
+       "legal_form": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "term_local": {
+        "type": [
+         "null",
+         "string"
+        ]
+       },
+       "url": {
+        "type": [
+         "null",
+         "string"
+        ],
+        "description": "URL"
+       },
+       "owners": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "serves": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "items": {
+       "type": "object",
+       "properties": {
+        "name": {
+         "type": "string",
+         "description": "Name"
+        },
+        "legal_form": {
+         "type": "string"
+        },
+        "term_local": {
+         "type": "string"
+        },
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "oss_urls": {
+         "type": "array"
+        },
+        "found_by": {
+         "type": "array"
+        }
+       }
+      }
+     },
+     "offers": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "category": {
+         "type": "string"
+        },
+        "role": {
+         "type": "string"
+        },
+        "product": {
+         "type": [
+          "null",
+          "string"
+         ]
+        },
+        "evidence_url": {
+         "type": "string"
+        },
+        "source": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "confidence": {
+         "type": "string"
+        },
+        "note": {
+         "type": "string",
+         "description": "Notes on scope and limits"
+        }
+       }
+      }
+     },
+     "oss_policy_url": {
+      "type": "string"
+     },
+     "region": {
+      "type": "string"
+     },
+     "oss_policy": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "country",
+     "id",
+     "kind",
+     "sources"
+    ]
+   }
+  }
+ },
+ "description": "Organisation-level records only; no personal data."
+}
