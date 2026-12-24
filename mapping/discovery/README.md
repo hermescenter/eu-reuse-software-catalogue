@@ -7,7 +7,7 @@ A supervised agent that runs once a week and looks for what the index does not h
 1. Takes the next entry of `rotation.json` (the country, or EU level, with the oldest `last_run`; countries start from the fewest software records: Slovenia had 2 on 24/12/2026, France 19,971).
 2. Reads what we already have for it (catalogues, listings, bodies, `GAPS.md`, `ACCESS-FAILURES.md`) so as not to propose it again.
 3. Searches the web in the country's languages for the five themes in `rotation.json`, and opens every page it proposes.
-4. Writes `leads-<date>-<country>.jsonl` (schema below) and runs the URL review on the new URLs.
+4. Writes `leads-<date>-<country>.jsonl` (schema below) and runs the URL review on it: `python3 mapping/url-review/review.py --leads <file>` (HTML, PDF, DOCX and ODT).
 5. Records the yield in `runs.jsonl` (leads, new URLs, verified items, cost), updates `last_run`, comments on #36, commits and pushes.
 
 It stops for good (and says so on #36) after three runs in a row with no new verified item (AGENTS.md rule 14).

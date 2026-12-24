@@ -114,6 +114,11 @@ def get_page(url, residential_first=False, _hops=0):
                 break
         else:
             return {"url": url, "status": last}
+    doc = doc_text(body)
+    if doc is not None:     # PDF, DOCX or ODT: text only; links are the URLs written in it
+        links = [(u.rstrip(".,;)"), "") for u in re.findall(r"https?://[^\s<>\"']+", doc)]
+        return {"url": url, "status": st, "via": ("residential" if res else "datacenter") + "+document", "title": "",
+                "text": clean(doc)[:200000], "links": links}
     raw = body.decode("utf-8", "ignore")
     m = re.search(r"<meta[^>]+http-equiv=[\"\x27]?refresh[\"\x27]?[^>]*url=([^\"\x27>\s]+)", raw, re.I) or \
         re.search(r"window\.location(?:\.href)?\s*=\s*[\"\x27]([^\"\x27]+)[\"\x27]", raw)
@@ -134,6 +139,28 @@ def get_page(url, residential_first=False, _hops=0):
             if len(e2.text()) > len(e.text()): e, rendered = e2, True
     return {"url": url, "status": st, "via": ("residential" if res else "datacenter") + ("+rendered" if rendered else ""), "title": clean(e.title.strip())[:200],
             "text": clean(e.text()), "links": [(u, clean(t)) for u, t in e.links if u.startswith("http")]}
+
+
+def doc_text(body):
+    """Text of a PDF (pdftotext), DOCX or ODT body; None when the body is not such a document."""
+    if body[:5] == b"%PDF-":
+        try:
+            r = subprocess.run(["pdftotext", "-layout", "-l", "60", "-", "-"], input=body, capture_output=True, timeout=120)
+            return r.stdout.decode("utf-8", "ignore")
+        except Exception:
+            return ""
+    if body[:2] == b"PK":
+        import io, zipfile
+        try:
+            z = zipfile.ZipFile(io.BytesIO(body))
+            name = next((n for n in ("word/document.xml", "content.xml") if n in z.namelist()), None)
+            if not name: return None
+            x = z.read(name).decode("utf-8", "ignore")
+            x = re.sub(r"</(w:p|text:p|text:h)>", "\n", x)
+            return html.unescape(re.sub(r"<[^>]+>", "", x))
+        except Exception:
+            return None
+    return None
 
 
 CHROME = "/usr/bin/google-chrome"
@@ -429,8 +456,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0); ap.add_argument("--only-new", action="store_true")
     ap.add_argument("--workers", type=int, default=3); ap.add_argument("--urls", nargs="*")
+    ap.add_argument("--leads", help="a discovery leads file (mapping/discovery/leads-*.jsonl, #36) instead of the sweep candidates")
     a = ap.parse_args()
-    cands = [json.loads(l) for l in open(CAND, encoding="utf-8")]
+    if a.leads:
+        cands = [{"url": l["url"], "country": l.get("country", "EU"), "kind": l.get("theme", "lead"), "name": l.get("claim", ""),
+                  "proposed_by": [f"discovery:{l.get('model', '')}"], "known": bool(l.get("already_known")), "access_scope": "ok"}
+                 for l in (json.loads(x) for x in open(a.leads, encoding="utf-8") if x.strip())]
+    else:
+        cands = [json.loads(l) for l in open(CAND, encoding="utf-8")]
     seen, todo = set(load_done()), []
     for c in sorted(cands, key=lambda c: (c["known"], -len(c["proposed_by"]), c["country"])):
         if c["access_scope"] not in ("ok", "datacenter_blocked") or c["url"] in seen: continue

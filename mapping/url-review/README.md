@@ -19,12 +19,13 @@ Issue #21. Every reachable URL proposed by the multi-LLM sweep (`mapping/data/ll
 
 ```bash
 python3 mapping/url-review/review.py --workers 3          # resumable; new URLs first, then known ones
-python3 mapping/url-review/review.py --urls URL [URL ...]  # one or a few URLs
+python3 mapping/url-review/review.py --urls URL [URL ...]  # one or a few sweep URLs
+python3 mapping/url-review/review.py --leads mapping/discovery/leads-<date>-<CC>.jsonl  # discovery leads (#36)
 python3 mapping/url-review/export.py                      # seconds
 ```
 
 ## Limits
 
-- A page that only links to a PDF is read as the page, not the PDF.
+- A URL that is a PDF, DOCX or ODT document is read as text (pdftotext, first 60 pages; document XML). A page that only links to a PDF is still read as the page, not the PDF.
 - The LLM can still misjudge the *type* of a publisher or reuser; the quote it relied on is always stored next to it.
 - Cross-check by a second model on a sample is the next step (track Q).
