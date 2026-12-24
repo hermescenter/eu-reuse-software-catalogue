@@ -1,0 +1,152 @@
+{
+ "note": "Rotation for the discovery agent (#36). Each run takes the first entry whose last_run is oldest; ties by order. Countries ordered by fewest software records on 24/12/2026.",
+ "entries": [
+  {
+   "country": "SI",
+   "records": 2,
+   "last_run": null
+  },
+  {
+   "country": "MT",
+   "records": 8,
+   "last_run": null
+  },
+  {
+   "country": "RO",
+   "records": 14,
+   "last_run": null
+  },
+  {
+   "country": "LV",
+   "records": 22,
+   "last_run": null
+  },
+  {
+   "country": "HU",
+   "records": 30,
+   "last_run": null
+  },
+  {
+   "country": "PL",
+   "records": 30,
+   "last_run": null
+  },
+  {
+   "country": "SK",
+   "records": 50,
+   "last_run": null
+  },
+  {
+   "country": "HR",
+   "records": 124,
+   "last_run": null
+  },
+  {
+   "country": "LT",
+   "records": 132,
+   "last_run": null
+  },
+  {
+   "country": "IE",
+   "records": 162,
+   "last_run": null
+  },
+  {
+   "country": "CY",
+   "records": 187,
+   "last_run": null
+  },
+  {
+   "country": "CZ",
+   "records": 214,
+   "last_run": null
+  },
+  {
+   "country": "BG",
+   "records": 215,
+   "last_run": null
+  },
+  {
+   "country": "ES",
+   "records": 221,
+   "last_run": null
+  },
+  {
+   "country": "PT",
+   "records": 272,
+   "last_run": null
+  },
+  {
+   "country": "LU",
+   "records": 411,
+   "last_run": null
+  },
+  {
+   "country": "GR",
+   "records": 657,
+   "last_run": null
+  },
+  {
+   "country": "EE",
+   "records": 761,
+   "last_run": null
+  },
+  {
+   "country": "AT",
+   "records": 877,
+   "last_run": null
+  },
+  {
+   "country": "DK",
+   "records": 979,
+   "last_run": null
+  },
+  {
+   "country": "BE",
+   "records": 1001,
+   "last_run": null
+  },
+  {
+   "country": "SE",
+   "records": 1077,
+   "last_run": null
+  },
+  {
+   "country": "IT",
+   "records": 1592,
+   "last_run": null
+  },
+  {
+   "country": "FI",
+   "records": 1931,
+   "last_run": null
+  },
+  {
+   "country": "DE",
+   "records": 4205,
+   "last_run": null
+  },
+  {
+   "country": "NL",
+   "records": 4803,
+   "last_run": null
+  },
+  {
+   "country": "FR",
+   "records": 19971,
+   "last_run": null
+  },
+  {
+   "country": "EU",
+   "records": null,
+   "last_run": null
+  }
+ ],
+ "themes": [
+  "catalogues",
+  "forges",
+  "bodies",
+  "reuse",
+  "software"
+ ]
+}
