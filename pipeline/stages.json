@@ -313,6 +313,24 @@
       "status": "ok"
     },
     {
+      "id": "federation-readiness",
+      "track": "C",
+      "cmd": [
+        "python3",
+        "mapping/catalogue-audit/federation.py"
+      ],
+      "reads": [
+        "mapping/catalogue-audit/audit.json"
+      ],
+      "writes": [
+        "mapping/catalogue-audit/federation-readiness.json"
+      ],
+      "network": false,
+      "note": "each source against the minimum federation profile (docs/FEDERATION-PROFILE.md, #27): items met/partial/missing/unknown, smallest change, level",
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
       "id": "eu-oss-sources",
       "track": "S",
       "cmd": [

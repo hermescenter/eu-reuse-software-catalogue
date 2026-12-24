@@ -3,6 +3,7 @@
     docs/ROADMAP.md          -> /en/roadmap/     (kept true by AGENTS.md rule 12)
     docs/REPORT-2026-12.md   -> /en/report/
     CONTRIBUTING-WITH-AI.md  -> /en/contribute/
+    docs/FEDERATION-PROFILE.md -> /en/federation/
 A small Markdown subset: headings, paragraphs, lists (two levels, numbered or not), tables, block quotes, code
 fences, **bold**, *italic*, `code`, links (absolute, repository-relative, site-relative) and issue refs (#12).
 """
@@ -18,6 +19,7 @@ DOCS = [  # slug, source, priority
     ("roadmap", "docs/ROADMAP.md", "0.8"),
     ("report", "docs/REPORT-2026-12.md", "0.8"),
     ("contribute", "CONTRIBUTING-WITH-AI.md", "0.8"),
+    ("federation", "docs/FEDERATION-PROFILE.md", "0.8"),
 ]
 
 

@@ -35,6 +35,7 @@ Third parties contributing with their own LLM: start from `CONTRIBUTING-WITH-AI.
 | `mapping/eu-oss/` | EU OSS Catalogue study: how it works, federation, coverage/gaps, pre-market capabilities |
 | `mapping/llm-sweep/` | Multi-LLM sweep (prompts, pending queue, verification) |
 | `mapping/cost-sharing/` | In-house IT companies and cost-sharing bodies for IT (#30): leads, reading with quotes, export, GAPS.md |
+| `mapping/discovery/` | Standing discovery agent (#36): rotation by country, leads, yield per run |
 | `mapping/url-review/` | Automated review of every sweep URL: scraper + LLM reading → software, publishers, reusers with evidence |
 | `legal/` | Summary imported from Open Source First (`sync.py` → `countries.json`); never edited by hand |
 | `outreach/` | Catalogue recommendations and upstream tickets (drafts, not sent) |

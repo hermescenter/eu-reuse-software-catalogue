@@ -40,6 +40,8 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
         ld = graph("en", title, desc, url, modified, "WebPage", [("EU Reuse Software Catalogue", f"{BASE}/en/"), ("Health", f"{BASE}/en/health/"), ("Catalogue health", url)], avail)
         return write("catalogue-health", title, desc, url, body, en, avail, ld, "0.5", f"- [Catalogue health]({url}): not generated yet")
     dump("api/catalogue-audit.json", aud)
+    fed = load(AUD / "federation-readiness.json", None)
+    if fed: dump("api/federation-readiness.json", fed)
     rows = sorted(aud["catalogues"], key=lambda r: (-(r["score"] or 0), r["id"]))
     crit = aud["criteria"]
     agg = aud["aggregate"]

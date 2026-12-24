@@ -1,0 +1,5093 @@
+{
+ "generated": "2026-12-24",
+ "license": "CC-BY-4.0",
+ "about": "Federation readiness per source against the minimum federation profile (docs/FEDERATION-PROFILE.md, #27). Derived from audit.json.",
+ "profile": [
+  {
+   "id": "F1",
+   "level": "must",
+   "label": "Machine-readable list of every entry, without a key",
+   "criteria": [
+    "api|bulk"
+   ],
+   "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+  },
+  {
+   "id": "F2",
+   "level": "must",
+   "label": "A public repository URL for each entry",
+   "criteria": [
+    "repo_urls"
+   ],
+   "change": "Add the repository URL to every entry and fix or drop dead and private links"
+  },
+  {
+   "id": "F3",
+   "level": "must",
+   "label": "Readable by an identified crawler, with documented limits",
+   "criteria": [
+    "bot_access",
+    "rate_limits"
+   ],
+   "change": "Let identified crawlers through the WAF (no CAPTCHA, no JavaScript challenge) and document the rate limit"
+  },
+  {
+   "id": "F4",
+   "level": "must",
+   "label": "Stable identifier and permanent page per entry",
+   "criteria": [
+    "stable_ids"
+   ],
+   "change": "Give each entry an id that never changes and a permanent URL"
+  },
+  {
+   "id": "F5",
+   "level": "must",
+   "label": "publiccode.yml (or another open standard) exposed per entry",
+   "criteria": [
+    "std_metadata"
+   ],
+   "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+  },
+  {
+   "id": "F6",
+   "level": "must",
+   "label": "Licences as SPDX identifiers, consistent with the code",
+   "criteria": [
+    "licences"
+   ],
+   "change": "Store licences as SPDX ids and check them against the repository"
+  },
+  {
+   "id": "F7",
+   "level": "must",
+   "label": "An open licence on the metadata",
+   "criteria": [
+    "metadata_licence"
+   ],
+   "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+  },
+  {
+   "id": "F8",
+   "level": "must",
+   "label": "A contact for feedback",
+   "criteria": [
+    "contact"
+   ],
+   "change": "Link a contact page or functional address from the catalogue"
+  },
+  {
+   "id": "F9",
+   "level": "should",
+   "label": "Incremental sync (change feed or updated-since filter)",
+   "criteria": [
+    "incremental"
+   ],
+   "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+  },
+  {
+   "id": "F10",
+   "level": "should",
+   "label": "Maintainer organisation with an identifier",
+   "criteria": [
+    "maintainer"
+   ],
+   "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+  },
+  {
+   "id": "F11",
+   "level": "should",
+   "label": "Categories from a shared vocabulary",
+   "criteria": [
+    "categories"
+   ],
+   "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+  },
+  {
+   "id": "F12",
+   "level": "should",
+   "label": "Descriptions in more than one language",
+   "criteria": [
+    "multilingual"
+   ],
+   "change": "Add at least an English description next to the national language"
+  },
+  {
+   "id": "F13",
+   "level": "should",
+   "label": "robots.txt and a sitemap with lastmod",
+   "criteria": [
+    "discovery"
+   ],
+   "change": "Publish robots.txt allowing the catalogue and a sitemap with lastmod"
+  }
+ ],
+ "summary": {
+  "sources": 56,
+  "levels": {
+   "ready": 0,
+   "to-verify": 5,
+   "close": 41,
+   "far": 10
+  },
+  "sources_missing_each_must": {
+   "F1": 5,
+   "F2": 9,
+   "F3": 3,
+   "F4": 0,
+   "F5": 42,
+   "F6": 40,
+   "F7": 8,
+   "F8": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "cz-code-gov-cz",
+   "name": "Portál otevřeného kódu (code.gov.cz)",
+   "maintainer": "Digital and Information Agency (DIA)",
+   "country": "CZ",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 75,
+   "federated_eu_oss": 0,
+   "level": "to-verify",
+   "must_gaps": [],
+   "must_unknown": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "ee-koodivaramu",
+   "name": "Koodivaramu (State GitLab)",
+   "maintainer": "Information System Authority (RIA)",
+   "country": "EE",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 75,
+   "federated_eu_oss": 0,
+   "level": "to-verify",
+   "must_gaps": [],
+   "must_unknown": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "gr-grnet-gitlab",
+   "name": "GRNET self-hosted GitLab (public projects)",
+   "maintainer": "GRNET - National Infrastructures for Research and Technology",
+   "country": "GR",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 71,
+   "federated_eu_oss": 0,
+   "level": "to-verify",
+   "must_gaps": [],
+   "must_unknown": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "it-puglia-oros-git",
+   "name": "Regione Puglia GitLab (oros-git)",
+   "maintainer": "Regione Puglia / InnovaPuglia",
+   "country": "IT",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 71,
+   "federated_eu_oss": 1,
+   "level": "to-verify",
+   "must_gaps": [],
+   "must_unknown": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "nl-code-overheid",
+   "name": "code.overheid.nl",
+   "maintainer": "Dutch government (Ministry of the Interior and Kingdom Relations)",
+   "country": "NL",
+   "kind": "forge",
+   "platform": "forgejo",
+   "audit_score": 68,
+   "federated_eu_oss": 1,
+   "level": "to-verify",
+   "must_gaps": [],
+   "must_unknown": [
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "be-belgif",
+   "name": "belgif on GitHub",
+   "maintainer": "FPS BOSA (Belgian Interoperability Framework)",
+   "country": "BE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "be-imio",
+   "name": "IMIO on GitHub",
+   "maintainer": "iMio (intercommunale for Walloon local authorities)",
+   "country": "BE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "be-vlaanderen",
+   "name": "Informatievlaanderen on GitHub",
+   "maintainer": "Digitaal Vlaanderen (Flemish Government)",
+   "country": "BE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "bg-egov",
+   "name": "governmentbg on GitHub",
+   "maintainer": "Ministry of e-Government (BG)",
+   "country": "BG",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "bg-git-egov",
+   "name": "Хранилище за изходен код (git.egov.bg, GitLab)",
+   "maintainer": "Ministry of e-Government (BG) / IAIEU",
+   "country": "BG",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 40,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F1",
+    "F3"
+   ],
+   "must_unknown": [
+    "F2",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "partial",
+     "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "missing",
+     "change": "Let identified crawlers through the WAF (no CAPTCHA, no JavaScript challenge) and document the rate limit"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "missing",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "missing",
+     "change": "Publish robots.txt allowing the catalogue and a sitemap with lastmod"
+    }
+   ]
+  },
+  {
+   "id": "ch-swiss",
+   "name": "swiss on GitHub",
+   "maintainer": "Swiss Federal Chancellery",
+   "country": "CH",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "code-europa-eu",
+   "name": "code.europa.eu",
+   "maintainer": "European Commission (DG DIGIT)",
+   "country": "EU",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 80,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "cy-gov-cy",
+   "name": "gov-cy on GitHub",
+   "maintainer": "Deputy Ministry of Research, Innovation and Digital Policy (DSF)",
+   "country": "CY",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "de-muenchen-opensource",
+   "name": "it-at-m on GitHub",
+   "maintainer": "City of Munich - it@M / OSPO",
+   "country": "DE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 64,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "de-opencode",
+   "name": "openCode (Open CoDE)",
+   "maintainer": "ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder",
+   "country": "DE",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 73,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "dk-digst-github",
+   "name": "digst on GitHub",
+   "maintainer": "Danish Agency for Digital Government (Digitaliseringsstyrelsen)",
+   "country": "DK",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 36,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "ee-egov",
+   "name": "e-gov on GitHub",
+   "maintainer": "Information System Authority (RIA)",
+   "country": "EE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "es-ctt-github",
+   "name": "ctt-gob-es on GitHub",
+   "maintainer": "Secretaría General de Administración Digital (CTT)",
+   "country": "ES",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "fi-dvv",
+   "name": "vrk-kpa on GitHub",
+   "maintainer": "Digital and Population Data Services Agency (DVV)",
+   "country": "FI",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "fr-adullact-forge",
+   "name": "Forge ADULLACT (gitlab.adullact.net)",
+   "maintainer": "ADULLACT",
+   "country": "FR",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 67,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F3",
+    "F6"
+   ],
+   "must_unknown": [
+    "F5",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "partial",
+     "change": "Let identified crawlers through the WAF (no CAPTCHA, no JavaScript challenge) and document the rate limit"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "fr-lasuite",
+   "name": "suitenumerique on GitHub",
+   "maintainer": "DINUM (La Suite numérique)",
+   "country": "FR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "gr-eellak",
+   "name": "eellak on GitHub",
+   "maintainer": "GFOSS - Open Technologies Alliance (EELLAK)",
+   "country": "GR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 36,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "gr-ellak-ma",
+   "name": "ellak-monades-aristeias on GitHub",
+   "maintainer": "GFOSS - Open Source Excellence Units",
+   "country": "GR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 36,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "gr-govgr",
+   "name": "govgr on GitHub",
+   "maintainer": "Hellenic Republic Digital Service (gov.gr)",
+   "country": "GR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "gr-grnet",
+   "name": "grnet on GitHub",
+   "maintainer": "GRNET - National Infrastructures for Research and Technology",
+   "country": "GR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "hr-codeforcroatia",
+   "name": "codeforcroatia on GitHub",
+   "maintainer": "Code for Croatia (civic tech association)",
+   "country": "HR",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 36,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "it-bz-fuss-gitlab",
+   "name": "FUSS GitLab (Provincia autonoma di Bolzano)",
+   "maintainer": "Autonomous Province of Bolzano (FUSS project)",
+   "country": "IT",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 67,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F6"
+   ],
+   "must_unknown": [
+    "F5",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "it-consiglio-puglia-gitlab",
+   "name": "Consiglio Regionale della Puglia GitLab",
+   "maintainer": "Consiglio regionale della Puglia",
+   "country": "IT",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 64,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F2"
+   ],
+   "must_unknown": [
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "it-developers-italia",
+   "name": "Developers Italia - Catalogo del software open source",
+   "maintainer": "AgID / Dipartimento per la trasformazione digitale",
+   "country": "IT",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 75,
+   "federated_eu_oss": 2,
+   "level": "close",
+   "must_gaps": [
+    "F6"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "it-italia-github",
+   "name": "italia on GitHub",
+   "maintainer": "Dipartimento per la trasformazione digitale / AgID (Developers Italia)",
+   "country": "IT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "it-italia-software",
+   "name": "italia-software on GitHub",
+   "maintainer": "Dipartimento per la trasformazione digitale (Developers Italia)",
+   "country": "IT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 64,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "it-salerno-riuso",
+   "name": "Comune di Salerno - riuso GitLab",
+   "maintainer": "Comune di Salerno",
+   "country": "IT",
+   "kind": "forge",
+   "platform": "gitlab",
+   "audit_score": 64,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F2"
+   ],
+   "must_unknown": [
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "it-umbria-rcb",
+   "name": "RegioneUmbria-RCB on GitHub",
+   "maintainer": "Regione Umbria",
+   "country": "IT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "mt-govmt-mita",
+   "name": "GOVMT-MITA on GitHub",
+   "maintainer": "Malta Information Technology Agency (MITA)",
+   "country": "MT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "nl-design-system",
+   "name": "nl-design-system on GitHub",
+   "maintainer": "NL Design System (BZK-funded community)",
+   "country": "NL",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 64,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "nl-open-webconcept",
+   "name": "OpenWebconcept on GitHub",
+   "maintainer": "Open Webconcept (municipal community)",
+   "country": "NL",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pl-mc-github",
+   "name": "Ministerstwo-Cyfryzacji on GitHub",
+   "maintainer": "Ministry of Digital Affairs (PL)",
+   "country": "PL",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 36,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pt-ama",
+   "name": "amagovpt on GitHub",
+   "maintainer": "ARTE - Agência para a Reforma Tecnológica do Estado",
+   "country": "PT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 1,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pt-azores",
+   "name": "GovernoRegionalAcores on GitHub",
+   "maintainer": "Governo Regional dos Açores",
+   "country": "PT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pt-dgt",
+   "name": "dgterritorio on GitHub",
+   "maintainer": "Direção-Geral do Território",
+   "country": "PT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pt-fccn",
+   "name": "fccn on GitHub",
+   "maintainer": "FCCN - digital services of FCT",
+   "country": "PT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "pt-tml",
+   "name": "tmlmobilidade on GitHub",
+   "maintainer": "Transportes Metropolitanos de Lisboa",
+   "country": "PT",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "se-digg",
+   "name": "diggsweden on GitHub",
+   "maintainer": "Digg - Agency for Digital Government",
+   "country": "SE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 57,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "se-helsingborg",
+   "name": "helsingborg-stad on GitHub",
+   "maintainer": "City of Helsingborg",
+   "country": "SE",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 50,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "sk-slovak-egov",
+   "name": "slovak-egov on GitHub",
+   "maintainer": "Ministry of Investments, Regional Development and Informatisation (MIRRI)",
+   "country": "SK",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "uk-gchq",
+   "name": "gchq on GitHub",
+   "maintainer": "GCHQ",
+   "country": "GB",
+   "kind": "forge-org",
+   "platform": "github",
+   "audit_score": 43,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [
+    "F7"
+   ],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "unknown"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "de-opencode-softwareverzeichnis",
+   "name": "openCoDE Softwareverzeichnis",
+   "maintainer": "ZenDiS (Zentrum für Digitale Souveränität) for Bund and Länder",
+   "country": "DE",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 61,
+   "federated_eu_oss": 2,
+   "level": "far",
+   "must_gaps": [
+    "F1",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "missing",
+     "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "dk-os2",
+   "name": "OS2 product portfolio (OS2 IT-løsninger)",
+   "maintainer": "OS2 - Offentligt digitaliseringsfællesskab",
+   "country": "DK",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 47,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F1",
+    "F2",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "missing",
+     "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "dpga",
+   "name": "Digital Public Goods Registry",
+   "maintainer": "Digital Public Goods Alliance",
+   "country": "INT",
+   "kind": "registry",
+   "platform": "own",
+   "audit_score": 53,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "eu-oss-catalogue",
+   "name": "EU Open Source Solutions Catalogue",
+   "maintainer": "European Commission (DG DIGIT, Interoperable Europe / OSOR)",
+   "country": "EU",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 41,
+   "federated_eu_oss": null,
+   "level": "far",
+   "must_gaps": [
+    "F1",
+    "F3",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "missing",
+     "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "missing",
+     "change": "Let identified crawlers through the WAF (no CAPTCHA, no JavaScript challenge) and document the rate limit"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "missing",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "missing",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "fr-code-gouv",
+   "name": "code.gouv.fr - public-sector source code repositories",
+   "maintainer": "DINUM (Pôle Open Source et Communs Numériques)",
+   "country": "FR",
+   "kind": "aggregator",
+   "platform": "own",
+   "audit_score": 59,
+   "federated_eu_oss": 1,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "partial",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "fr-comptoir",
+   "name": "Comptoir du Libre",
+   "maintainer": "ADULLACT",
+   "country": "FR",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 47,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "missing",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "fr-sill",
+   "name": "SILL - Socle interministériel de logiciels libres",
+   "maintainer": "DINUM (Pôle Open Source et Communs Numériques)",
+   "country": "FR",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 62,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "partial",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "missing",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "nl-opencatalogi",
+   "name": "OpenCatalogi",
+   "maintainer": "OpenCatalogi (Gemeente Rotterdam and participating municipalities; built by Conduction)",
+   "country": "NL",
+   "kind": "aggregator",
+   "platform": "own",
+   "audit_score": 47,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "partial",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
+    }
+   ]
+  },
+  {
+   "id": "nl-oss-register",
+   "name": "Open Source Register (developer.overheid.nl)",
+   "maintainer": "Developer Overheid (Dutch government, Ministry of the Interior / Logius)",
+   "country": "NL",
+   "kind": "registry",
+   "platform": "own",
+   "audit_score": 56,
+   "federated_eu_oss": 1,
+   "level": "far",
+   "must_gaps": [
+    "F1",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "partial",
+     "change": "Publish the full list as one JSON file (or a keyless JSON API) at a stable URL"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "missing",
+     "change": "Publish robots.txt allowing the catalogue and a sitemap with lastmod"
+    }
+   ]
+  },
+  {
+   "id": "se-offentligkod",
+   "name": "offentligkod.se",
+   "maintainer": "NOSAD network (Swedish public-sector open-source community)",
+   "country": "SE",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 44,
+   "federated_eu_oss": 1,
+   "level": "far",
+   "must_gaps": [
+    "F2",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "missing",
+     "change": "Add the repository URL to every entry and fix or drop dead and private links"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "missing",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "missing",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "missing",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "missing",
+     "change": "Publish robots.txt allowing the catalogue and a sitemap with lastmod"
+    }
+   ]
+  }
+ ]
+}

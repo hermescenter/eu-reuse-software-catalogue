@@ -15,7 +15,7 @@ from seo import graph, head_meta
 SECTIONS = [
     ("Software", [("Explore", "en/software/"), ("Reuse evidence", "en/reuse/")]),
     ("Who", [("Stakeholders", "en/stakeholders/"), ("Who publishes", "en/mapping/")]),
-    ("Sources", [("Catalogues", "en/catalogues/"), ("Catalogue health", "en/catalogue-health/"), ("EU OSS Catalogue", "en/eu-oss/")]),
+    ("Sources", [("Catalogues", "en/catalogues/"), ("Catalogue health", "en/catalogue-health/"), ("EU OSS Catalogue", "en/eu-oss/"), ("Federation profile", "en/federation/")]),
     ("Rules", [("Before procurement", "en/legal/")]),
     ("Project", [("Roadmap", "en/roadmap/"), ("Report", "en/report/"), ("Contribute", "en/contribute/"), ("Activity log", "en/log/"),
                  ("Research progress", "en/health/"), ("Statistics", "en/stats/")]),

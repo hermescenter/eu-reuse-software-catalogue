@@ -1,6 +1,6 @@
 # Roadmap
 
-*Updated 21 December 2026 (evening). Dates are 2026, day/month. Every line points to a GitHub issue, and the issue is the source of truth. This page is published at <https://eureuse.eu/en/roadmap/>.*
+*Updated 24 December 2026. Dates are 2026, day/month. Every line points to a GitHub issue, and the issue is the source of truth. This page is published at <https://eureuse.eu/en/roadmap/>.*
 
 **Goal.** One open, multilingual, machine-readable index of the software that European public administrations publish and reuse. It covers every catalogue and public forge, the same software matched across them, who publishes and who reuses it, and how ready each source is to federate. The data is replicable and well documented, so that it can show how the European portal (the EU OSS Catalogue of Interoperable Europe) should integrate every source. We also aim to be faster and more complete than the portal ourselves.
 
@@ -76,6 +76,10 @@
   - Heavy pages were split without losing content: reuse evidence now has one page per country (was 1.7 MB), and catalogue health one page per catalogue (was 860 KB).
   - No page is over 300 KB.
 
+- **24/12 — Minimum federation profile (#27), first draft.** 8 *must* and 5 *should* items for any source, each mapped to the audit criteria, plus 4 things the aggregator must do in return. Published at [/en/federation/](https://eureuse.eu/en/federation/), with a readiness record per source (`api/federation-readiness.json`).
+  - Of 56 audited sources, none is fully ready yet; 5 self-hosted forges show no gap but have items still to measure; 41 are close (1–2 gaps); 10 catalogues and registries are far (3 or more), the EU OSS Catalogue among them.
+  - The gaps that matter most are in the repositories: `publiccode.yml` (42 sources) and SPDX licences (40).
+
 ### Method
 
 - **Ground rules for agents (AGENTS.md).** One issue per piece of work; polite crawling (5 seconds per host); organisation-level data only; neutrality; nothing sent to third parties without OK.
@@ -87,6 +91,7 @@
 | Work | Issue | Status |
 |---|---|---|
 | In-house IT companies and cost-sharing bodies: first run done (318 bodies). Open: national registers outside Italy, 79 unreadable sites, a few judgements to recheck (VNG Realisatie, Inera, ANCI Digitale) | #30 | first run done 21/12; issue open for review |
+| Standing discovery agent: one supervised run a week, one country per run (fewest records first: Slovenia has 2), leads verified by the automated URL review, budget cap per run | #36 | first run 24/12 |
 | OpenTechHub (opentechhub.io): assessed 22/12. It publishes no data licence, terms or API, so we keep only links, aggregate coverage numbers and a crosswalk of its 57 categories to our taxonomy; no service providers. Open: a licence/export request (draft, not sent) and Fabio's decision on links and on an "instead of X" view | #31 | analysis done 22/12; issue open for Fabio |
 
 ## Planned (issue open, plan written; dates set when the analysis runs above finish)
@@ -94,7 +99,8 @@
 | Work | Issue |
 |---|---|
 | **Replicable dataset:** data dictionary (JSON Schema for every file, checked in CI), provenance on every record, `REPRODUCE.md`, dated releases with a DOI, a download page, a benchmark page against the EU OSS Catalogue | #28 |
-| **Federation readiness of every source:** a minimum federation profile (API export, publiccode.yml, DCAT-AP/ADMS-AP, SPDX, stable IDs, incremental sync); the audit extended to all sources; a gap list per source; a recommendation paper for the European portal | #27 |
+| **Federation readiness of every source:** profile and readiness of the 56 audited sources done 24/12 ([FEDERATION-PROFILE.md](FEDERATION-PROFILE.md)); next: the audit extended to the forge organisations of #26 and the new catalogues, the drafts regenerated from the gap list, a recommendation paper for the European portal | #27 |
+| **Deep analysis of every published software from a local mirror:** licences in the files, SBOM and shared dependencies, known vulnerabilities (aggregate), stack, tests and CI, who commits (organisations), standards implemented, a reuse-readiness score. Sizing done 24/12: GitHub alone is 843 GB as full clones, so the mirror goes on the secondary server with full clones up to 100 MB and blobless clones above (~150–200 GB) | #35 |
 | **Outreach to every source**, sent only after the analysis is complete and with the maintainers' OK: drafts exist for 57 catalogues (109 drafts) and will be regenerated for all sources | #27, #12 |
 | **What each software does, in 24 languages:** a functional and semantic profile per software (description, features, users, standards, categories, EuroVoc), with every field checked against its source. It is translated from the source text with a controlled glossary and reviewed by native speakers. It is published here and offered back to each project (publiccode.yml `description.<lang>`, national catalogues, Wikidata) only with OK, starting with a pilot of 10 projects. Plan: [MULTILINGUAL-PLAN.md](MULTILINGUAL-PLAN.md) | #34 |
 | Finish the multi-LLM sweep: Grok needs a new login, DeepSeek needs an API key | #19 |
