@@ -1,0 +1,107 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/origin-summary.schema.json",
+ "title": "Origin and admission basis per source (#37)",
+ "x-file": "_site/api/origin-summary.json",
+ "x-format": "json",
+ "type": "object",
+ "properties": {
+  "generated": {
+   "type": "string",
+   "description": "Date the file was generated"
+  },
+  "license": {
+   "type": "string",
+   "description": "Licence of the data"
+  },
+  "about": {
+   "type": "string",
+   "description": "What the file contains"
+  },
+  "totals": {
+   "type": "object",
+   "properties": {
+    "assertion": {
+     "type": "integer"
+    },
+    "basis:publisher": {
+     "type": "integer"
+    },
+    "observation": {
+     "type": "integer"
+    },
+    "basis:forge": {
+     "type": "integer"
+    },
+    "unknown": {
+     "type": "integer"
+    },
+    "basis:request": {
+     "type": "integer"
+    },
+    "basis:unknown": {
+     "type": "integer"
+    },
+    "basis:curated": {
+     "type": "integer"
+    }
+   }
+  },
+  "copy_of_relations": {
+   "type": "integer"
+  },
+  "copies_of_software_in_index": {
+   "type": "integer"
+  },
+  "notes": {
+   "type": "object",
+   "properties": {
+    "eu-oss-catalogue": {
+     "type": "string"
+    },
+    "it-developers-italia": {
+     "type": "string"
+    },
+    "url-review": {
+     "type": "string"
+    },
+    "url-review-orgs": {
+     "type": "string"
+    }
+   }
+  },
+  "per_source": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "properties": {
+     "assertion": {
+      "type": "integer"
+     },
+     "basis:publisher": {
+      "type": "integer"
+     },
+     "observation": {
+      "type": "integer"
+     },
+     "basis:forge": {
+      "type": "integer"
+     },
+     "unknown": {
+      "type": "integer"
+     },
+     "basis:request": {
+      "type": "integer"
+     },
+     "basis:unknown": {
+      "type": "integer"
+     },
+     "basis:curated": {
+      "type": "integer"
+     }
+    }
+   }
+  }
+ },
+ "description": "Counts of origin and admission basis per source (#37)"
+}

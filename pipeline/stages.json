@@ -110,6 +110,28 @@
       "status": "ok"
     },
     {
+      "id": "software-origin",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/origin.py"
+      ],
+      "reads": [
+        "mapping/software/listings-*.jsonl",
+        "mapping/software/software.jsonl",
+        "mapping/software/relations.jsonl"
+      ],
+      "writes": [
+        "mapping/software/origin.jsonl",
+        "mapping/software/copy-of.jsonl",
+        "mapping/software/origin-summary.json"
+      ],
+      "network": false,
+      "note": "who wrote each record (assertion/observation, declared url vs fetch location) and why it is listed (admission basis); copies linked by copy-of, nothing merged (#37, F14)",
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
       "id": "classify",
       "track": "T",
       "cmd": [
@@ -320,7 +342,8 @@
         "mapping/catalogue-audit/federation.py"
       ],
       "reads": [
-        "mapping/catalogue-audit/audit.json"
+        "mapping/catalogue-audit/audit.json",
+        "mapping/software/origin-summary.json"
       ],
       "writes": [
         "mapping/catalogue-audit/federation-readiness.json"

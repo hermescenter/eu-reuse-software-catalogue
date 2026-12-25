@@ -42,6 +42,8 @@ def catalogue_health_view(en: dict, avail: list[str], modified: str) -> dict:
     dump("api/catalogue-audit.json", aud)
     fed = load(AUD / "federation-readiness.json", None)
     if fed: dump("api/federation-readiness.json", fed)
+    org = load(MAP / "software" / "origin-summary.json", None)
+    if org: dump("api/origin-summary.json", org)
     rows = sorted(aud["catalogues"], key=lambda r: (-(r["score"] or 0), r["id"]))
     crit = aud["criteria"]
     agg = aud["aggregate"]

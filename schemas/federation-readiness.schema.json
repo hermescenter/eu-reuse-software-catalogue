@@ -94,6 +94,9 @@
       },
       "F8": {
        "type": "integer"
+      },
+      "F14": {
+       "type": "integer"
       }
      }
     }

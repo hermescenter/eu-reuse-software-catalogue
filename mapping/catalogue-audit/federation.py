@@ -29,6 +29,8 @@ PROFILE = [
      [("metadata_licence", 1)], "State a licence for the catalogue data (CC0 or CC BY 4.0)"),
     ("F8", "must", "A contact for feedback",
      [("contact", 1)], "Link a contact page or functional address from the catalogue"),
+    ("F14", "must", "Origin of each entry: who wrote the record and why it is listed",
+     [("__origin", 2)], "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"),
     ("F9", "should", "Incremental sync (change feed or updated-since filter)",
      [("incremental", 2)], "Add an updated-since filter or a change feed (Atom/JSON)"),
     ("F10", "should", "Maintainer organisation with an identifier",
@@ -53,11 +55,29 @@ def score(crit, cid):
     if num: return max(num)
     return None if None in vals else "unknown"
 
+ORIGIN = os.path.join(os.path.dirname(HERE), "software", "origin-summary.json")
+
+def origin_score(c, summ):
+    """F14 (#37). Part 1 (who wrote the record): can assertion/observation be told from what the source
+    exposes, for >= 90% of its entries? Part 2 (why it is listed): a forge or a forge organisation lists what is
+    hosted on it, so the basis follows from the source itself; a catalogue must state it per entry, and none does
+    today. Returns 2 (both), 1 (one), 0 (none)."""
+    if c.get("kind") in ("forge", "forge-org"):
+        return 2
+    per = (summ.get("per_source") or {}).get(c["id"])
+    part1 = False
+    if per:
+        n = sum(per.get(k, 0) for k in ("assertion", "observation", "unresolved", "unknown"))
+        part1 = n > 0 and (n - per.get("unknown", 0)) / n >= 0.9
+    return 1 if part1 else 0
+
 def main():
     a = json.load(open(os.path.join(HERE, "audit.json")))
+    summ = json.load(open(ORIGIN)) if os.path.exists(ORIGIN) else {}
     out = []
     for c in a["catalogues"]:
-        cr = c.get("criteria", {})
+        cr = dict(c.get("criteria", {}))
+        cr["__origin"] = {"score": origin_score(c, summ)}
         items = []
         for fid, lvl, label, reqs, change in PROFILE:
             st = "met"

@@ -7,6 +7,9 @@
 | `https://eureuse.eu/api/software.json` | Software records (compact form used by the Explore page) | [software.schema.json](../schemas/software.schema.json) |
 | `mapping/software/software.jsonl` | Software records, full form | [software-records.schema.json](../schemas/software-records.schema.json) |
 | `mapping/software/relations.jsonl` | Relations between listings and software records | [relations.schema.json](../schemas/relations.schema.json) |
+| `mapping/software/origin.jsonl` | Origin of each listing: who wrote the record and why it is listed (#37, F14) | [origin.schema.json](../schemas/origin.schema.json) |
+| `mapping/software/copy-of.jsonl` | Records written by someone other than the project, linked to the project's repository (#37) | [copy-of.schema.json](../schemas/copy-of.schema.json) |
+| `https://eureuse.eu/api/origin-summary.json` | Origin and admission basis per source (#37) | [origin-summary.schema.json](../schemas/origin-summary.schema.json) |
 | `mapping/software/adjudications.jsonl` | Decisions on candidate matches (#24) | [adjudications.schema.json](../schemas/adjudications.schema.json) |
 | `mapping/software/listings-it-developers-italia-*.jsonl` | One catalogue entry as harvested (same shape for every listings-*.jsonl) | [listings.schema.json](../schemas/listings.schema.json) |
 | `https://eureuse.eu/api/catalogues.json` | Catalogues, forges and registries | [catalogues.schema.json](../schemas/catalogues.schema.json) |
@@ -275,6 +278,81 @@ File: `mapping/software/relations.jsonl` (JSONL).
 | `model` | string |  |  |
 | `adjudicated` | string |  |  |
 | `evidence_url_to` | string |  |  |
+
+## origin
+
+Origin of each listing: who wrote the record and why it is listed (#37, F14). One line per listing: who wrote the record and why the source lists it (#37, profile item F14)
+
+File: `mapping/software/origin.jsonl` (JSONL).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `listing_id` | string | yes | The listing (see listings) |
+| `catalogue_id` | string | yes | The source the listing comes from |
+| `fetched_from` | string |  | The repository the record was read from |
+| `origin` | string | yes | assertion (written by the project: declared and fetched repository are the same), observation (written by someone else), unresolved (declared url is not a repository), unknown (nothing to compare) |
+| `origin_method` | string |  | Where the declared url came from |
+| `admission_basis` | string | yes | Why the source lists it: publisher, forge, dependency, request, curated, unknown (scope.basis vocabulary of the publiccode-metadata notes) |
+| `checked` | string | yes | Date computed |
+| `declared_url` | string |  | The url the project declares (publiccode.yml url, or the original of a forge mirror); null when nothing is declared |
+
+## copy-of
+
+Records written by someone other than the project, linked to the project's repository (#37). A record written by someone other than the project, linked to the record of the project's own repository. Nothing is merged: the copy stays as evidence of reuse (#37)
+
+File: `mapping/software/copy-of.jsonl` (JSONL).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `from` | string | yes | Software record (or listing) of the copy |
+| `to` | string | yes | Software record of the declared repository, or repo:<host/path> when it is not in the index |
+| `type` | string |  |  |
+| `listing_id` | string |  |  |
+| `fetched_from` | string |  |  |
+| `declared_url` | string |  |  |
+| `evidence_url` | string |  |  |
+| `method` | string |  |  |
+| `confidence` | string |  |  |
+| `status` | string |  |  |
+| `same_record` | boolean | yes | true when copy and original were already matched into one software record |
+
+## origin-summary
+
+Origin and admission basis per source (#37). Counts of origin and admission basis per source (#37)
+
+File: `_site/api/origin-summary.json` (JSON).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `generated` | string |  | Date the file was generated |
+| `license` | string |  | Licence of the data |
+| `about` | string |  | What the file contains |
+| `totals` | object |  |  |
+| `totals.assertion` | integer |  |  |
+| `totals.basis:publisher` | integer |  |  |
+| `totals.observation` | integer |  |  |
+| `totals.basis:forge` | integer |  |  |
+| `totals.unknown` | integer |  |  |
+| `totals.basis:request` | integer |  |  |
+| `totals.basis:unknown` | integer |  |  |
+| `totals.basis:curated` | integer |  |  |
+| `copy_of_relations` | integer |  |  |
+| `copies_of_software_in_index` | integer |  |  |
+| `notes` | object |  |  |
+| `notes.eu-oss-catalogue` | string |  |  |
+| `notes.it-developers-italia` | string |  |  |
+| `notes.url-review` | string |  |  |
+| `notes.url-review-orgs` | string |  |  |
+| `per_source` | object |  |  |
+| `per_source{key}` | object |  | map keyed by code |
+| `per_source{key}.assertion` | integer |  |  |
+| `per_source{key}.basis:publisher` | integer |  |  |
+| `per_source{key}.observation` | integer |  |  |
+| `per_source{key}.basis:forge` | integer |  |  |
+| `per_source{key}.unknown` | integer |  |  |
+| `per_source{key}.basis:request` | integer |  |  |
+| `per_source{key}.basis:unknown` | integer |  |  |
+| `per_source{key}.basis:curated` | integer |  |  |
 
 ## adjudications
 
@@ -1023,11 +1101,11 @@ File: `_site/api/catalogue-audit.json` (JSON).
 | `catalogues[].metrics.repos_checked` | integer |  |  |
 | `catalogues[].metrics.repo_scope` | object |  |  |
 | `catalogues[].metrics.repo_scope.ok` | integer |  |  |
-| `catalogues[].metrics.repo_scope.auth-required` | integer |  |  |
 | `catalogues[].metrics.repo_scope.blocked_everywhere` | integer |  |  |
+| `catalogues[].metrics.repo_scope.auth-required` | integer |  |  |
 | `catalogues[].metrics.repo_scope.gone` | integer |  |  |
-| `catalogues[].metrics.repo_scope.unknown` | integer |  |  |
 | `catalogues[].metrics.repo_scope.datacenter_blocked` | integer |  |  |
+| `catalogues[].metrics.repo_scope.unknown` | integer |  |  |
 | `catalogues[].metrics.repos_archived` | integer |  |  |
 | `catalogues[].metrics.repo_ok_pct` | number |  |  |
 | `catalogues[].metrics.licence_declared_pct` | number |  |  |
@@ -1278,6 +1356,7 @@ File: `_site/api/federation-readiness.json` (JSON).
 | `summary.sources_missing_each_must.F6` | integer |  |  |
 | `summary.sources_missing_each_must.F7` | integer |  |  |
 | `summary.sources_missing_each_must.F8` | integer |  |  |
+| `summary.sources_missing_each_must.F14` | integer |  |  |
 | `sources` | array |  |  |
 | `sources[].id` | string |  | Identifier |
 | `sources[].name` | string |  | Name |

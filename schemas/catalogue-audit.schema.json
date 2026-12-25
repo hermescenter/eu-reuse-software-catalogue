@@ -672,19 +672,19 @@
          "ok": {
           "type": "integer"
          },
-         "auth-required": {
+         "blocked_everywhere": {
           "type": "integer"
          },
-         "blocked_everywhere": {
+         "auth-required": {
           "type": "integer"
          },
          "gone": {
           "type": "integer"
          },
-         "unknown": {
+         "datacenter_blocked": {
           "type": "integer"
          },
-         "datacenter_blocked": {
+         "unknown": {
           "type": "integer"
          }
         }

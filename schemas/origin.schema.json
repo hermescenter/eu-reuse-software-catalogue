@@ -1,0 +1,53 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/origin.schema.json",
+ "title": "Origin of each listing: who wrote the record and why it is listed (#37, F14)",
+ "x-file": "mapping/software/origin.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "listing_id": {
+    "type": "string",
+    "description": "The listing (see listings)"
+   },
+   "catalogue_id": {
+    "type": "string",
+    "description": "The source the listing comes from"
+   },
+   "fetched_from": {
+    "type": "string",
+    "description": "The repository the record was read from"
+   },
+   "origin": {
+    "type": "string",
+    "description": "assertion (written by the project: declared and fetched repository are the same), observation (written by someone else), unresolved (declared url is not a repository), unknown (nothing to compare)"
+   },
+   "origin_method": {
+    "type": "string",
+    "description": "Where the declared url came from"
+   },
+   "admission_basis": {
+    "type": "string",
+    "description": "Why the source lists it: publisher, forge, dependency, request, curated, unknown (scope.basis vocabulary of the publiccode-metadata notes)"
+   },
+   "checked": {
+    "type": "string",
+    "description": "Date computed"
+   },
+   "declared_url": {
+    "type": "string",
+    "description": "The url the project declares (publiccode.yml url, or the original of a forge mirror); null when nothing is declared"
+   }
+  },
+  "required": [
+   "admission_basis",
+   "catalogue_id",
+   "checked",
+   "listing_id",
+   "origin"
+  ],
+  "description": "One line per listing: who wrote the record and why the source lists it (#37, profile item F14)"
+ }
+}

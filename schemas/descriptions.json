@@ -118,5 +118,19 @@
  "*:country": "ISO 3166 alpha-2 country code, or EU",
  "*:url": "URL",
  "*:name": "Name",
- "*:id": "Identifier"
+ "*:id": "Identifier",
+ "origin": "One line per listing: who wrote the record and why the source lists it (#37, profile item F14)",
+ "origin:listing_id": "The listing (see listings)",
+ "origin:catalogue_id": "The source the listing comes from",
+ "origin:fetched_from": "The repository the record was read from",
+ "origin:declared_url": "The url the project declares (publiccode.yml url, or the original of a forge mirror); null when nothing is declared",
+ "origin:origin": "assertion (written by the project: declared and fetched repository are the same), observation (written by someone else), unresolved (declared url is not a repository), unknown (nothing to compare)",
+ "origin:origin_method": "Where the declared url came from",
+ "origin:admission_basis": "Why the source lists it: publisher, forge, dependency, request, curated, unknown (scope.basis vocabulary of the publiccode-metadata notes)",
+ "origin:checked": "Date computed",
+ "copy-of": "A record written by someone other than the project, linked to the record of the project's own repository. Nothing is merged: the copy stays as evidence of reuse (#37)",
+ "copy-of:from": "Software record (or listing) of the copy",
+ "copy-of:to": "Software record of the declared repository, or repo:<host/path> when it is not in the index",
+ "copy-of:same_record": "true when copy and original were already matched into one software record",
+ "origin-summary": "Counts of origin and admission basis per source (#37)"
 }

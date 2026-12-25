@@ -1,0 +1,55 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/copy-of.schema.json",
+ "title": "Records written by someone other than the project, linked to the project's repository (#37)",
+ "x-file": "mapping/software/copy-of.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "from": {
+    "type": "string",
+    "description": "Software record (or listing) of the copy"
+   },
+   "to": {
+    "type": "string",
+    "description": "Software record of the declared repository, or repo:<host/path> when it is not in the index"
+   },
+   "type": {
+    "type": "string"
+   },
+   "listing_id": {
+    "type": "string"
+   },
+   "fetched_from": {
+    "type": "string"
+   },
+   "declared_url": {
+    "type": "string"
+   },
+   "evidence_url": {
+    "type": "string"
+   },
+   "method": {
+    "type": "string"
+   },
+   "confidence": {
+    "type": "string"
+   },
+   "status": {
+    "type": "string"
+   },
+   "same_record": {
+    "type": "boolean",
+    "description": "true when copy and original were already matched into one software record"
+   }
+  },
+  "required": [
+   "from",
+   "same_record",
+   "to"
+  ],
+  "description": "A record written by someone other than the project, linked to the record of the project's own repository. Nothing is merged: the copy stays as evidence of reuse (#37)"
+ }
+}

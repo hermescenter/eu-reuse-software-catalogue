@@ -1,0 +1,264 @@
+{
+ "generated": "2026-12-25",
+ "license": "CC-BY-4.0",
+ "about": "Origin of every listing (#37, F14): who wrote the record (assertion/observation/unresolved/unknown) and why it is listed (admission basis). Nothing merged or removed; observations linked by copy-of relations.",
+ "totals": {
+  "assertion": 21798,
+  "basis:publisher": 40100,
+  "observation": 2596,
+  "basis:forge": 7046,
+  "unknown": 27426,
+  "basis:request": 259,
+  "basis:unknown": 1286,
+  "basis:curated": 3129
+ },
+ "copy_of_relations": 2596,
+ "copies_of_software_in_index": 2526,
+ "notes": {
+  "eu-oss-catalogue": "aggregator: the basis of the national source is not exposed per entry",
+  "it-developers-italia": "publisher for entries matched to an onboarded publisher; curated for copies the catalogue keeps itself (publisher '_', e.g. italia-software)",
+  "url-review": "publisher: listed because a page read by url-review shows a public body publishes it",
+  "url-review-orgs": "publisher: forge organisation of a public body verified by url-review"
+ },
+ "per_source": {
+  "be-belgif": {
+   "assertion": 41,
+   "basis:publisher": 41
+  },
+  "be-imio": {
+   "assertion": 394,
+   "basis:publisher": 394
+  },
+  "be-vlaanderen": {
+   "assertion": 336,
+   "basis:publisher": 336
+  },
+  "bg-egov": {
+   "assertion": 200,
+   "basis:publisher": 200
+  },
+  "ch-opencode-swiss": {
+   "observation": 2438,
+   "basis:publisher": 2438
+  },
+  "ch-oss-catalog": {
+   "assertion": 183,
+   "basis:publisher": 187,
+   "observation": 4
+  },
+  "ch-swiss": {
+   "assertion": 59,
+   "basis:publisher": 59
+  },
+  "code-europa-eu": {
+   "assertion": 2305,
+   "basis:forge": 2305
+  },
+  "cy-gov-cy": {
+   "assertion": 31,
+   "basis:publisher": 31
+  },
+  "cz-code-gov-cz": {
+   "assertion": 29,
+   "basis:publisher": 29
+  },
+  "de-muenchen-opensource": {
+   "assertion": 228,
+   "basis:publisher": 228
+  },
+  "de-opencode": {
+   "assertion": 3542,
+   "basis:forge": 3542
+  },
+  "dk-digst-github": {
+   "assertion": 46,
+   "basis:publisher": 46
+  },
+  "dk-os2": {
+   "unknown": 36,
+   "basis:publisher": 36
+  },
+  "dpga": {
+   "unknown": 259,
+   "basis:request": 259
+  },
+  "ee-egov": {
+   "assertion": 92,
+   "basis:publisher": 92
+  },
+  "ee-koodivaramu": {
+   "assertion": 561,
+   "basis:forge": 561
+  },
+  "es-ctt-github": {
+   "assertion": 46,
+   "basis:publisher": 46
+  },
+  "eu-oss-catalogue": {
+   "unknown": 1286,
+   "basis:unknown": 1286
+  },
+  "fi-dvv": {
+   "assertion": 117,
+   "basis:publisher": 117
+  },
+  "fr-adullact-forge": {
+   "assertion": 390,
+   "basis:forge": 390
+  },
+  "fr-bordeaux-metropole-gitlab": {
+   "assertion": 56,
+   "basis:publisher": 56
+  },
+  "fr-code-gouv": {
+   "unknown": 17851,
+   "basis:publisher": 17851
+  },
+  "fr-comptoir": {
+   "unknown": 816,
+   "basis:curated": 816
+  },
+  "fr-lasuite": {
+   "assertion": 44,
+   "basis:publisher": 44
+  },
+  "fr-openmairie-gitlab": {
+   "assertion": 32,
+   "basis:publisher": 32
+  },
+  "fr-sill": {
+   "unknown": 672,
+   "basis:curated": 672
+  },
+  "gr-eellak": {
+   "assertion": 216,
+   "basis:publisher": 216
+  },
+  "gr-ellak-ma": {
+   "assertion": 87,
+   "basis:publisher": 87
+  },
+  "gr-govgr": {
+   "assertion": 1,
+   "basis:publisher": 1
+  },
+  "gr-grnet": {
+   "assertion": 208,
+   "basis:publisher": 208
+  },
+  "gr-grnet-gitlab": {
+   "assertion": 139,
+   "basis:publisher": 139
+  },
+  "hr-codeforcroatia": {
+   "assertion": 87,
+   "basis:publisher": 87
+  },
+  "it-bz-fuss-gitlab": {
+   "assertion": 46,
+   "basis:publisher": 46
+  },
+  "it-developers-italia": {
+   "assertion": 595,
+   "basis:publisher": 631,
+   "observation": 43,
+   "basis:curated": 17,
+   "unknown": 10
+  },
+  "it-italia-github": {
+   "assertion": 442,
+   "basis:publisher": 442
+  },
+  "it-italia-software": {
+   "assertion": 13,
+   "basis:curated": 13
+  },
+  "it-puglia-oros-git": {
+   "assertion": 23,
+   "basis:publisher": 23
+  },
+  "it-umbria-rcb": {
+   "assertion": 4,
+   "basis:publisher": 4
+  },
+  "mt-govmt-mita": {
+   "assertion": 8,
+   "basis:publisher": 8
+  },
+  "nl-code-overheid": {
+   "assertion": 136,
+   "basis:forge": 248,
+   "observation": 111,
+   "unknown": 1
+  },
+  "nl-design-system": {
+   "assertion": 50,
+   "basis:publisher": 50
+  },
+  "nl-open-webconcept": {
+   "assertion": 60,
+   "basis:publisher": 60
+  },
+  "nl-opencatalogi": {
+   "unknown": 1611,
+   "basis:curated": 1611
+  },
+  "nl-oss-register": {
+   "unknown": 3238,
+   "basis:publisher": 3238
+  },
+  "pl-mc-github": {
+   "assertion": 3,
+   "basis:publisher": 3
+  },
+  "pt-ama": {
+   "assertion": 94,
+   "basis:publisher": 94
+  },
+  "pt-azores": {
+   "assertion": 12,
+   "basis:publisher": 12
+  },
+  "pt-dgt": {
+   "assertion": 23,
+   "basis:publisher": 23
+  },
+  "pt-fccn": {
+   "assertion": 125,
+   "basis:publisher": 125
+  },
+  "pt-tml": {
+   "assertion": 10,
+   "basis:publisher": 10
+  },
+  "se-digg": {
+   "assertion": 95,
+   "basis:publisher": 95
+  },
+  "se-helsingborg": {
+   "assertion": 382,
+   "basis:publisher": 382
+  },
+  "se-offentligkod": {
+   "unknown": 166,
+   "basis:publisher": 166
+  },
+  "sk-slovak-egov": {
+   "assertion": 28,
+   "basis:publisher": 28
+  },
+  "uk-gchq": {
+   "assertion": 72,
+   "basis:publisher": 72
+  },
+  "url-review": {
+   "unknown": 1480,
+   "basis:publisher": 2427,
+   "assertion": 947
+  },
+  "url-review-orgs": {
+   "assertion": 9160,
+   "basis:publisher": 9160
+  }
+ }
+}

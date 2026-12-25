@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "license": "CC-BY-4.0",
  "about": "Federation readiness per source against the minimum federation profile (docs/FEDERATION-PROFILE.md, #27). Derived from audit.json.",
  "profile": [
@@ -77,6 +77,15 @@
    "change": "Link a contact page or functional address from the catalogue"
   },
   {
+   "id": "F14",
+   "level": "must",
+   "label": "Origin of each entry: who wrote the record and why it is listed",
+   "criteria": [
+    "__origin"
+   ],
+   "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+  },
+  {
    "id": "F9",
    "level": "should",
    "label": "Incremental sync (change feed or updated-since filter)",
@@ -138,7 +147,8 @@
    "F5": 42,
    "F6": 40,
    "F7": 8,
-   "F8": 0
+   "F8": 0,
+   "F14": 11
   }
  },
  "sources": [
@@ -196,6 +206,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -286,6 +301,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -368,6 +388,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -458,6 +483,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -540,6 +570,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -634,6 +669,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -718,6 +758,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -810,6 +855,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -892,6 +942,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -988,6 +1043,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "missing",
@@ -1077,6 +1137,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -1160,6 +1225,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -1253,6 +1323,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -1335,6 +1410,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -1422,6 +1502,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -1515,6 +1600,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -1599,6 +1689,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -1691,6 +1786,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -1775,6 +1875,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -1868,6 +1973,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -1951,6 +2061,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -2043,6 +2158,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2131,6 +2251,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2213,6 +2338,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -2305,6 +2435,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2393,6 +2528,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2476,6 +2616,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -2570,6 +2715,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2607,7 +2757,8 @@
    "federated_eu_oss": 2,
    "level": "close",
    "must_gaps": [
-    "F6"
+    "F6",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -2651,6 +2802,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "partial",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
@@ -2742,6 +2899,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2824,6 +2986,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -2916,6 +3083,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -2997,6 +3169,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3083,6 +3260,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3175,6 +3357,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -3259,6 +3446,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3351,6 +3543,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -3435,6 +3632,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3527,6 +3729,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -3610,6 +3817,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3702,6 +3914,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -3786,6 +4003,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -3878,6 +4100,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -3962,6 +4189,11 @@
     },
     {
      "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
      "level": "must",
      "status": "met"
     },
@@ -4054,6 +4286,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -4142,6 +4379,11 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "met"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "met"
@@ -4182,7 +4424,8 @@
    "must_gaps": [
     "F1",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4228,6 +4471,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
@@ -4275,7 +4524,8 @@
     "F2",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4325,6 +4575,12 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "partial",
@@ -4367,7 +4623,8 @@
    "must_gaps": [
     "F2",
     "F5",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4415,6 +4672,12 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "partial",
@@ -4460,7 +4723,8 @@
     "F3",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4510,6 +4774,12 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "missing",
@@ -4551,7 +4821,8 @@
    "must_gaps": [
     "F2",
     "F5",
-    "F6"
+    "F6",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4597,6 +4868,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
@@ -4642,7 +4919,8 @@
     "F2",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4691,6 +4969,12 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "partial",
@@ -4733,7 +5017,8 @@
    "must_gaps": [
     "F2",
     "F5",
-    "F6"
+    "F6",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4779,6 +5064,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
@@ -4824,7 +5115,8 @@
     "F2",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4871,6 +5163,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
@@ -4917,7 +5215,8 @@
     "F1",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -4966,6 +5265,12 @@
      "status": "met"
     },
     {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
      "id": "F9",
      "level": "should",
      "status": "partial",
@@ -5010,7 +5315,8 @@
     "F2",
     "F5",
     "F6",
-    "F7"
+    "F7",
+    "F14"
    ],
    "must_unknown": [],
    "items": [
@@ -5057,6 +5363,12 @@
      "id": "F8",
      "level": "must",
      "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "missing",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {
      "id": "F9",
