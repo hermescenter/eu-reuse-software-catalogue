@@ -347,6 +347,9 @@ def save_private(priv):
 
 def probe():
     cat = registry()
+    only = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else None
+    if only:   # probe only these sources and merge into the latest checks file (new sources, #38)
+        cat = {k: v for k, v in cat.items() if k in only}
     res = {cid: {} for cid in cat}
 
     def one(cid):
@@ -373,7 +376,7 @@ def probe():
             res[cid]["publiccode"] = gh_publiccode(c["org"])
             print("publiccode", cid, res[cid]["publiccode"], flush=True)
     # SPDX licence list (ids, incl. deprecated) for the licence check
-    rec, txt = http("https://raw.githubusercontent.com/spdx/license-list-data/main/json/licenses.json", accept="application/json", limit=20_000_000)
+    rec, txt = ({"status": 0}, None) if only else http("https://raw.githubusercontent.com/spdx/license-list-data/main/json/licenses.json", accept="application/json", limit=20_000_000)
     if rec["status"] == 200:
         d = json.loads(txt)
         json.dump({"source": "https://github.com/spdx/license-list-data (json/licenses.json)", "version": d.get("licenseListVersion"), "retrieved": TODAY,
@@ -399,6 +402,13 @@ def probe():
     out = {"generated": TODAY, "method": "audit.py --probe: polite read-only checks, >= 5 s per host; residential route only to diagnose refusals",
            "by_catalogue": res, "requests": [{k: mask(v) for k, v in r.items()} for r in REQUESTS]}
     p = os.path.join(HERE, f"checks-{TODAY}.json")
+    if only:
+        prev = sorted(glob.glob(os.path.join(HERE, "checks-*.json")))
+        if prev:
+            old = json.load(open(prev[-1]))
+            old["by_catalogue"].update(res); old["requests"] = old.get("requests", []) + out["requests"]
+            old["method"] = old.get("method", out["method"]) + "; partial re-probe on %s with --only %s" % (TODAY, ",".join(only))
+            out = old
     json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
     print("wrote", p, len(REQUESTS), "requests;", len(priv), "functional addresses kept privately")
 

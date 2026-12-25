@@ -11,6 +11,8 @@ Generated 2026-12-25 by `mapping/catalogue-audit/drafts.py` from `mapping/catalo
 | `be-vlaanderen` Informatievlaanderen on GitHub | Digitaal Vlaanderen (Flemish Government) | BE | 50 | [en](be-vlaanderen.en.md) · [nl](be-vlaanderen.nl.md) | https://www.vlaanderen.be/digitaal-vlaanderen/contact | draft (nl based on an older English draft: re-translate) |
 | `bg-egov` governmentbg on GitHub | Ministry of e-Government (BG) | BG | 57 | [en](bg-egov.en.md) · [bg](bg-egov.bg.md) | https://midt.gov.bg/bg/contacts | draft (bg based on an older English draft: re-translate) |
 | `bg-git-egov` Хранилище за изходен код (git.egov.bg, GitLab) | Ministry of e-Government (BG) / IAIEU | BG | 40 | [en](bg-git-egov.en.md) · [bg](bg-git-egov.bg.md) | https://midt.gov.bg/bg/contacts | draft (bg based on an older English draft: re-translate) |
+| `ch-opencode-swiss` opencode.swiss discovery mirror | opencode.swiss (Swiss public-sector forge initiative) | CH | 53 | [en](ch-opencode-swiss.en.md) · de (to translate) · fr (to translate) · it (to translate) | https://git.opencode.swiss/meta/about | draft |
+| `ch-oss-catalog` OSS-Katalog (opensource.admin.ch) | Swiss Federal Chancellery | CH | 67 | [en](ch-oss-catalog.en.md) · de (to translate) · fr (to translate) · it (to translate) | https://www.bk.admin.ch/de/kontakt-bundeskanzlei | draft |
 | `ch-swiss` swiss on GitHub | Swiss Federal Chancellery | CH | 57 | [en](ch-swiss.en.md) · [de](ch-swiss.de.md) | https://www.bk.admin.ch/de/kontakt-bundeskanzlei | draft (de based on an older English draft: re-translate) |
 | `code-europa-eu` code.europa.eu | European Commission (DG DIGIT) | EU | 80 | [en](code-europa-eu.en.md) | https://about.code.europa.eu/ | draft |
 | `cy-gov-cy` gov-cy on GitHub | Deputy Ministry of Research, Innovation and Digital Policy (DSF) | CY | 57 | [en](cy-gov-cy.en.md) · [el](cy-gov-cy.el.md) | https://www.gov.cy/dmrid/ | draft (el based on an older English draft: re-translate) |
@@ -63,4 +65,4 @@ Generated 2026-12-25 by `mapping/catalogue-audit/drafts.py` from `mapping/catalo
 | `sk-slovak-egov` slovak-egov on GitHub | Ministry of Investments, Regional Development and Informatisation (MIRRI) | SK | 43 | [en](sk-slovak-egov.en.md) · [sk](sk-slovak-egov.sk.md) | https://mirri.gov.sk/kontakt/ | draft (sk based on an older English draft: re-translate) |
 | `uk-gchq` gchq on GitHub | GCHQ | GB | 43 | [en](uk-gchq.en.md) | https://www.gchq.gov.uk/ | draft |
 
-Drafts per language: bg 2, cs 1, da 2, de 4, el 6, en 56, es 1, et 2, fi 1, fr 7, hr 1, it 8, nl 7, pl 1, pt 5, sk 1, sv 3.
+Drafts per language: bg 2, cs 1, da 2, de 4, el 6, en 58, es 1, et 2, fi 1, fr 7, hr 1, it 8, nl 7, pl 1, pt 5, sk 1, sv 3.

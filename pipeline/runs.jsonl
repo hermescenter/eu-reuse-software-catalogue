@@ -149,3 +149,6 @@
 {"stage": "eu-oss-coverage", "start": "2026-12-25T17:13:47Z", "seconds": 3.6, "exit": 0, "commit": "9ed4c65"}
 {"stage": "site", "start": "2026-12-25T17:14:16Z", "seconds": 29.3, "exit": 0, "commit": "9ed4c65"}
 {"stage": "check-seo", "start": "2026-12-25T17:14:16Z", "seconds": 0.1, "exit": 0, "commit": "9ed4c65"}
+{"stage": "site", "start": "2026-12-25T17:42:37Z", "seconds": 29.6, "exit": 0, "commit": "3e17915"}
+{"stage": "check-seo", "start": "2026-12-25T17:42:37Z", "seconds": 0.1, "exit": 0, "commit": "3e17915"}
+{"stage": "check-schemas", "start": "2026-12-25T17:42:50Z", "seconds": 12.5, "exit": 0, "commit": "3e17915"}

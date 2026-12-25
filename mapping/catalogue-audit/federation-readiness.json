@@ -132,23 +132,23 @@
   }
  ],
  "summary": {
-  "sources": 56,
+  "sources": 58,
   "levels": {
    "ready": 0,
    "to-verify": 5,
-   "close": 41,
-   "far": 10
+   "close": 42,
+   "far": 11
   },
   "sources_missing_each_must": {
    "F1": 5,
    "F2": 9,
    "F3": 3,
    "F4": 0,
-   "F5": 42,
-   "F6": 40,
-   "F7": 8,
+   "F5": 43,
+   "F6": 41,
+   "F7": 10,
    "F8": 0,
-   "F14": 11
+   "F14": 13
   }
  },
  "sources": [
@@ -1067,6 +1067,99 @@
      "id": "F12",
      "level": "should",
      "status": "unknown"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "missing",
+     "change": "Publish robots.txt allowing the catalogue and a sitemap with lastmod"
+    }
+   ]
+  },
+  {
+   "id": "ch-oss-catalog",
+   "name": "OSS-Katalog (opensource.admin.ch)",
+   "maintainer": "Swiss Federal Chancellery",
+   "country": "CH",
+   "kind": "catalogue",
+   "platform": "own",
+   "audit_score": 67,
+   "federated_eu_oss": 0,
+   "level": "close",
+   "must_gaps": [
+    "F7",
+    "F14"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "partial",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "met"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "met"
     },
     {
      "id": "F13",
@@ -4408,6 +4501,104 @@
      "id": "F13",
      "level": "should",
      "status": "unknown"
+    }
+   ]
+  },
+  {
+   "id": "ch-opencode-swiss",
+   "name": "opencode.swiss discovery mirror",
+   "maintainer": "opencode.swiss (Swiss public-sector forge initiative)",
+   "country": "CH",
+   "kind": "aggregator",
+   "platform": "own",
+   "audit_score": 53,
+   "federated_eu_oss": 0,
+   "level": "far",
+   "must_gaps": [
+    "F5",
+    "F6",
+    "F7",
+    "F14"
+   ],
+   "must_unknown": [],
+   "items": [
+    {
+     "id": "F1",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F2",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F3",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F4",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F5",
+     "level": "must",
+     "status": "partial",
+     "change": "Ask publishers to add publiccode.yml to each repository, or expose the metadata in publiccode.yml / DCAT-AP"
+    },
+    {
+     "id": "F6",
+     "level": "must",
+     "status": "missing",
+     "change": "Store licences as SPDX ids and check them against the repository"
+    },
+    {
+     "id": "F7",
+     "level": "must",
+     "status": "missing",
+     "change": "State a licence for the catalogue data (CC0 or CC BY 4.0)"
+    },
+    {
+     "id": "F8",
+     "level": "must",
+     "status": "met"
+    },
+    {
+     "id": "F14",
+     "level": "must",
+     "status": "partial",
+     "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
+    },
+    {
+     "id": "F9",
+     "level": "should",
+     "status": "partial",
+     "change": "Add an updated-since filter or a change feed (Atom/JSON)"
+    },
+    {
+     "id": "F10",
+     "level": "should",
+     "status": "partial",
+     "change": "Record the publishing body as a structured field with an identifier (e.g. IPA code, Wikidata, VAT)"
+    },
+    {
+     "id": "F11",
+     "level": "should",
+     "status": "missing",
+     "change": "Map entries to publiccode.yml categories or the shared taxonomy"
+    },
+    {
+     "id": "F12",
+     "level": "should",
+     "status": "missing",
+     "change": "Add at least an English description next to the national language"
+    },
+    {
+     "id": "F13",
+     "level": "should",
+     "status": "met"
     }
    ]
   },

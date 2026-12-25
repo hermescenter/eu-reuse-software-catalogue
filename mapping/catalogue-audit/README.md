@@ -1,6 +1,6 @@
 # Catalogue audit: how easy is each software catalogue to crawl and keep up to date?
 
-Generated 2026-12-25 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-13.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
+Generated 2026-12-25 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-25.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
 
 Scores describe how **reusable by machines** a catalogue is today, as we measured it: they are not a ranking of the catalogues' value, nor of the software they list. A low score often reflects a choice that made sense locally (e.g. a small curated list on a web page). Every score has dated evidence; corrections are welcome (issues or pull requests).
 
@@ -37,7 +37,7 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 
 ## Results
 
-**56 catalogues/sources audited** ([('forge-org', 33), ('forge', 12), ('catalogue', 7), ('registry', 2), ('aggregator', 2)] by kind). Score distribution: median 50, min 36, max 80; bands: good 4, fair 35, needs work 17.
+**58 catalogues/sources audited** ([('forge-org', 33), ('forge', 12), ('catalogue', 8), ('aggregator', 3), ('registry', 2)] by kind). Score distribution: median 53, min 36, max 80; bands: good 4, fair 37, needs work 17.
 
 | Catalogue | Maintainer | Country | Kind | Listings | Score | Top recommendation |
 |---|---|---|---|---:|---:|---|
@@ -49,6 +49,7 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `gr-grnet-gitlab` GRNET self-hosted GitLab (public projects) | GRNET - National Infrastructures for Research and Technology | GR | forge | 139 | 71 | Federate with the EU OSS Catalogue (medium) |
 | `it-puglia-oros-git` Regione Puglia GitLab (oros-git) | Regione Puglia / InnovaPuglia | IT | forge | 23 | 71 | Classify entries with a shared vocabulary (medium) |
 | `nl-code-overheid` code.overheid.nl | Dutch government (Ministry of the Interior and Kingdom Relations) | NL | forge | 248 | 68 | Add a change feed or an updated-since filter (medium) |
+| `ch-oss-catalog` OSS-Katalog (opensource.admin.ch) | Swiss Federal Chancellery | CH | catalogue | 187 | 67 | Publish a complete bulk export (medium) |
 | `fr-adullact-forge` Forge ADULLACT (gitlab.adullact.net) | ADULLACT | FR | forge | 390 | 67 | Add a recognised LICENSE file to every repository (high) |
 | `it-bz-fuss-gitlab` FUSS GitLab (Provincia autonoma di Bolzano) | Autonomous Province of Bolzano (FUSS project) | IT | forge | 46 | 67 | Add a recognised LICENSE file to every repository (high) |
 | `de-muenchen-opensource` it-at-m on GitHub | City of Munich - it@M / OSPO | DE | forge-org | 228 | 64 | Add publiccode.yml to reusable repositories (medium) |
@@ -67,6 +68,7 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 | `pt-ama` amagovpt on GitHub | ARTE - Agência para a Reforma Tecnológica do Estado | PT | forge-org | 94 | 57 | Add a recognised LICENSE file to every repository (high) |
 | `se-digg` diggsweden on GitHub | Digg - Agency for Digital Government | SE | forge-org | 95 | 57 | Add publiccode.yml to reusable repositories (medium) |
 | `nl-oss-register` Open Source Register (developer.overheid.nl) | Developer Overheid (Dutch government, Ministry of the Interior / Logius) | NL | registry | 3,238 | 56 | Publish a complete bulk export (high) |
+| `ch-opencode-swiss` opencode.swiss discovery mirror | opencode.swiss (Swiss public-sector forge initiative) | CH | aggregator | 2,438 | 53 | Declare licences as SPDX identifiers, consistent with the code (high) |
 | `dpga` Digital Public Goods Registry | Digital Public Goods Alliance | INT | registry | 259 | 53 | Check repository links and fix dead or private ones (high) |
 | `be-imio` IMIO on GitHub | iMio (intercommunale for Walloon local authorities) | BE | forge-org | 394 | 50 | Add a recognised LICENSE file to every repository (high) |
 | `be-vlaanderen` Informatievlaanderen on GitHub | Digitaal Vlaanderen (Flemish Government) | BE | forge-org | 336 | 50 | Add publiccode.yml to reusable repositories (high) |
@@ -102,24 +104,24 @@ Scores describe how **reusable by machines** a catalogue is today, as we measure
 
 | Criterion | Measured | Good | Partial | Missing | Recommended to | High priority for |
 |---|---:|---:|---:|---:|---:|---:|
-| Federation with the EU OSS Catalogue | 55 | 2 | 13 | 40 | 53 | 0 |
-| Standard metadata | 46 | 4 | 16 | 26 | 42 | 26 |
-| Licences (SPDX, consistent) | 46 | 6 | 22 | 18 | 40 | 18 |
-| Contact / feedback channel | 56 | 30 | 26 | 0 | 26 | 0 |
-| Bulk export | 23 | 4 | 14 | 5 | 19 | 5 |
-| robots.txt and sitemap | 23 | 5 | 15 | 3 | 18 | 0 |
-| Maintainer organisation | 53 | 35 | 14 | 4 | 18 | 0 |
-| Shared category vocabulary | 53 | 5 | 3 | 45 | 15 | 0 |
-| Rate limits | 23 | 9 | 13 | 1 | 14 | 1 |
-| Incremental updates | 23 | 10 | 10 | 3 | 13 | 0 |
-| Open licence of the metadata | 11 | 0 | 3 | 8 | 11 | 0 |
-| Multilingual metadata | 10 | 0 | 1 | 9 | 10 | 0 |
-| Repository URLs | 55 | 46 | 2 | 7 | 9 | 7 |
-| Machine-readable API | 23 | 17 | 2 | 4 | 6 | 4 |
-| Bot / WAF access | 23 | 20 | 1 | 2 | 3 | 2 |
-| Stable identifiers | 20 | 17 | 3 | 0 | 3 | 0 |
-| Pagination and filters | 17 | 16 | 1 | 0 | 1 | 0 |
-| Readable without JavaScript | 23 | 22 | 1 | 0 | 1 | 0 |
+| Federation with the EU OSS Catalogue | 57 | 2 | 13 | 42 | 55 | 0 |
+| Standard metadata | 48 | 5 | 17 | 26 | 43 | 26 |
+| Licences (SPDX, consistent) | 48 | 7 | 22 | 19 | 41 | 19 |
+| Contact / feedback channel | 58 | 31 | 27 | 0 | 27 | 0 |
+| Bulk export | 25 | 4 | 16 | 5 | 21 | 5 |
+| robots.txt and sitemap | 25 | 5 | 16 | 4 | 20 | 0 |
+| Maintainer organisation | 55 | 35 | 16 | 4 | 20 | 0 |
+| Rate limits | 25 | 9 | 15 | 1 | 16 | 1 |
+| Shared category vocabulary | 55 | 6 | 3 | 46 | 16 | 0 |
+| Incremental updates | 25 | 10 | 12 | 3 | 15 | 0 |
+| Open licence of the metadata | 13 | 0 | 3 | 10 | 13 | 0 |
+| Multilingual metadata | 12 | 0 | 2 | 10 | 12 | 0 |
+| Repository URLs | 57 | 48 | 2 | 7 | 9 | 7 |
+| Machine-readable API | 25 | 19 | 2 | 4 | 6 | 4 |
+| Bot / WAF access | 25 | 22 | 1 | 2 | 3 | 2 |
+| Stable identifiers | 22 | 19 | 3 | 0 | 3 | 0 |
+| Readable without JavaScript | 25 | 23 | 2 | 0 | 2 | 0 |
+| Pagination and filters | 19 | 18 | 1 | 0 | 1 | 0 |
 
 ## Gaps and limits
 

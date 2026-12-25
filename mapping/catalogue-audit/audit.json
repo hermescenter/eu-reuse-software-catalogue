@@ -3,7 +3,7 @@
  "license": "CC BY 4.0",
  "stage": "catalogue-audit",
  "about": "How easy each harvested catalogue/source is to crawl and keep up to date; scores are not a ranking of value. Evidence per criterion with date and source.",
- "checks_file": "mapping/catalogue-audit/checks-2026-12-13.json",
+ "checks_file": "mapping/catalogue-audit/checks-2026-12-25.json",
  "criteria": [
   {
    "id": "api",
@@ -248,7 +248,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 41 repositories.",
      "url": "https://github.com/search?q=org%3Abelgif+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -309,7 +309,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/belgif.",
      "url": "https://www.belgif.be",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -342,7 +342,7 @@
      "text": "GitHub code search found no publiccode.yml in the 41 repositories.",
      "url": "https://github.com/search?q=org%3Abelgif+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -374,7 +374,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/belgif.",
      "url": "https://www.belgif.be",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -549,7 +549,7 @@
      "evidence": "publiccode.yml found in at least 1 of 394 repositories (0 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3AIMIO+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 1
     },
     "repo_urls": {
@@ -610,7 +610,7 @@
      "evidence": "Contact page: https://www.imio.be/contact (link found on the maintainer's homepage, verified).",
      "url": "https://www.imio.be/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -643,7 +643,7 @@
      "text": "publiccode.yml found in at least 1 of 394 repositories (0 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3AIMIO+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -833,7 +833,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 336 repositories.",
      "url": "https://github.com/search?q=org%3AInformatievlaanderen+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -894,7 +894,7 @@
      "evidence": "Contact page: https://www.vlaanderen.be/digitaal-vlaanderen/contact (link found on the maintainer's homepage, verified).",
      "url": "https://www.vlaanderen.be/digitaal-vlaanderen/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -927,7 +927,7 @@
      "text": "GitHub code search found no publiccode.yml in the 336 repositories.",
      "url": "https://github.com/search?q=org%3AInformatievlaanderen+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -1117,7 +1117,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 200 repositories.",
      "url": "https://github.com/search?q=org%3Agovernmentbg+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -1178,7 +1178,7 @@
      "evidence": "Contact page: https://midt.gov.bg/bg/contacts (link found on the maintainer's homepage, verified).",
      "url": "https://midt.gov.bg/bg/contacts",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -1211,7 +1211,7 @@
      "text": "GitHub code search found no publiccode.yml in the 200 repositories.",
      "url": "https://github.com/search?q=org%3Agovernmentbg+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "categories",
@@ -1335,14 +1335,14 @@
      "evidence": "Paged API.",
      "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 0,
@@ -1363,14 +1363,14 @@
      "evidence": "https://git.egov.bg/robots.txt: 403; sitemap https://git.egov.bg/sitemap.xml: 403, 0 URLs, 0 lastmod.",
      "url": "https://git.egov.bg/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 0,
      "evidence": "Projects carry last_activity_at; the last_activity_after filter could not be verified (HTTP 403).",
      "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": null,
@@ -1440,7 +1440,7 @@
      "evidence": "Contact page: https://midt.gov.bg/bg/contacts (link found on the maintainer's homepage, verified).",
      "url": "https://midt.gov.bg/bg/contacts",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -1487,7 +1487,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -1503,7 +1503,7 @@
      "text": "https://git.egov.bg/robots.txt: 403; sitemap https://git.egov.bg/sitemap.xml: 403, 0 URLs, 0 lastmod.",
      "url": "https://git.egov.bg/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -1511,7 +1511,7 @@
      "text": "Projects carry last_activity_at; the last_activity_after filter could not be verified (HTTP 403).",
      "url": "https://git.egov.bg/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "federation",
@@ -1606,6 +1606,745 @@
    ]
   },
   {
+   "id": "ch-opencode-swiss",
+   "name": "opencode.swiss discovery mirror",
+   "maintainer": "opencode.swiss (Swiss public-sector forge initiative)",
+   "country": "CH",
+   "kind": "aggregator",
+   "platform": "own",
+   "url": "https://git.opencode.swiss",
+   "languages": [
+    "de",
+    "fr",
+    "it"
+   ],
+   "contact_page": "https://git.opencode.swiss/meta/about",
+   "contact_method": "no contact link found on the homepage",
+   "score": 53,
+   "band": "fair",
+   "group_scores": {
+    "access": 79,
+    "freshness": 75,
+    "quality": 33,
+    "openness": 17
+   },
+   "criteria": {
+    "api": {
+     "score": 2,
+     "evidence": "Keyless Forgejo API /api/v1/repos/search with X-Total-Count; read in full on 2026-12-25 (2,441 repositories).",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "bulk": {
+     "score": 1,
+     "evidence": "No single-file export; pages of 50.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "pagination": {
+     "score": 2,
+     "evidence": "page/limit with X-Total-Count.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "rate_limits": {
+     "score": 1,
+     "evidence": "No throttling observed at one request every 5 s; limits not documented.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "bot_access": {
+     "score": 2,
+     "evidence": "Readable from a datacenter IP with a plain HTTP client.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "server_rendered": {
+     "score": 2,
+     "evidence": "JSON API; the web UI is server-rendered Forgejo.",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "discovery": {
+     "score": 1,
+     "evidence": "https://git.opencode.swiss/robots.txt: 200; sitemap https://git.opencode.swiss/sitemap.xml: 200, 123 URLs, 0 lastmod; disallows /api/, /avatars/, /user/, /swagger.*.json.",
+     "url": "https://git.opencode.swiss/robots.txt",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    "incremental": {
+     "score": 1,
+     "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    "stable_ids": {
+     "score": 2,
+     "evidence": "100 % of entries have an identifier; 100 % have their own page URL.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl"
+    },
+    "std_metadata": {
+     "score": 1,
+     "evidence": "Forgejo repository metadata with topics for sector and metadata gaps (publiccode, no-publiccode, no-license); publiccode.yml only where the upstream has one.",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    "repo_urls": {
+     "score": 2,
+     "evidence": "100 % of 2,438 entries link a repository; of 58 distinct repositories checked, 100 % are publicly reachable; 1 archived; 2,380 not checked yet.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/software/repo-health.jsonl",
+     "gone": 0,
+     "auth_or_blocked": 0,
+     "dc_blocked": 0
+    },
+    "licences": {
+     "score": 0,
+     "evidence": "Licence declared for 0 % of 2,438 entries; 0 % of declared values are valid SPDX identifiers/expressions.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/software/repo-health.jsonl; spdx-licenses.json",
+     "mismatches": 0
+    },
+    "maintainer": {
+     "score": 1,
+     "evidence": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl"
+    },
+    "categories": {
+     "score": 0,
+     "evidence": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 100 % carry any category or tag.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/taxonomy/taxonomy.json"
+    },
+    "multilingual": {
+     "score": 0,
+     "evidence": "0 % of entries have descriptions in two or more languages (languages seen: und 2438).",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl"
+    },
+    "metadata_licence": {
+     "score": 0,
+     "evidence": "No licence for the catalogue metadata found (our record: 'per repository', consulted 2026-12-10).",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-10",
+     "source": "catalogues/catalogues.json"
+    },
+    "federation": {
+     "score": 0,
+     "evidence": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
+     "date": "2026-12-12",
+     "source": "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json; mapping/software/software.jsonl"
+    },
+    "contact": {
+     "score": 1,
+     "evidence": "No contact page found (no contact link found on the homepage); fallback: https://git.opencode.swiss/meta/about.",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    }
+   },
+   "metrics": {
+    "listings": 2438,
+    "listings_file": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl",
+    "repo_url_pct": 100.0,
+    "repos_distinct": 2438,
+    "repos_checked": 58,
+    "repo_scope": {
+     "ok": 58
+    },
+    "repos_archived": 1,
+    "repo_ok_pct": 100.0,
+    "licence_declared_pct": 0.0,
+    "licence_spdx_pct": 0.0,
+    "licence_deprecated_ids": 0,
+    "licence_detected_pct": 69.0,
+    "licence_compared": 0,
+    "licence_mismatch": 0,
+    "licence_conflict_diffs": 0,
+    "maintainer_pct": 100.0,
+    "categories_shared_pct": 0.0,
+    "categories_any_pct": 100.0,
+    "multilingual_pct": 0.0,
+    "last_update_pct": 100.0
+   },
+   "findings": [
+    {
+     "criterion": "bulk",
+     "score": 1,
+     "text": "No single-file export; pages of 50.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    {
+     "criterion": "rate_limits",
+     "score": 1,
+     "text": "No throttling observed at one request every 5 s; limits not documented.",
+     "url": "https://git.opencode.swiss/api/v1/repos/search",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    {
+     "criterion": "discovery",
+     "score": 1,
+     "text": "https://git.opencode.swiss/robots.txt: 200; sitemap https://git.opencode.swiss/sitemap.xml: 200, 123 URLs, 0 lastmod; disallows /api/, /avatars/, /user/, /swagger.*.json.",
+     "url": "https://git.opencode.swiss/robots.txt",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    {
+     "criterion": "incremental",
+     "score": 1,
+     "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    {
+     "criterion": "std_metadata",
+     "score": 1,
+     "text": "Forgejo repository metadata with topics for sector and metadata gaps (publiccode, no-publiccode, no-license); publiccode.yml only where the upstream has one.",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    },
+    {
+     "criterion": "licences",
+     "score": 0,
+     "text": "Licence declared for 0 % of 2,438 entries; 0 % of declared values are valid SPDX identifiers/expressions.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/software/repo-health.jsonl; spdx-licenses.json"
+    },
+    {
+     "criterion": "maintainer",
+     "score": 1,
+     "text": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl"
+    },
+    {
+     "criterion": "categories",
+     "score": 0,
+     "text": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 100 % carry any category or tag.",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl; mapping/taxonomy/taxonomy.json"
+    },
+    {
+     "criterion": "multilingual",
+     "score": 0,
+     "text": "0 % of entries have descriptions in two or more languages (languages seen: und 2438).",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-opencode-swiss-2026-12-13.jsonl"
+    },
+    {
+     "criterion": "metadata_licence",
+     "score": 0,
+     "text": "No licence for the catalogue metadata found (our record: 'per repository', consulted 2026-12-10).",
+     "url": "https://git.opencode.swiss",
+     "date": "2026-12-10",
+     "source": "catalogues/catalogues.json"
+    },
+    {
+     "criterion": "federation",
+     "score": 0,
+     "text": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
+     "date": "2026-12-12",
+     "source": "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json; mapping/software/software.jsonl"
+    },
+    {
+     "criterion": "contact",
+     "score": 1,
+     "text": "No contact page found (no contact link found on the homepage); fallback: https://git.opencode.swiss/meta/about.",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    {
+     "criterion": "metadata_licence",
+     "score": null,
+     "text": "Each mirror keeps the upstream licence; the instance's selection rules and run reports are published (meta/about, meta/reports).",
+     "url": "https://git.opencode.swiss/meta/about",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_opencode_swiss.py"
+    }
+   ],
+   "recommendations": [
+    {
+     "criterion": "licences",
+     "priority": "high",
+     "title": "Declare licences as SPDX identifiers, consistent with the code",
+     "action": "Record every licence as an SPDX identifier or expression and check it against the LICENSE file in the repository.",
+     "why_now": "Licence declared for 0 % of 2,438 entries; 0 % of declared values are valid SPDX identifiers/expressions.",
+     "benefit": "Buyers and reusers can check licence compatibility automatically; mismatches are found early.",
+     "rank": 1
+    },
+    {
+     "criterion": "bulk",
+     "priority": "medium",
+     "title": "Publish a complete bulk export",
+     "action": "Provide a complete export (JSON, CSV or JSON-LD) at a stable URL, regenerated at least daily, ideally also on the national open-data portal.",
+     "why_now": "No single-file export; pages of 50.",
+     "benefit": "One download replaces thousands of requests: easier mirroring, archiving, analysis and federation, and less load on the catalogue.",
+     "rank": 2
+    },
+    {
+     "criterion": "incremental",
+     "priority": "medium",
+     "title": "Add a change feed or an updated-since filter",
+     "action": "Offer an Atom/RSS or JSON change feed, or an `updated_since` filter on the API, and expose a last-modified date per entry.",
+     "why_now": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "benefit": "Aggregators fetch only what changed, keeping copies current with a fraction of the requests.",
+     "rank": 3
+    },
+    {
+     "criterion": "std_metadata",
+     "priority": "medium",
+     "title": "Expose a standard metadata format",
+     "action": "Expose each entry as publiccode.yml (and the catalogue as DCAT-AP / ADMS-AP or schema.org SoftwareSourceCode), alongside your own format.",
+     "why_now": "Forgejo repository metadata with topics for sector and metadata gaps (publiccode, no-publiccode, no-license); publiccode.yml only where the upstream has one.",
+     "benefit": "The EU OSS Catalogue and other national catalogues can harvest your entries without custom parsers.",
+     "rank": 4
+    },
+    {
+     "criterion": "metadata_licence",
+     "priority": "medium",
+     "title": "State an open licence for the catalogue metadata",
+     "action": "Publish an explicit open licence (e.g. CC0, CC BY 4.0 or the national open licence) for the catalogue metadata.",
+     "why_now": "No licence for the catalogue metadata found (our record: 'per repository', consulted 2026-12-10).",
+     "benefit": "Others may legally copy, federate and republish the catalogue data.",
+     "rank": 5
+    },
+    {
+     "criterion": "federation",
+     "priority": "medium",
+     "title": "Federate with the EU OSS Catalogue",
+     "action": "Register the catalogue (or its publiccode.yml feed) as a source of the EU Open Source Solutions Catalogue.",
+     "why_now": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "benefit": "Your entries reach administrations across the EU without extra work.",
+     "rank": 6
+    },
+    {
+     "criterion": "categories",
+     "priority": "medium",
+     "title": "Classify entries with a shared vocabulary",
+     "action": "Add publiccode.yml categories (or another shared vocabulary) next to your own categories or tags.",
+     "why_now": "0 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 100 % carry any category or tag.",
+     "benefit": "Entries become comparable across catalogues and searchable by function in the EU OSS Catalogue.",
+     "rank": 7
+    },
+    {
+     "criterion": "multilingual",
+     "priority": "medium",
+     "title": "Add an English description next to the original",
+     "action": "Offer at least an English short description alongside the original language (publiccode.yml supports several languages).",
+     "why_now": "0 % of entries have descriptions in two or more languages (languages seen: und 2438).",
+     "benefit": "Administrations in other countries can find and evaluate the software.",
+     "rank": 8
+    },
+    {
+     "criterion": "rate_limits",
+     "priority": "low",
+     "title": "Document the rate limits",
+     "action": "State the limits in the API documentation and send standard RateLimit / Retry-After headers.",
+     "why_now": "No throttling observed at one request every 5 s; limits not documented.",
+     "benefit": "Clients can pace themselves automatically instead of guessing, and nobody gets blocked by surprise.",
+     "rank": 9
+    },
+    {
+     "criterion": "maintainer",
+     "priority": "low",
+     "title": "Add a structured maintainer organisation",
+     "action": "Give every entry a maintaining-organisation field with an identifier (national organisation register, Wikidata or similar).",
+     "why_now": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "benefit": "Reusers know whom to ask, and catalogues can be joined by organisation.",
+     "rank": 10
+    },
+    {
+     "criterion": "discovery",
+     "priority": "low",
+     "title": "Publish robots.txt and a sitemap with lastmod",
+     "action": "Allow the catalogue paths in robots.txt and list every entry page in a sitemap with lastmod dates.",
+     "why_now": "https://git.opencode.swiss/robots.txt: 200; sitemap https://git.opencode.swiss/sitemap.xml: 200, 123 URLs, 0 lastmod; disallows /api/, /avatars/, /user/, /swagger.*.json.",
+     "benefit": "Crawlers discover new and changed entries without walking the whole catalogue.",
+     "rank": 11
+    },
+    {
+     "criterion": "contact",
+     "priority": "low",
+     "title": "Add a visible contact or feedback channel",
+     "action": "Link a contact page, issue tracker or functional address for questions and corrections about catalogue data.",
+     "why_now": "No contact page found (no contact link found on the homepage); fallback: https://git.opencode.swiss/meta/about.",
+     "benefit": "Users and harvesters can report errors, which keeps the catalogue accurate.",
+     "rank": 12
+    }
+   ],
+   "partial": null,
+   "harvest_date": "2026-12-13",
+   "unreadable": []
+  },
+  {
+   "id": "ch-oss-catalog",
+   "name": "OSS-Katalog (opensource.admin.ch)",
+   "maintainer": "Swiss Federal Chancellery",
+   "country": "CH",
+   "kind": "catalogue",
+   "platform": "own",
+   "url": "https://www.opensource.admin.ch",
+   "languages": [
+    "de",
+    "fr",
+    "it"
+   ],
+   "contact_page": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
+   "contact_method": "link found on the maintainer's homepage, verified",
+   "score": 67,
+   "band": "fair",
+   "group_scores": {
+    "access": 64,
+    "freshness": 75,
+    "quality": 83,
+    "openness": 33
+   },
+   "criteria": {
+    "api": {
+     "score": 2,
+     "evidence": "Public REST API (developers-italia-api: /v1/software, /v1/publishers), no key; read in full on 2026-12-25 (187 records with ?all=true).",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "bulk": {
+     "score": 1,
+     "evidence": "No single-file export found; the full list needs keyset paging.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "pagination": {
+     "score": 2,
+     "evidence": "Keyset paging with links.next and page[size].",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "rate_limits": {
+     "score": 1,
+     "evidence": "No throttling observed at one request every 5 s; no documented limits seen.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "bot_access": {
+     "score": 2,
+     "evidence": "Readable from a datacenter IP with a plain HTTP client.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "server_rendered": {
+     "score": 1,
+     "evidence": "The site is a static build that redirects by browser language with JavaScript; the data is in the JSON API.",
+     "url": "https://www.opensource.admin.ch/",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "discovery": {
+     "score": 0,
+     "evidence": "https://www.opensource.admin.ch/robots.txt: 404; sitemap https://www.opensource.admin.ch/sitemap.xml: 404, 0 URLs, 0 lastmod.",
+     "url": "https://www.opensource.admin.ch/robots.txt",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    "incremental": {
+     "score": 1,
+     "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    "stable_ids": {
+     "score": 2,
+     "evidence": "100 % of entries have an identifier; 100 % have their own page URL.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl"
+    },
+    "std_metadata": {
+     "score": 2,
+     "evidence": "publiccode.yml: the API returns the raw publiccode.yml of every entry.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    "repo_urls": {
+     "score": 2,
+     "evidence": "100 % of 187 entries link a repository; of 14 distinct repositories checked, 100 % are publicly reachable; 173 not checked yet.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl; mapping/software/repo-health.jsonl",
+     "gone": 0,
+     "auth_or_blocked": 0,
+     "dc_blocked": 0
+    },
+    "licences": {
+     "score": 2,
+     "evidence": "Licence declared for 100 % of 187 entries; 99 % of declared values are valid SPDX identifiers/expressions; 0 of 9 comparable entries differ from the licence detected in the repository.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl; mapping/software/repo-health.jsonl; spdx-licenses.json",
+     "mismatches": 0
+    },
+    "maintainer": {
+     "score": 1,
+     "evidence": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl"
+    },
+    "categories": {
+     "score": 2,
+     "evidence": "81 % of entries map to the shared taxonomy (publiccode.yml categories or a crosswalked vocabulary); 89 % carry any category or tag.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl; mapping/taxonomy/taxonomy.json"
+    },
+    "multilingual": {
+     "score": 1,
+     "evidence": "6 % of entries have descriptions in two or more languages (languages seen: en 181, de 9, fr 9, it 7).",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl"
+    },
+    "metadata_licence": {
+     "score": 0,
+     "evidence": "No licence for the catalogue metadata found (our record: 'n/v', consulted 2026-12-10).",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-10",
+     "source": "catalogues/catalogues.json"
+    },
+    "federation": {
+     "score": 0,
+     "evidence": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
+     "date": "2026-12-12",
+     "source": "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json; mapping/software/software.jsonl"
+    },
+    "contact": {
+     "score": 2,
+     "evidence": "Contact page: https://www.bk.admin.ch/de/kontakt-bundeskanzlei (link found on the maintainer's homepage, verified).",
+     "url": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    }
+   },
+   "metrics": {
+    "listings": 187,
+    "listings_file": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl",
+    "repo_url_pct": 100.0,
+    "repos_distinct": 187,
+    "repos_checked": 14,
+    "repo_scope": {
+     "ok": 14
+    },
+    "repos_archived": 0,
+    "repo_ok_pct": 100.0,
+    "licence_declared_pct": 99.5,
+    "licence_spdx_pct": 98.9,
+    "licence_deprecated_ids": 0,
+    "licence_detected_pct": 64.3,
+    "licence_compared": 9,
+    "licence_mismatch": 0,
+    "licence_conflict_diffs": 0,
+    "maintainer_pct": 100.0,
+    "categories_shared_pct": 80.7,
+    "categories_any_pct": 88.8,
+    "multilingual_pct": 5.9,
+    "last_update_pct": 100.0
+   },
+   "findings": [
+    {
+     "criterion": "bulk",
+     "score": 1,
+     "text": "No single-file export found; the full list needs keyset paging.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    {
+     "criterion": "rate_limits",
+     "score": 1,
+     "text": "No throttling observed at one request every 5 s; no documented limits seen.",
+     "url": "https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    {
+     "criterion": "server_rendered",
+     "score": 1,
+     "text": "The site is a static build that redirects by browser language with JavaScript; the data is in the JSON API.",
+     "url": "https://www.opensource.admin.ch/",
+     "date": "2026-12-25",
+     "source": "mapping/software/harvest/h_ch_oss_catalog.py"
+    },
+    {
+     "criterion": "discovery",
+     "score": 0,
+     "text": "https://www.opensource.admin.ch/robots.txt: 404; sitemap https://www.opensource.admin.ch/sitemap.xml: 404, 0 URLs, 0 lastmod.",
+     "url": "https://www.opensource.admin.ch/robots.txt",
+     "date": "2026-12-13",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    {
+     "criterion": "incremental",
+     "score": 1,
+     "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
+    },
+    {
+     "criterion": "maintainer",
+     "score": 1,
+     "text": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl"
+    },
+    {
+     "criterion": "multilingual",
+     "score": 1,
+     "text": "6 % of entries have descriptions in two or more languages (languages seen: en 181, de 9, fr 9, it 7).",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-25",
+     "source": "mapping/software/listings-ch-oss-catalog-2026-12-13.jsonl"
+    },
+    {
+     "criterion": "metadata_licence",
+     "score": 0,
+     "text": "No licence for the catalogue metadata found (our record: 'n/v', consulted 2026-12-10).",
+     "url": "https://www.opensource.admin.ch",
+     "date": "2026-12-10",
+     "source": "catalogues/catalogues.json"
+    },
+    {
+     "criterion": "federation",
+     "score": 0,
+     "text": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions",
+     "date": "2026-12-12",
+     "source": "mapping/taxonomy/sources/eu-oss-catalogue-facets-2026-12-12.json; mapping/software/software.jsonl"
+    }
+   ],
+   "recommendations": [
+    {
+     "criterion": "bulk",
+     "priority": "medium",
+     "title": "Publish a complete bulk export",
+     "action": "Provide a complete export (JSON, CSV or JSON-LD) at a stable URL, regenerated at least daily, ideally also on the national open-data portal.",
+     "why_now": "No single-file export found; the full list needs keyset paging.",
+     "benefit": "One download replaces thousands of requests: easier mirroring, archiving, analysis and federation, and less load on the catalogue.",
+     "rank": 1
+    },
+    {
+     "criterion": "server_rendered",
+     "priority": "medium",
+     "title": "Make content readable without JavaScript",
+     "action": "Serve entry pages as server-rendered HTML (or link a JSON alternative) so they can be read without a browser.",
+     "why_now": "The site is a static build that redirects by browser language with JavaScript; the data is in the JSON API.",
+     "benefit": "Search engines, archives, accessibility tools and harvesters can read every entry.",
+     "rank": 2
+    },
+    {
+     "criterion": "incremental",
+     "priority": "medium",
+     "title": "Add a change feed or an updated-since filter",
+     "action": "Offer an Atom/RSS or JSON change feed, or an `updated_since` filter on the API, and expose a last-modified date per entry.",
+     "why_now": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
+     "benefit": "Aggregators fetch only what changed, keeping copies current with a fraction of the requests.",
+     "rank": 3
+    },
+    {
+     "criterion": "metadata_licence",
+     "priority": "medium",
+     "title": "State an open licence for the catalogue metadata",
+     "action": "Publish an explicit open licence (e.g. CC0, CC BY 4.0 or the national open licence) for the catalogue metadata.",
+     "why_now": "No licence for the catalogue metadata found (our record: 'n/v', consulted 2026-12-10).",
+     "benefit": "Others may legally copy, federate and republish the catalogue data.",
+     "rank": 4
+    },
+    {
+     "criterion": "federation",
+     "priority": "medium",
+     "title": "Federate with the EU OSS Catalogue",
+     "action": "Register the catalogue (or its publiccode.yml feed) as a source of the EU Open Source Solutions Catalogue.",
+     "why_now": "Not among the source catalogues of the EU OSS Catalogue (facet of 2026-12-12); 0 % of its entries are also listed in a federated catalogue.",
+     "benefit": "Your entries reach administrations across the EU without extra work.",
+     "rank": 5
+    },
+    {
+     "criterion": "discovery",
+     "priority": "medium",
+     "title": "Publish robots.txt and a sitemap with lastmod",
+     "action": "Allow the catalogue paths in robots.txt and list every entry page in a sitemap with lastmod dates.",
+     "why_now": "https://www.opensource.admin.ch/robots.txt: 404; sitemap https://www.opensource.admin.ch/sitemap.xml: 404, 0 URLs, 0 lastmod.",
+     "benefit": "Crawlers discover new and changed entries without walking the whole catalogue.",
+     "rank": 6
+    },
+    {
+     "criterion": "rate_limits",
+     "priority": "low",
+     "title": "Document the rate limits",
+     "action": "State the limits in the API documentation and send standard RateLimit / Retry-After headers.",
+     "why_now": "No throttling observed at one request every 5 s; no documented limits seen.",
+     "benefit": "Clients can pace themselves automatically instead of guessing, and nobody gets blocked by surprise.",
+     "rank": 7
+    },
+    {
+     "criterion": "maintainer",
+     "priority": "low",
+     "title": "Add a structured maintainer organisation",
+     "action": "Give every entry a maintaining-organisation field with an identifier (national organisation register, Wikidata or similar).",
+     "why_now": "Maintaining/publishing organisation present for 100 % of entries; 0 % with an organisation identifier URI.",
+     "benefit": "Reusers know whom to ask, and catalogues can be joined by organisation.",
+     "rank": 8
+    },
+    {
+     "criterion": "multilingual",
+     "priority": "low",
+     "title": "Add an English description next to the original",
+     "action": "Offer at least an English short description alongside the original language (publiccode.yml supports several languages).",
+     "why_now": "6 % of entries have descriptions in two or more languages (languages seen: en 181, de 9, fr 9, it 7).",
+     "benefit": "Administrations in other countries can find and evaluate the software.",
+     "rank": 9
+    }
+   ],
+   "partial": null,
+   "harvest_date": "2026-12-13",
+   "unreadable": []
+  },
+  {
    "id": "ch-swiss",
    "name": "swiss on GitHub",
    "maintainer": "Swiss Federal Chancellery",
@@ -1695,7 +2434,7 @@
      "evidence": "publiccode.yml found in at least 9 of 59 repositories (15 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aswiss+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 9
     },
     "repo_urls": {
@@ -1756,7 +2495,7 @@
      "evidence": "Contact page: https://www.bk.admin.ch/de/kontakt-bundeskanzlei (link found on the maintainer's homepage, verified).",
      "url": "https://www.bk.admin.ch/de/kontakt-bundeskanzlei",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -1789,7 +2528,7 @@
      "text": "publiccode.yml found in at least 9 of 59 repositories (15 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aswiss+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -1928,14 +2667,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://code.europa.eu/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 2,
      "evidence": "Rate-limit headers sent (ratelimit-limit, ratelimit-name, ratelimit-observed, ratelimit-remaining, ratelimit-reset).",
      "url": "https://code.europa.eu/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -1956,14 +2695,14 @@
      "evidence": "https://code.europa.eu/robots.txt: 200; sitemap https://code.europa.eu/sitemap.xml: 200, 15,461 URLs, 15,461 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://code.europa.eu/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://code.europa.eu/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -2036,7 +2775,7 @@
      "evidence": "Contact page: https://about.code.europa.eu/ (link found on the maintainer's homepage, verified).",
      "url": "https://about.code.europa.eu/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -2238,7 +2977,7 @@
      "evidence": "publiccode.yml found in at least 1 of 31 repositories (3 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Agov-cy+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 1
     },
     "repo_urls": {
@@ -2299,7 +3038,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/gov-cy.",
      "url": "https://www.gov.cy/dmrid/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -2332,7 +3071,7 @@
      "text": "publiccode.yml found in at least 1 of 31 repositories (3 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Agov-cy+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -2364,7 +3103,7 @@
      "text": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/gov-cy.",
      "url": "https://www.gov.cy/dmrid/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -2490,14 +3229,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://code.gov.cz/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 2,
      "evidence": "Rate-limit headers sent (ratelimit-limit, ratelimit-name, ratelimit-observed, ratelimit-remaining, ratelimit-reset).",
      "url": "https://code.gov.cz/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -2518,14 +3257,14 @@
      "evidence": "https://code.gov.cz/robots.txt: 200; sitemap https://code.gov.cz/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /*/-/raw/*, /*/-/blob/*, /*/-/tree/*, /*/-/commit/*.",
      "url": "https://code.gov.cz/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://code.gov.cz/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -2598,7 +3337,7 @@
      "evidence": "Contact page: https://www.dia.gov.cz/cs/kontakty (link found on the maintainer's homepage, verified).",
      "url": "https://www.dia.gov.cz/cs/kontakty",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -2639,7 +3378,7 @@
      "text": "https://code.gov.cz/robots.txt: 200; sitemap https://code.gov.cz/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /*/-/raw/*, /*/-/blob/*, /*/-/tree/*, /*/-/commit/*.",
      "url": "https://code.gov.cz/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -2807,7 +3546,7 @@
      "evidence": "publiccode.yml found in at least 5 of 228 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Ait-at-m+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 5
     },
     "repo_urls": {
@@ -2868,7 +3607,7 @@
      "evidence": "Contact page: https://opensource.muenchen.de/impress.html (link found on the maintainer's homepage, verified).",
      "url": "https://opensource.muenchen.de/impress.html",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -2901,7 +3640,7 @@
      "text": "publiccode.yml found in at least 5 of 228 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Ait-at-m+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "categories",
@@ -3025,7 +3764,7 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://gitlab.opencode.de/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
@@ -3053,14 +3792,14 @@
      "evidence": "https://gitlab.opencode.de/robots.txt: 200; sitemap https://gitlab.opencode.de/sitemap.xml: 200, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.opencode.de/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://gitlab.opencode.de/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -3133,7 +3872,7 @@
      "evidence": "Contact page: https://opencode.de/de/kontakt (link found on the maintainer's homepage, verified).",
      "url": "https://opencode.de/de/kontakt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -3144,8 +3883,8 @@
     "repos_checked": 3542,
     "repo_scope": {
      "ok": 3516,
-     "blocked_everywhere": 22,
-     "auth-required": 4
+     "auth-required": 4,
+     "blocked_everywhere": 22
     },
     "repos_archived": 0,
     "repo_ok_pct": 99.3,
@@ -3184,7 +3923,7 @@
      "text": "https://gitlab.opencode.de/robots.txt: 200; sitemap https://gitlab.opencode.de/sitemap.xml: 200, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.opencode.de/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -3380,14 +4119,14 @@
      "evidence": "https://software.opencode.de/robots.txt: 200; sitemap https://software.opencode.de/sitemap.xml: 200, 456 URLs, 456 lastmod; disallows /de/--preview, /en/--preview.",
      "url": "https://software.opencode.de/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "96 % of entries carry a last-update date; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-25",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -3461,7 +4200,7 @@
      "evidence": "Contact page: https://opencode.de/de/kontakt (link found on the maintainer's homepage, verified).",
      "url": "https://opencode.de/de/kontakt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -3520,7 +4259,7 @@
      "text": "96 % of entries carry a last-update date; the sitemap has 456 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://software.opencode.de/de/verzeichnis",
      "date": "2026-12-25",
-     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/raw/opencode-dir/ (harvest cache); mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -3740,7 +4479,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 46 repositories.",
      "url": "https://github.com/search?q=org%3Adigst+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -3801,7 +4540,7 @@
      "evidence": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/digst.",
      "url": "https://digst.dk",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -3834,7 +4573,7 @@
      "text": "GitHub code search found no publiccode.yml in the 46 repositories.",
      "url": "https://github.com/search?q=org%3Adigst+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -3866,7 +4605,7 @@
      "text": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/digst.",
      "url": "https://digst.dk",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -4020,14 +4759,14 @@
      "evidence": "https://www.os2.eu/robots.txt: 200; sitemap https://www.os2.eu/sitemap.xml: 200, 814 URLs, 698 lastmod; disallows /blog/*/feed, /web/login.",
      "url": "https://www.os2.eu/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "0 % of entries carry a last-update date; the sitemap has 698 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://www.os2.eu/os2-it-loesninger",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-dk-os2-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-dk-os2-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -4101,7 +4840,7 @@
      "evidence": "Contact page: https://www.os2.eu/kontakt (link found on the maintainer's homepage, verified).",
      "url": "https://www.os2.eu/kontakt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -4152,7 +4891,7 @@
      "text": "0 % of entries carry a last-update date; the sitemap has 698 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://www.os2.eu/os2-it-loesninger",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-dk-os2-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-dk-os2-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -4374,14 +5113,14 @@
      "evidence": "https://www.digitalpublicgoods.net/robots.txt: 200; sitemap https://digitalpublicgoods.net/sitemap.xml: 200, 556 URLs, 179 lastmod; disallows /author/, /api/, /_next/ | https://app.digitalpublicgoods.net/robots.txt: 200 (disallows /); sitemap https://app.digitalpublicgoods.net/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://www.digitalpublicgoods.net/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "0 % of entries carry a last-update date; the sitemap has 179 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://www.digitalpublicgoods.net/registry",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-dpga-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-dpga-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 1,
@@ -4455,7 +5194,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://www.digitalpublicgoods.net.",
      "url": "https://www.digitalpublicgoods.net",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -4465,10 +5204,10 @@
     "repos_distinct": 257,
     "repos_checked": 255,
     "repo_scope": {
+     "blocked_everywhere": 37,
      "ok": 171,
      "gone": 43,
-     "auth-required": 4,
-     "blocked_everywhere": 37
+     "auth-required": 4
     },
     "repos_archived": 3,
     "repo_ok_pct": 67.1,
@@ -4492,7 +5231,7 @@
      "text": "https://www.digitalpublicgoods.net/robots.txt: 200; sitemap https://digitalpublicgoods.net/sitemap.xml: 200, 556 URLs, 179 lastmod; disallows /author/, /api/, /_next/ | https://app.digitalpublicgoods.net/robots.txt: 200 (disallows /); sitemap https://app.digitalpublicgoods.net/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://www.digitalpublicgoods.net/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -4500,7 +5239,7 @@
      "text": "0 % of entries carry a last-update date; the sitemap has 179 lastmod dates; no change feed or updated-since filter found.",
      "url": "https://www.digitalpublicgoods.net/registry",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-dpga-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-dpga-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "stable_ids",
@@ -4572,7 +5311,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://www.digitalpublicgoods.net.",
      "url": "https://www.digitalpublicgoods.net",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -4778,7 +5517,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 92 repositories.",
      "url": "https://github.com/search?q=org%3Ae-gov+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -4839,7 +5578,7 @@
      "evidence": "Contact page: https://www.ria.ee/kontakt (link found on the maintainer's homepage, verified).",
      "url": "https://www.ria.ee/kontakt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -4872,7 +5611,7 @@
      "text": "GitHub code search found no publiccode.yml in the 92 repositories.",
      "url": "https://github.com/search?q=org%3Ae-gov+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -5013,14 +5752,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 2,
      "evidence": "Rate-limit headers sent (ratelimit-limit, ratelimit-name, ratelimit-observed, ratelimit-remaining, ratelimit-reset).",
      "url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -5041,14 +5780,14 @@
      "evidence": "https://koodivaramu.eesti.ee/robots.txt: 200; sitemap https://koodivaramu.eesti.ee/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://koodivaramu.eesti.ee/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://koodivaramu.eesti.ee/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -5121,7 +5860,7 @@
      "evidence": "Contact page: https://www.ria.ee/kontakt (link found on the maintainer's homepage, verified).",
      "url": "https://www.ria.ee/kontakt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -5163,7 +5902,7 @@
      "text": "https://koodivaramu.eesti.ee/robots.txt: 200; sitemap https://koodivaramu.eesti.ee/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://koodivaramu.eesti.ee/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -5339,7 +6078,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 46 repositories.",
      "url": "https://github.com/search?q=org%3Actt-gob-es+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -5400,7 +6139,7 @@
      "evidence": "Contact page: https://administracionelectronica.gob.es/contacto (link found on the maintainer's homepage, verified).",
      "url": "https://administracionelectronica.gob.es/contacto",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -5433,7 +6172,7 @@
      "text": "GitHub code search found no publiccode.yml in the 46 repositories.",
      "url": "https://github.com/search?q=org%3Actt-gob-es+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -5600,14 +6339,14 @@
      "evidence": "https://interoperable-europe.ec.europa.eu/robots.txt: snapshot 20261113094802 (Wayback); disallows /core/, /profiles/, /README.md, /composer/Metapackage/README.txt.",
      "url": "https://interoperable-europe.ec.europa.eu/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 0,
      "evidence": "0 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -5681,7 +6420,7 @@
      "evidence": "Contact page: https://interoperable-europe.ec.europa.eu/contact (given; verified through the Wayback Machine (host not contacted during its harvest)).",
      "url": "https://interoperable-europe.ec.europa.eu/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -5763,7 +6502,7 @@
      "text": "https://interoperable-europe.ec.europa.eu/robots.txt: snapshot 20261113094802 (Wayback); disallows /core/, /profiles/, /README.md, /composer/Metapackage/README.txt.",
      "url": "https://interoperable-europe.ec.europa.eu/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -5771,7 +6510,7 @@
      "text": "0 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-eu-oss-catalogue-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -6056,7 +6795,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 117 repositories.",
      "url": "https://github.com/search?q=org%3Avrk-kpa+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -6117,7 +6856,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/vrk-kpa.",
      "url": "https://dvv.fi/en/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -6150,7 +6889,7 @@
      "text": "GitHub code search found no publiccode.yml in the 117 repositories.",
      "url": "https://github.com/search?q=org%3Avrk-kpa+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -6182,7 +6921,7 @@
      "text": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/vrk-kpa.",
      "url": "https://dvv.fi/en/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -6308,14 +7047,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://gitlab.adullact.net/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 2,
      "evidence": "Rate-limit headers sent (ratelimit-limit, ratelimit-name, ratelimit-observed, ratelimit-remaining, ratelimit-reset).",
      "url": "https://gitlab.adullact.net/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 1,
@@ -6336,14 +7075,14 @@
      "evidence": "https://gitlab.adullact.net/robots.txt: 200; sitemap https://gitlab.adullact.net/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.adullact.net/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://gitlab.adullact.net/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -6417,7 +7156,7 @@
      "evidence": "Contact page: https://adullact.org/contact (link found on the maintainer's homepage, verified).",
      "url": "https://adullact.org/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -6467,7 +7206,7 @@
      "text": "https://gitlab.adullact.net/robots.txt: 200; sitemap https://gitlab.adullact.net/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.adullact.net/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -6640,14 +7379,14 @@
      "evidence": "https://code.gouv.fr/robots.txt: 200; sitemap https://code.gouv.fr/sitemap.xml: 200, 226 URLs, 226 lastmod.",
      "url": "https://code.gouv.fr/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://code.gouv.fr/sources/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-code-gouv-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-code-gouv-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 1,
@@ -6721,7 +7460,7 @@
      "evidence": "Contact page: https://code.gouv.fr/fr/contact/ (link found on the maintainer's homepage, verified).",
      "url": "https://code.gouv.fr/fr/contact/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -6732,9 +7471,9 @@
     "repos_checked": 17846,
     "repo_scope": {
      "ok": 16044,
-     "blocked_everywhere": 284,
      "auth-required": 1028,
      "gone": 455,
+     "blocked_everywhere": 284,
      "datacenter_blocked": 35,
      "unknown": 1
     },
@@ -6768,7 +7507,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://code.gouv.fr/sources/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-code-gouv-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-code-gouv-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "stable_ids",
@@ -7008,14 +7747,14 @@
      "evidence": "https://comptoir-du-libre.org/robots.txt: 200; sitemap https://comptoir-du-libre.org/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /api/, /fr/users/add, /en/users/add.",
      "url": "https://comptoir-du-libre.org/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://comptoir-du-libre.org/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-comptoir-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-comptoir-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -7089,7 +7828,7 @@
      "evidence": "Contact page: https://adullact.org/contact (link found on the maintainer's homepage, verified).",
      "url": "https://adullact.org/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -7099,8 +7838,8 @@
     "repos_distinct": 812,
     "repos_checked": 809,
     "repo_scope": {
-     "ok": 574,
      "blocked_everywhere": 90,
+     "ok": 574,
      "gone": 126,
      "auth-required": 19,
      "unknown": 1
@@ -7143,7 +7882,7 @@
      "text": "https://comptoir-du-libre.org/robots.txt: 200; sitemap https://comptoir-du-libre.org/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /api/, /fr/users/add, /en/users/add.",
      "url": "https://comptoir-du-libre.org/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -7151,7 +7890,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://comptoir-du-libre.org/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-comptoir-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-comptoir-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -7430,7 +8169,7 @@
      "evidence": "publiccode.yml found in at least 6 of 44 repositories (14 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Asuitenumerique+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 6
     },
     "repo_urls": {
@@ -7491,7 +8230,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/suitenumerique.",
      "url": "https://lasuite.numerique.gouv.fr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -7524,7 +8263,7 @@
      "text": "publiccode.yml found in at least 6 of 44 repositories (14 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Asuitenumerique+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "categories",
@@ -7548,7 +8287,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/suitenumerique.",
      "url": "https://lasuite.numerique.gouv.fr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -7693,14 +8432,14 @@
      "evidence": "https://code.gouv.fr/robots.txt: 200; sitemap https://code.gouv.fr/sitemap.xml: 200, 226 URLs, 226 lastmod.",
      "url": "https://code.gouv.fr/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://code.gouv.fr/sill/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-sill-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-sill-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -7774,7 +8513,7 @@
      "evidence": "Contact page: https://code.gouv.fr/fr/contact/ (link found on the maintainer's homepage, verified).",
      "url": "https://code.gouv.fr/fr/contact/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -7784,10 +8523,10 @@
     "repos_distinct": 556,
     "repos_checked": 553,
     "repo_scope": {
+     "auth-required": 13,
      "ok": 431,
      "blocked_everywhere": 56,
-     "gone": 53,
-     "auth-required": 13
+     "gone": 53
     },
     "repos_archived": 11,
     "repo_ok_pct": 77.9,
@@ -7819,7 +8558,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://code.gouv.fr/sill/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-fr-sill-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-fr-sill-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -8055,7 +8794,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 216 repositories.",
      "url": "https://github.com/search?q=org%3Aeellak+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -8116,7 +8855,7 @@
      "evidence": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/eellak.",
      "url": "https://gfoss.eu",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -8149,7 +8888,7 @@
      "text": "GitHub code search found no publiccode.yml in the 216 repositories.",
      "url": "https://github.com/search?q=org%3Aeellak+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -8181,7 +8920,7 @@
      "text": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/eellak.",
      "url": "https://gfoss.eu",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -8356,7 +9095,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 87 repositories.",
      "url": "https://github.com/search?q=org%3Aellak-monades-aristeias+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -8417,7 +9156,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/ellak-monades-aristeias.",
      "url": "https://ma.ellak.gr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -8450,7 +9189,7 @@
      "text": "GitHub code search found no publiccode.yml in the 87 repositories.",
      "url": "https://github.com/search?q=org%3Aellak-monades-aristeias+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -8482,7 +9221,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/ellak-monades-aristeias.",
      "url": "https://ma.ellak.gr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -8657,7 +9396,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 1 repositories.",
      "url": "https://github.com/search?q=org%3Agovgr+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -8718,7 +9457,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/govgr.",
      "url": "https://www.gov.gr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -8751,7 +9490,7 @@
      "text": "GitHub code search found no publiccode.yml in the 1 repositories.",
      "url": "https://github.com/search?q=org%3Agovgr+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "categories",
@@ -8775,7 +9514,7 @@
      "text": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/govgr.",
      "url": "https://www.gov.gr",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -8941,7 +9680,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 208 repositories.",
      "url": "https://github.com/search?q=org%3Agrnet+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -9002,7 +9741,7 @@
      "evidence": "Contact page: https://grnet.gr/contact-us/ (link found on the maintainer's homepage, verified).",
      "url": "https://grnet.gr/contact-us/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -9035,7 +9774,7 @@
      "text": "GitHub code search found no publiccode.yml in the 208 repositories.",
      "url": "https://github.com/search?q=org%3Agrnet+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -9176,14 +9915,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -9204,14 +9943,14 @@
      "evidence": "https://gitlab.grnet.gr/robots.txt: 200; sitemap https://gitlab.grnet.gr/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.grnet.gr/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -9284,7 +10023,7 @@
      "evidence": "Contact page: https://grnet.gr/contact-us/ (link found on the maintainer's homepage, verified).",
      "url": "https://grnet.gr/contact-us/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -9325,7 +10064,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.grnet.gr/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -9333,7 +10072,7 @@
      "text": "https://gitlab.grnet.gr/robots.txt: 200; sitemap https://gitlab.grnet.gr/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.grnet.gr/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -9510,7 +10249,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 87 repositories.",
      "url": "https://github.com/search?q=org%3Acodeforcroatia+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -9571,7 +10310,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/codeforcroatia.",
      "url": "https://codeforcroatia.org",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -9604,7 +10343,7 @@
      "text": "GitHub code search found no publiccode.yml in the 87 repositories.",
      "url": "https://github.com/search?q=org%3Acodeforcroatia+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -9636,7 +10375,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/codeforcroatia.",
      "url": "https://codeforcroatia.org",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -9762,14 +10501,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -9790,14 +10529,14 @@
      "evidence": "https://gitlab.fuss.bz.it/robots.txt: 200; sitemap https://gitlab.fuss.bz.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.fuss.bz.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -9871,7 +10610,7 @@
      "evidence": "Contact page: https://fuss.bz.it/page/contact/ (link found on the maintainer's homepage, verified).",
      "url": "https://fuss.bz.it/page/contact/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -9912,7 +10651,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.fuss.bz.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -9920,7 +10659,7 @@
      "text": "https://gitlab.fuss.bz.it/robots.txt: 200; sitemap https://gitlab.fuss.bz.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.fuss.bz.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -10065,14 +10804,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -10093,14 +10832,14 @@
      "evidence": "https://gitlab.consiglio.puglia.it/robots.txt: 200; sitemap https://gitlab.consiglio.puglia.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.consiglio.puglia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": null,
@@ -10170,7 +10909,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://www.consiglio.puglia.it.",
      "url": "https://www.consiglio.puglia.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -10209,7 +10948,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://gitlab.consiglio.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -10217,7 +10956,7 @@
      "text": "https://gitlab.consiglio.puglia.it/robots.txt: 200; sitemap https://gitlab.consiglio.puglia.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://gitlab.consiglio.puglia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "repo_urls",
@@ -10241,7 +10980,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://www.consiglio.puglia.it.",
      "url": "https://www.consiglio.puglia.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    ],
    "recommendations": [
@@ -10373,14 +11112,14 @@
      "evidence": "https://catalogo-software.developers.italia.it/robots.txt: 200 (HTML, not a robots file); sitemap https://catalogo-software.developers.italia.it/sitemap.xml: 200, 0 URLs, 0 lastmod | https://developers.italia.it/robots.txt: 200; sitemap https://developers.italia.it/sitemap-index.xml: 200, 1 URLs, 0 lastmod; disallows /it/ricerca/, /en/search/.",
      "url": "https://catalogo-software.developers.italia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://catalogo-software.developers.italia.it/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-it-developers-italia-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-it-developers-italia-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -10454,7 +11193,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://developers.italia.it/it.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -10465,8 +11204,8 @@
     "repos_checked": 644,
     "repo_scope": {
      "ok": 621,
-     "auth-required": 9,
-     "blocked_everywhere": 14
+     "blocked_everywhere": 14,
+     "auth-required": 9
     },
     "repos_archived": 7,
     "repo_ok_pct": 96.4,
@@ -10506,7 +11245,7 @@
      "text": "https://catalogo-software.developers.italia.it/robots.txt: 200 (HTML, not a robots file); sitemap https://catalogo-software.developers.italia.it/sitemap.xml: 200, 0 URLs, 0 lastmod | https://developers.italia.it/robots.txt: 200; sitemap https://developers.italia.it/sitemap-index.xml: 200, 1 URLs, 0 lastmod; disallows /it/ricerca/, /en/search/.",
      "url": "https://catalogo-software.developers.italia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -10514,7 +11253,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://catalogo-software.developers.italia.it/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-it-developers-italia-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-it-developers-italia-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -10554,7 +11293,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://developers.italia.it/it.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    ],
    "recommendations": [
@@ -10734,7 +11473,7 @@
      "evidence": "publiccode.yml found in at least 39 of 442 repositories (9 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aitalia+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 39
     },
     "repo_urls": {
@@ -10795,7 +11534,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/italia.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -10828,7 +11567,7 @@
      "text": "publiccode.yml found in at least 39 of 442 repositories (9 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aitalia+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -10860,7 +11599,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/italia.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -11035,7 +11774,7 @@
      "evidence": "publiccode.yml found in at least 11 of 13 repositories (85 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aitalia-software+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 11
     },
     "repo_urls": {
@@ -11096,7 +11835,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/italia-software.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -11153,7 +11892,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/italia-software.",
      "url": "https://developers.italia.it/it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -11279,14 +12018,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -11307,14 +12046,14 @@
      "evidence": "https://oros-git.regione.puglia.it/robots.txt: 200; sitemap https://oros-git.regione.puglia.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://oros-git.regione.puglia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -11387,7 +12126,7 @@
      "evidence": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://www.regione.puglia.it.",
      "url": "https://www.regione.puglia.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -11428,7 +12167,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://oros-git.regione.puglia.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -11436,7 +12175,7 @@
      "text": "https://oros-git.regione.puglia.it/robots.txt: 200; sitemap https://oros-git.regione.puglia.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://oros-git.regione.puglia.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -11468,7 +12207,7 @@
      "text": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://www.regione.puglia.it.",
      "url": "https://www.regione.puglia.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    ],
    "recommendations": [
@@ -11581,14 +12320,14 @@
      "evidence": "Paged API with link, x-next-page, x-total, x-total-pages headers.",
      "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -11609,14 +12348,14 @@
      "evidence": "https://riuso.comune.salerno.it/robots.txt: 200; sitemap https://riuso.comune.salerno.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://riuso.comune.salerno.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 2,
      "evidence": "The API accepts last_activity_after (only projects changed since a date) - verified.",
      "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": null,
@@ -11686,7 +12425,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://www.comune.salerno.it.",
      "url": "https://www.comune.salerno.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -11725,7 +12464,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://riuso.comune.salerno.it/api/v4/projects?per_page=1&last_activity_after=2026-11-13T00:00:00Z",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -11733,7 +12472,7 @@
      "text": "https://riuso.comune.salerno.it/robots.txt: 200; sitemap https://riuso.comune.salerno.it/sitemap.xml: 404, 0 URLs, 0 lastmod; disallows /autocomplete/users, /autocomplete/projects, /search, /admin.",
      "url": "https://riuso.comune.salerno.it/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "repo_urls",
@@ -11757,7 +12496,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://www.comune.salerno.it.",
      "url": "https://www.comune.salerno.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    ],
    "recommendations": [
@@ -11910,7 +12649,7 @@
      "evidence": "publiccode.yml found in at least 3 of 4 repositories (75 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3ARegioneUmbria-RCB+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 3
     },
     "repo_urls": {
@@ -11971,7 +12710,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 404 to our request); fallback: https://github.com/RegioneUmbria-RCB.",
      "url": "https://www.regione.umbria.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -12028,7 +12767,7 @@
      "text": "No contact page found (the homepage answered HTTP 404 to our request); fallback: https://github.com/RegioneUmbria-RCB.",
      "url": "https://www.regione.umbria.it",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -12201,7 +12940,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 8 repositories.",
      "url": "https://github.com/search?q=org%3AGOVMT-MITA+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -12262,7 +13001,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/GOVMT-MITA.",
      "url": "https://mita.gov.mt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -12295,7 +13034,7 @@
      "text": "GitHub code search found no publiccode.yml in the 8 repositories.",
      "url": "https://github.com/search?q=org%3AGOVMT-MITA+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "categories",
@@ -12319,7 +13058,7 @@
      "text": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/GOVMT-MITA.",
      "url": "https://mita.gov.mt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -12436,14 +13175,14 @@
      "evidence": "Paged API with link, x-total-count headers.",
      "url": "https://code.overheid.nl/api/v1/repos/search?limit=1&sort=updated",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "rate_limits": {
      "score": 1,
      "evidence": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://code.overheid.nl/api/v1/repos/search?limit=1&sort=updated",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "bot_access": {
      "score": 2,
@@ -12464,7 +13203,7 @@
      "evidence": "https://code.overheid.nl/robots.txt: 200; sitemap https://code.overheid.nl/sitemap.xml: 200, 14 URLs, 0 lastmod; disallows /api/, /avatars/, /user/, /swagger.*.json.",
      "url": "https://code.overheid.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
@@ -12544,7 +13283,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://code.overheid.nl.",
      "url": "https://code.overheid.nl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -12585,7 +13324,7 @@
      "text": "No throttling observed at one request every 5 s, but no rate-limit headers or documented instance limits.",
      "url": "https://code.overheid.nl/api/v1/repos/search?limit=1&sort=updated",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "discovery",
@@ -12593,7 +13332,7 @@
      "text": "https://code.overheid.nl/robots.txt: 200; sitemap https://code.overheid.nl/sitemap.xml: 200, 14 URLs, 0 lastmod; disallows /api/, /avatars/, /user/, /swagger.*.json.",
      "url": "https://code.overheid.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -12633,7 +13372,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://code.overheid.nl.",
      "url": "https://code.overheid.nl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -12820,7 +13559,7 @@
      "evidence": "publiccode.yml found in at least 1 of 50 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Anl-design-system+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 1
     },
     "repo_urls": {
@@ -12881,7 +13620,7 @@
      "evidence": "Contact page: https://nldesignsystem.nl/contact/ (link found on the maintainer's homepage, verified).",
      "url": "https://nldesignsystem.nl/contact/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -12914,7 +13653,7 @@
      "text": "publiccode.yml found in at least 1 of 50 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Anl-design-system+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -13104,7 +13843,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 60 repositories.",
      "url": "https://github.com/search?q=org%3AOpenWebconcept+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -13165,7 +13904,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/OpenWebconcept.",
      "url": "https://openwebconcept.nl/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -13198,7 +13937,7 @@
      "text": "GitHub code search found no publiccode.yml in the 60 repositories.",
      "url": "https://github.com/search?q=org%3AOpenWebconcept+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -13230,7 +13969,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/OpenWebconcept.",
      "url": "https://openwebconcept.nl/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -13384,14 +14123,14 @@
      "evidence": "https://opencatalogi.nl/robots.txt: 200; sitemap https://opencatalogi.nl/sitemap.xml: 200, 0 URLs, 0 lastmod.",
      "url": "https://opencatalogi.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://opencatalogi.nl/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-nl-opencatalogi-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-nl-opencatalogi-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -13465,7 +14204,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://opencatalogi.nl.",
      "url": "https://opencatalogi.nl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -13517,7 +14256,7 @@
      "text": "https://opencatalogi.nl/robots.txt: 200; sitemap https://opencatalogi.nl/sitemap.xml: 200, 0 URLs, 0 lastmod.",
      "url": "https://opencatalogi.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -13525,7 +14264,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://opencatalogi.nl/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-nl-opencatalogi-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-nl-opencatalogi-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -13597,7 +14336,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://opencatalogi.nl.",
      "url": "https://opencatalogi.nl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "maintainer",
@@ -13800,14 +14539,14 @@
      "evidence": "https://oss.developer.overheid.nl/robots.txt: 404; sitemap https://oss.developer.overheid.nl/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://oss.developer.overheid.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 1,
      "evidence": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://oss.developer.overheid.nl/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-nl-oss-register-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-nl-oss-register-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 2,
@@ -13881,7 +14620,7 @@
      "evidence": "Contact page: https://developer.overheid.nl/contact (link found on the maintainer's homepage, verified).",
      "url": "https://developer.overheid.nl/contact",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -13932,7 +14671,7 @@
      "text": "https://oss.developer.overheid.nl/robots.txt: 404; sitemap https://oss.developer.overheid.nl/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://oss.developer.overheid.nl/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -13940,7 +14679,7 @@
      "text": "100 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://oss.developer.overheid.nl/",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-nl-oss-register-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-nl-oss-register-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "std_metadata",
@@ -14177,7 +14916,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 3 repositories.",
      "url": "https://github.com/search?q=org%3AMinisterstwo-Cyfryzacji+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -14238,7 +14977,7 @@
      "evidence": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/Ministerstwo-Cyfryzacji.",
      "url": "https://mc.gov.pl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -14271,7 +15010,7 @@
      "text": "GitHub code search found no publiccode.yml in the 3 repositories.",
      "url": "https://github.com/search?q=org%3AMinisterstwo-Cyfryzacji+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -14303,7 +15042,7 @@
      "text": "No contact page found (the homepage did not answer our request (timeout or connection error)); fallback: https://github.com/Ministerstwo-Cyfryzacji.",
      "url": "https://mc.gov.pl",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -14478,7 +15217,7 @@
      "evidence": "publiccode.yml found in at least 2 of 94 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aamagovpt+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 2
     },
     "repo_urls": {
@@ -14539,7 +15278,7 @@
      "evidence": "Contact page: https://www.arte.gov.pt/contactos/ (link found on the maintainer's homepage, verified).",
      "url": "https://www.arte.gov.pt/contactos/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -14572,7 +15311,7 @@
      "text": "publiccode.yml found in at least 2 of 94 repositories (2 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Aamagovpt+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -14762,7 +15501,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 12 repositories.",
      "url": "https://github.com/search?q=org%3AGovernoRegionalAcores+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -14823,7 +15562,7 @@
      "evidence": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/GovernoRegionalAcores.",
      "url": "https://portal.azores.gov.pt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -14856,7 +15595,7 @@
      "text": "GitHub code search found no publiccode.yml in the 12 repositories.",
      "url": "https://github.com/search?q=org%3AGovernoRegionalAcores+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -14888,7 +15627,7 @@
      "text": "No contact page found (the homepage answered HTTP 403 to our request); fallback: https://github.com/GovernoRegionalAcores.",
      "url": "https://portal.azores.gov.pt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -15063,7 +15802,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 23 repositories.",
      "url": "https://github.com/search?q=org%3Adgterritorio+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -15124,7 +15863,7 @@
      "evidence": "Contact page: https://www.dgterritorio.gov.pt/Contactos (link found on the maintainer's homepage, verified).",
      "url": "https://www.dgterritorio.gov.pt/Contactos",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -15157,7 +15896,7 @@
      "text": "GitHub code search found no publiccode.yml in the 23 repositories.",
      "url": "https://github.com/search?q=org%3Adgterritorio+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -15347,7 +16086,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 125 repositories.",
      "url": "https://github.com/search?q=org%3Afccn+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -15408,7 +16147,7 @@
      "evidence": "Contact page: https://www.fccn.pt/a-fccn/contactos/ (link found on the maintainer's homepage, verified).",
      "url": "https://www.fccn.pt/a-fccn/contactos/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -15441,7 +16180,7 @@
      "text": "GitHub code search found no publiccode.yml in the 125 repositories.",
      "url": "https://github.com/search?q=org%3Afccn+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -15631,7 +16370,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 10 repositories.",
      "url": "https://github.com/search?q=org%3Atmlmobilidade+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -15692,7 +16431,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/tmlmobilidade.",
      "url": "https://www.tmlmobilidade.pt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -15725,7 +16464,7 @@
      "text": "GitHub code search found no publiccode.yml in the 10 repositories.",
      "url": "https://github.com/search?q=org%3Atmlmobilidade+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -15757,7 +16496,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/tmlmobilidade.",
      "url": "https://www.tmlmobilidade.pt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -15932,7 +16671,7 @@
      "evidence": "publiccode.yml found in at least 11 of 95 repositories (12 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Adiggsweden+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 11
     },
     "repo_urls": {
@@ -15993,7 +16732,7 @@
      "evidence": "Contact page: https://www.digg.se/om-oss/kontakta-oss (link found on the maintainer's homepage, verified).",
      "url": "https://www.digg.se/om-oss/kontakta-oss",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -16026,7 +16765,7 @@
      "text": "publiccode.yml found in at least 11 of 95 repositories (12 %, GitHub code search, lower bound).",
      "url": "https://github.com/search?q=org%3Adiggsweden+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -16216,7 +16955,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 382 repositories.",
      "url": "https://github.com/search?q=org%3Ahelsingborg-stad+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -16277,7 +17016,7 @@
      "evidence": "Contact page: https://helsingborg.se/kommun-och-politik/kontakt-och-paverkan/kontakta-kommunen/ (link found on the maintainer's homepage, verified).",
      "url": "https://helsingborg.se/kommun-och-politik/kontakt-och-paverkan/kontakta-kommunen/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -16310,7 +17049,7 @@
      "text": "GitHub code search found no publiccode.yml in the 382 repositories.",
      "url": "https://github.com/search?q=org%3Ahelsingborg-stad+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -16479,14 +17218,14 @@
      "evidence": "https://offentligkod.se/robots.txt: 404; sitemap https://offentligkod.se/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://offentligkod.se/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "incremental": {
      "score": 0,
      "evidence": "0 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://offentligkod.se",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-se-offentligkod-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-se-offentligkod-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     "stable_ids": {
      "score": 1,
@@ -16560,7 +17299,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://offentligkod.se.",
      "url": "https://offentligkod.se",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -16595,7 +17334,7 @@
      "text": "https://offentligkod.se/robots.txt: 404; sitemap https://offentligkod.se/sitemap.xml: 404, 0 URLs, 0 lastmod.",
      "url": "https://offentligkod.se/robots.txt",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "incremental",
@@ -16603,7 +17342,7 @@
      "text": "0 % of entries carry a last-update date; no change feed or updated-since filter found.",
      "url": "https://offentligkod.se",
      "date": "2026-12-25",
-     "source": "mapping/software/listings-se-offentligkod-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/software/listings-se-offentligkod-2026-12-13.jsonl; mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "stable_ids",
@@ -16675,7 +17414,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://offentligkod.se.",
      "url": "https://offentligkod.se",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    ],
    "recommendations": [
@@ -16873,7 +17612,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 28 repositories.",
      "url": "https://github.com/search?q=org%3Aslovak-egov+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -16934,7 +17673,7 @@
      "evidence": "Contact page: https://mirri.gov.sk/kontakt/ (link found on the maintainer's homepage, verified).",
      "url": "https://mirri.gov.sk/kontakt/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -16967,7 +17706,7 @@
      "text": "GitHub code search found no publiccode.yml in the 28 repositories.",
      "url": "https://github.com/search?q=org%3Aslovak-egov+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -17155,7 +17894,7 @@
      "evidence": "GitHub code search found no publiccode.yml in the 72 repositories.",
      "url": "https://github.com/search?q=org%3Agchq+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json",
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json",
      "publiccode_repos": 0
     },
     "repo_urls": {
@@ -17216,7 +17955,7 @@
      "evidence": "No contact page found (no contact link found on the homepage); fallback: https://github.com/gchq.",
      "url": "https://www.gchq.gov.uk/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     }
    },
    "metrics": {
@@ -17249,7 +17988,7 @@
      "text": "GitHub code search found no publiccode.yml in the 72 repositories.",
      "url": "https://github.com/search?q=org%3Agchq+path%3Apubliccode.yml&type=code",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "licences",
@@ -17281,7 +18020,7 @@
      "text": "No contact page found (no contact link found on the homepage); fallback: https://github.com/gchq.",
      "url": "https://www.gchq.gov.uk/",
      "date": "2026-12-13",
-     "source": "mapping/catalogue-audit/checks-2026-12-13.json"
+     "source": "mapping/catalogue-audit/checks-2026-12-25.json"
     },
     {
      "criterion": "bot_access",
@@ -17371,30 +18110,30 @@
   "api": {
    "label": "Machine-readable API",
    "group": "access",
-   "measured": 23,
-   "good": 17,
+   "measured": 25,
+   "good": 19,
    "partial": 2,
    "missing": 4,
-   "mean": 78,
+   "mean": 80,
    "recommended_to": 6,
    "high_priority_for": 4
   },
   "bulk": {
    "label": "Bulk export",
    "group": "access",
-   "measured": 23,
+   "measured": 25,
    "good": 4,
-   "partial": 14,
+   "partial": 16,
    "missing": 5,
    "mean": 48,
-   "recommended_to": 19,
+   "recommended_to": 21,
    "high_priority_for": 5
   },
   "pagination": {
    "label": "Pagination and filters",
    "group": "access",
-   "measured": 17,
-   "good": 16,
+   "measured": 19,
+   "good": 18,
    "partial": 1,
    "missing": 0,
    "mean": 97,
@@ -17404,166 +18143,166 @@
   "rate_limits": {
    "label": "Rate limits",
    "group": "access",
-   "measured": 23,
+   "measured": 25,
    "good": 9,
-   "partial": 13,
+   "partial": 15,
    "missing": 1,
-   "mean": 67,
-   "recommended_to": 14,
+   "mean": 66,
+   "recommended_to": 16,
    "high_priority_for": 1
   },
   "bot_access": {
    "label": "Bot / WAF access",
    "group": "access",
-   "measured": 23,
-   "good": 20,
+   "measured": 25,
+   "good": 22,
    "partial": 1,
    "missing": 2,
-   "mean": 89,
+   "mean": 90,
    "recommended_to": 3,
    "high_priority_for": 2
   },
   "server_rendered": {
    "label": "Readable without JavaScript",
    "group": "access",
-   "measured": 23,
-   "good": 22,
-   "partial": 1,
+   "measured": 25,
+   "good": 23,
+   "partial": 2,
    "missing": 0,
-   "mean": 98,
-   "recommended_to": 1,
+   "mean": 96,
+   "recommended_to": 2,
    "high_priority_for": 0
   },
   "discovery": {
    "label": "robots.txt and sitemap",
    "group": "access",
-   "measured": 23,
+   "measured": 25,
    "good": 5,
-   "partial": 15,
-   "missing": 3,
-   "mean": 54,
-   "recommended_to": 18,
+   "partial": 16,
+   "missing": 4,
+   "mean": 52,
+   "recommended_to": 20,
    "high_priority_for": 0
   },
   "incremental": {
    "label": "Incremental updates",
    "group": "freshness",
-   "measured": 23,
+   "measured": 25,
    "good": 10,
-   "partial": 10,
+   "partial": 12,
    "missing": 3,
-   "mean": 65,
-   "recommended_to": 13,
+   "mean": 64,
+   "recommended_to": 15,
    "high_priority_for": 0
   },
   "stable_ids": {
    "label": "Stable identifiers",
    "group": "freshness",
-   "measured": 20,
-   "good": 17,
+   "measured": 22,
+   "good": 19,
    "partial": 3,
    "missing": 0,
-   "mean": 92,
+   "mean": 93,
    "recommended_to": 3,
    "high_priority_for": 0
   },
   "std_metadata": {
    "label": "Standard metadata",
    "group": "quality",
-   "measured": 46,
-   "good": 4,
-   "partial": 16,
+   "measured": 48,
+   "good": 5,
+   "partial": 17,
    "missing": 26,
-   "mean": 26,
-   "recommended_to": 42,
+   "mean": 28,
+   "recommended_to": 43,
    "high_priority_for": 26
   },
   "repo_urls": {
    "label": "Repository URLs",
    "group": "quality",
-   "measured": 55,
-   "good": 46,
+   "measured": 57,
+   "good": 48,
    "partial": 2,
    "missing": 7,
-   "mean": 85,
+   "mean": 86,
    "recommended_to": 9,
    "high_priority_for": 7
   },
   "licences": {
    "label": "Licences (SPDX, consistent)",
    "group": "quality",
-   "measured": 46,
-   "good": 6,
+   "measured": 48,
+   "good": 7,
    "partial": 22,
-   "missing": 18,
-   "mean": 37,
-   "recommended_to": 40,
-   "high_priority_for": 18
+   "missing": 19,
+   "mean": 38,
+   "recommended_to": 41,
+   "high_priority_for": 19
   },
   "maintainer": {
    "label": "Maintainer organisation",
    "group": "quality",
-   "measured": 53,
+   "measured": 55,
    "good": 35,
-   "partial": 14,
+   "partial": 16,
    "missing": 4,
-   "mean": 79,
-   "recommended_to": 18,
+   "mean": 78,
+   "recommended_to": 20,
    "high_priority_for": 0
   },
   "categories": {
    "label": "Shared category vocabulary",
    "group": "quality",
-   "measured": 53,
-   "good": 5,
+   "measured": 55,
+   "good": 6,
    "partial": 3,
-   "missing": 45,
-   "mean": 12,
-   "recommended_to": 15,
+   "missing": 46,
+   "mean": 14,
+   "recommended_to": 16,
    "high_priority_for": 0
   },
   "multilingual": {
    "label": "Multilingual metadata",
    "group": "quality",
-   "measured": 10,
+   "measured": 12,
    "good": 0,
-   "partial": 1,
-   "missing": 9,
-   "mean": 5,
-   "recommended_to": 10,
+   "partial": 2,
+   "missing": 10,
+   "mean": 8,
+   "recommended_to": 12,
    "high_priority_for": 0
   },
   "metadata_licence": {
    "label": "Open licence of the metadata",
    "group": "openness",
-   "measured": 11,
+   "measured": 13,
    "good": 0,
    "partial": 3,
-   "missing": 8,
-   "mean": 14,
-   "recommended_to": 11,
+   "missing": 10,
+   "mean": 12,
+   "recommended_to": 13,
    "high_priority_for": 0
   },
   "federation": {
    "label": "Federation with the EU OSS Catalogue",
    "group": "openness",
-   "measured": 55,
+   "measured": 57,
    "good": 2,
    "partial": 13,
-   "missing": 40,
+   "missing": 42,
    "mean": 15,
-   "recommended_to": 53,
+   "recommended_to": 55,
    "high_priority_for": 0
   },
   "contact": {
    "label": "Contact / feedback channel",
    "group": "openness",
-   "measured": 56,
-   "good": 30,
-   "partial": 26,
+   "measured": 58,
+   "good": 31,
+   "partial": 27,
    "missing": 0,
    "mean": 77,
-   "recommended_to": 26,
+   "recommended_to": 27,
    "high_priority_for": 0
   }
  }
