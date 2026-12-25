@@ -142,3 +142,10 @@
 {"stage": "site", "start": "2026-12-24T06:45:18Z", "seconds": 50.2, "exit": 0, "commit": "bf6ff90"}
 {"stage": "check-seo", "start": "2026-12-24T06:45:18Z", "seconds": 0.2, "exit": 0, "commit": "bf6ff90"}
 {"stage": "check-schemas", "start": "2026-12-24T06:45:38Z", "seconds": 20.5, "exit": 0, "commit": "bf6ff90"}
+{"stage": "software-match", "start": "2026-12-25T17:13:38Z", "seconds": 10.4, "exit": 0, "commit": "9ed4c65"}
+{"stage": "software-origin", "start": "2026-12-25T17:13:40Z", "seconds": 2.0, "exit": 0, "commit": "9ed4c65"}
+{"stage": "catalogue-audit", "start": "2026-12-25T17:13:43Z", "seconds": 3.2, "exit": 0, "commit": "9ed4c65"}
+{"stage": "federation-readiness", "start": "2026-12-25T17:13:43Z", "seconds": 0.0, "exit": 0, "commit": "9ed4c65"}
+{"stage": "eu-oss-coverage", "start": "2026-12-25T17:13:47Z", "seconds": 3.6, "exit": 0, "commit": "9ed4c65"}
+{"stage": "site", "start": "2026-12-25T17:14:16Z", "seconds": 29.3, "exit": 0, "commit": "9ed4c65"}
+{"stage": "check-seo", "start": "2026-12-25T17:14:16Z", "seconds": 0.1, "exit": 0, "commit": "9ed4c65"}

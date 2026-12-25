@@ -1,6 +1,6 @@
 # Catalogue audit: how easy is each software catalogue to crawl and keep up to date?
 
-Generated 2026-12-24 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-13.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
+Generated 2026-12-25 by `audit.py` (stage `catalogue-audit`, track C) from the track S harvest, repository health, access checks and the light checks in `mapping/catalogue-audit/checks-2026-12-13.json`. Machine-readable: `audit.json` (per catalogue: scores, findings with evidence, prioritised recommendations). Public dashboard: `/en/catalogue-health/`; JSON `/api/catalogue-audit.json`.
 
 Scores describe how **reusable by machines** a catalogue is today, as we measured it: they are not a ranking of the catalogues' value, nor of the software they list. A low score often reflects a choice that made sense locally (e.g. a small curated list on a web page). Every score has dated evidence; corrections are welcome (issues or pull requests).
 

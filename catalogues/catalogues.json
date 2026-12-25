@@ -785,6 +785,48 @@
    "consulted": "2026-12-10"
   },
   {
+   "id": "ch-oss-catalog",
+   "name": "OSS-Katalog (opensource.admin.ch)",
+   "owner": "Swiss Federal Chancellery",
+   "level": "national",
+   "country": "CH",
+   "url": "https://www.opensource.admin.ch",
+   "access": [
+    "web",
+    "REST API https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software (developers-italia-api, keyset paging)"
+   ],
+   "lists": "Software that the Confederation, cantons and municipalities developed and published as open source",
+   "count": "n/v",
+   "count_basis": "Counted at harvest (#38)",
+   "metadata": "publiccode.yml (raw file per entry)",
+   "catalogue_licence": "n/v",
+   "policy": "EMBAG Art. 9",
+   "status": "active",
+   "notes": "Non-EU extra (#38).",
+   "consulted": "2026-12-10"
+  },
+  {
+   "id": "ch-opencode-swiss",
+   "name": "opencode.swiss discovery mirror",
+   "owner": "Swiss public-sector forge initiative (opencode.swiss)",
+   "level": "national",
+   "country": "CH",
+   "url": "https://git.opencode.swiss",
+   "access": [
+    "git forge",
+    "Forgejo API https://git.opencode.swiss/api/v1/repos/search"
+   ],
+   "lists": "Read-only mirror of Swiss public-sector code (federal, cantonal, municipal, public enterprises) from opensource.admin.ch, ossbenchmark.com and github.com/swiss/index; topics for sector and metadata gaps",
+   "count": "2441",
+   "count_basis": "x-total-count of /api/v1/repos/search on 2026-12-25",
+   "metadata": "Forgejo mirrors (original_url) with topics",
+   "catalogue_licence": "per repository",
+   "policy": "EMBAG Art. 9",
+   "status": "active",
+   "notes": "Non-EU extra (#38). Entries keyed on the upstream repository, not on the mirror.",
+   "consulted": "2026-12-10"
+  },
+  {
    "id": "md-opencode",
    "name": "Open Code Moldova",
    "owner": "Diginet Pro / UNDP",

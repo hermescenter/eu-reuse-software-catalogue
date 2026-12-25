@@ -2,7 +2,7 @@
 
 Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catalogues.json`, `catalogues.csv` (CC BY 4.0). Counts are the numbers returned by the cited API or page on the consulted date; `n/v` = not verified. Regenerate with `python3 catalogues/build_catalogues.py`.
 
-**40 catalogues, forges and registries** mapped: EU 8, Global 2, local 1, national 26, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **30,454** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
+**42 catalogues, forges and registries** mapped: EU 8, Global 2, local 1, national 28, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **32,895** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
 
 ## Summary table
 
@@ -46,6 +46,8 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 | OW2 Open Source Projects | EU | EU | 50+ | no | no | active | https://projects.ow2.org/view/wiki/ |
 | Public Code Directory (OpenUK) | INT | Global | n/v | no | no | status unclear | https://publiccode.directory |
 | Swiss Federal Chancellery open-source repository | CH | national | 59 | no | no | active | https://github.com/swiss |
+| OSS-Katalog (opensource.admin.ch) | CH | national | n/v | yes | yes | active | https://www.opensource.admin.ch |
+| opencode.swiss discovery mirror | CH | national | 2441 | yes | no | active | https://git.opencode.swiss |
 | Open Code Moldova | MD | national | n/v | no | no | active | https://opencode.md |
 | GCHQ repository | GB | national | n/v | no | no | active | https://github.com/gchq |
 
@@ -484,6 +486,28 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 - **Metadata:** GitHub · **Catalogue licence:** per repository
 - **Legal basis / policy:** EMBAG (Federal Act on the Use of Electronic Means for the Fulfilment of Official Tasks), Art. 9
 - **Notes:** Non-EU extra.
+
+### OSS-Katalog (opensource.admin.ch)
+
+- **Owner:** Swiss Federal Chancellery · **Level:** national · **Country:** CH · **Status:** active
+- **URL:** https://www.opensource.admin.ch
+- **Access points:** web; REST API https://oss-catalog-api.ocp.cloudscale.puzzle.ch/v1/software (developers-italia-api, keyset paging)
+- **Lists:** Software that the Confederation, cantons and municipalities developed and published as open source
+- **Entries:** n/v (Counted at harvest (#38))
+- **Metadata:** publiccode.yml (raw file per entry) · **Catalogue licence:** n/v
+- **Legal basis / policy:** EMBAG Art. 9
+- **Notes:** Non-EU extra (#38).
+
+### opencode.swiss discovery mirror
+
+- **Owner:** Swiss public-sector forge initiative (opencode.swiss) · **Level:** national · **Country:** CH · **Status:** active
+- **URL:** https://git.opencode.swiss
+- **Access points:** git forge; Forgejo API https://git.opencode.swiss/api/v1/repos/search
+- **Lists:** Read-only mirror of Swiss public-sector code (federal, cantonal, municipal, public enterprises) from opensource.admin.ch, ossbenchmark.com and github.com/swiss/index; topics for sector and metadata gaps
+- **Entries:** 2441 (x-total-count of /api/v1/repos/search on 2026-12-25)
+- **Metadata:** Forgejo mirrors (original_url) with topics · **Catalogue licence:** per repository
+- **Legal basis / policy:** EMBAG Art. 9
+- **Notes:** Non-EU extra (#38). Entries keyed on the upstream repository, not on the mirror.
 
 ### Open Code Moldova
 

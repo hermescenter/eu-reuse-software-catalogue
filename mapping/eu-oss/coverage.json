@@ -15,13 +15,13 @@
   "eu_oss_listings": 1286,
   "eu_oss_software": 1286,
   "eu_oss_software_also_elsewhere": 1141,
-  "our_software_total": 42958,
-  "our_software_in_eu_oss_pct": 3.0,
-  "our_active_software": 18001,
+  "our_software_total": 45369,
+  "our_software_in_eu_oss_pct": 2.8,
+  "our_active_software": 20032,
   "our_curated_active_software": 2130,
   "curated_active_missing": 1713,
   "curated_active_missing_with_publiccode": 62,
-  "catalogues_harvested": 55,
+  "catalogues_harvested": 57,
   "catalogues_federated": 8,
   "catalogues_indirect": 14,
   "providers": 13,
@@ -34,7 +34,7 @@
    "missing": "not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply"
   },
   "by_status": {
-   "missing": 41672,
+   "missing": 44083,
    "covered": 1266,
    "indirect": 20
   },
@@ -59,7 +59,7 @@
   "eu_url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions/<eu>",
   "missing_by_reason": {
    "selection": 17941,
-   "nofed": 14894,
+   "nofed": 17305,
    "nopc_scan": 5508,
    "nopc": 3048,
    "invalid": 143,
@@ -201,6 +201,27 @@
    }
   },
   {
+   "id": "ch-opencode-swiss",
+   "name": "ch-opencode-swiss",
+   "country": "CH",
+   "kind": null,
+   "listings": 2438,
+   "software": 2437,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 2052,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 2437
+   }
+  },
+  {
    "id": "code-europa-eu",
    "name": "code.europa.eu",
    "country": "EU",
@@ -233,12 +254,12 @@
    "country": "IE",
    "kind": null,
    "listings": 2427,
-   "software": 2060,
+   "software": 2092,
    "in_eu_oss": 103,
-   "share_pct": 5.0,
-   "software_active": 1663,
+   "share_pct": 4.9,
+   "software_active": 1695,
    "in_eu_oss_active": 78,
-   "share_active_pct": 4.7,
+   "share_active_pct": 4.6,
    "federation": "indirect (entries reach it through other providers)",
    "providers": [],
    "publiccode_software": null,
@@ -260,7 +281,7 @@
    },
    "status_counts": {
     "indirect": 103,
-    "missing": 1957
+    "missing": 1989
    }
   },
   {
@@ -634,6 +655,27 @@
    "reached_via": {},
    "status_counts": {
     "missing": 200
+   }
+  },
+  {
+   "id": "ch-oss-catalog",
+   "name": "ch-oss-catalog",
+   "country": "CH",
+   "kind": null,
+   "listings": 187,
+   "software": 185,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 185,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": 185,
+   "publiccode_in_eu_oss": 0,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 185
    }
   },
   {
@@ -1455,6 +1497,25 @@
    }
   },
   {
+   "country": "CH",
+   "software": 2438,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 2053,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "ch-opencode-swiss",
+    "ch-oss-catalog",
+    "ch-swiss"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 2438
+   }
+  },
+  {
    "country": "FI",
    "software": 1931,
    "in_eu_oss": 1,
@@ -1804,23 +1865,6 @@
    }
   },
   {
-   "country": "CH",
-   "software": 59,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 54,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "ch-swiss"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 59
-   }
-  },
-  {
    "country": "SK",
    "software": 50,
    "in_eu_oss": 0,
@@ -1835,6 +1879,21 @@
    "eu_oss_providers": [],
    "status_counts": {
     "missing": 50
+   }
+  },
+  {
+   "country": "SI",
+   "software": 34,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 34,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 34
    }
   },
   {
@@ -1915,21 +1974,6 @@
    "eu_oss_providers": [],
    "status_counts": {
     "missing": 8
-   }
-  },
-  {
-   "country": "SI",
-   "software": 2,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 2,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 2
    }
   }
  ],
