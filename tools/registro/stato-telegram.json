@@ -41,7 +41,13 @@
   "hermescenter/eu-reuse-software-catalogue@45070f5960",
   "hermescenter/eu-reuse-software-catalogue@3e17915c90",
   "hermescenter/eu-reuse-software-catalogue@b5c477bf21",
-  "hermescenter/eu-reuse-software-catalogue@45fb855a9b"
+  "hermescenter/eu-reuse-software-catalogue@45fb855a9b",
+  "hermescenter/eu-reuse-software-catalogue@fd9b5919c9",
+  "hermescenter/eu-reuse-software-catalogue@0673a6ecde",
+  "hermescenter/eu-reuse-software-catalogue@4b8ad97639",
+  "hermescenter/eu-reuse-software-catalogue@91486aa4c3",
+  "hermescenter/eu-reuse-software-catalogue@ad06bed79b",
+  "hermescenter/eu-reuse-software-catalogue@1fac6f9edf"
  ],
  "voci_postate": [
   "2026-12-14-eu-reuse-1",
@@ -67,7 +73,12 @@
   "2026-12-24-eu-reuse-2",
   "2026-12-24-eu-reuse-3",
   "2026-12-25-eu-reuse-1",
-  "2026-12-25-eu-reuse-2"
+  "2026-12-25-eu-reuse-2",
+  "2026-12-28-eu-reuse-1",
+  "2026-12-28-eu-reuse-2",
+  "2026-12-28-eu-reuse-3",
+  "2026-12-28-eu-reuse-4",
+  "2026-12-28-eu-reuse-5"
  ],
  "giornaliero": "2026-12-27",
  "settimanale": "2026-W52"
