@@ -5,7 +5,7 @@ No LLM, no network. Reads <dir>/<CC>.json ({verified, rejected, already_known, c
   rejected.jsonl               refused leads with the reason (AGENTS.md rule 2)
   runs.jsonl, rotation.json    yield and last run of the country
 A lead needs an http(s) URL, a quote and a claim, otherwise it goes to rejected.jsonl. A lead with an e-mail
-address or a URL already in an earlier leads file is refused too. Rerunning replaces the same country and date.
+address or a URL already in another lead is refused too. Rerunning replaces the same country and date.
 Usage: python3 merge_verified.py <dir>
 """
 import collections, glob, json, os, re, sys
@@ -41,7 +41,7 @@ def main(src):
             elif not (x.get("quote") and claim): why = "no quote or claim"
             elif not theme: why = "unknown theme: %s" % x.get("kind")
             elif MAIL.search(json.dumps(x, ensure_ascii=False)): why = "contains an e-mail address"
-            elif norm(x["url"]) in seen: why = "already in an earlier leads file"
+            elif norm(x["url"]) in seen: why = "duplicate of another lead"
             if why: bad.append({"country": cc, "url": x.get("url"), "why": why, "date": day, "model": "merge_verified.py"}); continue
             seen.add(norm(x["url"]))
             row = {"url": x["url"], "theme": theme, "country": cc, "claim": claim, "quote": x["quote"],
