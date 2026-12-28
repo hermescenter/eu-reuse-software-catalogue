@@ -1,0 +1,2363 @@
+{
+ "generated": "2026-12-28",
+ "method": "rules on file paths and line counts (mapping/upstreaming/classify.py), no LLM",
+ "rules_version": "2026-12-27.1",
+ "issue": "#39",
+ "scope": "declared GitHub forks of the index (relations of type fork); fork default branch vs upstream default branch",
+ "rows_first_reading": 1932,
+ "forks": 1917,
+ "first_reading_status": {
+  "behind": 598,
+  "diverged": 592,
+  "ahead": 255,
+  "unreadable": 239,
+  "identical": 211,
+  "compare-failed": 22,
+  "not-a-fork-now": 15
+ },
+ "retried": 236,
+ "status": {
+  "behind": 675,
+  "diverged": 655,
+  "ahead": 288,
+  "identical": 257,
+  "compare-failed": 24,
+  "not-a-fork-now": 15,
+  "unreadable": 3
+ },
+ "failures": {
+  "total": 27,
+  "kinds": [
+   {
+    "status": "compare-failed",
+    "kind": "no-common-ancestor",
+    "n": 17
+   },
+   {
+    "status": "compare-failed",
+    "kind": "compare-not-found",
+    "n": 7
+   },
+   {
+    "status": "unreadable",
+    "kind": "not-found",
+    "n": 3
+   }
+  ],
+  "retryable": 0,
+  "explained": {
+   "dot-git-suffix": "declared URL ended in .git, so the API path was wrong (our bug, fixed in divergence.py; retry.py re-reads them)",
+   "network": "connection error to api.github.com during the first run",
+   "no-common-ancestor": "GitHub marks the repository as a fork but the two default branches share no history (rewritten or replaced history): not comparable through the API",
+   "compare-not-found": "the fork is readable but the compare call gave 404 (upstream renamed, private or without that branch)",
+   "not-found": "repository not found (deleted, renamed or private)"
+  }
+ },
+ "readable": 1875,
+ "ahead_gt0": 943,
+ "ahead_only": 288,
+ "diverged": 655,
+ "ahead_by_distribution": {
+  "0": 932,
+  "1": 152,
+  "2-5": 253,
+  "6-20": 232,
+  "21-100": 192,
+  "101-1000": 93,
+  "1001+": 21
+ },
+ "behind_by_distribution": {
+  "0": 545,
+  "1-10": 291,
+  "11-100": 418,
+  "101-1000": 404,
+  "1001-5000": 137,
+  "5001+": 80
+ },
+ "ahead_by_median_when_ahead": 9,
+ "behind_by_median_when_ahead": 15,
+ "class_counts": {
+  "code": 636,
+  "tests": 205,
+  "config-deploy": 558,
+  "dependencies": 385,
+  "branding-theme": 286,
+  "translations": 87,
+  "docs": 484,
+  "data": 252,
+  "other": 279,
+  "no-file-change": 23
+ },
+ "primary_class_counts": {
+  "code": 377,
+  "config-deploy": 164,
+  "docs": 97,
+  "branding-theme": 90,
+  "data": 59,
+  "dependencies": 48,
+  "other": 34,
+  "tests": 27,
+  "translations": 24,
+  "no-file-change": 23
+ },
+ "single_class_forks": {
+  "code": 71,
+  "config-deploy": 56,
+  "docs": 47,
+  "data": 24,
+  "dependencies": 23,
+  "no-file-change": 23,
+  "branding-theme": 8,
+  "other": 8,
+  "translations": 5
+ },
+ "with_code": 636,
+ "without_code": 307,
+ "code_share_distribution": {
+  "0": 284,
+  "0-25%": 178,
+  "25-50%": 212,
+  "50-75%": 133,
+  "75-100%": 113
+ },
+ "size_distribution": {
+  "m (100-999)": 245,
+  "l (1,000-9,999)": 207,
+  "s (10-99)": 195,
+  "xl (10,000+)": 151,
+  "xs (<10 lines)": 122,
+  "none": 23
+ },
+ "lines_added_total": 9344014,
+ "lines_deleted_total": 6772314,
+ "files_truncated_at_300": 70,
+ "last_ahead_lower_bound": 63,
+ "staleness_years_since_last_ahead": {
+  "<=1y": 209,
+  "1-2y": 89,
+  "2-3y": 73,
+  "3-5y": 176,
+  ">5y": 396,
+  "unknown": 0
+ },
+ "upstream_archived_when_ahead": 111,
+ "fork_archived_when_ahead": 189,
+ "score_distribution": {
+  "0": 303,
+  "1-19": 344,
+  "20-39": 144,
+  "40-59": 71,
+  "60-79": 74,
+  "80-100": 7
+ },
+ "upstreams": 1759,
+ "upstreams_with_fork_ahead": 885,
+ "upstreams_with_2plus_forks_ahead": 41,
+ "per_upstream_top": [
+  {
+   "upstream": "numerique-gouv/sites-conformes",
+   "forks_read": 9,
+   "forks_ahead": 8,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "MTES-MCT/amidomar-cms",
+     "software_id": "sw-9d83d1bc7772",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/dahlia-documentation",
+     "software_id": "sw-ede954dfc158",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/dossierfacile-www",
+     "software_id": "sw-ffe877148c99",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/lucca-cms",
+     "software_id": "sw-9ad337bfc0e8",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/oilhi-cms",
+     "software_id": "sw-02451950a626",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/prelevements-deau-web",
+     "software_id": "sw-bf734b6fd8ef",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/vizeau-cms",
+     "software_id": "sw-804b734ce357",
+     "ahead_by": 5,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/zero-logement-vacant-site-vitrine",
+     "software_id": "sw-a05daf208dbe",
+     "ahead_by": 5,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-717c898c2b0d"
+  },
+  {
+   "upstream": "municipio-se/municipio-deployment",
+   "forks_read": 6,
+   "forks_ahead": 6,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "Alingsas-Kommun/alingsas-municipio",
+     "software_id": "sw-229fcaadd9de",
+     "ahead_by": 201,
+     "score": 0
+    },
+    {
+     "fork": "Alingsas-Kommun/avrf-municipio-deployment",
+     "software_id": "sw-2ca95f27da33",
+     "ahead_by": 201,
+     "score": 0
+    },
+    {
+     "fork": "helsingborg-stad/api.municipio.tech",
+     "software_id": "sw-8db5e57e83b3",
+     "ahead_by": 32,
+     "score": 0
+    },
+    {
+     "fork": "helsingborg-stad/helsingborg-municipio-deployment",
+     "software_id": "sw-17be2bad2e07",
+     "ahead_by": 32,
+     "score": 0
+    },
+    {
+     "fork": "helsingborg-stad/kultur.helsingborg.se",
+     "software_id": "sw-a48020b5b020",
+     "ahead_by": 32,
+     "score": 0
+    },
+    {
+     "fork": "helsingborg-stad/openstack-municipio-deployment",
+     "software_id": "sw-7ccbf78ec517",
+     "ahead_by": 32,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-cb66b5e66a9d"
+  },
+  {
+   "upstream": "consuldemocracy/consuldemocracy",
+   "forks_read": 4,
+   "forks_ahead": 4,
+   "forks_ahead_with_code": 2,
+   "best_score": 5,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "csipiemonte/consul",
+     "software_id": "sw-f9b14bec486f",
+     "ahead_by": 159,
+     "score": 5
+    },
+    {
+     "fork": "itk-dev/consul",
+     "software_id": "sw-6e3bde8d479a",
+     "ahead_by": 12,
+     "score": 4
+    },
+    {
+     "fork": "AyuntamientoMadrid/consul",
+     "software_id": "sw-d249e1272c4d",
+     "ahead_by": 12725,
+     "score": 0
+    },
+    {
+     "fork": "comunedibari/consul",
+     "software_id": "sw-4071b3db869b",
+     "ahead_by": 3,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-b020770e68b1"
+  },
+  {
+   "upstream": "ckan/ckanext-harvest",
+   "forks_read": 4,
+   "forks_ahead": 3,
+   "forks_ahead_with_code": 3,
+   "best_score": 58,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-harvest",
+     "software_id": "sw-90213b4fee73",
+     "ahead_by": 47,
+     "score": 58
+    },
+    {
+     "fork": "digst/ckanext-harvest",
+     "software_id": "sw-c5a84228286e",
+     "ahead_by": 1,
+     "score": 11
+    },
+    {
+     "fork": "6aika/ckanext-harvest",
+     "software_id": "sw-9d181acccf2b",
+     "ahead_by": 2,
+     "score": 6
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-harvest"
+  },
+  {
+   "upstream": "speced/respec",
+   "forks_read": 3,
+   "forks_ahead": 3,
+   "forks_ahead_with_code": 3,
+   "best_score": 60,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "Logius-standaarden/respec",
+     "software_id": "sw-79777b145c3d",
+     "ahead_by": 234,
+     "score": 60
+    },
+    {
+     "fork": "AgID/respec",
+     "software_id": "sw-cadd91af167d",
+     "ahead_by": 11,
+     "score": 9
+    },
+    {
+     "fork": "datagov-cz/respec",
+     "software_id": "sw-94f335236b7c",
+     "ahead_by": 58,
+     "score": 8
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/speced/respec"
+  },
+  {
+   "upstream": "City-of-Helsinki/linkedevents",
+   "forks_read": 3,
+   "forks_ahead": 3,
+   "forks_ahead_with_code": 2,
+   "best_score": 26,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "City-of-Turku/linkedevents",
+     "software_id": "sw-1e6770ac924e",
+     "ahead_by": 227,
+     "score": 26
+    },
+    {
+     "fork": "espoon-voltti/espooevents-service",
+     "software_id": "sw-d2f8267373eb",
+     "ahead_by": 459,
+     "score": 24
+    },
+    {
+     "fork": "6aika/linkedevents",
+     "software_id": "sw-3659b86a647c",
+     "ahead_by": 6,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-45b962c960bd"
+  },
+  {
+   "upstream": "ckan/ckanext-scheming",
+   "forks_read": 3,
+   "forks_ahead": 3,
+   "forks_ahead_with_code": 1,
+   "best_score": 66,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-scheming",
+     "software_id": "sw-2227e45b48f4",
+     "ahead_by": 50,
+     "score": 66
+    },
+    {
+     "fork": "6aika/ckanext-scheming",
+     "software_id": "sw-6fa533a765ad",
+     "ahead_by": 6,
+     "score": 0
+    },
+    {
+     "fork": "City-of-Helsinki/ckanext-scheming",
+     "software_id": "sw-a491bda366a8",
+     "ahead_by": 7,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-scheming"
+  },
+  {
+   "upstream": "Scalingo/metabase-scalingo",
+   "forks_read": 4,
+   "forks_ahead": 3,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "gip-inclusion/metabase-scalingo",
+     "software_id": "sw-c4f5f66c175a",
+     "ahead_by": 1,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/dossierfacile-metabase-scalingo",
+     "software_id": "sw-016c77fe3d97",
+     "ahead_by": 4,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/metabase-scalingo-docurba",
+     "software_id": "sw-707a0a92f679",
+     "ahead_by": 4,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/scalingo/metabase-scalingo"
+  },
+  {
+   "upstream": "aerostack2/aerostack2",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 19,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "snt-arg/aerostack2",
+     "software_id": "sw-39b27268efc1",
+     "ahead_by": 26,
+     "score": 19
+    },
+    {
+     "fork": "snt-arg/aerostack2-PRISMA",
+     "software_id": "sw-cd61dd5c4ebe",
+     "ahead_by": 26,
+     "score": 19
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/aerostack2/aerostack2"
+  },
+  {
+   "upstream": "City-of-Helsinki/linkedevents-ui",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 4,
+   "upstream_archived": true,
+   "forks": [
+    {
+     "fork": "City-of-Turku/linkedevents-ui",
+     "software_id": "sw-69cb7780239b",
+     "ahead_by": 441,
+     "score": 4
+    },
+    {
+     "fork": "espoon-voltti/espooevents-frontend-legacy-poc",
+     "software_id": "sw-9e69f9c232c8",
+     "ahead_by": 122,
+     "score": 1
+    }
+   ],
+   "upstream_relation_to": "sw-f0938d4f77a4"
+  },
+  {
+   "upstream": "ckan/ckanext-archiver",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 76,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-archiver",
+     "software_id": "sw-989e100516f4",
+     "ahead_by": 66,
+     "score": 76
+    },
+    {
+     "fork": "6aika/ckanext-archiver",
+     "software_id": "sw-0ba1b60e901c",
+     "ahead_by": 34,
+     "score": 44
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-archiver"
+  },
+  {
+   "upstream": "ckan/ckanext-geoview",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 29,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "6aika/ckanext-geoview",
+     "software_id": "sw-f17615ae2607",
+     "ahead_by": 27,
+     "score": 29
+    },
+    {
+     "fork": "vrk-kpa/ckanext-geoview",
+     "software_id": "sw-9e422786cc7d",
+     "ahead_by": 11,
+     "score": 23
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/pduchesne/ckanext-geoview"
+  },
+  {
+   "upstream": "ckan/ckanext-googleanalytics",
+   "forks_read": 3,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 32,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "6aika/ckanext-googleanalytics",
+     "software_id": "sw-25a907585f1b",
+     "ahead_by": 120,
+     "score": 32
+    },
+    {
+     "fork": "vrk-kpa/ckanext-googleanalytics",
+     "software_id": "sw-e7ef07832ecc",
+     "ahead_by": 173,
+     "score": 12
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-googleanalytics"
+  },
+  {
+   "upstream": "ckan/ckanext-qa",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 73,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-qa",
+     "software_id": "sw-a8e6e328fe06",
+     "ahead_by": 17,
+     "score": 73
+    },
+    {
+     "fork": "6aika/ckanext-qa",
+     "software_id": "sw-a04a5d201529",
+     "ahead_by": 33,
+     "score": 46
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-qa"
+  },
+  {
+   "upstream": "ckan/datapusher",
+   "forks_read": 3,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 13,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "6aika/datapusher",
+     "software_id": "sw-8e017eef84c9",
+     "ahead_by": 4,
+     "score": 13
+    },
+    {
+     "fork": "governmentbg/ckan-datapusher",
+     "software_id": "sw-1129c3a1c963",
+     "ahead_by": 7,
+     "score": 9
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/datapusher"
+  },
+  {
+   "upstream": "ConductionNL/waardepapieren_wordpress",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 30,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "CommonGateway/plugin-object-table",
+     "software_id": "sw-7bcb3d871390",
+     "ahead_by": 46,
+     "score": 30
+    },
+    {
+     "fork": "OpenWebconcept/plugin-waardepapieren",
+     "software_id": "sw-3895890d8fa7",
+     "ahead_by": 17,
+     "score": 30
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/conductionnl/waardepapieren_wordpress"
+  },
+  {
+   "upstream": "italia/publiccode-editor",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 88,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "swiss/publiccode-editor",
+     "software_id": "sw-f8c2578186ee",
+     "ahead_by": 27,
+     "score": 88
+    },
+    {
+     "fork": "codegouvfr/publiccode-editor",
+     "software_id": "sw-5b57a8e6993f",
+     "ahead_by": 17,
+     "score": 28
+    }
+   ],
+   "upstream_relation_to": "sw-ad0f9ae1644d"
+  },
+  {
+   "upstream": "languagetool-org/languagetool",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 28,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "digitalservicebund/languagetool-contribution",
+     "software_id": "sw-3b2c887fa763",
+     "ahead_by": 107,
+     "score": 28
+    },
+    {
+     "fork": "digitalservicebund/neuris-languagetool",
+     "software_id": "sw-421bd243397c",
+     "ahead_by": 107,
+     "score": 28
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/languagetool-org/languagetool"
+  },
+  {
+   "upstream": "NatLibFi/Skosmos",
+   "forks_read": 3,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 34,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "knaw-huc/skosmos",
+     "software_id": "sw-b327a0fb24c8",
+     "ahead_by": 99,
+     "score": 34
+    },
+    {
+     "fork": "DANS-KNAW/Skosmos",
+     "software_id": "sw-8ee0cebe7e8f",
+     "ahead_by": 19,
+     "score": 19
+    }
+   ],
+   "upstream_relation_to": "sw-7cc15d8791a5"
+  },
+  {
+   "upstream": "opendatateam/udata",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 18,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "amagovpt/udata",
+     "software_id": "sw-c2ef7ed8a1a1",
+     "ahead_by": 18,
+     "score": 18
+    },
+    {
+     "fork": "opendatalu/udata2",
+     "software_id": "sw-71be1be0dd64",
+     "ahead_by": 18,
+     "score": 7
+    }
+   ],
+   "upstream_relation_to": "sw-826803894229"
+  },
+  {
+   "upstream": "rauchg/slackin",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 14,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "italia/developers-italia-slackin",
+     "software_id": "sw-992ba47f5793",
+     "ahead_by": 19,
+     "score": 14
+    },
+    {
+     "fork": "codeforcroatia/slackin",
+     "software_id": "sw-fecdde556182",
+     "ahead_by": 4,
+     "score": 6
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/rauchg/slackin"
+  },
+  {
+   "upstream": "ria-ee/X-Road-tests",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 1,
+   "upstream_archived": true,
+   "forks": [
+    {
+     "fork": "e-gov/X-Road-tests-EE",
+     "software_id": "sw-91b494f5858f",
+     "ahead_by": 12,
+     "score": 1
+    },
+    {
+     "fork": "vrk-kpa/X-Road-tests",
+     "software_id": "sw-8595343d35f5",
+     "ahead_by": 15,
+     "score": 1
+    }
+   ],
+   "upstream_relation_to": "sw-685b80b7aa08"
+  },
+  {
+   "upstream": "TerriaJS/TerriaMap",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 21,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "IrishMarineInstitute/TerriaMap",
+     "software_id": "sw-7cfbf608f00d",
+     "ahead_by": 10,
+     "score": 21
+    },
+    {
+     "fork": "IrishMarineInstitute/TerriaMap_archive",
+     "software_id": "sw-a6f20032f918",
+     "ahead_by": 10,
+     "score": 21
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/terriajs/terriamap"
+  },
+  {
+   "upstream": "uclab-potsdam/3dstories",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 35,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "C2DH/3dmolecules",
+     "software_id": "sw-8201d9e807c3",
+     "ahead_by": 12,
+     "score": 35
+    },
+    {
+     "fork": "C2DH/3dstories",
+     "software_id": "sw-42ec1590f013",
+     "ahead_by": 12,
+     "score": 35
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/uclab-potsdam/3dstories"
+  },
+  {
+   "upstream": "UZ-SLAMLab/ORB_SLAM3",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 2,
+   "best_score": 22,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "snt-arg/dynamic_monoinertialORBSLAM3",
+     "software_id": "sw-05b6712643df",
+     "ahead_by": 5,
+     "score": 22
+    },
+    {
+     "fork": "snt-arg/ORB_SLAM3",
+     "software_id": "sw-efdbe790d708",
+     "ahead_by": 5,
+     "score": 22
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/uz-slamlab/orb_slam3"
+  },
+  {
+   "upstream": "6aika/sixodp",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 61,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "Tampere/sixodp-tampere",
+     "software_id": "sw-19d60898c9b4",
+     "ahead_by": 189,
+     "score": 61
+    },
+    {
+     "fork": "City-of-Helsinki/sixodp",
+     "software_id": "sw-ea247124b131",
+     "ahead_by": 208,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-4ecb76d18742"
+  },
+  {
+   "upstream": "ckan/ckan",
+   "forks_read": 6,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 5,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "governmentbg/ckan",
+     "software_id": "sw-411053c761b0",
+     "ahead_by": 185,
+     "score": 5
+    },
+    {
+     "fork": "piersoft/ckan",
+     "software_id": "sw-fbe5ab00f902",
+     "ahead_by": 1,
+     "score": 1
+    }
+   ],
+   "upstream_relation_to": "sw-1123a9a826c0"
+  },
+  {
+   "upstream": "ckan/ckanext-showcase",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 84,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-showcase",
+     "software_id": "sw-541515db53f8",
+     "ahead_by": 31,
+     "score": 84
+    },
+    {
+     "fork": "6aika/ckanext-showcase",
+     "software_id": "sw-9820ee5cfb4a",
+     "ahead_by": 23,
+     "score": 8
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-showcase"
+  },
+  {
+   "upstream": "ckan/ckanext-spatial",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 79,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "vrk-kpa/ckanext-spatial",
+     "software_id": "sw-d889c9beb3b4",
+     "ahead_by": 192,
+     "score": 79
+    },
+    {
+     "fork": "italia/ckanext-spatial",
+     "software_id": "sw-60449171c6b6",
+     "ahead_by": 19,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-spatial"
+  },
+  {
+   "upstream": "clarin-eric/SPF-SPs-metadata",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 68,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "knaw-huc/SPF-SPs-metadata",
+     "software_id": "sw-ff3e1007c4c0",
+     "ahead_by": 55,
+     "score": 68
+    },
+    {
+     "fork": "acdh-oeaw/SPF-SPs-metadata",
+     "software_id": "sw-a98fe1a2289a",
+     "ahead_by": 2,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/clarin-eric/spf-sps-metadata"
+  },
+  {
+   "upstream": "discourse/discourse",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 5,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "gip-inclusion/archive-communaute-discourse",
+     "software_id": "sw-1bf89777009d",
+     "ahead_by": 73,
+     "score": 5
+    },
+    {
+     "fork": "codeforcroatia/diskurs",
+     "software_id": "sw-35861c6decdb",
+     "ahead_by": 2,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-09e6d386ee65"
+  },
+  {
+   "upstream": "drupal-composer/drupal-project",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 7,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "district09/drupal8_project_template",
+     "software_id": "sw-6b25dd572af8",
+     "ahead_by": 19,
+     "score": 7
+    },
+    {
+     "fork": "vrk-kpa/drupal-project",
+     "software_id": "sw-75f291030d55",
+     "ahead_by": 10,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/drupal-composer/drupal-project"
+  },
+  {
+   "upstream": "eu-digital-identity-wallet/eudi-srv-pid-issuer",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 37,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "grnet/eudi-srv-pid-issuer",
+     "software_id": "sw-1df1c115a5a0",
+     "ahead_by": 4,
+     "score": 37
+    },
+    {
+     "fork": "diggsweden/eudi-srv-pid-issuer",
+     "software_id": "sw-0900f40d9a66",
+     "ahead_by": 2,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/eu-digital-identity-wallet/eudi-srv-pid-issuer"
+  },
+  {
+   "upstream": "GouvernementFR/dsfr",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 61,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "IGNF/cartes.gouv.fr-editeur-dsfr",
+     "software_id": "sw-e0e80cf6c5fb",
+     "ahead_by": 11,
+     "score": 61
+    },
+    {
+     "fork": "etalab/dsfr",
+     "software_id": "sw-1bf05f7c3d87",
+     "ahead_by": 4,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-305c73f429e9"
+  },
+  {
+   "upstream": "swagger-api/swagger-ui",
+   "forks_read": 4,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 17,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "italia/swagger-ui",
+     "software_id": "sw-60eb41204646",
+     "ahead_by": 21,
+     "score": 17
+    },
+    {
+     "fork": "NatLibFi/Finto-API-swagger-ui",
+     "software_id": "sw-0ed9df95f39d",
+     "ahead_by": 8,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/swagger-api/swagger-ui"
+  },
+  {
+   "upstream": "thoughtworks/build-your-own-radar",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 1,
+   "best_score": 68,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "kadaster-labs/tech-radar",
+     "software_id": "sw-e2aee60b2382",
+     "ahead_by": 41,
+     "score": 68
+    },
+    {
+     "fork": "developer-overheid-nl/don-tech-radar",
+     "software_id": "sw-40d9a4a3f435",
+     "ahead_by": 10,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/thoughtworks/build-your-own-radar"
+  },
+  {
+   "upstream": "6aika/sixodp-infra",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "city-of-helsinki/sixodp-infra",
+     "software_id": "sw-1b25f75fc431",
+     "ahead_by": 21,
+     "score": 0
+    },
+    {
+     "fork": "Tampere/sixodp-infra",
+     "software_id": "sw-1816f44551cd",
+     "ahead_by": 18,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "sw-9a87d36022eb"
+  },
+  {
+   "upstream": "Anna-Livia/dashlord",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "incubateur-ademe/dashlord-fork",
+     "software_id": "sw-2414ce04fb12",
+     "ahead_by": 372,
+     "score": 0
+    },
+    {
+     "fork": "MTES-MCT/CGDD-BUN",
+     "software_id": "sw-b2f57bca97de",
+     "ahead_by": 1384,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/anna-livia/dashlord"
+  },
+  {
+   "upstream": "aztfmod/terraform-azurerm-caf",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": false,
+   "forks": [
+    {
+     "fork": "gemeentewestland-nl/terraform-azurerm-caf",
+     "software_id": "sw-97de7d428d79",
+     "ahead_by": 1,
+     "score": 0
+    },
+    {
+     "fork": "provinciegroningen/terraform-azurerm-caf",
+     "software_id": "sw-4c516e2385f8",
+     "ahead_by": 34,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/aztfmod/terraform-azurerm-caf"
+  },
+  {
+   "upstream": "codeforamerica/codeofconduct",
+   "forks_read": 2,
+   "forks_ahead": 2,
+   "forks_ahead_with_code": 0,
+   "best_score": 0,
+   "upstream_archived": true,
+   "forks": [
+    {
+     "fork": "codeforcroatia/codeofconduct",
+     "software_id": "sw-4c2207d81b08",
+     "ahead_by": 2,
+     "score": 0
+    },
+    {
+     "fork": "codefordayton/codeofconduct",
+     "software_id": "sw-3c1324c21da2",
+     "ahead_by": 2,
+     "score": 0
+    }
+   ],
+   "upstream_relation_to": "repo:github.com/codeforamerica/codeofconduct"
+  }
+ ],
+ "top50": [
+  {
+   "fork": "swiss/publiccode-editor",
+   "software_id": "sw-f8c2578186ee",
+   "upstream": "italia/publiccode-editor",
+   "upstream_relation_to": "sw-ad0f9ae1644d",
+   "upstream_interest": 88,
+   "ahead_by": 27,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 32,
+   "code_lines": 1119,
+   "code_share": 0.516,
+   "lines_added": 69737,
+   "lines_deleted": 238,
+   "last_ahead_commit": "2026-12-24T09:10:46Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "SPS-L/dynawo",
+   "software_id": "sw-948a7d2f9697",
+   "upstream": "dynawo/dynawo",
+   "upstream_relation_to": "repo:github.com/dynawo/dynawo",
+   "upstream_interest": 86,
+   "ahead_by": 31,
+   "behind_by": 38,
+   "classes": [
+    "code",
+    "tests",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 247,
+   "code_lines": 402,
+   "code_share": 0.823,
+   "lines_added": 543,
+   "lines_deleted": 2,
+   "last_ahead_commit": "2026-12-08T13:56:49Z",
+   "files_truncated": true
+  },
+  {
+   "fork": "grnet/idpy-oidc",
+   "software_id": "sw-37dab9d6d17a",
+   "upstream": "eu-digital-identity-wallet/idpy-oidc",
+   "upstream_relation_to": "repo:github.com/identitypython/idpy-oidc",
+   "upstream_interest": 84,
+   "ahead_by": 4,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests"
+   ],
+   "code_files": 3,
+   "code_lines": 212,
+   "code_share": 0.75,
+   "lines_added": 471,
+   "lines_deleted": 1,
+   "last_ahead_commit": "2026-11-09T12:55:33Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-showcase",
+   "software_id": "sw-541515db53f8",
+   "upstream": "ckan/ckanext-showcase",
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-showcase",
+   "upstream_interest": 84,
+   "ahead_by": 31,
+   "behind_by": 16,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "branding-theme",
+    "translations"
+   ],
+   "code_files": 6,
+   "code_lines": 176,
+   "code_share": 0.353,
+   "lines_added": 1803,
+   "lines_deleted": 17,
+   "last_ahead_commit": "2026-10-13T12:24:34Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "nlsfi/PID",
+   "software_id": "sw-9ebccd23277b",
+   "upstream": "SISS/PID",
+   "upstream_relation_to": "repo:github.com/siss/pid",
+   "upstream_interest": 82,
+   "ahead_by": 55,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "data"
+   ],
+   "code_files": 23,
+   "code_lines": 687,
+   "code_share": 0.676,
+   "lines_added": 719,
+   "lines_deleted": 221,
+   "last_ahead_commit": "2026-03-17T10:29:13Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "acdh-oeaw/plugin-ner",
+   "software_id": "sw-31ad7cca6d8b",
+   "upstream": "recogito/plugin-ner",
+   "upstream_relation_to": "repo:github.com/recogito/plugin-ner",
+   "upstream_interest": 82,
+   "ahead_by": 45,
+   "behind_by": 29,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies"
+   ],
+   "code_files": 8,
+   "code_lines": 291,
+   "code_share": 0.667,
+   "lines_added": 1148,
+   "lines_deleted": 200,
+   "last_ahead_commit": "2026-11-03T23:08:20Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "acdh-oeaw/openatlas-discovery",
+   "software_id": "sw-213862a82d6f",
+   "upstream": "craws/OpenAtlas-Discovery",
+   "upstream_relation_to": "repo:github.com/craws/openatlas-discovery",
+   "upstream_interest": 80,
+   "ahead_by": 14,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "data"
+   ],
+   "code_files": 36,
+   "code_lines": 584,
+   "code_share": 0.783,
+   "lines_added": 869,
+   "lines_deleted": 450,
+   "last_ahead_commit": "2026-12-21T12:27:14Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "venetoarpa/arpav-cline-backend",
+   "software_id": "sw-5be2142a4c12",
+   "upstream": "inkode-it/Arpav-PPCV-backend",
+   "upstream_relation_to": "repo:github.com/inkode-it/arpav-ppcv-backend",
+   "upstream_interest": 79,
+   "ahead_by": 642,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 233,
+   "code_lines": 19590,
+   "code_share": 0.777,
+   "lines_added": 23009,
+   "lines_deleted": 615,
+   "last_ahead_commit": "2026-06-30T13:31:28Z",
+   "files_truncated": true
+  },
+  {
+   "fork": "italia/developers-italia-searchyll",
+   "software_id": "sw-c5baf8d6fca4",
+   "upstream": "omc/searchyll",
+   "upstream_relation_to": "repo:github.com/omc/searchyll",
+   "upstream_interest": 79,
+   "ahead_by": 20,
+   "behind_by": 10,
+   "classes": [
+    "code",
+    "docs"
+   ],
+   "code_files": 3,
+   "code_lines": 136,
+   "code_share": 0.75,
+   "lines_added": 109,
+   "lines_deleted": 43,
+   "last_ahead_commit": "2026-01-09T11:22:25Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-report",
+   "software_id": "sw-e3889b5deb00",
+   "upstream": "6aika/ckanext-report",
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-report",
+   "upstream_interest": 79,
+   "ahead_by": 81,
+   "behind_by": 9,
+   "classes": [
+    "code",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "other"
+   ],
+   "code_files": 9,
+   "code_lines": 235,
+   "code_share": 0.346,
+   "lines_added": 726,
+   "lines_deleted": 70,
+   "last_ahead_commit": "2026-02-17T08:44:04Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-spatial",
+   "software_id": "sw-d889c9beb3b4",
+   "upstream": "ckan/ckanext-spatial",
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-spatial",
+   "upstream_interest": 79,
+   "ahead_by": 192,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 21,
+   "code_lines": 773,
+   "code_share": 0.153,
+   "lines_added": 9415,
+   "lines_deleted": 9113,
+   "last_ahead_commit": "2026-11-17T12:03:23Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "helsingborg-stad/acf-dynamic-table-field",
+   "software_id": "sw-a888485d52af",
+   "upstream": "Jeradin/acf-dynamic-table-field",
+   "upstream_relation_to": "repo:github.com/jeradin/acf-dynamic-table-field",
+   "upstream_interest": 78,
+   "ahead_by": 11,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "dependencies",
+    "other"
+   ],
+   "code_files": 5,
+   "code_lines": 180,
+   "code_share": 0.714,
+   "lines_added": 149,
+   "lines_deleted": 40,
+   "last_ahead_commit": "2026-12-14T12:35:22Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "district09/backup-manager",
+   "software_id": "sw-ee919d468d09",
+   "upstream": "backup-manager/backup-manager",
+   "upstream_relation_to": "repo:github.com/backup-manager/backup-manager",
+   "upstream_interest": 78,
+   "ahead_by": 6,
+   "behind_by": 39,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "other"
+   ],
+   "code_files": 41,
+   "code_lines": 476,
+   "code_share": 0.506,
+   "lines_added": 401,
+   "lines_deleted": 803,
+   "last_ahead_commit": "2026-11-23T09:56:52Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "ICTU/ictuwp-plugin-initiatievenkaart",
+   "software_id": "sw-f22aaf86968f",
+   "upstream": "thijsbrentjens/initiatieven-kaart",
+   "upstream_relation_to": "repo:github.com/thijsbrentjens/initiatieven-kaart",
+   "upstream_interest": 78,
+   "ahead_by": 14,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "config-deploy",
+    "translations",
+    "docs"
+   ],
+   "code_files": 3,
+   "code_lines": 284,
+   "code_share": 0.3,
+   "lines_added": 567,
+   "lines_deleted": 364,
+   "last_ahead_commit": "2026-12-22T20:31:55Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-reminder",
+   "software_id": "sw-8102b0f6d384",
+   "upstream": "6aika/ckanext-reminder",
+   "upstream_relation_to": "sw-cc69e18ab555",
+   "upstream_interest": 77,
+   "ahead_by": 21,
+   "behind_by": 2,
+   "classes": [
+    "code",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "other"
+   ],
+   "code_files": 11,
+   "code_lines": 341,
+   "code_share": 0.688,
+   "lines_added": 403,
+   "lines_deleted": 46,
+   "last_ahead_commit": "2026-02-16T12:53:08Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "City-of-Turku/kerrokantasi",
+   "software_id": "sw-fac09419b25e",
+   "upstream": "City-of-Helsinki/kerrokantasi",
+   "upstream_relation_to": "sw-0f24195e1465",
+   "upstream_interest": 77,
+   "ahead_by": 38,
+   "behind_by": 519,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "translations",
+    "docs",
+    "other"
+   ],
+   "code_files": 44,
+   "code_lines": 981,
+   "code_share": 0.629,
+   "lines_added": 2880,
+   "lines_deleted": 320,
+   "last_ahead_commit": "2026-07-30T14:41:38Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "fccn/frontend-component-header-nau",
+   "software_id": "sw-bbfce26cd818",
+   "upstream": "openedx/frontend-component-header",
+   "upstream_relation_to": "repo:github.com/openedx/frontend-component-header",
+   "upstream_interest": 77,
+   "ahead_by": 49,
+   "behind_by": 46,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs"
+   ],
+   "code_files": 7,
+   "code_lines": 295,
+   "code_share": 0.467,
+   "lines_added": 403,
+   "lines_deleted": 61,
+   "last_ahead_commit": "2026-07-31T11:01:41Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "opendatalu/datagouv-mcp",
+   "software_id": "sw-1ba983f0e94d",
+   "upstream": "datagouv/datagouv-mcp",
+   "upstream_relation_to": "repo:github.com/datagouv/datagouv-mcp",
+   "upstream_interest": 77,
+   "ahead_by": 17,
+   "behind_by": 1,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs"
+   ],
+   "code_files": 12,
+   "code_lines": 120,
+   "code_share": 0.462,
+   "lines_added": 1041,
+   "lines_deleted": 671,
+   "last_ahead_commit": "2026-12-02T13:52:51Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-archiver",
+   "software_id": "sw-989e100516f4",
+   "upstream": "ckan/ckanext-archiver",
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-archiver",
+   "upstream_interest": 76,
+   "ahead_by": 66,
+   "behind_by": 8,
+   "classes": [
+    "code",
+    "config-deploy",
+    "branding-theme",
+    "docs",
+    "other"
+   ],
+   "code_files": 11,
+   "code_lines": 509,
+   "code_share": 0.647,
+   "lines_added": 608,
+   "lines_deleted": 20,
+   "last_ahead_commit": "2026-02-16T08:46:15Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "luomus/lintuasemasovellus",
+   "software_id": "sw-b2cec5ab77b1",
+   "upstream": "Lintuasemasovellus/lintuasemasovellus",
+   "upstream_relation_to": "repo:github.com/lintuasemasovellus/lintuasemasovellus",
+   "upstream_interest": 76,
+   "ahead_by": 756,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 162,
+   "code_lines": 9558,
+   "code_share": 0.633,
+   "lines_added": 26927,
+   "lines_deleted": 22430,
+   "last_ahead_commit": "2026-10-06T09:31:14Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-cloudstorage",
+   "software_id": "sw-ebbfb0ace5c2",
+   "upstream": "6aika/ckanext-cloudstorage",
+   "upstream_relation_to": "repo:github.com/tktech/ckanext-cloudstorage",
+   "upstream_interest": 76,
+   "ahead_by": 16,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "config-deploy",
+    "dependencies"
+   ],
+   "code_files": 5,
+   "code_lines": 109,
+   "code_share": 0.625,
+   "lines_added": 114,
+   "lines_deleted": 21,
+   "last_ahead_commit": "2026-10-06T10:39:36Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "gip-inclusion/matomo-scalingo-deploy",
+   "software_id": "sw-a8bfa5c754d7",
+   "upstream": "betagouv/matomo-scalingo-deploy",
+   "upstream_relation_to": "sw-9aa837c6beb2",
+   "upstream_interest": 75,
+   "ahead_by": 75,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "config-deploy",
+    "branding-theme",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 11,
+   "code_lines": 236,
+   "code_share": 0.611,
+   "lines_added": 397,
+   "lines_deleted": 277,
+   "last_ahead_commit": "2026-12-17T10:27:16Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "City-of-Turku/kerrokantasi-ui",
+   "software_id": "sw-38e47b2fca82",
+   "upstream": "City-of-Helsinki/kerrokantasi-ui",
+   "upstream_relation_to": "sw-9bec37999ff0",
+   "upstream_interest": 74,
+   "ahead_by": 60,
+   "behind_by": 906,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "other"
+   ],
+   "code_files": 41,
+   "code_lines": 1807,
+   "code_share": 0.471,
+   "lines_added": 4307,
+   "lines_deleted": 600,
+   "last_ahead_commit": "2026-09-28T14:40:15Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "6aika/ckanext-cloudstorage",
+   "software_id": "sw-93efba3f2650",
+   "upstream": "TkTech/ckanext-cloudstorage",
+   "upstream_relation_to": "repo:github.com/tktech/ckanext-cloudstorage",
+   "upstream_interest": 74,
+   "ahead_by": 110,
+   "behind_by": 2,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "other"
+   ],
+   "code_files": 14,
+   "code_lines": 1095,
+   "code_share": 0.359,
+   "lines_added": 1460,
+   "lines_deleted": 405,
+   "last_ahead_commit": "2026-01-07T08:36:01Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "NatLibFi/php-html-parser",
+   "software_id": "sw-8b89c0909d56",
+   "upstream": "paquettg/php-html-parser",
+   "upstream_relation_to": "repo:github.com/paquettg/php-html-parser",
+   "upstream_interest": 74,
+   "ahead_by": 26,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs"
+   ],
+   "code_files": 20,
+   "code_lines": 487,
+   "code_share": 0.351,
+   "lines_added": 864,
+   "lines_deleted": 791,
+   "last_ahead_commit": "2026-03-25T13:07:53Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "venetoarpa/arpav-cline-frontend",
+   "software_id": "sw-4613056ef6b2",
+   "upstream": "inkode-it/Arpav-PPCV",
+   "upstream_relation_to": "repo:github.com/inkode-it/arpav-ppcv",
+   "upstream_interest": 73,
+   "ahead_by": 592,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 87,
+   "code_lines": 14947,
+   "code_share": 0.515,
+   "lines_added": 38035,
+   "lines_deleted": 2530,
+   "last_ahead_commit": "2026-07-01T12:31:45Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "Informatievlaanderen/aws-distributed-mutex",
+   "software_id": "sw-58f5449720e1",
+   "upstream": "aliostad/aws-distributed-mutex",
+   "upstream_relation_to": "repo:github.com/aliostad/aws-distributed-mutex",
+   "upstream_interest": 73,
+   "ahead_by": 120,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 17,
+   "code_lines": 879,
+   "code_share": 0.333,
+   "lines_added": 16728,
+   "lines_deleted": 405,
+   "last_ahead_commit": "2026-06-02T11:44:40Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "KBNLresearch/speech-server",
+   "software_id": "sw-9ff285b1b30f",
+   "upstream": "readium/speech-server",
+   "upstream_relation_to": "repo:github.com/readium/speech-server",
+   "upstream_interest": 73,
+   "ahead_by": 2,
+   "behind_by": 2,
+   "classes": [
+    "code",
+    "tests",
+    "dependencies",
+    "docs"
+   ],
+   "code_files": 4,
+   "code_lines": 130,
+   "code_share": 0.333,
+   "lines_added": 752,
+   "lines_deleted": 285,
+   "last_ahead_commit": "2026-12-15T10:53:51Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "vrk-kpa/ckanext-qa",
+   "software_id": "sw-a8e6e328fe06",
+   "upstream": "ckan/ckanext-qa",
+   "upstream_relation_to": "repo:github.com/ckan/ckanext-qa",
+   "upstream_interest": 73,
+   "ahead_by": 17,
+   "behind_by": 15,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "other"
+   ],
+   "code_files": 4,
+   "code_lines": 143,
+   "code_share": 0.308,
+   "lines_added": 258,
+   "lines_deleted": 78,
+   "last_ahead_commit": "2026-02-17T12:24:38Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "Alingsas-Kommun/schema.org-transformer",
+   "software_id": "sw-41e21c914206",
+   "upstream": "helsingborg-stad/schema.org-transformer",
+   "upstream_relation_to": "sw-fc34837f3046",
+   "upstream_interest": 72,
+   "ahead_by": 8,
+   "behind_by": 352,
+   "classes": [
+    "code"
+   ],
+   "code_files": 8,
+   "code_lines": 430,
+   "code_share": 1.0,
+   "lines_added": 424,
+   "lines_deleted": 6,
+   "last_ahead_commit": "2026-03-31T13:45:57Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "fccn/frontend-component-footer-nau",
+   "software_id": "sw-62a8911b9399",
+   "upstream": "openedx/frontend-component-footer",
+   "upstream_relation_to": "repo:github.com/openedx/frontend-component-footer",
+   "upstream_interest": 71,
+   "ahead_by": 84,
+   "behind_by": 19,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "translations",
+    "docs"
+   ],
+   "code_files": 12,
+   "code_lines": 1022,
+   "code_share": 0.571,
+   "lines_added": 1386,
+   "lines_deleted": 362,
+   "last_ahead_commit": "2025-12-04T10:39:28Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "DANS-KNAW/dans-bagit-lib",
+   "software_id": "sw-fe5f2fac8751",
+   "upstream": "LibraryOfCongress/bagit-java",
+   "upstream_relation_to": "repo:github.com/libraryofcongress/bagit-java",
+   "upstream_interest": 71,
+   "ahead_by": 135,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "translations",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 114,
+   "code_lines": 5262,
+   "code_share": 0.451,
+   "lines_added": 7747,
+   "lines_deleted": 3386,
+   "last_ahead_commit": "2026-10-14T08:37:28Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "TartuNLP/whisper_streaming",
+   "software_id": "sw-63149cc3eabc",
+   "upstream": "majbyr/whisper_streaming",
+   "upstream_relation_to": "repo:github.com/ufal/whisper_streaming",
+   "upstream_interest": 71,
+   "ahead_by": 5,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "config-deploy",
+    "dependencies"
+   ],
+   "code_files": 3,
+   "code_lines": 186,
+   "code_share": 0.429,
+   "lines_added": 126,
+   "lines_deleted": 107,
+   "last_ahead_commit": "2026-01-07T10:31:35Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "grnet/eudi-srv-web-issuing-eudiw-py",
+   "software_id": "sw-09caafc95f3c",
+   "upstream": "eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py",
+   "upstream_relation_to": "repo:github.com/eu-digital-identity-wallet/eudi-srv-web-issuing-eudiw-py",
+   "upstream_interest": 71,
+   "ahead_by": 97,
+   "behind_by": 2,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "docs",
+    "data"
+   ],
+   "code_files": 15,
+   "code_lines": 1068,
+   "code_share": 0.259,
+   "lines_added": 12071,
+   "lines_deleted": 64,
+   "last_ahead_commit": "2026-12-17T17:21:05Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "NatLibFi/yazproxy",
+   "software_id": "sw-69e7c6f9dbba",
+   "upstream": "indexdata/yazproxy",
+   "upstream_relation_to": "repo:github.com/indexdata/yazproxy",
+   "upstream_interest": 71,
+   "ahead_by": 25,
+   "behind_by": 19,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "other"
+   ],
+   "code_files": 4,
+   "code_lines": 556,
+   "code_share": 0.222,
+   "lines_added": 886,
+   "lines_deleted": 165,
+   "last_ahead_commit": "2026-10-27T17:34:26Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "RegioneER/parer-xadisk",
+   "software_id": "sw-d81f6a528b9b",
+   "upstream": "nitin-verma-github/xadisk",
+   "upstream_relation_to": "repo:github.com/nitin-verma-github/xadisk",
+   "upstream_interest": 70,
+   "ahead_by": 12,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 142,
+   "code_lines": 4334,
+   "code_share": 0.785,
+   "lines_added": 3789,
+   "lines_deleted": 2145,
+   "last_ahead_commit": "2026-02-25T17:48:34Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "gchq/stroom-k8s-operator",
+   "software_id": "sw-463a15d348ac",
+   "upstream": "gradata-systems/stroom-k8s-operator",
+   "upstream_relation_to": "repo:github.com/gradata-systems/stroom-k8s-operator",
+   "upstream_interest": 70,
+   "ahead_by": 26,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs"
+   ],
+   "code_files": 13,
+   "code_lines": 1302,
+   "code_share": 0.213,
+   "lines_added": 3291,
+   "lines_deleted": 491,
+   "last_ahead_commit": "2026-12-01T09:01:33Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "City-of-Helsinki/graphene-validator",
+   "software_id": "sw-7a82c249ee86",
+   "upstream": "elchiapp/graphene-validator",
+   "upstream_relation_to": "repo:github.com/elchiapp/graphene-validator",
+   "upstream_interest": 70,
+   "ahead_by": 13,
+   "behind_by": 1,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs"
+   ],
+   "code_files": 3,
+   "code_lines": 152,
+   "code_share": 0.2,
+   "lines_added": 1118,
+   "lines_deleted": 210,
+   "last_ahead_commit": "2026-08-26T14:27:19Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "teamdigitale/dati-semantic-WebVOWL",
+   "software_id": "sw-e02ba066c629",
+   "upstream": "VisualDataWeb/WebVOWL",
+   "upstream_relation_to": "repo:github.com/visualdataweb/webvowl",
+   "upstream_interest": 69,
+   "ahead_by": 14,
+   "behind_by": 9,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 201,
+   "code_lines": 16624,
+   "code_share": 0.761,
+   "lines_added": 50767,
+   "lines_deleted": 35291,
+   "last_ahead_commit": "2026-05-11T07:40:34Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "Tampere/django-tamusers",
+   "software_id": "sw-bd52aba6b8d3",
+   "upstream": "City-of-Helsinki/django-helusers",
+   "upstream_relation_to": "sw-85d18e420470",
+   "upstream_interest": 69,
+   "ahead_by": 14,
+   "behind_by": 314,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs"
+   ],
+   "code_files": 35,
+   "code_lines": 446,
+   "code_share": 0.66,
+   "lines_added": 639,
+   "lines_deleted": 240,
+   "last_ahead_commit": "2026-01-26T11:20:08Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "TartuNLP/META-SHARE",
+   "software_id": "sw-dbc5cadf1e7e",
+   "upstream": "metashare/META-SHARE",
+   "upstream_relation_to": "repo:github.com/metashare/meta-share",
+   "upstream_interest": 69,
+   "ahead_by": 9,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "other"
+   ],
+   "code_files": 20,
+   "code_lines": 988,
+   "code_share": 0.16,
+   "lines_added": 2459,
+   "lines_deleted": 260,
+   "last_ahead_commit": "2026-01-10T05:21:54Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "itk-dev/sharefile-api",
+   "software_id": "sw-c0c162f4e199",
+   "upstream": "kapersoft/sharefile-api",
+   "upstream_relation_to": "repo:github.com/kapersoft/sharefile-api",
+   "upstream_interest": 69,
+   "ahead_by": 23,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "other"
+   ],
+   "code_files": 4,
+   "code_lines": 351,
+   "code_share": 0.148,
+   "lines_added": 970,
+   "lines_deleted": 450,
+   "last_ahead_commit": "2026-12-10T09:16:30Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "teamdigitale/dati-semantic-lode",
+   "software_id": "sw-4a36edce4a38",
+   "upstream": "essepuntato/LODE",
+   "upstream_relation_to": "repo:github.com/essepuntato/lode",
+   "upstream_interest": 69,
+   "ahead_by": 37,
+   "behind_by": 1,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "data",
+    "other"
+   ],
+   "code_files": 14,
+   "code_lines": 1075,
+   "code_share": 0.147,
+   "lines_added": 2607,
+   "lines_deleted": 3444,
+   "last_ahead_commit": "2026-05-11T07:36:50Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "amagovpt/a11y-da",
+   "software_id": "sw-8a06a0673cb5",
+   "upstream": "jorgeponto/gerador-test",
+   "upstream_relation_to": "repo:github.com/jorgeponto/gerador-test",
+   "upstream_interest": 68,
+   "ahead_by": 13,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "branding-theme",
+    "docs"
+   ],
+   "code_files": 2,
+   "code_lines": 212,
+   "code_share": 0.333,
+   "lines_added": 30,
+   "lines_deleted": 259,
+   "last_ahead_commit": "2026-12-10T15:30:54Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "knaw-huc/SPF-SPs-metadata",
+   "software_id": "sw-ff3e1007c4c0",
+   "upstream": "clarin-eric/SPF-SPs-metadata",
+   "upstream_relation_to": "repo:github.com/clarin-eric/spf-sps-metadata",
+   "upstream_interest": 68,
+   "ahead_by": 55,
+   "behind_by": 100,
+   "classes": [
+    "code",
+    "config-deploy",
+    "data"
+   ],
+   "code_files": 2,
+   "code_lines": 301,
+   "code_share": 0.333,
+   "lines_added": 552,
+   "lines_deleted": 249,
+   "last_ahead_commit": "2026-01-29T10:09:26Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "kadaster-labs/tech-radar",
+   "software_id": "sw-e2aee60b2382",
+   "upstream": "thoughtworks/build-your-own-radar",
+   "upstream_relation_to": "repo:github.com/thoughtworks/build-your-own-radar",
+   "upstream_interest": 68,
+   "ahead_by": 41,
+   "behind_by": 23,
+   "classes": [
+    "code",
+    "config-deploy",
+    "branding-theme",
+    "docs",
+    "data"
+   ],
+   "code_files": 6,
+   "code_lines": 163,
+   "code_share": 0.316,
+   "lines_added": 693,
+   "lines_deleted": 567,
+   "last_ahead_commit": "2026-08-05T11:05:36Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "helsingborg-stad/schema-org",
+   "software_id": "sw-3c1eebf72038",
+   "upstream": "spatie/schema-org",
+   "upstream_relation_to": "repo:github.com/spatie/schema-org",
+   "upstream_interest": 67,
+   "ahead_by": 6,
+   "behind_by": 38,
+   "classes": [
+    "code",
+    "dependencies",
+    "branding-theme",
+    "docs"
+   ],
+   "code_files": 85,
+   "code_lines": 1562,
+   "code_share": 0.955,
+   "lines_added": 1562,
+   "lines_deleted": 12,
+   "last_ahead_commit": "2025-03-20T12:02:37Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "grnet/eudi-lib-android-wallet-core",
+   "software_id": "sw-03d4c11715ac",
+   "upstream": "eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+   "upstream_relation_to": "repo:github.com/eu-digital-identity-wallet/eudi-lib-android-wallet-core",
+   "upstream_interest": 67,
+   "ahead_by": 19,
+   "behind_by": 63,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "docs",
+    "other"
+   ],
+   "code_files": 35,
+   "code_lines": 9036,
+   "code_share": 0.686,
+   "lines_added": 9960,
+   "lines_deleted": 17,
+   "last_ahead_commit": "2026-12-04T15:26:41Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "KBNLresearch/oai-pmh-bulk-downloader",
+   "software_id": "sw-818d24f4203c",
+   "upstream": "renevanderark/ir",
+   "upstream_relation_to": "repo:github.com/renevanderark/ir",
+   "upstream_interest": 67,
+   "ahead_by": 44,
+   "behind_by": 19,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "dependencies",
+    "branding-theme",
+    "docs",
+    "data"
+   ],
+   "code_files": 112,
+   "code_lines": 2646,
+   "code_share": 0.683,
+   "lines_added": 2332,
+   "lines_deleted": 1838,
+   "last_ahead_commit": "2026-12-14T11:20:41Z",
+   "files_truncated": false
+  },
+  {
+   "fork": "SPS-L/stepss-RamsesNN",
+   "software_id": "sw-3032e4029f69",
+   "upstream": "BrunoGelfort/RamsesNN",
+   "upstream_relation_to": "repo:github.com/brunogelfort/ramsesnn",
+   "upstream_interest": 67,
+   "ahead_by": 12,
+   "behind_by": 0,
+   "classes": [
+    "code",
+    "tests",
+    "config-deploy",
+    "docs",
+    "other"
+   ],
+   "code_files": 76,
+   "code_lines": 16428,
+   "code_share": 0.667,
+   "lines_added": 19607,
+   "lines_deleted": 24,
+   "last_ahead_commit": "2026-12-19T14:35:01Z",
+   "files_truncated": false
+  }
+ ]
+}

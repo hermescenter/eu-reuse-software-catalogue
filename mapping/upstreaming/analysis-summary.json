@@ -1,0 +1,135 @@
+{
+ "forks_read": 236,
+ "selection": "the 240 non-archived forks with 3 or more commits ahead and the most commits ahead (first reading, 25/12/2026)",
+ "upstreamable": {
+  "no": 86,
+  "partly": 137,
+  "yes": 9,
+  "unknown": 4
+ },
+ "classes": {
+  "config-deploy": 175,
+  "feature": 163,
+  "bugfix": 133,
+  "dependencies": 115,
+  "docs": 96,
+  "integration-local-systems": 89,
+  "branding": 69,
+  "translation": 65,
+  "other": 56,
+  "accessibility": 12
+ },
+ "candidate_changes": 406,
+ "candidates_by_kind": {
+  "feature": 171,
+  "bugfix": 141,
+  "dependencies": 28,
+  "config-deploy": 20,
+  "accessibility": 13,
+  "docs": 9,
+  "translation": 8,
+  "integration-local-systems": 8,
+  "other": 7,
+  "branding": 1
+ },
+ "candidates_by_effort": {
+  "small": 239,
+  "medium": 120,
+  "large": 47
+ },
+ "already_proposed_upstream": 12,
+ "security_changes_withheld": 31,
+ "upstreams_with_most_candidates": [
+  [
+   "City-of-Helsinki/tunnistamo",
+   6
+  ],
+  [
+   "aerostack2/aerostack2",
+   6
+  ],
+  [
+   "italia/iam-proxy-italia",
+   6
+  ],
+  [
+   "ckan/ckanext-spatial",
+   5
+  ],
+  [
+   "ckan/ckanext-googleanalytics",
+   5
+  ],
+  [
+   "City-of-Helsinki/kerrokantasi-ui",
+   5
+  ],
+  [
+   "ckan/ckanext-harvest",
+   5
+  ],
+  [
+   "italia/publiccode-editor",
+   5
+  ],
+  [
+   "City-of-Helsinki/parkkihubi",
+   4
+  ],
+  [
+   "6aika/sixodp",
+   4
+  ],
+  [
+   "TkTech/ckanext-cloudstorage",
+   4
+  ],
+  [
+   "ckan/ckanext-archiver",
+   4
+  ],
+  [
+   "botfront/rasa-webchat",
+   4
+  ],
+  [
+   "ckan/ckanext-scheming",
+   4
+  ],
+  [
+   "dynawo/dynawo",
+   4
+  ],
+  [
+   "consuldemocracy/consuldemocracy",
+   3
+  ],
+  [
+   "vufind-org/vufind",
+   3
+  ],
+  [
+   "City-of-Helsinki/smbackend",
+   3
+  ],
+  [
+   "City-of-Helsinki/servicemap-ui",
+   3
+  ],
+  [
+   "Lintuasemasovellus/lintuasemasovellus",
+   3
+  ]
+ ],
+ "dropped": {
+  "candidate without a commit URL": 18,
+  "invalid row": 1
+ },
+ "model": [
+  "claude-fable-5-2"
+ ],
+ "date": [
+  "2026-12-27"
+ ],
+ "method": "commit messages and some patches read by an LLM through the GitHub API; not checked by a second model nor by the maintainers"
+}
