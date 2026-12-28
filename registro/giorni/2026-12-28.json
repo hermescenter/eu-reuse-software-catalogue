@@ -1,8 +1,35 @@
 {
  "data": "2026-12-28",
  "settimana": "2026-W53",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "ec8f4c0b44b3af42"
+ },
+ "voci": [
+  {
+   "id": "2026-12-28-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ricerca di nuove fonti per Malta: 19 segnalazioni e 2 possibili cataloghi",
+    "en": "Search for new sources for Malta: 19 leads and 2 possible catalogues"
+   },
+   "sintesi": {
+    "it": "Il secondo giro di ricerca su Malta ha prodotto 19 segnalazioni nuove (8 organizzazioni su piattaforme di codice, 6 software, 4 iniziative di riuso, 1 ente) e 27 nuovi indirizzi verificati, tra cui progetti dell'Università di Malta (MLRS, HCI Lab, um-dsrg) e i repository Open SDG dell'istituto nazionale di statistica (NSO Malta). Sono emersi anche 2 possibili nuovi cataloghi (MLRS e BioGeMT), ancora da valutare. Non è stato proposto nessun sito *.gov.mt perché al momento non è raggiungibile in modo automatico (blocco 403 di Cloudflare).",
+    "en": "The second search round on Malta produced 19 new leads (8 organisations on code platforms, 6 software, 4 reuse initiatives, 1 body) and 27 new verified addresses, including projects from the University of Malta (MLRS, HCI Lab, um-dsrg) and the Open SDG repositories of the national statistics office (NSO Malta). It also turned up 2 possible new catalogues (MLRS and BioGeMT), still to be assessed. No *.gov.mt site was proposed because these sites cannot currently be reached automatically (Cloudflare 403 block)."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ad06bed79b"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/"
+   ]
+  }
+ ],
  "kpi": {
   "software": 45369,
   "cataloghi": 42,
