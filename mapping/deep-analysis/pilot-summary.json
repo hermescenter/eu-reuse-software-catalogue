@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-27",
+ "method": "deep-analysis-pilot-v1",
+ "generated_by": "no LLM: deterministic code (driver drafted with claude-fable-5-2, 2026-12-27)",
+ "issue": 35,
+ "tools": {
+  "syft": "1.58.0",
+  "grype": "0.124.0",
+  "scc": "4.1.0"
+ },
+ "grype_db": {
+  "schemaVersion": "v6.1.11",
+  "built": "2026-12-27T06:18:46Z",
+  "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-23T00:18:54Z_1798352326.tar.zst?checksum=sha256%3Ac44db1129bc754f6cd6534a80e6296f3853c4adb62853f6032b5469856e77a75"
+ },
+ "population": {
+  "date": "2026-12-27",
+  "seed": "eureuse-35-pilot-2026-12-27",
+  "method": "deep-analysis-pilot-v1",
+  "generated_by": "no LLM: deterministic code (driver drafted with claude-fable-5-2, 2026-12-27)",
+  "source": "mapping/software/software.jsonl",
+  "active_records": 20032,
+  "eligible_records": 12683,
+  "eligibility": "status active or maintained-by-community; https upstream_repo on github.com or a GitLab host; repo_health ok; not archived",
+  "eligible_by_host_top": [
+   [
+    "github.com",
+    6284
+   ],
+   [
+    "gitlab.opencode.de",
+    3171
+   ],
+   [
+    "code.europa.eu",
+    1987
+   ],
+   [
+    "gitlab.com",
+    626
+   ],
+   [
+    "koodivaramu.eesti.ee",
+    395
+   ],
+   [
+    "gitlab.adullact.net",
+    172
+   ],
+   [
+    "gitlab.fuss.bz.it",
+    24
+   ],
+   [
+    "gitlab.grnet.gr",
+    8
+   ],
+   [
+    "gitlab.girondenumerique.fr",
+    2
+   ],
+   [
+    "gitlab.huma-num.fr",
+    1
+   ],
+   [
+    "forge.apps.education.fr",
+    1
+   ],
+   [
+    "gitlab.consiglio.puglia.it",
+    1
+   ],
+   [
+    "gitlab.gnome.org",
+    1
+   ],
+   [
+    "gitlab.ow2.org",
+    1
+   ],
+   [
+    "gitlab-di.mindicity.it",
+    1
+   ]
+  ],
+  "eligible_hosts": 23,
+  "sample_size": 60,
+  "sample_by_country": {
+   "--": 3,
+   "AT": 1,
+   "BE": 2,
+   "BG": 2,
+   "CH": 1,
+   "CY": 1,
+   "DE": 4,
+   "DK": 2,
+   "EE": 4,
+   "ES": 1,
+   "EU": 3,
+   "FI": 2,
+   "FR": 6,
+   "GB": 2,
+   "GR": 6,
+   "HR": 2,
+   "IE": 2,
+   "IT": 6,
+   "LT": 1,
+   "NL": 3,
+   "PT": 2,
+   "SE": 3,
+   "SK": 1
+  },
+  "sample_by_host": {
+   "github.com": 28,
+   "koodivaramu.eesti.ee": 4,
+   "code.europa.eu": 4,
+   "gitlab.opencode.de": 4,
+   "gitlab.com": 4,
+   "gitlab.adullact.net": 4,
+   "gitlab.fuss.bz.it": 4,
+   "gitlab.grnet.gr": 4,
+   "gitlab.imio.be": 1,
+   "gitlab.torproject.org": 1,
+   "gitlab-di.mindicity.it": 1,
+   "gitlab.ow2.org": 1
+  },
+  "sample_by_primary_catalogue": {
+   "ee-koodivaramu": 4,
+   "code-europa-eu": 4,
+   "de-opencode": 4,
+   "fr-adullact-forge": 4,
+   "it-bz-fuss-gitlab": 4,
+   "gr-grnet-gitlab": 4,
+   "nl-oss-register": 3,
+   "url-review-orgs": 3,
+   "dpga": 3,
+   "gr-grnet": 2,
+   "uk-gchq": 2,
+   "pt-fccn": 2,
+   "bg-egov": 2,
+   "fi-dvv": 2,
+   "hr-codeforcroatia": 2,
+   "fr-sill": 2,
+   "se-helsingborg": 1,
+   "dk-os2": 1,
+   "sk-slovak-egov": 1,
+   "es-ctt-github": 1,
+   "ch-opencode-swiss": 1,
+   "cy-gov-cy": 1,
+   "it-italia-github": 1,
+   "be-vlaanderen": 1,
+   "se-digg": 1,
+   "dk-digst-github": 1,
+   "eu-oss-catalogue": 1,
+   "se-offentligkod": 1,
+   "it-developers-italia": 1
+  },
+  "caps": {
+   "github": 28,
+   "other_host": 4,
+   "catalogue": 7,
+   "country": 6
+  }
+ },
+ "sample": {
+  "drawn": 60,
+  "processed": 60,
+  "not_processed": 0,
+  "results": {
+   "ok": 53,
+   "skipped-too-large": 7
+  },
+  "analysed_ok": 53
+ },
+ "licences": {
+  "verdicts": {
+   "match": 21,
+   "found-but-not-declared": 21,
+   "no-licence-anywhere": 10,
+   "declared-but-not-found": 1
+  },
+  "mismatch_n": 0,
+  "mismatch_pct": 0.0,
+  "repos_with_any_spdx_header": 4,
+  "repos_with_reuse_licenses_dir": 1,
+  "repos_with_unidentified_licence_file": 0
+ },
+ "sbom": {
+  "repos_with_sbom": 53,
+  "repos_with_zero_components": 17,
+  "components": {
+   "n": 53,
+   "min": 0,
+   "median": 4,
+   "mean": 93.43,
+   "p90": 212,
+   "max": 1657,
+   "sum": 4952
+  },
+  "components_by_ecosystem": {
+   "npm": 4308,
+   "pypi": 322,
+   "maven": 121,
+   "github": 94,
+   "cargo": 44,
+   "golang": 28,
+   "nuget": 23,
+   "composer": 6,
+   "cpan": 4,
+   "unknown": 2
+  },
+  "repos_by_ecosystem": {
+   "github": 13,
+   "npm": 11,
+   "maven": 10,
+   "pypi": 8,
+   "composer": 2,
+   "golang": 2,
+   "nuget": 1,
+   "cargo": 1,
+   "unknown": 1,
+   "cpan": 1
+  },
+  "packages_shared_by_3_or_more_repos": 299,
+  "most_shared_packages": [
+   {
+    "package": "pkg:github/actions/checkout",
+    "repos": 13
+   },
+   {
+    "package": "pkg:npm/debug",
+    "repos": 7
+   },
+   {
+    "package": "pkg:npm/function-bind",
+    "repos": 7
+   },
+   {
+    "package": "pkg:npm/hasown",
+    "repos": 7
+   },
+   {
+    "package": "pkg:npm/ms",
+    "repos": 7
+   },
+   {
+    "package": "pkg:npm/@babel/code-frame",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/generator",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/helper-globals",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/helper-module-imports",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/helper-string-parser",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/helper-validator-identifier",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/parser",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/template",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/traverse",
+    "repos": 6
+   },
+   {
+    "package": "pkg:npm/@babel/types",
+    "repos": 6
+   }
+  ]
+ },
+ "vulnerabilities_aggregated": {
+  "note": "known vulnerabilities matched by grype on ONE merged SBOM of the whole sample (components deduplicated by purl, no link to a repository); no per-repository figure is computed or published (target-list risk). A match is a (vulnerability, package version) pair; it includes development dependencies and lock-file pins and is not proof of exploitability.",
+  "status": "done",
+  "sboms_merged": 53,
+  "distinct_package_versions": 3878,
+  "matches_by_severity": {
+   "critical": 43,
+   "high": 370,
+   "medium": 298,
+   "low": 67,
+   "negligible": 0,
+   "unknown": 1
+  },
+  "matches_total": 779,
+  "matches_by_fix_state": {
+   "fixed": 771,
+   "not-fixed": 8
+  },
+  "grype_seconds_one_batch": 88.8
+ },
+ "stack": {
+  "main_programming_language": {
+   "Python": 11,
+   "TypeScript": 6,
+   "Java": 6,
+   "none": 5,
+   "JavaScript": 5,
+   "Shell": 3,
+   "Kotlin": 2,
+   "C": 2,
+   "Dockerfile": 2,
+   "Go": 2,
+   "Perl": 1,
+   "PHP": 1,
+   "Ruby HTML": 1,
+   "C#": 1,
+   "MSBuild": 1,
+   "Jinja": 1,
+   "Ruby": 1,
+   "XML Schema": 1,
+   "BASH": 1
+  },
+  "code_lines": {
+   "n": 53,
+   "min": 0,
+   "median": 3981,
+   "mean": 48454.45,
+   "p90": 152278,
+   "max": 668805,
+   "sum": 2568086
+  }
+ },
+ "practice": {
+  "readme": {
+   "n": 47,
+   "pct": 88.7
+  },
+  "licence_file": {
+   "n": 41,
+   "pct": 77.4
+  },
+  "contributing": {
+   "n": 10,
+   "pct": 18.9
+  },
+  "code_of_conduct": {
+   "n": 3,
+   "pct": 5.7
+  },
+  "changelog": {
+   "n": 20,
+   "pct": 37.7
+  },
+  "security_policy": {
+   "n": 4,
+   "pct": 7.5
+  },
+  "ci": {
+   "n": 24,
+   "pct": 45.3
+  },
+  "tests": {
+   "n": 30,
+   "pct": 56.6
+  },
+  "publiccode_yml": {
+   "n": 6,
+   "pct": 11.3
+  },
+  "codemeta_or_citation": {
+   "n": 1,
+   "pct": 1.9
+  },
+  "dockerfile_or_compose": {
+   "n": 18,
+   "pct": 34.0
+  },
+  "helm_chart": {
+   "n": 3,
+   "pct": 5.7
+  },
+  "ansible": {
+   "n": 0,
+   "pct": 0.0
+  },
+  "openapi_file": {
+   "n": 5,
+   "pct": 9.4
+  },
+  "dependabot_or_renovate": {
+   "n": 7,
+   "pct": 13.2
+  },
+  "release_tags": {
+   "n": 29,
+   "pct": 54.7
+  }
+ },
+ "commits": {
+  "repos_with_history": 53,
+  "history_filter_honoured": {
+   "True": 53
+  },
+  "repos_with_commits_last_12m": 41,
+  "commits_last_12m": {
+   "n": 53,
+   "min": 0,
+   "median": 8,
+   "mean": 62.77,
+   "p90": 104,
+   "max": 1046,
+   "sum": 3327
+  },
+  "commits_last_12m_by_domain_class": {
+   "company-or-other": 1909,
+   "free-mail": 673,
+   "public-body": 508,
+   "noreply": 189,
+   "academic-research": 28,
+   "invalid-or-local": 20
+  },
+  "distinct_domains_last_12m_by_class_summed_over_repos": {
+   "company-or-other": 55,
+   "free-mail": 22,
+   "public-body": 12,
+   "noreply": 11,
+   "academic-research": 5,
+   "invalid-or-local": 2
+  },
+  "repos_by_leading_class_last_12m": {
+   "company-or-other": 21,
+   "no-commits-12m": 15,
+   "public-body": 9,
+   "free-mail": 8
+  }
+ },
+ "cost": {
+  "seconds_per_repo_total": {
+   "n": 53,
+   "min": 6.0,
+   "median": 9.0,
+   "mean": 13.9,
+   "p90": 23.3,
+   "max": 31.8,
+   "sum": 736.9
+  },
+  "seconds_by_stage_mean": {
+   "clone_shallow": 1.16,
+   "licences_practice": 0.02,
+   "scc": 0.02,
+   "syft": 1.57,
+   "clone_history_treeless": 0.78
+  },
+  "disk_mb_shallow_clone": {
+   "n": 53,
+   "min": 0.14,
+   "median": 1.49,
+   "mean": 12.33,
+   "p90": 42.87,
+   "max": 89.9,
+   "sum": 653.5
+  },
+  "disk_mb_history_treeless": {
+   "n": 53,
+   "min": 0.1,
+   "median": 0.14,
+   "mean": 0.62,
+   "p90": 0.75,
+   "max": 13.41,
+   "sum": 32.9
+  },
+  "sbom_kb": {
+   "n": 53,
+   "min": 0.5,
+   "median": 6.5,
+   "mean": 129.7,
+   "p90": 259.0,
+   "max": 2248.3,
+   "sum": 6873.9
+  },
+  "forge_api_size_mb_github": {
+   "n": 28,
+   "min": 0.0,
+   "median": 1.7,
+   "mean": 68.52,
+   "p90": 210.0,
+   "max": 1080.3,
+   "sum": 1918.7
+  }
+ },
+ "extrapolation": {
+  "population_eligible": 12683,
+  "expected_analysable": 11203,
+  "basis": "sample means x eligible records x share analysed ok; repos > 100 MB excluded, so disk is a LOWER bound",
+  "disk_gb_shallow_clones_kept": 138.1,
+  "disk_gb_treeless_history_kept": 6.9,
+  "disk_gb_sboms_kept": 1.45,
+  "hours_serial_one_worker": 43.3,
+  "hours_two_workers_observed_rate": 22.7,
+  "observed_wall_s_per_repo_two_workers": 6.4
+ },
+ "failures": [
+  {
+   "sw_id": "sw-6161d339fe86",
+   "host": "github.com",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": 108.6,
+   "shallow_clone_mb": null
+  },
+  {
+   "sw_id": "sw-c91dce1506f9",
+   "host": "github.com",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": 1080.3,
+   "shallow_clone_mb": null
+  },
+  {
+   "sw_id": "sw-f83a2e186fe5",
+   "host": "code.europa.eu",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": null,
+   "shallow_clone_mb": 332.05
+  },
+  {
+   "sw_id": "sw-8e6c25c36b71",
+   "host": "github.com",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": 243.0,
+   "shallow_clone_mb": null
+  },
+  {
+   "sw_id": "sw-6ba2253df5e2",
+   "host": "github.com",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": 210.0,
+   "shallow_clone_mb": null
+  },
+  {
+   "sw_id": "sw-2bb31a8ac02c",
+   "host": "github.com",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": 139.5,
+   "shallow_clone_mb": null
+  },
+  {
+   "sw_id": "sw-5b208bf383c8",
+   "host": "gitlab-di.mindicity.it",
+   "result": "skipped-too-large",
+   "error": null,
+   "forge_api_size_mb": null,
+   "shallow_clone_mb": 382.04
+  }
+ ]
+}

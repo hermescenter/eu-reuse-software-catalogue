@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-27",
+ "seed": "eureuse-35-pilot-2026-12-27",
+ "method": "deep-analysis-pilot-v1",
+ "generated_by": "no LLM: deterministic code (driver drafted with claude-fable-5-2, 2026-12-27)",
+ "source": "mapping/software/software.jsonl",
+ "active_records": 20032,
+ "eligible_records": 12683,
+ "eligibility": "status active or maintained-by-community; https upstream_repo on github.com or a GitLab host; repo_health ok; not archived",
+ "eligible_by_host_top": [
+  [
+   "github.com",
+   6284
+  ],
+  [
+   "gitlab.opencode.de",
+   3171
+  ],
+  [
+   "code.europa.eu",
+   1987
+  ],
+  [
+   "gitlab.com",
+   626
+  ],
+  [
+   "koodivaramu.eesti.ee",
+   395
+  ],
+  [
+   "gitlab.adullact.net",
+   172
+  ],
+  [
+   "gitlab.fuss.bz.it",
+   24
+  ],
+  [
+   "gitlab.grnet.gr",
+   8
+  ],
+  [
+   "gitlab.girondenumerique.fr",
+   2
+  ],
+  [
+   "gitlab.huma-num.fr",
+   1
+  ],
+  [
+   "forge.apps.education.fr",
+   1
+  ],
+  [
+   "gitlab.consiglio.puglia.it",
+   1
+  ],
+  [
+   "gitlab.gnome.org",
+   1
+  ],
+  [
+   "gitlab.ow2.org",
+   1
+  ],
+  [
+   "gitlab-di.mindicity.it",
+   1
+  ]
+ ],
+ "eligible_hosts": 23,
+ "sample_size": 60,
+ "sample_by_country": {
+  "--": 3,
+  "AT": 1,
+  "BE": 2,
+  "BG": 2,
+  "CH": 1,
+  "CY": 1,
+  "DE": 4,
+  "DK": 2,
+  "EE": 4,
+  "ES": 1,
+  "EU": 3,
+  "FI": 2,
+  "FR": 6,
+  "GB": 2,
+  "GR": 6,
+  "HR": 2,
+  "IE": 2,
+  "IT": 6,
+  "LT": 1,
+  "NL": 3,
+  "PT": 2,
+  "SE": 3,
+  "SK": 1
+ },
+ "sample_by_host": {
+  "github.com": 28,
+  "koodivaramu.eesti.ee": 4,
+  "code.europa.eu": 4,
+  "gitlab.opencode.de": 4,
+  "gitlab.com": 4,
+  "gitlab.adullact.net": 4,
+  "gitlab.fuss.bz.it": 4,
+  "gitlab.grnet.gr": 4,
+  "gitlab.imio.be": 1,
+  "gitlab.torproject.org": 1,
+  "gitlab-di.mindicity.it": 1,
+  "gitlab.ow2.org": 1
+ },
+ "sample_by_primary_catalogue": {
+  "ee-koodivaramu": 4,
+  "code-europa-eu": 4,
+  "de-opencode": 4,
+  "fr-adullact-forge": 4,
+  "it-bz-fuss-gitlab": 4,
+  "gr-grnet-gitlab": 4,
+  "nl-oss-register": 3,
+  "url-review-orgs": 3,
+  "dpga": 3,
+  "gr-grnet": 2,
+  "uk-gchq": 2,
+  "pt-fccn": 2,
+  "bg-egov": 2,
+  "fi-dvv": 2,
+  "hr-codeforcroatia": 2,
+  "fr-sill": 2,
+  "se-helsingborg": 1,
+  "dk-os2": 1,
+  "sk-slovak-egov": 1,
+  "es-ctt-github": 1,
+  "ch-opencode-swiss": 1,
+  "cy-gov-cy": 1,
+  "it-italia-github": 1,
+  "be-vlaanderen": 1,
+  "se-digg": 1,
+  "dk-digst-github": 1,
+  "eu-oss-catalogue": 1,
+  "se-offentligkod": 1,
+  "it-developers-italia": 1
+ },
+ "caps": {
+  "github": 28,
+  "other_host": 4,
+  "catalogue": 7,
+  "country": 6
+ }
+}
