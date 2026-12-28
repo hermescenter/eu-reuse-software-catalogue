@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Veduti",
+  "doors_h": "X'tixtieq tagħmel?",
+  "doors": {
+   "find": [
+    "Sib softwer għar-riutilizzu",
+    "Qabel tixtri jew tiżviluppa: fittex fost {software} rekords ta' softwer miġbura minn {catalogues} katalogi f'{countries} pajjiżi tal-UE, bil-liċenzja, min jieħu ħsieb il-manutenzjoni u kull post fejn kull wieħed huwa elenkat.",
+    "Fittex is-softwer"
+   ],
+   "who": [
+    "Ara min jippubblika u jerġa' juża, u l-istat tal-katalogi",
+    "{bodies} entitajiet pubbliċi u organizzazzjonijiet li jippubblikaw jew jerġgħu jużaw is-softwer, u għal kull wieħed mill-{catalogues} katalogi, kemm huwa faċli li jinqara u kemm huwa aġġornat.",
+    "Ara min jippubblika u jerġa' juża"
+   ],
+   "contribute": [
+    "Ikkontribwixxi, jew għaqqad il-katalgu tiegħek mal-oħrajn",
+    "Irrapporta katalgu jew softwer nieqes, ikkoreġi żball, jew agħmel il-katalgu tiegħek jinqara mill-oħrajn bi ftit oqsma miftuħa.",
+    "Kif tikkontribwixxi"
+   ]
+  },
+  "links": {
+   "federation": "Għaqqad il-katalgu tiegħek mal-oħrajn",
+   "data": "Data u skemi",
+   "upstreaming": "Titjib li baqa' fil-forks",
+   "changes": "X'inbidel"
+  },
+  "views_h": "Kulma hemm fil-katalgu",
   "btn_explore": "Esplora s-softwer",
   "btn_legal": "Kif tixtri softwer f'pajjiżek",
   "btn_join": "Ingħaqad",

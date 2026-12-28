@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import BASE, CONFIG, DOMAIN, LEGAL_SITE, OUT, REPO, ROOT, SITE_NAME, e, html_to_text, last_modified  # noqa: E402
+from common import BASE, CONFIG, DOMAIN, LEGAL_SITE, OUT, REPO, ROOT, SITE_NAME, e, html_to_text, last_modified, merge  # noqa: E402
 from pages import catalogues_page, mapping_page, shell  # noqa: E402
 LANG_NAMES = {"bg": "Български", "cs": "Čeština", "da": "Dansk", "de": "Deutsch", "el": "Ελληνικά", "en": "English", "es": "Español", "et": "Eesti", "fi": "Suomi", "fr": "Français", "ga": "Gaeilge", "hr": "Hrvatski", "hu": "Magyar", "it": "Italiano", "lt": "Lietuvių", "lv": "Latviešu", "mt": "Malti", "nl": "Nederlands", "pl": "Polski", "pt": "Português", "ro": "Română", "sk": "Slovenčina", "sl": "Slovenščina", "sv": "Svenska"}
 from seo import graph, llms_txt, robots, sitemap  # noqa: E402
@@ -30,6 +30,7 @@ from docs_pages import docs_views  # noqa: E402
 from community import join_view, stats_view  # noqa: E402
 from activity_log import log_view  # noqa: E402
 from reuse import reuse_view  # noqa: E402
+from extra_pages import changes_view, upstreaming_view  # noqa: E402
 
 
 CARD_PATHS = [("software", "en/software/"), ("reuse", "en/reuse/"),            # Software
@@ -42,8 +43,37 @@ def home_url(lang: str) -> str:
     return f"{BASE}/" if lang == "en" else f"{BASE}/{lang}/"
 
 
-def home(t: dict, lang: str, langs: list[str], modified: str, nums: dict) -> str:
-    """Home page in one language: what the catalogue is, headline numbers, the views (English), the legal companion."""
+DOORS = [   # the three doors of the home (#33): key in i18n home.doors, main page, secondary links (card key or i18n key, path)
+    ("find", "en/software/", [("cards.reuse", "en/reuse/"), ("cards.legal", "en/legal/"), ("links.changes", "en/changes/")]),
+    ("who", "en/stakeholders/", [("cards.catalogues", "en/catalogues/"), ("cards.catalogue-health", "en/catalogue-health/"),
+                                 ("cards.eu-oss", "en/eu-oss/"), ("links.upstreaming", "en/upstreaming/")]),
+    ("contribute", "en/contribute/", [("links.federation", "en/federation/"), ("links.data", "en/data/"), ("btn_join", "en/join/")]),
+]
+
+
+def _label(h: dict, key: str) -> str:
+    """Label of a secondary link: 'cards.<k>' (title of the card), 'links.<k>' or a plain key of home."""
+    a, _, b = key.partition(".")
+    v = h.get(a, {}).get(b) if b else h.get(a)
+    return (v[0] if isinstance(v, list) else v) or key
+
+
+def doors(h: dict, up: str, nums: dict, fallback: bool) -> str:
+    """Three task-based entry points; the numbers in the sentences come from the built data (numbers/current.json), never typed in."""
+    out = []
+    for key, path, more in DOORS:
+        if not (OUT / path / "index.html").exists():
+            continue
+        title, text, go = h["doors"][key]
+        links = " · ".join(f'<a href="{up}{p}">{e(_label(h, k))}</a>' for k, p in more if (OUT / p / "index.html").exists())
+        out.append(f'<article class="card door"><h3><a href="{up}{path}">{e(title)}</a></h3><p>{e(text.format(**nums_raw(nums)))}</p>'
+                   f'<p><a class="btn pri" href="{up}{path}">{e(go)}</a></p>' + (f'<p class="small">{links}</p>' if links else "") + '</article>')
+    return (f'<section class="doors"{" lang=en" if fallback else ""} aria-labelledby="doors-h"><h2 id="doors-h">{e(h["doors_h"])}</h2>'
+            f'<div class="grid">{"".join(out)}</div></section>') if out else ""
+
+
+def home(t: dict, lang: str, langs: list[str], modified: str, nums: dict, fallback: bool = False) -> str:
+    """Home page in one language: what the catalogue is, three doors by task (#33), headline numbers, every view, the legal companion."""
     s, h = t["site"], t["home"]
     up = "" if lang == "en" else "../"
     cards = [(h["cards"][k][0], up + path, h["cards"][k][1]) for k, path in CARD_PATHS if (OUT / path / "index.html").exists()]
@@ -55,8 +85,10 @@ def home(t: dict, lang: str, langs: list[str], modified: str, nums: dict) -> str
     switch = '<p class="small langs">' + " · ".join(
         f'<a href="{up}{"" if l == "en" else l + "/"}" hreflang="{l}" lang="{l}">{LANG_NAMES[l]}</a>' for l in langs) + "</p>"
     body = (f'<section class="hero"><h1><img class="logotype" src="{up}assets/logotype.svg" alt="{e(s["title"])}" width="420" height="77"></h1>'
-            f'<p class="lead">{e(s["tagline"])}</p>{note}<p>{e(t["hero"]["lead"])}</p><div class="stats">{tiles}</div>'
-            f'<p><a class="btn pri" href="{up}en/software/">{e(h["btn_explore"])}</a> <a class="btn" href="{up}en/legal/">{e(h["btn_legal"])}</a> '
+            f'<p class="lead">{e(s["tagline"])}</p>{note}<p>{e(t["hero"]["lead"])}</p></section>'
+            + doors(h, up, nums, fallback)
+            + f'<section><div class="stats">{tiles}</div>'
+            f'<p><a class="btn" href="{up}en/legal/">{e(h["btn_legal"])}</a> '
             f'<a class="btn" href="{up}en/join/">{e(h["btn_join"])}</a>' + (f' <a class="btn tg" href="{e(tg)}" rel="noopener">✈ Telegram</a>' if tg else "") + '</p></section>'
             f'<section><h2>{e(h["views_h"])}</h2><div class="grid">{items}</div></section>'
             f'<section><h2>{e(h["two_h"])}</h2><p>{e(h["two_p"]).replace("Open Source First", f"<a href=\"{LEGAL_SITE}/\" rel=\"noopener\">Open Source First</a>", 1)}</p></section>'
@@ -170,6 +202,15 @@ def main() -> int:
     views = build_views(en, avail, modified)
     lv = legal_view(en, avail, modified)
     rv = reuse_view(en, avail, modified)
+    for extra in (upstreaming_view, changes_view):   # optional pages: skipped when their data is missing or unreadable
+        try:
+            v = extra(en, avail, modified)
+            if v:
+                views.append(v)
+        except Exception as ex:
+            import traceback
+            traceback.print_exc()
+            print(f"{extra.__name__} skipped: {ex}")
     views += (rv if isinstance(rv, list) else [rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)] + docs_views(en, avail, modified)
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views if v.get("llms")]
@@ -177,8 +218,9 @@ def main() -> int:
     langs = ["en"] + sorted(p.stem for p in (ROOT / "i18n").glob("*.json") if p.stem != "en" and p.stem in LANG_NAMES)
     nums = numbers()
     for lang in langs:
-        t = en if lang == "en" else json.loads((ROOT / "i18n" / f"{lang}.json").read_text("utf-8"))
-        html = home(t, lang, langs, modified, nums)
+        raw = en if lang == "en" else json.loads((ROOT / "i18n" / f"{lang}.json").read_text("utf-8"))
+        t = merge(en, raw)   # a string not translated yet falls back to English (marked lang=en)
+        html = home(t, lang, langs, modified, nums, fallback="doors" not in raw.get("home", {}))
         d = OUT if lang == "en" else OUT / lang
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(html, "utf-8")

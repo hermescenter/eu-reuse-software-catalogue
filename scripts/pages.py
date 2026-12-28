@@ -13,7 +13,7 @@ from seo import graph, head_meta
 
 # Navigation (#33): 5 sections in the top bar; inside a section, tabs for its pages. Every page keeps its URL.
 SECTIONS = [
-    ("Software", [("Explore", "en/software/"), ("Reuse evidence", "en/reuse/")]),
+    ("Software", [("Explore", "en/software/"), ("Reuse evidence", "en/reuse/"), ("Improvements in forks", "en/upstreaming/"), ("What changed", "en/changes/")]),
     ("Who", [("Stakeholders", "en/stakeholders/"), ("Who publishes", "en/mapping/")]),
     ("Sources", [("Catalogues", "en/catalogues/"), ("Catalogue health", "en/catalogue-health/"), ("EU OSS Catalogue", "en/eu-oss/"), ("Federation profile", "en/federation/"), ("Data and schemas", "en/data/")]),
     ("Rules", [("Before procurement", "en/legal/")]),
@@ -27,12 +27,15 @@ def nav_html(url: str, up: str) -> tuple[str, str]:
     """Top bar links and, when the page belongs to a section with several pages, the section tabs."""
     path = url.replace(BASE + "/", "", 1)
     cur = next((s for s in SECTIONS for _, h in s[1] if path.startswith(h)), None)
+    from common import OUT, ROOT   # optional pages (upstreaming, changes) appear in the tabs only when their data exists
+    opt = {"en/upstreaming/": ROOT / "mapping" / "upstreaming" / "summary.json", "en/changes/": ROOT / "mapping" / "software" / "changefeed" / "latest.json"}
+    live = lambda h: h not in opt or opt[h].exists()
     top = "".join(f'<a href="{up}{p[0][1]}"' + (' aria-current="true"' if cur and cur[0] == n else "") + f'>{e(n)}</a>' for n, p in SECTIONS)
     top += f'<a class="join" href="{up}en/join/">Join</a>'
     tabs = ""
     if cur and len(cur[1]) > 1:
         tabs = ('<nav class="tabs wrap" aria-label="' + e(cur[0]) + '">' + "".join(
-            f'<a href="{up}{h}"' + (' aria-current="page"' if path.startswith(h) else "") + f'>{e(n)}</a>' for n, h in cur[1]) + "</nav>")
+            f'<a href="{up}{h}"' + (' aria-current="page"' if path.startswith(h) else "") + f'>{e(n)}</a>' for n, h in cur[1] if live(h)) + "</nav>")
     return top, tabs
 
 

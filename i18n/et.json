@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Vaated",
+  "doors_h": "Mida soovite teha?",
+  "doors": {
+   "find": [
+    "Leidke taaskasutatav tarkvara",
+    "Enne ostmist või arendamist: otsige {software} tarkvarakirje seast, mis on kogutud {catalogues} kataloogist {countries} ELi riigis, koos litsentsi, haldaja ja kõigi kohtadega, kus tarkvara on loetletud.",
+    "Otsi tarkvara"
+   ],
+   "who": [
+    "Vaadake, kes avaldab ja taaskasutab ning milline on kataloogide seisukord",
+    "{bodies} avaliku sektori asutust ja organisatsiooni, kes tarkvara avaldavad või taaskasutavad, ning iga kataloogi kohta (kokku {catalogues}), kui lihtne on seda lugeda ja kui ajakohane see on.",
+    "Vaata, kes avaldab ja taaskasutab"
+   ],
+   "contribute": [
+    "Andke oma panus või liidestage oma kataloog",
+    "Teatage puuduvast kataloogist või tarkvarast, parandage viga või muutke oma kataloog mõne avatud andmevälja abil teistele loetavaks.",
+    "Kuidas panustada"
+   ]
+  },
+  "links": {
+   "federation": "Liidestage oma kataloog",
+   "data": "Andmed ja skeemid",
+   "upstreaming": "Hargnemistesse jäänud täiustused",
+   "changes": "Mis on muutunud"
+  },
+  "views_h": "Kõik kataloogis leiduv",
   "btn_explore": "Sirvi tarkvara",
   "btn_legal": "Kuidas osta tarkvara teie riigis",
   "btn_join": "Liitu",

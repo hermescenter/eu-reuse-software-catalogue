@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Radhairc",
+  "doors_h": "Cad ba mhaith leat a dhéanamh?",
+  "doors": {
+   "find": [
+    "Aimsigh bogearraí le hathúsáid",
+    "Sula gceannaíonn tú nó sula bhforbraíonn tú: cuardaigh {software} taifead bogearraí a bailíodh ó {catalogues} catalóg in {countries} tír den Aontas, mar aon leis an gceadúnas, an cothabhálaí agus gach áit a bhfuil gach ceann acu liostaithe.",
+    "Cuardaigh na bogearraí"
+   ],
+   "who": [
+    "Féach cé a fhoilsíonn agus a athúsáideann, agus staid na gcatalóg",
+    "{bodies} comhlacht poiblí agus eagraíocht a fhoilsíonn nó a athúsáideann bogearraí, agus, i gcás gach ceann den {catalogues} catalóg, cé chomh héasca is atá sé é a léamh agus cé chomh cothrom le dáta is atá sé.",
+    "Féach cé a fhoilsíonn agus a athúsáideann"
+   ],
+   "contribute": [
+    "Cuir leis an obair, nó nasc do chatalóg",
+    "Tabhair fios faoi chatalóg nó bogearraí atá ar iarraidh, ceartaigh earráid, nó déan do chatalóg féin inléite do na cinn eile le roinnt bheag réimsí oscailte.",
+    "Conas cur leis an obair"
+   ]
+  },
+  "links": {
+   "federation": "Nasc do chatalóg",
+   "data": "Sonraí agus scéimrí",
+   "upstreaming": "Feabhsuithe a d'fhan i bhforcanna",
+   "changes": "Cad a d'athraigh"
+  },
+  "views_h": "Gach rud sa chatalóg",
   "btn_explore": "Déan bogearraí a iniúchadh",
   "btn_legal": "Conas bogearraí a cheannach i do thír",
   "btn_join": "Glac páirt",

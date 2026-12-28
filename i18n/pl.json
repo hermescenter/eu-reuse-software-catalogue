@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Widoki",
+  "doors_h": "Co chcesz zrobić?",
+  "doors": {
+   "find": [
+    "Znajdź oprogramowanie do ponownego wykorzystania",
+    "Zanim kupisz lub stworzysz własne: przeszukaj {software} rekordów oprogramowania zebranych z {catalogues} katalogów w {countries} krajach UE, z licencją, opiekunem i wszystkimi miejscami, w których dane oprogramowanie jest wpisane.",
+    "Szukaj oprogramowania"
+   ],
+   "who": [
+    "Zobacz, kto publikuje i ponownie wykorzystuje oprogramowanie oraz jaka jest kondycja katalogów",
+    "{bodies} podmiotów publicznych i organizacji, które publikują lub ponownie wykorzystują oprogramowanie, a dla każdego z {catalogues} katalogów informacja, jak łatwo go odczytać i na ile jest aktualny.",
+    "Zobacz, kto publikuje i ponownie wykorzystuje"
+   ],
+   "contribute": [
+    "Współtwórz lub dołącz swój katalog",
+    "Zgłoś brakujący katalog lub oprogramowanie, popraw błąd albo spraw, by inne katalogi mogły odczytywać Twój dzięki kilku otwartym polom.",
+    "Jak współtworzyć"
+   ]
+  },
+  "links": {
+   "federation": "Dołącz swój katalog",
+   "data": "Dane i schematy",
+   "upstreaming": "Ulepszenia pozostające w forkach",
+   "changes": "Co się zmieniło"
+  },
+  "views_h": "Wszystko w katalogu",
   "btn_explore": "Przeglądaj oprogramowanie",
   "btn_legal": "Jak kupować oprogramowanie w Twoim kraju",
   "btn_join": "Dołącz",

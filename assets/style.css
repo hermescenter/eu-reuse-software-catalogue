@@ -106,3 +106,5 @@ a.cn{font-weight:600}.an{font-size:11px;opacity:.7}
 code{font-size:13px;overflow-wrap:anywhere}
 
 .cols{columns:2 320px;column-gap:28px;padding-left:18px}.cols li{break-inside:avoid;margin-bottom:4px}
+.doors{border-top:0;padding-top:8px}.door{border-top:4px solid var(--acc);display:flex;flex-direction:column}.door h3{font-size:21px;line-height:1.25}.door h3 a{text-decoration:none}.door p{margin:6px 0}.door .btn{margin-top:6px}.door .small{margin-top:auto;padding-top:8px}
+.who{font-size:13px;color:var(--mut)}.who b{color:var(--fg)}

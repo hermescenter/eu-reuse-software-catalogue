@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Näkymät",
+  "doors_h": "Mitä haluat tehdä?",
+  "doors": {
+   "find": [
+    "Etsi uudelleenkäytettäviä ohjelmistoja",
+    "Ennen kuin ostat tai kehität: hae {software} ohjelmistotietueesta, jotka on koottu {catalogues} luettelosta {countries} EU-maassa. Mukana ovat lisenssi, ylläpitäjä ja kaikki paikat, joissa ohjelmisto on luetteloitu.",
+    "Hae ohjelmistoja"
+   ],
+   "who": [
+    "Katso, ketkä julkaisevat ja käyttävät uudelleen ja missä kunnossa luettelot ovat",
+    "{bodies} julkista tahoa ja organisaatiota, jotka julkaisevat tai käyttävät uudelleen ohjelmistoja, sekä tieto siitä, kuinka helposti kukin {catalogues} luettelosta on luettavissa ja kuinka ajantasainen se on.",
+    "Katso, ketkä julkaisevat ja käyttävät uudelleen"
+   ],
+   "contribute": [
+    "Osallistu tai liitä oma luettelosi",
+    "Ilmoita puuttuvasta luettelosta tai ohjelmistosta, korjaa virhe tai tee omasta luettelostasi muiden luettavissa oleva muutaman avoimen kentän avulla.",
+    "Näin osallistut"
+   ]
+  },
+  "links": {
+   "federation": "Liitä oma luettelosi",
+   "data": "Data ja skeemat",
+   "upstreaming": "Haarautumiin jääneet parannukset",
+   "changes": "Mikä on muuttunut"
+  },
+  "views_h": "Kaikki luettelon sisältö",
   "btn_explore": "Selaa ohjelmistoja",
   "btn_legal": "Näin hankit ohjelmistoja omassa maassasi",
   "btn_join": "Osallistu",

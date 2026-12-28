@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Skati",
+  "doors_h": "Ko vēlaties darīt?",
+  "doors": {
+   "find": [
+    "Atrodiet atkalizmantojamu programmatūru",
+    "Pirms pērkat vai izstrādājat: meklējiet {software} programmatūras ierakstos, kas apkopoti no {catalogues} katalogiem {countries} ES valstīs, ar licenci, uzturētāju un visām vietām, kur attiecīgā programmatūra ir norādīta.",
+    "Meklēt programmatūru"
+   ],
+   "who": [
+    "Uzziniet, kas publicē un atkalizmanto, un kāds ir katalogu stāvoklis",
+    "{bodies} publiskās iestādes un organizācijas, kas publicē vai atkalizmanto programmatūru, un par katru no {catalogues} katalogiem – cik viegli to nolasīt un cik tas ir aktuāls.",
+    "Skatīt, kas publicē un atkalizmanto"
+   ],
+   "contribute": [
+    "Sniedziet ieguldījumu vai pievienojiet savu katalogu",
+    "Ziņojiet par trūkstošu katalogu vai programmatūru, izlabojiet kļūdu vai ar dažiem atvērtiem laukiem padariet savu katalogu nolasāmu pārējiem.",
+    "Kā sniegt ieguldījumu"
+   ]
+  },
+  "links": {
+   "federation": "Pievienojiet savu katalogu",
+   "data": "Dati un shēmas",
+   "upstreaming": "Atzarojumos palikušie uzlabojumi",
+   "changes": "Kas ir mainījies"
+  },
+  "views_h": "Viss katalogā",
   "btn_explore": "Izpētīt programmatūru",
   "btn_legal": "Kā iegādāties programmatūru jūsu valstī",
   "btn_join": "Pievienoties",

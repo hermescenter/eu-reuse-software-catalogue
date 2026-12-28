@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Přehledy",
+  "doors_h": "Co chcete udělat?",
+  "doors": {
+   "find": [
+    "Najít software k opakovanému použití",
+    "Než něco pořídíte nebo vyvinete: prohledejte {software} záznamů o software shromážděných z {catalogues} katalogů v {countries} zemích EU, s licencí, správcem a všemi místy, kde je daný software uveden.",
+    "Vyhledat software"
+   ],
+   "who": [
+    "Zjistit, kdo software zveřejňuje a opakovaně používá a v jakém stavu jsou katalogy",
+    "{bodies} orgánů veřejné správy a organizací, které zveřejňují nebo opakovaně používají software, a u každého z {catalogues} katalogů údaj o tom, jak snadno se čte a jak je aktuální.",
+    "Zobrazit, kdo zveřejňuje a opakovaně používá"
+   ],
+   "contribute": [
+    "Přispět nebo propojit svůj katalog",
+    "Nahlaste chybějící katalog nebo software, opravte chybu nebo pomocí několika otevřených polí umožněte ostatním číst váš katalog.",
+    "Jak přispět"
+   ]
+  },
+  "links": {
+   "federation": "Propojte svůj katalog",
+   "data": "Data a schémata",
+   "upstreaming": "Vylepšení, která zůstala ve forcích",
+   "changes": "Co se změnilo"
+  },
+  "views_h": "Vše v katalogu",
   "btn_explore": "Prohlížet software",
   "btn_legal": "Jak pořizovat software ve vaší zemi",
   "btn_join": "Zapojit se",

@@ -166,6 +166,10 @@
   var C = CFG[view];
 
   /* ---------------------------------------------------------------- detail renderers */
+  var ORIGIN = { assertion: 'The project itself (the record was read from its own repository)', 'catalogue-record': 'The catalogue (it wrote this entry about the project)',
+    observation: 'Someone else: the record was read from a copy of the project, not from the original', unresolved: 'Not established (the address the record declares is missing or is not a repository)', unknown: 'Not known yet' };
+  var BASIS = { publisher: 'Published by a public body', forge: 'Hosted on a public-sector forge', curated: 'Chosen by the catalogue for its readers', request: 'The project asked to be listed',
+    dependency: 'A dependency of listed software', unknown: 'Not stated by the source' };
   var LFIELDS = ['catalogue_entry_url', 'name_as_listed', 'repo_url', 'homepage', 'version_as_listed', 'licence_as_listed', 'publisher_as_listed',
     'maintainer_as_listed', 'maintenance_type', 'categories_as_listed', 'taxonomy_categories', 'status_as_listed', 'last_update_as_listed',
     'release_date', 'software_type', 'platforms', 'languages', 'metadata_format', 'metadata_file_url', 'similar_external', 'used_by', 'retrieved', 'description_as_listed'];
@@ -177,12 +181,32 @@
       var cols = LFIELDS.filter(function (f) { return L.some(function (l) { return l[f] != null && l[f] !== ''; }); });
       h += '<h4>Listings side by side (' + L.length + ')</h4><p class="small">As each catalogue publishes it. Highlighted rows differ between listings.</p>';
       h += '<div class="tw"><table class="side"><thead><tr><th scope=col>Field</th>' + L.map(function (l) { return '<th scope=col>' + esc(l.catalogue_name || l.catalogue_id) + '</th>'; }).join('') + '</tr></thead><tbody>';
+      if (L.some(function (l) { return l.origin || l.admission_basis; })) {
+        h += '<tr><th scope=row>who wrote this record</th>' + L.map(function (l) {
+          return '<td>' + esc(ORIGIN[l.origin] || l.origin || ORIGIN.unknown) + (l.origin === 'observation' && l.declared_url ? '<br>original: ' + link(l.declared_url) : '') +
+            (l.origin_method ? '<br><span class="who">how we know: ' + esc(l.origin_method) + '</span>' : '') + '</td>';
+        }).join('') + '</tr>';
+        h += '<tr><th scope=row>why it is listed here</th>' + L.map(function (l) { return '<td>' + esc(BASIS[l.admission_basis] || l.admission_basis || BASIS.unknown) + '</td>'; }).join('') + '</tr>';
+      }
       cols.forEach(function (f) {
         var vals = L.map(function (l) { return fmt(l[f]); }), dist = vals.filter(function (v, i) { return v && vals.indexOf(v) === i; });
         var df = dist.length > 1 && !/^(catalogue_entry_url|retrieved|metadata_file_url)$/.test(f);
         h += '<tr><th scope=row>' + esc(f.replace(/_as_listed|_/g, ' ')) + '</th>' + L.map(function (l) { return '<td' + (df ? ' class="df"' : '') + '>' + cell(l[f]) + '</td>'; }).join('') + '</tr>';
       });
       h += '</tbody></table></div>';
+    }
+    if (arr(d.copies).length) {
+      h += '<h4>Copies of this project kept elsewhere (' + (d.copies_total || d.copies.length) + ')</h4><p class="small">Mirrors and copies on other forges that point back to this project. They are kept as evidence of reuse and are not counted as separate software.</p>' +
+        '<div class="tw"><table><thead><tr><th scope=col>Copy kept at</th><th scope=col>Listed in</th><th scope=col>Original it declares</th><th scope=col>How we know</th></tr></thead><tbody>' +
+        d.copies.map(function (c) {
+          return '<tr><td>' + link(c.copy) + '</td><td>' + esc(c.catalogue || '') + (c.record ? '<br><a href="#sw=' + esc(encodeURIComponent(c.record)) + '">' + esc(c.record_name || 'separate record') + '</a>' : '') +
+            '</td><td>' + link(c.original) + '</td><td>' + esc(c.method || '') + '</td></tr>';
+        }).join('') + '</tbody></table></div>' +
+        (d.copies_total > d.copies.length ? '<p class="small">Showing ' + d.copies.length + ' of ' + d.copies_total + '; all of them in the data files.</p>' : '');
+    }
+    if (arr(d.copy_of).length) {
+      h += '<h4>This record is a copy of another project</h4><p class="small">The repository read for this record declares a different repository as its original.</p>' +
+        '<ul>' + d.copy_of.map(function (c) { return '<li>' + link(c.copy) + ' declares ' + link(c.original) + (c.record ? ' (<a href="#sw=' + esc(encodeURIComponent(c.record)) + '">' + esc(c.record_name || 'record of the original') + '</a>)' : ' (the original is not in the index)') + (c.method ? ' <span class="who">' + esc(c.method) + '</span>' : '') + '</li>'; }).join('') + '</ul>';
     }
     h += '<h4>Relations (mirror, fork, variant, distribution, deployment…)</h4>' + objTable(d.relations);
     h += '<h4>Typed differences</h4>' + objTable(d.diffs);
@@ -211,7 +235,8 @@
       ['OSS stance', r.oss_stance && r.oss_stance.summary], ['Outreach relevance', r.outreach && fmt(r.outreach)], ['Catalogues', r.catalogues],
       ['Parent', r.parent_id ? idl(r.parent_id) : null, 1], ['In-house operator', r.inhouse_operator],
       ['Related', arr(r.related_ids).map(idl).join(' '), 1], ['Population / rank', r.population_or_rank && fmt(r.population_or_rank)], ['Source files', r.sources]]);
-    h += '<h4>Forges</h4>' + objTable(r.forges, ['url', 'repos']);
+    var fcols = ['url', 'repos'].concat(['method', 'evidence', 'quote', 'date', 'status', 'model'].filter(function (c) { return arr(r.forges).some(function (f) { return f && f[c] != null && f[c] !== ''; }); }));
+    h += '<h4>Forges</h4>' + (fcols.length > 2 ? '<p class="small">Where the body publishes code, with how each forge was found and the evidence.</p>' : '') + objTable(r.forges, fcols);
     h += '<h4>Software offers</h4>' + objTable((r.offers || []).map(function (o) { return { category: DATA.categories[o.category] || o.category, role: o.role, product: o.product, confidence: o.confidence, date: o.date, evidence: o.evidence_url, note: o.note }; }));
     if (r.initiatives) h += '<h4>Initiatives</h4>' + (arr(r.initiatives).every(function (x) { return typeof x === 'string'; }) ? '<p>' + esc(arr(r.initiatives).join(' · ')) + '</p>' : objTable(r.initiatives));
     h += '<h4>Evidence</h4>' + objTable(r.evidence, ['url', 'type', 'confidence', 'date', 'note', 'source', 'ownership']);

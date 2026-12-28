@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Viste",
+  "doors_h": "Che cosa vuoi fare?",
+  "doors": {
+   "find": [
+    "Trova software da riusare",
+    "Prima di acquistare o sviluppare: cerca tra {software} schede software raccolte da {catalogues} cataloghi in {countries} Paesi dell'UE, con licenza, responsabile della manutenzione e tutti i luoghi in cui ciascun software è censito.",
+    "Cerca il software"
+   ],
+   "who": [
+    "Scopri chi pubblica e chi riusa, e lo stato dei cataloghi",
+    "{bodies} enti pubblici e organizzazioni che pubblicano o riusano software e, per ciascuno dei {catalogues} cataloghi, quanto è facile da leggere e quanto è aggiornato.",
+    "Scopri chi pubblica e chi riusa"
+   ],
+   "contribute": [
+    "Contribuisci o federa il tuo catalogo",
+    "Segnala un catalogo o un software mancante, correggi un errore o rendi il tuo catalogo leggibile dagli altri con pochi campi aperti.",
+    "Come contribuire"
+   ]
+  },
+  "links": {
+   "federation": "Federa il tuo catalogo",
+   "data": "Dati e schemi",
+   "upstreaming": "Miglioramenti rimasti nei fork",
+   "changes": "Che cosa è cambiato"
+  },
+  "views_h": "Tutto il contenuto del catalogo",
   "btn_explore": "Esplora il software",
   "btn_legal": "Come acquisire software nel tuo Paese",
   "btn_join": "Partecipa",

@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Nézetek",
+  "doors_h": "Mit szeretne tenni?",
+  "doors": {
+   "find": [
+    "Újrafelhasználható szoftver keresése",
+    "Vásárlás vagy fejlesztés előtt: keressen {software} szoftverrekord között, amelyeket {catalogues} katalógusból, {countries} uniós országban gyűjtöttünk össze, a licenccel, a karbantartóval és minden olyan hellyel együtt, ahol az adott szoftver szerepel.",
+    "Keresés a szoftverek között"
+   ],
+   "who": [
+    "Ki tesz közzé és ki használ fel újra szoftvert, és milyen állapotban vannak a katalógusok",
+    "{bodies} közintézmény és szervezet, amely szoftvert tesz közzé vagy használ fel újra, valamint mind a {catalogues} katalógusról az, hogy mennyire könnyen olvasható és mennyire naprakész.",
+    "Közzétevők és újrafelhasználók megtekintése"
+   ],
+   "contribute": [
+    "Járuljon hozzá, vagy kapcsolja be katalógusát",
+    "Jelezze, ha egy katalógus vagy szoftver hiányzik, javítson ki egy hibát, vagy tegye saját katalógusát néhány nyílt mezővel olvashatóvá a többi számára.",
+    "Hogyan járulhat hozzá"
+   ]
+  },
+  "links": {
+   "federation": "Kapcsolja be katalógusát",
+   "data": "Adatok és sémák",
+   "upstreaming": "Forkokban maradt fejlesztések",
+   "changes": "Mi változott"
+  },
+  "views_h": "Minden, ami a katalógusban van",
   "btn_explore": "Szoftverek böngészése",
   "btn_legal": "Hogyan vásároljunk szoftvert az Ön országában",
   "btn_join": "Csatlakozás",

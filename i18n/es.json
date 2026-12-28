@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Vistas",
+  "doors_h": "¿Qué desea hacer?",
+  "doors": {
+   "find": [
+    "Encontrar software para reutilizar",
+    "Antes de comprar o desarrollar: busque entre {software} registros de software reunidos de {catalogues} catálogos en {countries} países de la UE, con la licencia, el responsable del mantenimiento y todos los lugares donde figura cada uno.",
+    "Buscar software"
+   ],
+   "who": [
+    "Ver quién publica y reutiliza, y el estado de los catálogos",
+    "{bodies} organismos públicos y organizaciones que publican o reutilizan software y, para cada uno de los {catalogues} catálogos, lo fácil que es leerlo y lo actualizado que está.",
+    "Ver quién publica y reutiliza"
+   ],
+   "contribute": [
+    "Contribuir o federar su catálogo",
+    "Comunique un catálogo o software que falte, corrija un error o haga que los demás puedan leer su propio catálogo con unos pocos campos abiertos.",
+    "Cómo contribuir"
+   ]
+  },
+  "links": {
+   "federation": "Federe su catálogo",
+   "data": "Datos y esquemas",
+   "upstreaming": "Mejoras que se han quedado en bifurcaciones",
+   "changes": "Qué ha cambiado"
+  },
+  "views_h": "Todo el contenido del catálogo",
   "btn_explore": "Explorar el software",
   "btn_legal": "Cómo adquirir software en su país",
   "btn_join": "Participar",

@@ -21,6 +21,7 @@ import datetime as dt
 import json
 import re
 import subprocess
+import sys
 import zlib
 from pathlib import Path
 
@@ -562,6 +563,42 @@ def build_software(tx: dict, cidx: dict, stake_names: dict) -> dict:
             "relations": R, "diffs": D, "health": H}
 
 
+ORIGIN_LABEL = {"assertion": "the project itself", "catalogue-record": "the catalogue", "observation": "a copy kept elsewhere",
+                "unresolved": "not established", "unknown": "not known yet"}
+BASIS_LABEL = {"publisher": "published by a public body", "forge": "hosted on a public-sector forge", "curated": "chosen by the catalogue",
+               "request": "the project asked to be listed", "dependency": "a dependency of listed software", "unknown": "not stated by the source"}
+
+
+def load_origin() -> tuple[dict, dict, dict]:
+    """Origin of each listing and the copy-of relations (#37), streamed line by line from mapping/software/.
+    Returns (listing_id -> (origin, method, admission basis, declared url),
+             software id -> copies of it kept elsewhere, software id -> what it is a copy of when that is another record)."""
+    origin: dict[str, tuple] = {}
+    copies: dict[str, list] = collections.defaultdict(list)
+    copy_of: dict[str, list] = collections.defaultdict(list)
+
+    def lines(p):
+        if p.exists():
+            with p.open(encoding="utf-8") as f:
+                for line in f:
+                    if line.strip():
+                        try:
+                            yield json.loads(line)
+                        except ValueError:   # file being rewritten by the origin stage
+                            continue
+    for x in lines(SWD / "origin.jsonl"):
+        if x.get("listing_id"):
+            origin[x["listing_id"]] = (sys.intern(str(x.get("origin") or "unknown")), sys.intern(str(x.get("origin_method") or "")),
+                                       sys.intern(str(x.get("admission_basis") or "unknown")), x.get("declared_url"))
+    for c in lines(SWD / "copy-of.jsonl"):
+        a, b = c.get("from"), c.get("to")
+        if b:
+            copies[b].append(c)
+        if a and b and a != b:
+            copy_of[a].append(c)
+    return origin, copies, copy_of
+
+
 def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict, tx: dict) -> dict:
     recs, L = m["recs"], m["listings"]
     doms, cats = tx["doms"], tx["cats"]
@@ -582,6 +619,18 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
     dump("api/software.json", index)
     shards: dict[int, dict] = collections.defaultdict(dict)
     drop = {"raw_hash", "extra"}
+    origin, copies, copy_of = load_origin()
+    pid_of = {r["gid"]: r["id"] for r in recs}
+    name_of = {r["gid"]: r["name"] for r in recs}
+
+    def copy_row(c, other):
+        """One copy-of relation as shown on a software page; ``other`` is the software id at the other end (None: same record)."""
+        row = {"copy": c.get("fetched_from"), "original": c.get("declared_url"), "listing_id": c.get("listing_id"),
+               "catalogue": cat_info(str(c.get("listing_id") or "").split(":")[0], cidx)[0], "method": re.sub(r"^origin: ", "", str(c.get("method") or "")),
+               "evidence_url": c.get("evidence_url"), "confidence": c.get("confidence")}
+        if other and other in pid_of:
+            row["record"], row["record_name"] = pid_of[other], name_of[other]
+        return {k: v for k, v in row.items() if v not in (None, "")}
     for r in recs:
         lst = []
         for k in r["lids"]:
@@ -589,10 +638,22 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
             if isinstance(x.get("used_by"), list):
                 x["used_by"] = x["used_by"][:20]
             x["catalogue_name"] = cat_info(x["catalogue_id"], cidx)[0]
+            o = origin.get(k)
+            if o:   # who wrote the record and why it is listed (#37); never overwrites a field of the listing
+                for a, b in zip(("origin", "origin_method", "admission_basis", "declared_url"), o):
+                    if b and a not in x:
+                        x[a] = b
             lst.append(x)
-        shards[zlib.crc32(r["id"].encode()) % SHARDS][r["id"]] = mask({
-            "id": r["id"], "name": r["name"], "repo": r["repo"], "homepage": r["homepage"], "listings": lst,
-            "relations": r["rels"], "diffs": r["diffs"], "health": r["health"]})
+        rec = {"id": r["id"], "name": r["name"], "repo": r["repo"], "homepage": r["homepage"], "listings": lst,
+               "relations": r["rels"], "diffs": r["diffs"], "health": r["health"]}
+        kept = [copy_row(c, c.get("from") if c.get("from") != r["gid"] else None) for c in copies.get(r["gid"], [])]
+        of = [copy_row(c, c.get("to")) for c in copy_of.get(r["gid"], [])]
+        if kept:
+            rec["copies"] = kept[:40]
+            rec["copies_total"] = len(kept)
+        if of:
+            rec["copy_of"] = of[:20]
+        shards[zlib.crc32(r["id"].encode()) % SHARDS][r["id"]] = mask(rec)
     for i in range(SHARDS):
         dump(f"api/software/d{i}.json", shards.get(i, {}))
 
@@ -610,6 +671,9 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
     rel_t = collections.Counter(r.get("type", "?") for r in m["relations"])
     diff_t = collections.Counter(f'{d.get("type", "?")}' for d in m["diffs"])
     multi_n = sum(v for k, v in multi.items() if k >= 2)
+    by_origin = collections.Counter(origin[k][0] for k in L if k in origin)
+    by_basis = collections.Counter(origin[k][2] for k in L if k in origin)
+    copies_n = [g for g in copies if g in pid_of]
 
     def fh(key):
         return lambda r: f"#{key}={r[2] if len(r) > 2 else r[0]}"
@@ -641,7 +705,14 @@ def software_view(m: dict, en: dict, avail: list[str], modified: str, cidx: dict
         + f'<div class="card"><h3>Status</h3>{bars(by_st.most_common(), "Software per status", total=n, href=fh("status"))}'
         + (f'<h3>Relations</h3>{bars(rel_t.most_common(), "Relations by type")}' if rel_t else '<p class="small">Typed relations (mirror, fork, variant, distribution, deployment): none recorded yet.</p>')
         + (f'<h3>Differences between listings</h3>{bars(diff_t.most_common(), "Listing differences by type")}' if diff_t else "")
-        + "</div></div>"
+        + "</div>"
+        + (f'<div class="card" id="origin"><h3>Who wrote each record</h3><p class="small">For every listing: the project itself (read from its own repository), '
+           f'the catalogue (an entry written about the project), or a copy of the project kept elsewhere. {len(copies_n):,} software records have at least one known copy. '
+           f'<a href="{REPO}/blob/main/docs/FEDERATION-PROFILE.md" rel="noopener">Why it matters</a>.</p>'
+           + bars([(ORIGIN_LABEL.get(k, k), v) for k, v in by_origin.most_common()], "Listings by who wrote the record", total=sum(by_origin.values()))
+           + '<h3>Why it is listed</h3>' + bars([(BASIS_LABEL.get(k, k), v) for k, v in by_basis.most_common()], "Listings by reason for listing", total=sum(by_basis.values()))
+           + "</div>" if by_origin else "")
+        + "</div>"
         + f"<h3>Overlap between catalogues</h3><p class=small>Top {len(top_k)} catalogues by software count. Columns use catalogue ids; hover for names.</p>{ov}")
 
     url = f"{BASE}/en/software/"
@@ -684,6 +755,31 @@ ASSOC_CAT = {"a-public-it-providers": "Associations of public IT providers", "b-
 KIND_LABEL = {"public-body": "Public body", "in-house": "In-house IT company", "cost-sharing": "Cost-sharing body (shared IT)",
               "aggregation": "Aggregation / central purchasing", "association": "Association / network"}
 CS_TYPE = {"cost_sharing_body": "Cost-sharing body", "in_house_it_company": "Single-owner in-house IT company", "public_it_agency": "Public IT agency"}
+
+
+def forge_evidence(x: dict) -> list[dict]:
+    """Forges of a cost-sharing body with how each was found (``forges_evidence``, when the record has it).
+    Accepts a list of objects with a url, or an object keyed by forge url; keeps method, evidence url, quote, date, model."""
+    ev = x.get("forges_evidence")
+    if not ev:
+        return []
+    items = [{"url": k, **(v if isinstance(v, dict) else {"method": v})} for k, v in ev.items()] if isinstance(ev, dict) else \
+        [i for i in ev if isinstance(i, dict)]
+    out, seen = [], set()
+    for i in items:
+        url = i.get("url") or i.get("forge") or i.get("forge_url")
+        if not isinstance(url, str) or not url.startswith("http") or url in seen:
+            continue
+        seen.add(url)
+        src = i.get("evidence_url") or i.get("source_url") or i.get("found_on") or (i.get("url_any_of") or [None])[0] or i.get("evidence")
+        row = {"url": url, "repos": i.get("repos") if i.get("repos") is not None else i.get("repo_count"), "method": i.get("method"),
+               "evidence": src if isinstance(src, str) else None, "quote": i.get("quote"), "date": i.get("date") or i.get("checked"),
+               "status": i.get("status") or i.get("verified"), "model": i.get("model")}
+        out.append({k: v for k, v in row.items() if v not in (None, "", [])})
+    for u in x.get("forges") or []:   # a forge without an evidence row is still shown
+        if isinstance(u, str) and u not in seen:
+            out.append({"url": u})
+    return out
 
 
 def build_stakeholders() -> tuple[list[dict], dict]:
@@ -757,8 +853,17 @@ def build_stakeholders() -> tuple[list[dict], dict]:
         cs = {k: v for k, v in cs.items() if v not in (None, "", [], {})}
         kind = "cost-sharing" if x["type"] == "cost_sharing_body" else "in-house" if x["type"] == "in_house_it_company" else "public-body"
         tgt = next((by_id[i] for i in x.get("related_ids", []) if i in by_id), None)
+        fev = forge_evidence(x)
         if tgt:
             tgt["cost_sharing"] = cs
+            if fev:   # forges found for the body with how they were found; added to the forges the record already has
+                have = {str(f.get("url")).rstrip("/").lower(): f for f in tgt.get("forges") or []}
+                for f in fev:
+                    old = have.get(str(f["url"]).rstrip("/").lower())
+                    if old is not None:
+                        old.update({k: v for k, v in f.items() if k != "url" and k not in old})
+                    else:
+                        tgt["forges"] = list(tgt.get("forges") or []) + [f]
             if kind == "cost-sharing" and tgt["kind"] in ("in-house", "aggregation", "association"): tgt["kind"] = kind
             tgt["evidence"] = list(tgt.get("evidence") or []) + [{"url": e["url_any_of"][0], "type": "web", "date": e["date"], "quote": e["quote"],
                                                                   "field": e["field"]} for e in x.get("evidence", []) if e.get("url_any_of")]
@@ -768,7 +873,7 @@ def build_stakeholders() -> tuple[list[dict], dict]:
             recs.append({"id": x["id"], "kind": kind, "type": x.get("subtype"), "type_label": CS_TYPE.get(x["type"]), "name": x.get("name"),
                          "name_local": x.get("name_registered"), "country": x.get("country"), "region": x.get("region"),
                          "legal_form": x.get("legal_form") or x.get("legal_form_declared"), "website": x.get("website"),
-                         "forges": [{"url": u} for u in x.get("forges", [])], "oss_status": "unknown", "cost_sharing": cs,
+                         "forges": fev or [{"url": u} for u in x.get("forges", [])], "oss_status": "unknown", "cost_sharing": cs,
                          "evidence": [{"url": e["url_any_of"][0], "type": "web", "date": e["date"], "quote": e["quote"], "field": e["field"]}
                                       for e in x.get("evidence", []) if e.get("url_any_of")]
                                      + ([{"url": m["source_url"], "type": "register", "date": m.get("date"), "field": "members"}] if m.get("source_url") else []),

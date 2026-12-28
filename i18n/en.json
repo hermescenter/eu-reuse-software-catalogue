@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Views",
+  "doors_h": "What do you want to do?",
+  "doors": {
+   "find": [
+    "Find software to reuse",
+    "Before you buy or build: search {software} software records gathered from {catalogues} catalogues in {countries} EU countries, with licence, maintainer and every place where each one is listed.",
+    "Search the software"
+   ],
+   "who": [
+    "See who publishes and reuses, and the state of the catalogues",
+    "{bodies} public bodies and organisations that publish or reuse software, and for each of the {catalogues} catalogues how easy it is to read and how up to date it is.",
+    "See who publishes and reuses"
+   ],
+   "contribute": [
+    "Contribute, or federate your catalogue",
+    "Report a missing catalogue or software, correct an error, or make your own catalogue readable by the others with a few open fields.",
+    "How to contribute"
+   ]
+  },
+  "links": {
+   "federation": "Federate your catalogue",
+   "data": "Data and schemas",
+   "upstreaming": "Improvements kept in forks",
+   "changes": "What changed"
+  },
+  "views_h": "Everything in the catalogue",
   "btn_explore": "Explore software",
   "btn_legal": "How to buy software in your country",
   "btn_join": "Join",

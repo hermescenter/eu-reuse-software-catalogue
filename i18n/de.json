@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Ansichten",
+  "doors_h": "Was möchten Sie tun?",
+  "doors": {
+   "find": [
+    "Software zur Wiederverwendung finden",
+    "Bevor Sie kaufen oder entwickeln: Durchsuchen Sie {software} Softwareeinträge aus {catalogues} Katalogen in {countries} EU-Ländern, mit Lizenz, zuständiger Stelle für die Pflege und allen Fundstellen der jeweiligen Software.",
+    "Software suchen"
+   ],
+   "who": [
+    "Sehen, wer veröffentlicht und wiederverwendet und in welchem Zustand die Kataloge sind",
+    "{bodies} öffentliche Stellen und Organisationen, die Software veröffentlichen oder wiederverwenden, und für jeden der {catalogues} Kataloge, wie leicht er sich auslesen lässt und wie aktuell er ist.",
+    "Sehen, wer veröffentlicht und wiederverwendet"
+   ],
+   "contribute": [
+    "Mitwirken oder den eigenen Katalog anbinden",
+    "Melden Sie einen fehlenden Katalog oder fehlende Software, korrigieren Sie einen Fehler oder machen Sie Ihren eigenen Katalog mit wenigen offenen Feldern für die anderen lesbar.",
+    "So wirken Sie mit"
+   ]
+  },
+  "links": {
+   "federation": "Ihren Katalog anbinden",
+   "data": "Daten und Schemata",
+   "upstreaming": "Verbesserungen, die in Forks verblieben sind",
+   "changes": "Was sich geändert hat"
+  },
+  "views_h": "Alles im Katalog",
   "btn_explore": "Software erkunden",
   "btn_legal": "Wie Sie in Ihrem Land Software beschaffen",
   "btn_join": "Mitmachen",

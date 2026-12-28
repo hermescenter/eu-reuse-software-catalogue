@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Pogledi",
+  "doors_h": "Kaj želite storiti?",
+  "doors": {
+   "find": [
+    "Poiščite programsko opremo za ponovno uporabo",
+    "Pred nakupom ali razvojem: preiščite {software} vnosov programske opreme, zbranih iz {catalogues} katalogov v {countries} državah EU, z licenco, vzdrževalcem in vsemi mesti, kjer je posamezna programska oprema navedena.",
+    "Iskanje programske opreme"
+   ],
+   "who": [
+    "Oglejte si, kdo objavlja in ponovno uporablja ter kakšno je stanje katalogov",
+    "{bodies} javnih organov in organizacij, ki objavljajo ali ponovno uporabljajo programsko opremo, za vsakega od {catalogues} katalogov pa tudi, kako enostavno ga je brati in kako posodobljen je.",
+    "Oglejte si, kdo objavlja in ponovno uporablja"
+   ],
+   "contribute": [
+    "Prispevajte ali povežite svoj katalog",
+    "Sporočite manjkajoči katalog ali programsko opremo, popravite napako ali z nekaj odprtimi polji omogočite drugim branje svojega kataloga.",
+    "Kako prispevati"
+   ]
+  },
+  "links": {
+   "federation": "Povežite svoj katalog",
+   "data": "Podatki in sheme",
+   "upstreaming": "Izboljšave, ki so ostale v razvejitvah",
+   "changes": "Kaj se je spremenilo"
+  },
+  "views_h": "Vse v katalogu",
   "btn_explore": "Prebrskaj programsko opremo",
   "btn_legal": "Kako kupiti programsko opremo v vaši državi",
   "btn_join": "Pridružite se",

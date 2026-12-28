@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Weergaven",
+  "doors_h": "Wat wilt u doen?",
+  "doors": {
+   "find": [
+    "Software voor hergebruik vinden",
+    "Voordat u koopt of bouwt: zoek in {software} softwarerecords uit {catalogues} catalogi in {countries} EU-landen, met licentie, beheerder en alle plaatsen waar de software is vermeld.",
+    "Software zoeken"
+   ],
+   "who": [
+    "Bekijken wie publiceert en hergebruikt, en hoe de catalogi ervoor staan",
+    "{bodies} overheidsorganisaties en andere organisaties die software publiceren of hergebruiken, en voor elk van de {catalogues} catalogi hoe gemakkelijk die uit te lezen is en hoe actueel die is.",
+    "Bekijken wie publiceert en hergebruikt"
+   ],
+   "contribute": [
+    "Bijdragen of uw catalogus aansluiten",
+    "Meld een ontbrekende catalogus of ontbrekende software, corrigeer een fout of maak uw eigen catalogus met enkele open velden leesbaar voor de andere.",
+    "Hoe u kunt bijdragen"
+   ]
+  },
+  "links": {
+   "federation": "Uw catalogus aansluiten",
+   "data": "Gegevens en schema's",
+   "upstreaming": "Verbeteringen die in forks zijn gebleven",
+   "changes": "Wat er is gewijzigd"
+  },
+  "views_h": "Alles in de catalogus",
   "btn_explore": "Software verkennen",
   "btn_legal": "Hoe koopt u software in uw land",
   "btn_join": "Doe mee",

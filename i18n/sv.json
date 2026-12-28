@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Vyer",
+  "doors_h": "Vad vill du göra?",
+  "doors": {
+   "find": [
+    "Hitta programvara att återanvända",
+    "Innan du köper eller utvecklar: sök bland {software} programvaruposter från {catalogues} kataloger i {countries} EU-länder, med licens, förvaltare och alla ställen där programvaran är förtecknad.",
+    "Sök programvara"
+   ],
+   "who": [
+    "Se vilka som publicerar och återanvänder, och katalogernas status",
+    "{bodies} offentliga organ och organisationer som publicerar eller återanvänder programvara, och för var och en av de {catalogues} katalogerna hur lätt den är att läsa och hur aktuell den är.",
+    "Se vilka som publicerar och återanvänder"
+   ],
+   "contribute": [
+    "Bidra eller anslut din katalog",
+    "Rapportera en katalog eller programvara som saknas, rätta ett fel eller gör din egen katalog läsbar för de andra med några få öppna fält.",
+    "Så bidrar du"
+   ]
+  },
+  "links": {
+   "federation": "Anslut din katalog",
+   "data": "Data och scheman",
+   "upstreaming": "Förbättringar som stannat i forkar",
+   "changes": "Vad som har ändrats"
+  },
+  "views_h": "Allt i katalogen",
   "btn_explore": "Utforska programvara",
   "btn_legal": "Så köper du programvara i ditt land",
   "btn_join": "Delta",

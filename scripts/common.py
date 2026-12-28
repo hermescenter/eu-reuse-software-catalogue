@@ -20,9 +20,9 @@ SITE_NAME = CONFIG["name"]
 LEGAL_SITE = CONFIG["legal_site"].rstrip("/")
 OG_IMAGE = "assets/og-image.jpg"  # 1200x630, rendered by scripts/og/render.sh
 LOGO = "assets/logo-512.png"
-PUBLISHER = {"@type": "Organization", "name": "Hermes Center for Transparency and Digital Human Rights",
-             "url": "https://www.hermescenter.org/"}
+PUBLISHER = {"@type": "Organization", "name": SITE_NAME, "url": BASE + "/"}   # the project itself; no host organisation named on the site
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+FEED = ROOT / "mapping" / "software" / "changefeed" / "feed.xml"   # Atom feed of changes in the index, published at /api/changes/feed.xml
 LOCALES = {"bg": "bg_BG", "cs": "cs_CZ", "da": "da_DK", "de": "de_DE", "el": "el_GR", "en": "en_GB", "es": "es_ES",
            "et": "et_EE", "fi": "fi_FI", "fr": "fr_FR", "ga": "ga_IE", "hr": "hr_HR", "hu": "hu_HU", "it": "it_IT",
            "lt": "lt_LT", "lv": "lv_LV", "mt": "mt_MT", "nl": "nl_NL", "pl": "pl_PL", "pt": "pt_PT", "ro": "ro_RO",

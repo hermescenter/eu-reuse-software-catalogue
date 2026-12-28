@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Zobrazenia",
+  "doors_h": "Čo chcete urobiť?",
+  "doors": {
+   "find": [
+    "Nájsť softvér na opätovné použitie",
+    "Skôr než softvér kúpite alebo vyviniete: prehľadajte {software} záznamov o softvéri zhromaždených z {catalogues} katalógov v {countries} krajinách EÚ, s licenciou, správcom a všetkými miestami, kde je daný softvér uvedený.",
+    "Vyhľadať softvér"
+   ],
+   "who": [
+    "Zistiť, kto softvér zverejňuje a opätovne používa a v akom stave sú katalógy",
+    "{bodies} orgánov verejnej moci a organizácií, ktoré zverejňujú alebo opätovne používajú softvér, a pri každom z {catalogues} katalógov údaj o tom, ako ľahko sa číta a aký je aktuálny.",
+    "Zobraziť, kto zverejňuje a opätovne používa"
+   ],
+   "contribute": [
+    "Prispieť alebo prepojiť svoj katalóg",
+    "Nahláste chýbajúci katalóg alebo softvér, opravte chybu alebo pomocou niekoľkých otvorených polí umožnite ostatným čítať váš katalóg.",
+    "Ako prispieť"
+   ]
+  },
+  "links": {
+   "federation": "Prepojte svoj katalóg",
+   "data": "Údaje a schémy",
+   "upstreaming": "Vylepšenia, ktoré zostali vo forkoch",
+   "changes": "Čo sa zmenilo"
+  },
+  "views_h": "Všetko v katalógu",
   "btn_explore": "Preskúmať softvér",
   "btn_legal": "Ako obstarávať softvér vo vašej krajine",
   "btn_join": "Zapojiť sa",

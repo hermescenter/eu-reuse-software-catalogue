@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 
-from common import BASE, CONFIG, LEGAL_SITE, LICENSE, LOCALES, LOGO, OG_IMAGE, PUBLISHER, REPO, SITE_NAME, e
+from common import BASE, CONFIG, FEED, LEGAL_SITE, LICENSE, LOCALES, LOGO, OG_IMAGE, PUBLISHER, REPO, SITE_NAME, e
 
 BOTS = ["Googlebot", "Bingbot", "YandexBot", "DuckDuckBot", "Applebot", "Applebot-Extended", "Qwantify",
         "SeznamBot", "NaverBot", "Yeti", "Baiduspider", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",
@@ -14,7 +14,7 @@ BOTS = ["Googlebot", "Bingbot", "YandexBot", "DuckDuckBot", "Applebot", "Applebo
 
 def org_node() -> dict:
     """Publisher organisation (shared @id so every page points to one entity)."""
-    same = [REPO, "https://www.hermescenter.org/"]
+    same = [REPO]
     if CONFIG.get("telegram_url"):
         same.append(CONFIG["telegram_url"])
     return {**PUBLISHER, "@id": f"{BASE}/#org", "logo": {"@type": "ImageObject", "url": f"{BASE}/{LOGO}", "width": 512, "height": 512},
@@ -56,6 +56,8 @@ def head_meta(lang: str, title: str, desc: str, url: str, avail: list[str], ld: 
         ("google", "google-site-verification"), ("bing", "msvalidate.01"), ("yandex", "yandex-verification"),
         ("baidu", "baidu-site-verification"), ("naver", "naver-site-verification")) if ver.get(k))
     md = f'<link rel="alternate" type="text/markdown" href="{md_href}" title="Markdown">' if md_href else ""
+    if FEED.exists():   # feed autodiscovery on every page
+        md += f'<link rel="alternate" type="application/atom+xml" href="{BASE}/api/changes/feed.xml" title="{e(SITE_NAME)}: changes in the index">'
     return (f'<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">{vmeta}'
             f'<meta name="theme-color" content="#16306B"><meta name="author" content="EU Reuse Software Catalogue">'
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE_NAME)}">'

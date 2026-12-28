@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Vizualizări",
+  "doors_h": "Ce doriți să faceți?",
+  "doors": {
+   "find": [
+    "Găsiți software de reutilizat",
+    "Înainte de a achiziționa sau de a dezvolta: căutați în {software} înregistrări de software reunite din {catalogues} cataloage în {countries} țări ale UE, cu licența, responsabilul de întreținere și toate locurile în care este listat fiecare.",
+    "Căutați software"
+   ],
+   "who": [
+    "Vedeți cine publică și cine reutilizează, precum și starea cataloagelor",
+    "{bodies} organisme publice și organizații care publică sau reutilizează software și, pentru fiecare dintre cele {catalogues} cataloage, cât de ușor poate fi citit și cât de actualizat este.",
+    "Vedeți cine publică și cine reutilizează"
+   ],
+   "contribute": [
+    "Contribuiți sau federalizați-vă catalogul",
+    "Semnalați un catalog sau un software care lipsește, corectați o eroare sau faceți ca propriul catalog să poată fi citit de celelalte, cu ajutorul câtorva câmpuri deschise.",
+    "Cum puteți contribui"
+   ]
+  },
+  "links": {
+   "federation": "Federalizați-vă catalogul",
+   "data": "Date și scheme",
+   "upstreaming": "Îmbunătățiri rămase în fork-uri",
+   "changes": "Ce s-a schimbat"
+  },
+  "views_h": "Tot ce conține catalogul",
   "btn_explore": "Explorați software-ul",
   "btn_legal": "Cum se achiziționează software în țara dvs.",
   "btn_join": "Participați",

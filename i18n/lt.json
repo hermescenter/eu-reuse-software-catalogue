@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Rodiniai",
+  "doors_h": "Ką norite daryti?",
+  "doors": {
+   "find": [
+    "Raskite pakartotinai naudojamą programinę įrangą",
+    "Prieš pirkdami ar kurdami ieškokite tarp {software} programinės įrangos įrašų, surinktų iš {catalogues} katalogų {countries} ES šalyse: nurodyta licencija, prižiūrėtojas ir visos vietos, kuriose ta programinė įranga skelbiama.",
+    "Ieškoti programinės įrangos"
+   ],
+   "who": [
+    "Sužinokite, kas skelbia ir pakartotinai naudoja, ir kokia katalogų būklė",
+    "{bodies} viešojo sektoriaus institucijų ir organizacijų, kurios skelbia ar pakartotinai naudoja programinę įrangą, ir informacija apie kiekvieną iš {catalogues} katalogų: ar lengva jį nuskaityti ir ar jis atnaujinamas.",
+    "Žiūrėti, kas skelbia ir pakartotinai naudoja"
+   ],
+   "contribute": [
+    "Prisidėkite arba susiekite savo katalogą",
+    "Praneškite apie trūkstamą katalogą ar programinę įrangą, ištaisykite klaidą arba, pateikę kelis atvirus laukus, padarykite savo katalogą nuskaitomą kitiems.",
+    "Kaip prisidėti"
+   ]
+  },
+  "links": {
+   "federation": "Susiekite savo katalogą",
+   "data": "Duomenys ir schemos",
+   "upstreaming": "Šakose likę patobulinimai",
+   "changes": "Kas pasikeitė"
+  },
+  "views_h": "Visas katalogo turinys",
   "btn_explore": "Naršyti programinę įrangą",
   "btn_legal": "Kaip pirkti programinę įrangą jūsų šalyje",
   "btn_join": "Prisijungti",

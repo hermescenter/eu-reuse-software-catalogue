@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Visninger",
+  "doors_h": "Hvad vil du gøre?",
+  "doors": {
+   "find": [
+    "Find software til genanvendelse",
+    "Før du køber eller udvikler: søg i {software} softwareregistreringer samlet fra {catalogues} kataloger i {countries} EU-lande, med licens, vedligeholder og alle de steder, hvor den enkelte software er opført.",
+    "Søg efter software"
+   ],
+   "who": [
+    "Se, hvem der udgiver og genanvender, og hvordan det står til med katalogerne",
+    "{bodies} offentlige myndigheder og organisationer, der udgiver eller genanvender software, og for hvert af de {catalogues} kataloger, hvor let det er at læse, og hvor ajourført det er.",
+    "Se, hvem der udgiver og genanvender"
+   ],
+   "contribute": [
+    "Bidrag, eller tilslut dit katalog",
+    "Gør opmærksom på et manglende katalog eller manglende software, ret en fejl, eller gør dit eget katalog læsbart for de andre med nogle få åbne felter.",
+    "Sådan bidrager du"
+   ]
+  },
+  "links": {
+   "federation": "Tilslut dit katalog",
+   "data": "Data og skemaer",
+   "upstreaming": "Forbedringer, der er blevet i forks",
+   "changes": "Hvad er ændret"
+  },
+  "views_h": "Alt i kataloget",
   "btn_explore": "Udforsk software",
   "btn_legal": "Sådan indkøber du software i dit land",
   "btn_join": "Deltag",

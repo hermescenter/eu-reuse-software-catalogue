@@ -27,7 +27,31 @@
   ]
  },
  "home": {
-  "views_h": "Prikazi",
+  "doors_h": "Što želite učiniti?",
+  "doors": {
+   "find": [
+    "Pronađite softver za ponovnu uporabu",
+    "Prije kupnje ili razvoja: pretražite {software} zapisa o softveru prikupljenih iz {catalogues} kataloga u {countries} zemalja EU-a, s licencijom, održavateljem i svim mjestima na kojima je pojedini softver naveden.",
+    "Pretražite softver"
+   ],
+   "who": [
+    "Pogledajte tko objavljuje i ponovno koristi softver te kakvo je stanje kataloga",
+    "{bodies} javnih tijela i organizacija koje objavljuju ili ponovno koriste softver, a za svaki od {catalogues} kataloga i koliko ga je lako čitati i koliko je ažuran.",
+    "Pogledajte tko objavljuje i ponovno koristi"
+   ],
+   "contribute": [
+    "Doprinesite ili povežite svoj katalog",
+    "Prijavite katalog ili softver koji nedostaje, ispravite pogrešku ili uz nekoliko otvorenih polja omogućite drugima čitanje vašeg kataloga.",
+    "Kako doprinijeti"
+   ]
+  },
+  "links": {
+   "federation": "Povežite svoj katalog",
+   "data": "Podaci i sheme",
+   "upstreaming": "Poboljšanja koja su ostala u forkovima",
+   "changes": "Što se promijenilo"
+  },
+  "views_h": "Sve u katalogu",
   "btn_explore": "Pregledaj softver",
   "btn_legal": "Kako kupiti softver u vašoj zemlji",
   "btn_join": "Pridružite se",
