@@ -29,6 +29,7 @@ Third parties contributing with their own LLM: start from `CONTRIBUTING-WITH-AI.
 |---|---|
 | `catalogues/` | The catalogues, forges and registries (`catalogues.json`/`.csv`, builder) |
 | `mapping/software/` | Track S: harvesters, listings per catalogue, matching into software records, relations, diffs, repo health |
+| `mapping/software/publishers.py`, `root_files.py` | Who publishes what (software → publisher → body, with evidence) and the top-level files read at each forge (#45) |
 | `mapping/data/` | Entities (E), associations (A), catalogue records (C), LLM logs and sweep results (Q), access checks (X) |
 | `mapping/taxonomy/` | Track T: shared taxonomy and "who offers what" |
 | `mapping/catalogue-audit/` | Crawlability/freshness audit of every harvested catalogue; dashboard `/en/catalogue-health/` |
@@ -45,7 +46,7 @@ Third parties contributing with their own LLM: start from `CONTRIBUTING-WITH-AI.
 | `proposals/`, `docs/` | EU index proposal, EU OSS improvement plan, export API patch proposal |
 | `research/tracks/`, `research/queue/` | Track specs and the work queue |
 | `pipeline/` | Stage contract (`stages.json`), runner (`run.py`), `PIPELINE.md`, snapshot config |
-| `scripts/` | Site build: `build.py` (+ `views.py`, `catalogue_health.py`, `eu_oss.py`, `legal.py`, `community.py`, `pages.py`, `seo.py`, `common.py`) |
+| `scripts/` | Site build: `build.py` (+ `views.py`, `country_pages.py`, `catalogue_health.py`, `eu_oss.py`, `legal.py`, `community.py`, `pages.py`, `seo.py`, `common.py`) |
 | `brand/` | Identity kit (`generate.py`), logos, avatars, badges |
 | `migration/` | How the catalogue was split out of Open Source First (14/12/2026) |
 

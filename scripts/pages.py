@@ -14,7 +14,7 @@ from seo import graph, head_meta
 # Navigation (#33): 5 sections in the top bar; inside a section, tabs for its pages. Every page keeps its URL.
 SECTIONS = [
     ("Software", [("Explore", "en/software/"), ("Reuse evidence", "en/reuse/"), ("Improvements in forks", "en/upstreaming/"), ("What changed", "en/changes/")]),
-    ("Who", [("Stakeholders", "en/stakeholders/"), ("Who publishes", "en/mapping/")]),
+    ("Who", [("Stakeholders", "en/stakeholders/"), ("Countries", "en/countries/"), ("In-house IT companies", "en/in-house/"), ("Who publishes", "en/mapping/")]),
     ("Sources", [("Catalogues", "en/catalogues/"), ("Catalogue health", "en/catalogue-health/"), ("EU OSS Catalogue", "en/eu-oss/"), ("Federation profile", "en/federation/"), ("Data and schemas", "en/data/")]),
     ("Rules", [("Before procurement", "en/legal/")]),
     ("Project", [("Roadmap", "en/roadmap/"), ("Report", "en/report/"), ("Contribute", "en/contribute/"), ("Reproduce", "en/reproduce/"), ("Activity log", "en/log/"),
@@ -26,7 +26,7 @@ NAV = [(name, pages[0][1]) for name, pages in SECTIONS]
 def nav_html(url: str, up: str) -> tuple[str, str]:
     """Top bar links and, when the page belongs to a section with several pages, the section tabs."""
     path = url.replace(BASE + "/", "", 1)
-    cur = next((s for s in SECTIONS for _, h in s[1] if path.startswith(h)), None)
+    cur = next((s for s in SECTIONS for _, h in s[1] if path.startswith(h)), SECTIONS[1] if path.startswith("en/publishers/") else None)
     from common import OUT, ROOT   # optional pages (upstreaming, changes) appear in the tabs only when their data exists
     opt = {"en/upstreaming/": ROOT / "mapping" / "upstreaming" / "summary.json", "en/changes/": ROOT / "mapping" / "software" / "changefeed" / "latest.json"}
     live = lambda h: h not in opt or opt[h].exists()

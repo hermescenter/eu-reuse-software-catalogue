@@ -31,6 +31,7 @@ from community import join_view, stats_view  # noqa: E402
 from activity_log import log_view  # noqa: E402
 from reuse import reuse_view  # noqa: E402
 from extra_pages import changes_view, upstreaming_view  # noqa: E402
+from country_pages import country_views  # noqa: E402
 
 
 CARD_PATHS = [("software", "en/software/"), ("reuse", "en/reuse/"),            # Software
@@ -211,6 +212,12 @@ def main() -> int:
             import traceback
             traceback.print_exc()
             print(f"{extra.__name__} skipped: {ex}")
+    try:
+        views += country_views(en, avail, modified)   # countries, publishers, in-house bodies (#45)
+    except Exception:
+        import traceback
+        traceback.print_exc()
+        print("country_views skipped")
     views += (rv if isinstance(rv, list) else [rv] if rv else []) + ([lv] if lv else []) + [join_view(en, avail, modified), stats_view(en, avail, modified), log_view(en, avail, modified)] + docs_views(en, avail, modified)
     pages += [v["page"] for v in views]
     llms += [v["llms"] for v in views if v.get("llms")]

@@ -151,6 +151,68 @@
       "status": "ok"
     },
     {
+      "id": "root-files",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/root_files.py",
+        "other"
+      ],
+      "reads": [
+        "mapping/software/software.jsonl"
+      ],
+      "writes": [
+        "mapping/software/root-files.jsonl"
+      ],
+      "network": true,
+      "note": "top-level file list of every repository at its forge: licence file, publiccode.yml, README; no clones, no LLM; resumable; second run with `github` (#45)",
+      "kind": "harvest",
+      "status": "ok"
+    },
+    {
+      "id": "ror-names",
+      "track": "E",
+      "cmd": [
+        "python3",
+        "mapping/software/ror_names.py"
+      ],
+      "reads": [
+        "mapping/software/publishers.jsonl"
+      ],
+      "writes": [
+        "mapping/software/ror-domains.jsonl"
+      ],
+      "network": true,
+      "note": "official names (ROR, CC0) of publishers known only by domain; kept only when one organisation declares that domain (#45)",
+      "kind": "harvest",
+      "status": "ok"
+    },
+    {
+      "id": "software-publishers",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/publishers.py"
+      ],
+      "reads": [
+        "mapping/software/listings-*.jsonl",
+        "mapping/software/software.jsonl",
+        "mapping/software/origin.jsonl",
+        "mapping/software/ror-domains.jsonl",
+        "mapping/data/entities-*.jsonl",
+        "mapping/data/cost-sharing-bodies.jsonl",
+        "mapping/discovery/leads-*.jsonl"
+      ],
+      "writes": [
+        "mapping/software/publishers.jsonl",
+        "mapping/software/software-publishers.jsonl"
+      ],
+      "network": false,
+      "note": "software -> publisher -> registered body, with the evidence of each link (#45)",
+      "kind": "transform",
+      "status": "ok"
+    },
+    {
       "id": "software-changefeed",
       "track": "S",
       "cmd": [
