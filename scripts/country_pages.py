@@ -89,16 +89,17 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
     today = datetime.date.fromisoformat(modified); since = today.replace(year=today.year - 2, day=min(today.day, 28)).isoformat()
     # top-level files read at the forge (root_files.py): True = found, False = checked and not found, None = not checked
     root = {x["key"].lower(): x for x in stream(SW / "root-files.jsonl")}
+    second = {x["key"].lower(): x for x in stream(SW / "licence-check.jsonl")}   # README, manifests, usual folders (licence_check.py)
     pc = {l["listing_id"] for f in SW.glob("listings-it-developers-italia-*.jsonl") for l in stream(f)} | {l["listing_id"] for f in SW.glob("listings-eu-oss-catalogue-*.jsonl") for l in stream(f)}
     self_read = {"url-review", "url-review-orgs", "in-house-gitlab", "discovered-gitlab"}   # read by us at the forge, not listed by a catalogue
     S = {}
     for r in stream(SW / "software.jsonl"):
         last = (r.get("last_activity") or "")[:10]; cats = [c for c in r["catalogues"] if c not in self_read]
-        x = root.get((r.get("upstream_repo") or "").split("//")[-1].rstrip("/").lower()) or {}
-        ok = x.get("status") == "ok"
-        lic = True if r.get("licence_spdx") or x.get("licence_file") or x.get("licence_key") else False if ok else None
-        meta = True if x.get("metadata") or any(i in pc for i in r["listing_ids"]) else False if ok else None
-        S[r["sw_id"]] = {"name": r["canonical_name"] or r["sw_id"], "url": r.get("upstream_repo") or r.get("homepage"), "licence": ", ".join(r.get("licence_spdx") or [])[:60] or x.get("licence_key") or ("licence file present" if lic else "none found in the repository" if lic is False else "not checked yet"),
+        k = (r.get("upstream_repo") or "").split("//")[-1].rstrip("/").lower().removesuffix(".git"); x = root.get(k) or {}; y = second.get(k) or {}
+        lic = True if r.get("licence_spdx") or x.get("licence_file") or x.get("licence_key") or y.get("result") == "found" else False if y.get("result") == "none" else None
+        ok = x.get("status") == "ok" and lic is not None   # a repository counts as checked only when the licence question is settled
+        meta = True if x.get("metadata") or any(i in pc for i in r["listing_ids"]) else False if x.get("status") == "ok" else None
+        S[r["sw_id"]] = {"name": r["canonical_name"] or r["sw_id"], "url": r.get("upstream_repo") or r.get("homepage"), "licence": ", ".join(r.get("licence_spdx") or [])[:60] or x.get("licence_key") or y.get("licence") or ("licence file present" if lic else "none found in the repository" if lic is False else "not checked yet"),
                          "lic": lic, "ok": ok, "last": last, "act": last >= since and r.get("status") != "archived", "status": r.get("status"),
                          "meta": meta, "cat": bool(cats), "n_cat": len(r["catalogues"]), "cc": r.get("countries") or []}
     P = {p["id"]: p for p in stream(SW / "publishers.jsonl")}
@@ -136,11 +137,11 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
         if pct(st["active"], n) >= 50: good.append(f'{show(pct(st["active"], n))} was updated in the last two years')
         if st["metadata"]: good.append(f'{st["metadata"]:,} software {"record has" if st["metadata"] == 1 else "records have"} a <code>publiccode.yml</code> or equivalent description file')
         if st["listed"]: good.append(f'{st["listed"]:,} of {n:,} can already be found through a public catalogue or forge directory')
-        if nolic: todo.append(f'<b>Add a licence to {nolic:,} repositories.</b> We found no licence file at their top level. Without a licence, others cannot legally reuse the code.')
+        if nolic: todo.append(f'<b>Add a licence to {nolic:,} repositories.</b> We found no licence in their top level, README or package files. Without a licence, others cannot legally reuse the code.')
         if nometa: todo.append(f'<b>Add a <code>publiccode.yml</code></b> to the software meant for reuse ({nometa:,} of the repositories we checked have none), so that every catalogue can describe it in the same way.')
         if unlisted: todo.append(f'<b>List {unlisted:,} software records in a catalogue.</b> We found them only by reading the forge directly.')
         if quiet: todo.append(f'<b>State whether {quiet:,} repositories are still maintained.</b> They show no activity in the last two years and are not marked as archived.')
-        seen = f' We read the top level of {st["checked"]:,} repositories.' if st["checked"] else " We have not read its repositories yet, so licences and description files are not assessed."
+        seen = f' We checked {st["checked"]:,} repositories at the source.' if st["checked"] else " We have not read its repositories yet, so licences and description files are not assessed."
         head = (f'<h1>{e(p["name"])}: published software</h1><p class="lead">{e(p["name"])} ({e(NAMES[cc])}) publishes <b>{n:,}</b> software records that we could find. '
                 f'Read from {len(p["catalogues"])} source{"s" if len(p["catalogues"]) != 1 else ""}, updated {e(modified)}.{seen}</p>')
         forges = "".join(f"<li>{link('https://' + o)}</li>" for o in p["owners"][:12])
@@ -185,7 +186,7 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
         src = sorted((a for a in aud if a["country"] == cc), key=lambda a: -a["metrics"]["listings"])
         rank = next((i for i, x in enumerate(order, 1) if x is c), None)
         todo = []
-        if c["checked"] > c["licence"]: todo.append(f'<b>Licences.</b> {c["checked"] - c["licence"]:,} repositories have no licence file at their top level, of {c["checked"]:,} checked. Without a licence, others cannot legally reuse the code.')
+        if c["checked"] > c["licence"]: todo.append(f'<b>Licences.</b> {c["checked"] - c["licence"]:,} repositories have no licence in their top level, README or package files, of {c["checked"]:,} checked. Without a licence, others cannot legally reuse the code.')
         if (c["metadata_pct"] if c["metadata_pct"] is not None else 100) < 50: todo.append(f'<b>Description files.</b> Only {show(c["metadata_pct"])} of the repositories checked have a <code>publiccode.yml</code> or equivalent.')
         if c["in_house"] - c["in_house_with_forge"]: todo.append(f'<b>In-house companies.</b> For {c["in_house"] - c["in_house_with_forge"]} of {c["in_house"]} we have not found a public forge: tell us if there is one.')
         if n and c["publisher_known_pct"] < 80: todo.append(f'<b>Publishers.</b> We can name the responsible body for {show(c["publisher_known_pct"])} of the records; the rest need identifying.')

@@ -170,6 +170,26 @@
       "status": "ok"
     },
     {
+      "id": "licence-check",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/licence_check.py",
+        "other"
+      ],
+      "reads": [
+        "mapping/software/root-files.jsonl",
+        "mapping/software/software.jsonl"
+      ],
+      "writes": [
+        "mapping/software/licence-check.jsonl"
+      ],
+      "network": true,
+      "note": "second look (README, manifests, usual folders) before a page says that a licence is missing (#45)",
+      "kind": "harvest",
+      "status": "ok"
+    },
+    {
       "id": "publisher-names",
       "track": "E",
       "cmd": [
