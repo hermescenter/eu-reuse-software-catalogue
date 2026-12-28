@@ -100,7 +100,7 @@ def main():
     basis = {o["listing_id"]: o["admission_basis"] for o in jl(os.path.join(HERE, "origin.jsonl"))}
     LI = {l["listing_id"]: l for l in L}
     B, by_forge, dom, by_name = registry(); S = sites()
-    ROR = {x["domain"]: x for x in jl(os.path.join(HERE, "ror-domains.jsonl")) if x["status"] == "found"}
+    ROR = {x["domain"]: x for x in jl(os.path.join(HERE, "publisher-names.jsonl")) if x["status"] == "found"}
     same_name = collections.defaultdict(set)
     for l in L:
         n = (l.get("publisher_as_listed") or {}).get("name"); k = owner(l.get("repo_url"))
@@ -151,7 +151,7 @@ def main():
             f.write(json.dumps({"id": p["id"], "level": p["level"], "body_id": p["id"] if p["level"] == "body" else None,
                 "kind": B[p["id"]]["kind"] if p["level"] == "body" else None,
                 "name": p["name"] or (ror or {}).get("name") or (p["names"].most_common(1)[0][0] if set(p["evidence"]) == {"website"} and len(p["owners"]) == 1 and p["names"] else p["id"][4:]),
-                "ror": (ror or {}).get("ror"), "types": (ror or {}).get("types"),
+                "ror": (ror or {}).get("ror"), "wikidata": (ror or {}).get("wikidata"), "types": (ror or {}).get("types"),
                 "country": p["countries"].most_common(1)[0][0] if p["countries"] else None, "owners": sorted(p["owners"]),
                 "evidence": dict(p["evidence"].most_common()), "catalogues": sorted(p["cats"]), "software": len(p["sw"]),
                 "no_licence_in_our_data": len(p["nolic"]), "archived": len(p["arch"])}, ensure_ascii=False) + "\n")

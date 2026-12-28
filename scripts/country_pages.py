@@ -6,7 +6,7 @@
     /api/publishers.json, /api/countries.json
 
 Input: mapping/software/{publishers,software-publishers,software}.jsonl, the registries and the catalogue audit.
-Only organisations in our registry or identified by ROR get a page: forge accounts we cannot name are only counted.
+Only organisations in our registry or identified by ROR or Wikidata get a page: forge accounts we cannot name are only counted.
 "Not found" is always written as our own gap, never as absence.
 """
 from __future__ import annotations
@@ -105,13 +105,13 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
     of, level = collections.defaultdict(list), {}
     for x in stream(SW / "software-publishers.jsonl"):
         for p in x["publishers"]: of[p["id"]].append(x["sw_id"])
-        level[x["sw_id"]] = any(P[p["id"]]["body_id"] or P[p["id"]].get("ror") for p in x["publishers"])
+        level[x["sw_id"]] = any(P[p["id"]]["body_id"] or P[p["id"]].get("ror") or P[p["id"]].get("wikidata") for p in x["publishers"])
     csb = list(stream(MAP / "data" / "cost-sharing-bodies.jsonl"))
     aud = (load(MAP / "catalogue-audit" / "audit.json", {}) or {}).get("catalogues") or []
     law = {c["code"]: c for c in (load(MAP.parent / "legal" / "countries.json", {}) or {}).get("countries", [])}
 
     # publishers with a page
-    named = [p for p in P.values() if (p["body_id"] or (p.get("ror") and "company" not in (p.get("types") or []))) and p["country"] in NAMES]
+    named = [p for p in P.values() if (p["body_id"] or ((p.get("ror") or p.get("wikidata")) and "company" not in (p.get("types") or []))) and p["country"] in NAMES]
     used, href = set(), {}
     for p in sorted(named, key=lambda p: (-p["software"], p["id"])):
         if p["software"] < MIN_SW: continue
@@ -149,7 +149,7 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
                 + ("<h2>What works</h2><ul>" + "".join(f"<li>{g}</li>" for g in good) + "</ul>" if good else "")
                 + ("<h2>Three useful next steps</h2><ol>" if len(todo) >= 3 else "<h2>Useful next steps</h2><ol>" if todo else "") + "".join(f"<li>{t}</li>" for t in todo[:3]) + ("</ol>" if todo else "")
                 + f'<h2>Software{f" (first {TOP} of {n:,})" if n > TOP else ""}</h2>' + sw_table(rows, "")
-                + f'<h2>Where it is published</h2><ul>{forges}</ul>' + (f'<p>Organisation identifier: {link(p["ror"])}.</p>' if p.get("ror") else "")
+                + f'<h2>Where it is published</h2><ul>{forges}</ul>' + (f'<p>Organisation identifier: {link(p.get("ror") or p["wikidata"])}.</p>' if p.get("ror") or p.get("wikidata") else "")
                 + f'<p>More from <a href="../../countries/{cc.lower()}/">{e(NAMES[cc])}</a>.</p>' + report(p["name"], url))
         out.append(page(path, f'{p["name"]}: published software ({cc}) | {SITE_NAME}', f'{p["name"]}, {NAMES[cc]}: {n:,} public software records, {show(lp)} of those checked with a licence, '
                         f'{show(pct(st["active"], n))} updated in two years, and what to improve next.', [("Countries", "countries"), (NAMES[cc], f"countries/{cc.lower()}"), (p["name"], path)], body, en, avail, modified, "0.4"))
@@ -227,6 +227,6 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
     out.append(page("in-house", f"In-house IT companies in the EU and their public software | {SITE_NAME}", f"{tot} publicly owned IT companies and shared IT bodies in the EU by country, with their public forge ({wf} found) and main reusable software.",
                     [("In-house IT companies", "in-house")], body, en, avail, modified, "0.7", f"- [In-house IT companies and their software]({BASE}/en/in-house/): {tot} bodies by country, {wf} with a public forge"))
     dump("api/countries.json", {"generated": modified, "license": "CC BY 4.0", "note": "Shares describe the records we found. score = mean of licence, active and metadata shares.", "countries": C})
-    dump("api/publishers.json", {"generated": modified, "license": "CC BY 4.0", "publishers": [{**{k: p.get(k) for k in ("id", "name", "country", "body_id", "ror", "owners", "software", "archived", "evidence")},
+    dump("api/publishers.json", {"generated": modified, "license": "CC BY 4.0", "publishers": [{**{k: p.get(k) for k in ("id", "name", "country", "body_id", "ror", "wikidata", "owners", "software", "archived", "evidence")},
                                  "page": f'{BASE}/en/publishers/{href[p["id"]]}/' if p["id"] in href else None} for p in sorted(named, key=lambda p: -p["software"])]})
     return out

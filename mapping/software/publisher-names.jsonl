@@ -1,0 +1,241 @@
+{"domain": "univ-nantes.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03gnr7b55", "name": "Nantes Université", "types": ["education", "funder"], "country": "FR"}
+{"domain": "univ-lille.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02kzqn938", "name": "Université de Lille", "types": ["education", "funder"], "country": "FR"}
+{"domain": "in2p3.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03fd77x13", "name": "Institut National de Physique Nucléaire et de Physique des Particules", "types": ["facility", "funder"], "country": "FR"}
+{"domain": "inra.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "oeaw.ac.at", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03anc3s24", "name": "Austrian Academy of Sciences", "types": ["funder", "government"], "country": "AT"}
+{"domain": "univ-grenoble-alpes.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02rx3b187", "name": "Université Grenoble Alpes", "types": ["education", "funder"], "country": "FR"}
+{"domain": "universite-paris-saclay.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03xjwb503", "name": "Université Paris-Saclay", "types": ["education", "funder"], "country": "FR"}
+{"domain": "lirmm.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/013yean28", "name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier", "types": ["facility"], "country": "FR"}
+{"domain": "pasteur.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q391083", "name": "Pasteur Institute", "country": "FR", "types": ["nonprofit organization", "research institute"]}
+{"domain": "esrf.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02550n020", "name": "European Synchrotron Radiation Facility", "types": ["facility", "funder"], "country": "FR"}
+{"domain": "inria.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02kvxyf05", "name": "Institut national de recherche en sciences et technologies du numérique", "types": ["funder", "government"], "country": "FR"}
+{"domain": "unistra.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00pg6eq24", "name": "Université de Strasbourg", "types": ["education", "funder"], "country": "FR"}
+{"domain": "nationallibrary.fi", "checked": "2026-12-28", "status": "none"}
+{"domain": "ilmatieteenlaitos.fi", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q3266959", "name": "Ilmatieteen laitos", "country": "FI", "types": ["government agency", "meteorological service organization", "organization", "research institute"]}
+{"domain": "insee.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03v6yxf25", "name": "Institut National de la Statistique et des Etudes Economiques", "types": ["facility"], "country": "FR"}
+{"domain": "uni.lu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/036x5ad56", "name": "University of Luxembourg", "types": ["education", "funder"], "country": "LU"}
+{"domain": "ecologie.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/0472qkc47", "name": "Direction générale de l'Aviation civile", "types": ["funder", "government"], "country": "FR"}
+{"domain": "irstea.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "ign.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05jxfge78", "name": "Institut national de l’information géographique et forestière", "types": ["government"], "country": "FR"}
+{"domain": "aeif.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "sundsvall.se", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05edmwq13", "name": "Sundsvall Municipality", "types": ["government"], "country": "SE"}
+{"domain": "gfoss.eu", "checked": "2026-12-28", "status": "ambiguous", "names": ["Greek Free Open Source Software Society - Open Technologies Alliance", "Open Technologies Alliance"]}
+{"domain": "unicaen.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/051kpcy16", "name": "Université de Caen Normandie", "types": ["education", "funder"], "country": "FR"}
+{"domain": "sciencespo.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05fe7ax82", "name": "Institut d'Etudes Politiques de Paris", "types": ["facility"], "country": "FR"}
+{"domain": "oph.fi", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00ktq1636", "name": "Finnish National Agency for Education", "types": ["funder", "government"], "country": "FI"}
+{"domain": "cnrs.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02feahw73", "name": "Centre National de la Recherche Scientifique", "types": ["funder", "government"], "country": "FR"}
+{"domain": "univ-lyon1.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/029brtt94", "name": "Lyon 1 Université", "types": ["education", "funder"], "country": "FR"}
+{"domain": "social.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "klimadatastyrelsen.dk", "checked": "2026-12-28", "status": "none"}
+{"domain": "clip-os.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "ademe.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05rth8x13", "name": "Agence de la transition écologique", "types": ["other", "funder"], "country": "FR"}
+{"domain": "developpement-durable.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00g8rx069", "name": "Ministère de la Transition écologique et de la Cohésion des territoires", "types": ["funder", "government"], "country": "FR"}
+{"domain": "abes.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/027xymc69", "name": "Agence Bibliographique de l'Enseignement Supérieur", "types": ["archive"], "country": "FR"}
+{"domain": "odensebib.dk", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q12329859", "name": "Odense Central Library", "country": "DK", "types": ["library", "municipal library"]}
+{"domain": "univ-lr.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "ucy.ac.cy", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02qjrjx09", "name": "University of Cyprus", "types": ["education", "funder"], "country": "CY"}
+{"domain": "etalab.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q16635111", "name": "Etalab", "country": "FR", "types": ["government agency"]}
+{"domain": "marine.ie", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05581wm82", "name": "Marine Institute", "types": ["funder", "government"], "country": "IE"}
+{"domain": "esa.int", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03wd9za21", "name": "European Space Agency", "types": ["funder", "nonprofit"], "country": "FR"}
+{"domain": "vilnius.lt", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/0112jky20", "name": "Vilnius City Municipality Administration", "types": ["government"], "country": "LT"}
+{"domain": "esup-portail.org", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q3059105", "name": "Esup-Portail", "country": "FR", "types": ["organization"]}
+{"domain": "cyber.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q392502", "name": "Agence nationale de la sécurité des systèmes d'information", "country": "FR", "types": ["organization"]}
+{"domain": "egov.bg", "checked": "2026-12-28", "status": "none"}
+{"domain": "france-universite-numerique.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "univ-pau.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01frn9647", "name": "Université de Pau et des Pays de l'Adour", "types": ["education", "funder"], "country": "FR"}
+{"domain": "ellak.gr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q12876536", "name": "Open Technologies Alliance", "country": "GR", "types": ["nonprofit organization"]}
+{"domain": "inclusion.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "metwork-framework.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "u-bordeaux.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/057qpr032", "name": "Université de Bordeaux", "types": ["education", "funder"], "country": "FR"}
+{"domain": "centralesupelec.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/019tcpt25", "name": "CentraleSupélec", "types": ["facility"], "country": "FR"}
+{"domain": "data.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "gchq.gov.uk", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/052mq0r90", "name": "Government Communications Headquarters", "types": ["government", "funder"], "country": "GB"}
+{"domain": "laji.fi", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01c0yey93", "name": "Finnish Biodiversity Information Facility", "types": ["archive"], "country": "FI"}
+{"domain": "opendatalab.cz", "checked": "2026-12-28", "status": "none"}
+{"domain": "tartunlp.ai", "checked": "2026-12-28", "status": "none"}
+{"domain": "cea.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00jjx8s55", "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives", "types": ["funder", "government"], "country": "FR"}
+{"domain": "data.gov.cz", "checked": "2026-12-28", "status": "none"}
+{"domain": "orfeo-toolbox.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "bk.admin.ch", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02qvj8k32", "name": "Schweizerische Bundeskanzlei", "types": ["government"], "country": "CH"}
+{"domain": "openfisca.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "atlanmod.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "interieur.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/015jj1011", "name": "Ministère de l'Intérieur", "types": ["funder", "government"], "country": "FR"}
+{"domain": "openwebconcept.nl", "checked": "2026-12-28", "status": "none"}
+{"domain": "inist.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02mn0vt57", "name": "Institut de l'Information Scientifique et Technique", "types": ["facility"], "country": "FR"}
+{"domain": "pdok.nl", "checked": "2026-12-28", "status": "none"}
+{"domain": "nib.si", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03s5t0r17", "name": "National Institute of Biology", "types": ["facility"], "country": "SI"}
+{"domain": "univ-paris-diderot.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "oca.eu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/039fj2469", "name": "Observatoire de la Côte d’Azur", "types": ["facility"], "country": "FR"}
+{"domain": "ocaml.org", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q212587", "name": "OCaml", "country": null, "types": ["dialect", "free and open-source software", "functional programming language", "imperative programming language", "multi-paradigm programming language", "object-based language"]}
+{"domain": "kadaster.nl", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q26258118", "name": "Kadaster", "country": null, "types": ["cadastre", "national mapping agency"]}
+{"domain": "nldesignsystem.nl", "checked": "2026-12-28", "status": "none"}
+{"domain": "pix.fr", "checked": "2026-12-28", "status": "ambiguous", "names": ["PIX", "Pix"]}
+{"domain": "sps-lab.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "utc.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04y5kwa70", "name": "Université de Technologie de Compiègne", "types": ["education", "funder"], "country": "FR"}
+{"domain": "inrae.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/003vg9w96", "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement", "types": ["funder", "government"], "country": "FR"}
+{"domain": "ri.se", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03nnxqz81", "name": "RISE Research Institutes of Sweden", "types": ["other"], "country": "SE"}
+{"domain": "bz.it", "checked": "2026-12-28", "status": "none"}
+{"domain": "i-med.ac.at", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03pt86f80", "name": "Innsbruck Medical University", "types": ["education", "funder"], "country": "AT"}
+{"domain": "rtfd.io", "checked": "2026-12-28", "status": "none"}
+{"domain": "grame.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q54862370", "name": "Grame", "country": "FR", "types": ["French national center for musical creation", "nonprofit organization"]}
+{"domain": "xlim.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00f7srh09", "name": "XLIM", "types": ["facility"], "country": "FR"}
+{"domain": "maanmittauslaitos.fi", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05tkycb73", "name": "Maanmittauslaitos", "types": ["government"], "country": "FI"}
+{"domain": "jmmc.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "belgif.be", "checked": "2026-12-28", "status": "none"}
+{"domain": "swedenconnect.se", "checked": "2026-12-28", "status": "none"}
+{"domain": "gemoc.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "sofa-framework.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "univ-artois.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/053x9s498", "name": "Université d'Artois", "types": ["education"], "country": "FR"}
+{"domain": "gammapy.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "limos.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00t3fpp34", "name": "Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes", "types": ["facility"], "country": "FR"}
+{"domain": "stad.gent", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q1296", "name": "Gent", "country": "BE", "types": ["Belgian municipality with the title of city", "big city", "carfree city", "municipality of Belgium"]}
+{"domain": "cso.ie", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02x4af624", "name": "Central Statistics Office", "types": ["other"], "country": "IE"}
+{"domain": "lam.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00ssy9q55", "name": "Laboratoire d’Astrophysique de Marseille", "types": ["facility", "funder"], "country": "FR"}
+{"domain": "lias-lab.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02b5vq778", "name": "Laboratoire d'Informatique et d'Automatique pour les Systèmes", "types": ["facility"], "country": "FR"}
+{"domain": "ch-poitiers.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03ytpa045", "name": "Centre Hospitalier Henri Laborit", "types": ["healthcare"], "country": "FR"}
+{"domain": "inha.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/045cwqj90", "name": "Institut national d'histoire de l'art", "types": ["archive"], "country": "FR"}
+{"domain": "diversify-project.eu", "checked": "2026-12-28", "status": "none"}
+{"domain": "zuid-holland.nl", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q694", "name": "Zuid-Holland", "country": null, "types": ["province of the Netherlands"]}
+{"domain": "economie.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04nx63b17", "name": "Ministère de l'Économie et des Finances", "types": ["funder", "government"], "country": "FR"}
+{"domain": "mirri.gov.sk", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/018brj079", "name": "Ministry of Investments, Regional Development and Informatization of the Slovak Republic", "types": ["government"], "country": "SK"}
+{"domain": "openmole.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "cnig.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q2994147", "name": "Conseil national de l'information géolocalisée", "country": "FR", "types": ["Commission and consultative or deliberative ministerial body"]}
+{"domain": "leximpact.dev", "checked": "2026-12-28", "status": "none"}
+{"domain": "list.lu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01t178j62", "name": "Luxembourg Institute of Science and Technology", "types": ["funder", "nonprofit"], "country": "LU"}
+{"domain": "synchrotron-soleil.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01ydb3330", "name": "Synchrotron SOLEIL", "types": ["facility", "funder"], "country": "FR"}
+{"domain": "ecrins-parcnational.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00v6ffm80", "name": "Ecrins National Park", "types": ["government"], "country": "FR"}
+{"domain": "bsi.bund.de", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03v7mmm26", "name": "Federal Office for Information Security", "types": ["other"], "country": "DE"}
+{"domain": "obspm.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/029nkcm90", "name": "Observatoire de Paris", "types": ["facility"], "country": "FR"}
+{"domain": "justice.cz", "checked": "2026-12-28", "status": "none"}
+{"domain": "univ-eiffel.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03x42jk29", "name": "Université Gustave Eiffel", "types": ["education", "funder"], "country": "FR"}
+{"domain": "irsn.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04dbtaf18", "name": "Autorité de sûreté nucléaire et de radioprotection", "types": ["government"], "country": "FR"}
+{"domain": "cnil.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q1115586", "name": "National Commission on Informatics and Liberty", "country": "FR", "types": ["French independent administrative authority", "data protection authority"]}
+{"domain": "irit.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01rx4qw44", "name": "Institut de Recherche en Informatique de Toulouse", "types": ["facility"], "country": "FR"}
+{"domain": "kuntaliitto.fi", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q11894857", "name": "Association of Finnish Municipalities", "country": "FI", "types": ["advocacy group"]}
+{"domain": "nc3.lu", "checked": "2026-12-28", "status": "none"}
+{"domain": "univ-rennes2.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01m84wm78", "name": "Université Rennes 2", "types": ["education"], "country": "FR"}
+{"domain": "aarhus.dk", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02wwbem66", "name": "Aarhus Municipality", "types": ["government"], "country": "DK"}
+{"domain": "cerema.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05k0nvr25", "name": "Centre d'Études et d'Expertise sur les Risques, l'Environnement, la Mobilité et l'Aménagement", "types": ["government"], "country": "FR"}
+{"domain": "francetravail.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q8901192", "name": "France Travail", "country": "FR", "types": ["organization"]}
+{"domain": "has-sante.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05bk22h98", "name": "Haute Autorité de santé", "types": ["government"], "country": "FR"}
+{"domain": "lacl.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05bdn0q71", "name": "Laboratoire d'Algorithmique, Complexité et Logique", "types": ["facility"], "country": "FR"}
+{"domain": "polytechnique.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "ac-versailles.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02efpnz39", "name": "Académie de Versailles", "types": ["education"], "country": "FR"}
+{"domain": "adullact.net", "checked": "2026-12-28", "status": "none"}
+{"domain": "alingsas.se", "checked": "2026-12-28", "status": "ambiguous", "names": ["Alingsås", "Alingsås kommun", "Ödenäs skola", "Östlyckeskolan 7-9"]}
+{"domain": "openedition.org", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02aja8v82", "name": "OpenEdition Center", "types": ["facility"], "country": "FR"}
+{"domain": "radiofrance.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "um.si", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01d5jce07", "name": "University of Maribor", "types": ["education", "funder"], "country": "SI"}
+{"domain": "univ-montp2.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "anct.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q65927507", "name": "National Agency for Territorial Cohesion", "country": "FR", "types": ["organization", "public institution"]}
+{"domain": "arandadeduero.es", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q495380", "name": "Aranda de Duero", "country": "ES", "types": ["municipality of Spain"]}
+{"domain": "netztest.at", "checked": "2026-12-28", "status": "none"}
+{"domain": "aphp.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00pg5jh14", "name": "Assistance Publique – Hôpitaux de Paris", "types": ["funder", "healthcare"], "country": "FR"}
+{"domain": "bnl.lu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05e0vkr08", "name": "National Library of Luxembourg", "types": ["government"], "country": "LU"}
+{"domain": "datalocale.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "geovistory.org", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q124394290", "name": "Geovistory", "country": null, "types": ["computing platform", "project", "software", "virtual research environment"]}
+{"domain": "gitter.im", "checked": "2026-12-28", "status": "none"}
+{"domain": "kbr.be", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/0105w2p42", "name": "Royal Library of Belgium", "types": ["archive"], "country": "BE"}
+{"domain": "ird.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05q3vnk25", "name": "Institut de Recherche pour le Développement", "types": ["funder", "government"], "country": "FR"}
+{"domain": "pole-emploi.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00dxjhh32", "name": "Agence Nationale pour l'Emploi", "types": ["government"], "country": "FR"}
+{"domain": "sympa.community", "checked": "2026-12-28", "status": "none"}
+{"domain": "ameli.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03am7sg53", "name": "l'Assurance Maladie", "types": ["funder", "other"], "country": "FR"}
+{"domain": "hse.ie", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04zke5364", "name": "Health Service Executive", "types": ["healthcare", "funder"], "country": "IE"}
+{"domain": "imtbs-tsp.eu", "checked": "2026-12-28", "status": "none"}
+{"domain": "karlsruhe.de", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q1040", "name": "Karlsruhe", "country": "DE", "types": ["City district in Baden-Württemberg", "big city", "district capital", "major regional center", "urban municipality in Germany"]}
+{"domain": "kiesraad.nl", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q2156049", "name": "Kiesraad", "country": null, "types": ["Dutch advisory board"]}
+{"domain": "lemonldap-ng.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "um.edu.mt", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03a62bv60", "name": "University of Malta", "types": ["education", "funder"], "country": "MT"}
+{"domain": "iscpif.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04k1akk19", "name": "Institut des Systèmes Complexes Paris Île-de-France", "types": ["facility"], "country": "FR"}
+{"domain": "maisondelasimulation.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q51780617", "name": "House of Simulation", "country": "FR", "types": ["service and research unit"]}
+{"domain": "openfluid-project.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "arcep.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q2872789", "name": "Autorité de Régulation des Communications Électroniques, des Postes et de la Distribution de la Presse", "country": "FR", "types": ["quango"]}
+{"domain": "culture.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q384602", "name": "Ministry of Culture of France", "country": "FR", "types": ["ministry of culture"]}
+{"domain": "grandlyon.com", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00pbrnp49", "name": "Communauté urbaine de Lyon", "types": ["funder", "other"], "country": "FR"}
+{"domain": "ina.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02zwkwz55", "name": "Institut National de l'Audiovisuel", "types": ["other"], "country": "FR"}
+{"domain": "lip6.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05krcen59", "name": "LIP6", "types": ["facility"], "country": "FR"}
+{"domain": "peren.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "plantnet.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "powerapi.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "renater.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05rynnb36", "name": "Renater", "types": ["facility"], "country": "FR"}
+{"domain": "unif.app", "checked": "2026-12-28", "status": "none"}
+{"domain": "azores.gov.pt", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q25263", "name": "Azores", "country": "PT", "types": ["Outermost region", "autonomous region of Portugal", "integral overseas territory", "subregion of Portugal"]}
+{"domain": "catala-lang.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "cines.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/00gnrwz95", "name": "Centre Informatique National de l'Enseignement Supérieur", "types": ["education", "funder"], "country": "FR"}
+{"domain": "fresnel.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03br1wy20", "name": "Institut Fresnel", "types": ["facility"], "country": "FR"}
+{"domain": "gama-platform.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "observatoire-des-territoires.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q21427705", "name": "Observatoire des Territoires", "country": "FR", "types": ["Commission and consultative or deliberative ministerial body"]}
+{"domain": "pole-inside.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "service-public.pf", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q105012681", "name": "Service Informatique", "country": "FR", "types": ["organization"]}
+{"domain": "diplomatie.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q789848", "name": "Ministry for Europe and Foreign Affairs", "country": "FR", "types": ["foreign affairs ministry"]}
+{"domain": "mobilites-m.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "polytechnique.edu", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q273626", "name": "École polytechnique", "country": "FR", "types": ["engineering school"]}
+{"domain": "scikit-learn.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "elabftw.net", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q85758859", "name": "eLabFTW", "country": "FR", "types": ["electronic lab notebook", "open-source software"]}
+{"domain": "geotrek.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "rennesmetropole.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "agora.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "biblissima.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "conseiller-numerique.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "nukib.gov.cz", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q34440567", "name": "National Cyber and Information Security Agency", "country": "CZ", "types": ["central administrative authority", "government agency", "organization"]}
+{"domain": "snosan.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "spyrales.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "uni-lj.si", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05njb9z20", "name": "University of Ljubljana", "types": ["education", "funder"], "country": "SI"}
+{"domain": "vle-project.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "ctu.cz", "checked": "2026-12-28", "status": "none"}
+{"domain": "data.gov.lt", "checked": "2026-12-28", "status": "none"}
+{"domain": "eurocontrol.int", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/050r3h664", "name": "Eurocontrol", "types": ["funder", "other"], "country": "BE"}
+{"domain": "meemoo.be", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02sdxcs63", "name": "Flemish Institute for Archives", "types": ["nonprofit"], "country": "BE"}
+{"domain": "numerique.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "programmevitam.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q65130365", "name": "Vitam Program", "country": "FR", "types": ["Electronic document and records management system", "free software", "project"]}
+{"domain": "govtech.gov.pl", "checked": "2026-12-28", "status": "none"}
+{"domain": "iaflash.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "societenumerique.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "univ-paris13.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/0199hds37", "name": "Université Sorbonne Paris Nord", "types": ["education", "funder"], "country": "FR"}
+{"domain": "demarches-simplifiees.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "francedatareseau.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "lrv.lt", "checked": "2026-12-28", "status": "none"}
+{"domain": "publi.codes", "checked": "2026-12-28", "status": "none"}
+{"domain": "skolverket.se", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/038wqs208", "name": "National Agency for Education", "types": ["government"], "country": "SE"}
+{"domain": "genotoul.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02f0kwz92", "name": "Genotoul coordination", "types": ["facility"], "country": "FR"}
+{"domain": "kela.fi", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/057yw0190", "name": "Social Insurance Institution", "types": ["funder", "government"], "country": "FI"}
+{"domain": "ouka.fi", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q47048", "name": "Oulu", "country": "FI", "types": ["city", "municipality of Finland"]}
+{"domain": "polymny.studio", "checked": "2026-12-28", "status": "none"}
+{"domain": "u-psud.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "vasttrafik.se", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03rx9tc73", "name": "Västtrafik", "types": ["other"], "country": "SE"}
+{"domain": "ac-rennes.fr", "checked": "2026-12-28", "status": "ambiguous", "names": ["Académie de Rennes", "academic rectorate of Rennes"]}
+{"domain": "autoritedelaconcurrence.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q687939", "name": "French competition authority", "country": "FR", "types": ["organization"]}
+{"domain": "defense.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/025er3q23", "name": "Ministère des Armées", "types": ["funder", "government"], "country": "FR"}
+{"domain": "ensg.eu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/03r3n3715", "name": "Ecole Nationale des Sciences Géographiques", "types": ["education"], "country": "FR"}
+{"domain": "info.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/0172v8z89", "name": "Gouvernement de la République française", "types": ["government"], "country": "FR"}
+{"domain": "ivre.rocks", "checked": "2026-12-28", "status": "none"}
+{"domain": "mmgtools.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "modernisation.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q3029580", "name": "direction interministérielle de la transformation publique", "country": "FR", "types": ["organization"]}
+{"domain": "telecom-paris.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/01naq7912", "name": "Télécom Paris", "types": ["education", "funder"], "country": "FR"}
+{"domain": "cstb.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02fsd1928", "name": "Centre Scientifique et Technique du Bâtiment", "types": ["facility", "funder"], "country": "FR"}
+{"domain": "ec-lyon.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/05s6rge65", "name": "École Centrale de Lyon", "types": ["education", "funder"], "country": "FR"}
+{"domain": "esr.gouv.fr", "checked": "2026-12-28", "status": "none"}
+{"domain": "greyc.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/043749971", "name": "GREYC", "types": ["facility"], "country": "FR"}
+{"domain": "linalg.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "mc.gov.pl", "checked": "2026-12-28", "status": "none"}
+{"domain": "ai.se", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/04d5vd162", "name": "AI Sweden", "types": ["facility"], "country": "SE"}
+{"domain": "cre.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q2986521", "name": "Commission de régulation de l'énergie", "country": "FR", "types": ["organization"]}
+{"domain": "erasme.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "justice.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/02ggnyt49", "name": "Ministère de la Justice", "types": ["government"], "country": "FR"}
+{"domain": "nanterre.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q170507", "name": "Nanterre", "country": "FR", "types": ["city", "commune of France"]}
+{"domain": "antibes-juanlespins.com", "checked": "2026-12-28", "status": "ambiguous", "names": ["Antibes", "Juan-les-Pins"]}
+{"domain": "codefloe.com", "checked": "2026-12-28", "status": "none"}
+{"domain": "codefor.de", "checked": "2026-12-28", "status": "none"}
+{"domain": "cve-search.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "danesjenovdan.si", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q61356319", "name": "Danes je nov dan", "country": "SI", "types": ["nonprofit organization"]}
+{"domain": "digidemlab.org", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q102440268", "name": "Digidem Lab", "country": "SE", "types": ["civic tech organization", "voluntary association"]}
+{"domain": "labocleo.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "leti-cea.com", "checked": "2026-12-28", "status": "none"}
+{"domain": "mindicity.it", "checked": "2026-12-28", "status": "none"}
+{"domain": "omp.eu", "checked": "2026-12-28", "status": "found", "source": "v2.17-2026-12-14-ror-data.zip", "ror": "https://ror.org/030syve83", "name": "Observatoire Midi-Pyrénées", "types": ["facility"], "country": "FR"}
+{"domain": "osoc.be", "checked": "2026-12-28", "status": "none"}
+{"domain": "paadvice.com", "checked": "2026-12-28", "status": "none"}
+{"domain": "salerno.it", "checked": "2026-12-28", "status": "none"}
+{"domain": "sbforge.org", "checked": "2026-12-28", "status": "none"}
+{"domain": "sgdsn.gouv.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q3477337", "name": "Secrétariat général de la défense et de la sécurité nationale", "country": "FR", "types": ["government agency"]}
+{"domain": "villejuif.fr", "checked": "2026-12-28", "status": "found", "source": "Wikidata P856", "wikidata": "https://www.wikidata.org/wiki/Q128466", "name": "Villejuif", "country": "FR", "types": ["commune of France"]}
