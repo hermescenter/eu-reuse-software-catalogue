@@ -110,6 +110,24 @@
       "status": "ok"
     },
     {
+      "id": "declared-url",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/declared_url.py"
+      ],
+      "reads": [
+        "mapping/software/listings-*.jsonl",
+        "network: GitHub GraphQL (gh), GitLab v4"
+      ],
+      "writes": [
+        "mapping/software/declared-urls.jsonl"
+      ],
+      "network": true,
+      "kind": "fetch",
+      "manual": "about an hour, resumable (--retry for failures): reads the url declared in publiccode.yml where the source does not expose it (#37)"
+    },
+    {
       "id": "software-origin",
       "track": "S",
       "cmd": [
@@ -119,7 +137,8 @@
       "reads": [
         "mapping/software/listings-*.jsonl",
         "mapping/software/software.jsonl",
-        "mapping/software/relations.jsonl"
+        "mapping/software/relations.jsonl",
+        "mapping/software/declared-urls.jsonl"
       ],
       "writes": [
         "mapping/software/origin.jsonl",
@@ -130,6 +149,84 @@
       "note": "who wrote each record (assertion/observation, declared url vs fetch location) and why it is listed (admission basis); copies linked by copy-of, nothing merged (#37, F14)",
       "kind": "transform",
       "status": "ok"
+    },
+    {
+      "id": "software-changefeed",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/software/changefeed.py"
+      ],
+      "reads": [
+        "git history of mapping/software/*.jsonl and catalogues/catalogues.json"
+      ],
+      "writes": [
+        "mapping/software/changefeed/**"
+      ],
+      "network": false,
+      "kind": "transform",
+      "manual": "after the commit of a new harvest; needs full git history",
+      "issue": 42
+    },
+    {
+      "id": "fork-divergence",
+      "track": "S",
+      "cmd": [
+        "bash",
+        "-c",
+        "cd mapping/upstreaming && python3 divergence.py && python3 retry.py --max-requests 500"
+      ],
+      "reads": [
+        "mapping/software/relations.jsonl",
+        "network: GitHub REST (gh)"
+      ],
+      "writes": [
+        "mapping/upstreaming/divergence.jsonl",
+        "mapping/upstreaming/retries.jsonl"
+      ],
+      "network": true,
+      "kind": "fetch",
+      "manual": "about 6 hours, resumable: commits ahead and behind upstream (#39)",
+      "issue": 39
+    },
+    {
+      "id": "fork-classify",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/upstreaming/classify.py"
+      ],
+      "reads": [
+        "mapping/upstreaming/divergence.jsonl",
+        "mapping/upstreaming/retries.jsonl"
+      ],
+      "writes": [
+        "mapping/upstreaming/classified.jsonl",
+        "mapping/upstreaming/summary.json"
+      ],
+      "network": false,
+      "kind": "transform",
+      "issue": 39
+    },
+    {
+      "id": "deep-analysis-pilot",
+      "track": "S",
+      "cmd": [
+        "python3",
+        "mapping/deep-analysis/pilot.py"
+      ],
+      "reads": [
+        "mapping/deep-analysis/pilot-sample.jsonl",
+        "network: git clones"
+      ],
+      "writes": [
+        "mapping/deep-analysis/pilot-results.jsonl",
+        "mapping/deep-analysis/pilot-summary.json"
+      ],
+      "network": true,
+      "kind": "fetch",
+      "manual": "runs on the secondary server, see mapping/deep-analysis/README.md; vulnerabilities only as totals",
+      "issue": 35
     },
     {
       "id": "classify",
@@ -485,6 +582,26 @@
       "issue": 30
     },
     {
+      "id": "cost-sharing-forges",
+      "track": "E",
+      "cmd": [
+        "bash",
+        "-c",
+        "cd mapping/cost-sharing && for p in selfhosted github gitlab; do python3 forge_discovery.py --phase $p; done"
+      ],
+      "reads": [
+        "mapping/data/cost-sharing-bodies.jsonl",
+        "network: DNS, GitLab/Gitea APIs, GitHub (gh)"
+      ],
+      "writes": [
+        "mapping/cost-sharing/forge-discovery.jsonl"
+      ],
+      "network": true,
+      "kind": "fetch",
+      "manual": "hours, resumable; then the LLM research and its check, and merge_forges.py --verified <dir> (#41)",
+      "issue": 41
+    },
+    {
       "id": "cost-sharing-export",
       "track": "E",
       "cmd": [
@@ -493,6 +610,7 @@
       ],
       "reads": [
         "mapping/cost-sharing/review.jsonl",
+        "mapping/cost-sharing/forges-found.jsonl",
         "mapping/cost-sharing/leads-*.jsonl",
         "mapping/software/software.jsonl"
       ],

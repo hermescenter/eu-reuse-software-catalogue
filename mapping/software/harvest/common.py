@@ -4,6 +4,7 @@ Polite, read-only fetching: >= 5 s between requests to the same host, browser-li
 User-Agent with a project contact URL, no login, no CAPTCHA.  Raw responses are cached
 under mapping/software/raw/ (git-ignored) so that build_software.py can be re-run offline.
 """
+import datetime
 import hashlib, json, os, re, subprocess, time, unicodedata, urllib.parse, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -11,7 +12,7 @@ SW = os.path.dirname(HERE)                      # mapping/software
 REPO = os.path.dirname(os.path.dirname(SW))      # repo root
 RAW = os.path.join(SW, "raw")
 TAX = os.path.join(REPO, "mapping", "taxonomy")
-DATE = os.environ.get("HARVEST_DATE", "2026-12-13")
+DATE = os.environ.get("HARVEST_DATE") or datetime.date.today().isoformat()
 UA = "Mozilla/5.0 (X11; Linux x86_64) eu-reuse-software-catalogue/0.1 (+https://github.com/hermescenter/eu-reuse-software-catalogue)"
 PACE = float(os.environ.get("PACE", "5"))
 SOCKS = "socks5h://127.0.0.1:1080"
@@ -98,8 +99,14 @@ def gitlab_all(base, path, params="", pace=None, residential=False, per_page=100
         page += 1
     return out
 
+_gh_last = [0.0]
+
 def gh_api(path):
-    """GitHub REST via gh CLI (authenticated, read-only). Returns parsed JSON (paginated lists merged)."""
+    """GitHub REST via gh CLI (authenticated, read-only). Returns parsed JSON (paginated lists merged).
+    At least 5 s between calls (AGENTS.md rule 5)."""
+    wait = 5.0 - (time.time() - _gh_last[0])
+    if wait > 0: time.sleep(wait)
+    _gh_last[0] = time.time()
     r = subprocess.run(["gh", "api", "--paginate", path], capture_output=True, text=True, timeout=600)
     if r.returncode != 0: raise RuntimeError(r.stderr.strip()[:300])
     txt = r.stdout.strip()

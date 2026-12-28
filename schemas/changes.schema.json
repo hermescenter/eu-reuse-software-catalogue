@@ -1,0 +1,111 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/changes.schema.json",
+ "title": "Changes between dated versions of the index (#42)",
+ "x-file": "mapping/software/changefeed/changes-*.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "date": {
+    "type": "string"
+   },
+   "since": {
+    "type": "string"
+   },
+   "kind": {
+    "type": "string"
+   },
+   "sw_id": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "name": {
+    "type": [
+     "null",
+     "string"
+    ],
+    "description": "Name"
+   },
+   "source": {
+    "type": "string"
+   },
+   "field": {
+    "type": "string"
+   },
+   "before": {
+    "type": [
+     "array",
+     "integer",
+     "null",
+     "object",
+     "string"
+    ],
+    "properties": {
+     "from": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "listing_id": {
+      "type": "string"
+     }
+    },
+    "items": {
+     "type": "string"
+    }
+   },
+   "after": {
+    "type": [
+     "array",
+     "integer",
+     "null",
+     "object",
+     "string"
+    ],
+    "properties": {
+     "from": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "listing_id": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     }
+    },
+    "items": {
+     "type": "string"
+    }
+   },
+   "evidence_url": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "page_url": {
+    "type": [
+     "null",
+     "string"
+    ]
+   }
+  }
+ }
+}

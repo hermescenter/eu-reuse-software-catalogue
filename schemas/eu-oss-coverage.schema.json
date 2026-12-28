@@ -179,10 +179,10 @@
     "missing_by_reason": {
      "type": "object",
      "properties": {
-      "selection": {
+      "nofed": {
        "type": "integer"
       },
-      "nofed": {
+      "selection": {
        "type": "integer"
       },
       "nopc_scan": {
@@ -374,13 +374,13 @@
      "status_counts": {
       "type": "object",
       "properties": {
+       "covered": {
+        "type": "integer"
+       },
        "missing": {
         "type": "integer"
        },
        "indirect": {
-        "type": "integer"
-       },
-       "covered": {
         "type": "integer"
        }
       }
@@ -410,10 +410,7 @@
       "type": "integer"
      },
      "share_active_pct": {
-      "type": [
-       "null",
-       "number"
-      ]
+      "type": "number"
      },
      "software_in_curated_catalogues": {
       "type": "integer"
@@ -570,10 +567,7 @@
         "description": "Name"
        },
        "repo": {
-        "type": [
-         "null",
-         "string"
-        ]
+        "type": "string"
        },
        "countries": {
         "type": "array",
@@ -659,6 +653,9 @@
     "by_country": {
      "type": "object",
      "properties": {
+      "CH": {
+       "type": "integer"
+      },
       "FR": {
        "type": "integer"
       },

@@ -250,8 +250,74 @@
       },
       "description": "How the record was made (lead source, model, checks)"
      },
+     "forges": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "forges_evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "kind": {
+         "type": "string"
+        },
+        "method": {
+         "type": "string"
+        },
+        "evidence_url": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "repos": {
+         "type": "integer"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "model": {
+         "type": "string"
+        }
+       }
+      }
+     },
      "region": {
       "type": "string"
+     },
+     "reuse_portals": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "url": {
+         "type": "string",
+         "description": "URL"
+        },
+        "method": {
+         "type": "string"
+        },
+        "evidence_url": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "model": {
+         "type": "string"
+        }
+       }
+      }
      },
      "software": {
       "type": "object",
@@ -285,12 +351,6 @@
          "type": "string"
         }
        }
-      }
-     },
-     "forges": {
-      "type": "array",
-      "items": {
-       "type": "string"
       }
      },
      "successor_or_merged_into": {

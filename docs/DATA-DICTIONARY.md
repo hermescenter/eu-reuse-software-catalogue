@@ -10,6 +10,9 @@
 | `mapping/software/origin.jsonl` | Origin of each listing: who wrote the record and why it is listed (#37, F14) | [origin.schema.json](../schemas/origin.schema.json) |
 | `mapping/software/copy-of.jsonl` | Records written by someone other than the project, linked to the project's repository (#37) | [copy-of.schema.json](../schemas/copy-of.schema.json) |
 | `https://eureuse.eu/api/origin-summary.json` | Origin and admission basis per source (#37) | [origin-summary.schema.json](../schemas/origin-summary.schema.json) |
+| `mapping/software/changefeed/changes-*.jsonl` | Changes between dated versions of the index (#42) | [changes.schema.json](../schemas/changes.schema.json) |
+| `mapping/upstreaming/classified.jsonl` | Public-sector forks and the kinds of change they hold (#39) | [upstreaming-forks.schema.json](../schemas/upstreaming-forks.schema.json) |
+| `mapping/upstreaming/analysis.jsonl` | Machine reading of the most divergent forks, with candidate changes (#39) | [upstreaming-analysis.schema.json](../schemas/upstreaming-analysis.schema.json) |
 | `mapping/software/adjudications.jsonl` | Decisions on candidate matches (#24) | [adjudications.schema.json](../schemas/adjudications.schema.json) |
 | `mapping/software/listings-it-developers-italia-*.jsonl` | One catalogue entry as harvested (same shape for every listings-*.jsonl) | [listings.schema.json](../schemas/listings.schema.json) |
 | `https://eureuse.eu/api/catalogues.json` | Catalogues, forges and registries | [catalogues.schema.json](../schemas/catalogues.schema.json) |
@@ -290,11 +293,11 @@ File: `mapping/software/origin.jsonl` (JSONL).
 | `listing_id` | string | yes | The listing (see listings) |
 | `catalogue_id` | string | yes | The source the listing comes from |
 | `fetched_from` | string |  | The repository the record was read from |
-| `origin` | string | yes | assertion (written by the project: declared and fetched repository are the same), observation (written by someone else), unresolved (declared url is not a repository), unknown (nothing to compare) |
-| `origin_method` | string |  | Where the declared url came from |
+| `origin` | string | yes | assertion (written by the project: declared and fetched repository are the same, or forge metadata of the repository itself), observation (written by someone else: a copy, a mirror), catalogue-record (the catalogue wrote the record about the project; not an assertion by the project), unresolved (declared url is missing or not a repository), unknown (nothing to compare) |
+| `origin_method` | string |  | How the origin was established: where the declared url came from (the source's record, a forge mirror field, publiccode.yml read from the repository with the date), or who wrote the record |
 | `admission_basis` | string | yes | Why the source lists it: publisher, forge, dependency, request, curated, unknown (scope.basis vocabulary of the publiccode-metadata notes) |
 | `checked` | string | yes | Date computed |
-| `declared_url` | string |  | The url the project declares (publiccode.yml url, or the original of a forge mirror); null when nothing is declared |
+| `declared_url` | string |  | The url the project declares (publiccode.yml url, from the source or read from the repository, or the original of a forge mirror); absent when nothing is declared |
 
 ## copy-of
 
@@ -327,32 +330,213 @@ File: `_site/api/origin-summary.json` (JSON).
 | `generated` | string |  | Date the file was generated |
 | `license` | string |  | Licence of the data |
 | `about` | string |  | What the file contains |
+| `listings` | integer |  |  |
 | `totals` | object |  |  |
-| `totals.assertion` | integer |  |  |
+| `totals.catalogue-record` | integer |  |  |
 | `totals.basis:publisher` | integer |  |  |
+| `totals.assertion` | integer |  |  |
 | `totals.observation` | integer |  |  |
 | `totals.basis:forge` | integer |  |  |
-| `totals.unknown` | integer |  |  |
 | `totals.basis:request` | integer |  |  |
 | `totals.basis:unknown` | integer |  |  |
+| `totals.read_by_index` | integer |  |  |
+| `totals.unknown` | integer |  |  |
+| `totals.unresolved` | integer |  |  |
 | `totals.basis:curated` | integer |  |  |
+| `by_method` | object |  |  |
+| `by_method.forge mirror original_url` | object |  |  |
+| `by_method.forge mirror original_url.observation` | integer |  |  |
+| `by_method.none` | object |  |  |
+| `by_method.none.unknown` | integer |  |  |
+| `by_method.publiccode.yml not read from the repository` | object |  |  |
+| `by_method.publiccode.yml not read from the repository.unknown` | integer |  |  |
+| `by_method.publiccode.yml read from the repository` | object |  |  |
+| `by_method.publiccode.yml read from the repository.assertion` | integer |  |  |
+| `by_method.publiccode.yml read from the repository.observation` | integer |  |  |
+| `by_method.publiccode.yml read from the repository.unresolved` | integer |  |  |
+| `by_method.publiccode.yml url` | object |  |  |
+| `by_method.publiccode.yml url.assertion` | integer |  |  |
+| `by_method.publiccode.yml url.observation` | integer |  |  |
+| `by_method.record read from the repository itself (forge metadata)` | object |  |  |
+| `by_method.record read from the repository itself (forge metadata).assertion` | integer |  |  |
+| `by_method.record read from the repository itself (forge metadata), relayed by the code.gouv.fr open-data dump` | object |  |  |
+| `by_method.record read from the repository itself (forge metadata), relayed by the code.gouv.fr open-data dump.assertion` | integer |  |  |
+| `by_method.record written by the catalogue (Code @ LHC project page)` | object |  |  |
+| `by_method.record written by the catalogue (Code @ LHC project page).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (Comptoir du Libre JSON, curated entry)` | object |  |  |
+| `by_method.record written by the catalogue (Comptoir du Libre JSON, curated entry).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (DPG registry JSON, from the project's application)` | object |  |  |
+| `by_method.record written by the catalogue (DPG registry JSON, from the project's application).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (NIO portal JSON)` | object |  |  |
+| `by_method.record written by the catalogue (NIO portal JSON).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (OS2 product page)` | object |  |  |
+| `by_method.record written by the catalogue (OS2 product page).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (SILL JSON, curated entry)` | object |  |  |
+| `by_method.record written by the catalogue (SILL JSON, curated entry).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (SKR DELA solution page)` | object |  |  |
+| `by_method.record written by the catalogue (SKR DELA solution page).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (entry of the dev.egov.bg register)` | object |  |  |
+| `by_method.record written by the catalogue (entry of the dev.egov.bg register).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (offentligkod.se JSON)` | object |  |  |
+| `by_method.record written by the catalogue (offentligkod.se JSON).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (openMairie application page)` | object |  |  |
+| `by_method.record written by the catalogue (openMairie application page).catalogue-record` | integer |  |  |
+| `by_method.record written by the catalogue (project card on the A-SIT Plus page)` | object |  |  |
+| `by_method.record written by the catalogue (project card on the A-SIT Plus page).catalogue-record` | integer |  |  |
+| `by_method.record written by this index from a page read by url-review (not the repository itself)` | object |  |  |
+| `by_method.record written by this index from a page read by url-review (not the repository itself).catalogue-record` | integer |  |  |
 | `copy_of_relations` | integer |  |  |
 | `copies_of_software_in_index` | integer |  |  |
 | `notes` | object |  |  |
+| `notes.catalogue-record` | string |  |  |
+| `notes.fr-code-gouv` | string |  |  |
+| `notes.declared-urls` | string |  |  |
 | `notes.eu-oss-catalogue` | string |  |  |
 | `notes.it-developers-italia` | string |  |  |
 | `notes.url-review` | string |  |  |
 | `notes.url-review-orgs` | string |  |  |
+| `notes.in-house-gitlab` | string |  |  |
 | `per_source` | object |  |  |
 | `per_source{key}` | object |  | map keyed by code |
-| `per_source{key}.assertion` | integer |  |  |
+| `per_source{key}.catalogue-record` | integer |  |  |
 | `per_source{key}.basis:publisher` | integer |  |  |
+| `per_source{key}.assertion` | integer |  |  |
 | `per_source{key}.observation` | integer |  |  |
 | `per_source{key}.basis:forge` | integer |  |  |
-| `per_source{key}.unknown` | integer |  |  |
 | `per_source{key}.basis:request` | integer |  |  |
 | `per_source{key}.basis:unknown` | integer |  |  |
+| `per_source{key}.read_by_index` | integer |  |  |
+| `per_source{key}.unknown` | integer |  |  |
+| `per_source{key}.unresolved` | integer |  |  |
 | `per_source{key}.basis:curated` | integer |  |  |
+
+## changes
+
+Changes between dated versions of the index (#42).
+
+File: `mapping/software/changefeed/changes-*.jsonl` (JSONL).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `date` | string |  |  |
+| `since` | string |  |  |
+| `kind` | string |  |  |
+| `sw_id` | null or string |  |  |
+| `name` | null or string |  | Name |
+| `source` | string |  |  |
+| `field` | string |  |  |
+| `before` | array or integer or null or object or string |  |  |
+| `before.from` | string |  |  |
+| `before.to` | string |  |  |
+| `before.status` | string |  |  |
+| `before.type` | string |  |  |
+| `before.listing_id` | string |  |  |
+| `after` | array or integer or null or object or string |  |  |
+| `after.from` | string |  |  |
+| `after.to` | string |  |  |
+| `after.status` | string |  |  |
+| `after.listing_id` | string |  |  |
+| `after.type` | string |  |  |
+| `evidence_url` | null or string |  |  |
+| `page_url` | null or string |  |  |
+
+## upstreaming-forks
+
+Public-sector forks and the kinds of change they hold (#39).
+
+File: `mapping/upstreaming/classified.jsonl` (JSONL).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `fork` | string |  |  |
+| `fork_url` | string |  |  |
+| `software_id` | string |  |  |
+| `upstream` | string |  |  |
+| `upstream_url` | string |  |  |
+| `upstream_relation_to` | string |  |  |
+| `status` | string |  |  |
+| `ahead_by` | integer |  |  |
+| `behind_by` | integer |  |  |
+| `classes` | array |  |  |
+| `primary_class` | string |  |  |
+| `class_files` | object |  |  |
+| `class_files.code` | integer |  |  |
+| `class_files.dependencies` | integer |  |  |
+| `class_files.translations` | integer |  |  |
+| `class_files.tests` | integer |  |  |
+| `class_files.config-deploy` | integer |  |  |
+| `class_files.branding-theme` | integer |  |  |
+| `class_files.docs` | integer |  |  |
+| `class_files.other` | integer |  |  |
+| `class_files.data` | integer |  |  |
+| `class_lines` | object |  |  |
+| `class_lines.code` | integer |  |  |
+| `class_lines.dependencies` | integer |  |  |
+| `class_lines.translations` | integer |  |  |
+| `class_lines.tests` | integer |  |  |
+| `class_lines.config-deploy` | integer |  |  |
+| `class_lines.branding-theme` | integer |  |  |
+| `class_lines.docs` | integer |  |  |
+| `class_lines.other` | integer |  |  |
+| `class_lines.data` | integer |  |  |
+| `files_changed` | integer |  |  |
+| `files_truncated` | boolean |  |  |
+| `lines_added` | integer |  |  |
+| `lines_deleted` | integer |  |  |
+| `size` | string |  |  |
+| `code_files` | integer |  |  |
+| `code_lines` | integer |  |  |
+| `code_share` | number |  |  |
+| `last_ahead_commit` | string |  |  |
+| `last_ahead_is_lower_bound` | boolean |  |  |
+| `days_since_last_ahead` | integer |  |  |
+| `upstream_archived` | boolean |  |  |
+| `fork_archived` | boolean |  |  |
+| `upstream_interest` | integer |  |  |
+| `upstream_interest_parts` | object |  |  |
+| `upstream_interest_parts.content` | integer |  |  |
+| `upstream_interest_parts.code_size_points` | integer |  |  |
+| `upstream_interest_parts.recency` | number |  |  |
+| `upstream_interest_parts.upstream_open` | number |  |  |
+| `upstream_interest_parts.distance` | number |  |  |
+| `divergence_checked` | string |  |  |
+| `classified` | string |  |  |
+| `method` | string |  |  |
+| `rules_version` | string |  |  |
+
+## upstreaming-analysis
+
+Machine reading of the most divergent forks, with candidate changes (#39).
+
+File: `mapping/upstreaming/analysis.jsonl` (JSONL).
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `fork` | string |  |  |
+| `fork_url` | string |  |  |
+| `upstream` | string |  |  |
+| `upstream_url` | string |  |  |
+| `software_id` | string |  |  |
+| `ahead_by` | integer |  |  |
+| `behind_by` | integer |  |  |
+| `classes` | array |  |  |
+| `summary_en` | string |  |  |
+| `upstreamable` | string |  |  |
+| `why` | string |  |  |
+| `already_proposed_upstream` | boolean |  |  |
+| `upstream_alive` | boolean |  |  |
+| `model` | string |  |  |
+| `date` | string |  |  |
+| `method` | string |  |  |
+| `candidate_changes` | array |  |  |
+| `candidate_changes[].title` | string |  |  |
+| `candidate_changes[].kind` | string |  |  |
+| `candidate_changes[].why` | string |  |  |
+| `candidate_changes[].commit_urls` | array |  |  |
+| `candidate_changes[].effort` | string |  |  |
+| `security_changes_withheld` | integer |  |  |
+| `note` | string |  | Notes on scope and limits |
+| `upstream_owner_is_individual` | boolean |  |  |
 
 ## adjudications
 
@@ -647,6 +831,11 @@ File: `_site/api/stakeholders.json` (JSON).
 | `records[].forges` | array |  |  |
 | `records[].forges[].url` | string |  | URL |
 | `records[].forges[].repos` | integer or null |  |  |
+| `records[].forges[].method` | string |  |  |
+| `records[].forges[].evidence` | string |  |  |
+| `records[].forges[].date` | string |  |  |
+| `records[].forges[].quote` | string |  |  |
+| `records[].forges[].model` | string |  |  |
 | `records[].repos` | integer |  |  |
 | `records[].cost_sharing` | object |  |  |
 | `records[].cost_sharing.id` | string |  | Identifier |
@@ -783,7 +972,24 @@ File: `_site/api/cost-sharing.json` (JSON).
 | `records[].provenance.reviewed` | string |  |  |
 | `records[].provenance.reader_model` | string |  |  |
 | `records[].provenance.also_from_leads` | array |  |  |
+| `records[].forges` | array |  |  |
+| `records[].forges_evidence` | array |  |  |
+| `records[].forges_evidence[].url` | string |  | URL |
+| `records[].forges_evidence[].kind` | string |  |  |
+| `records[].forges_evidence[].method` | string |  |  |
+| `records[].forges_evidence[].evidence_url` | string |  |  |
+| `records[].forges_evidence[].date` | string |  |  |
+| `records[].forges_evidence[].repos` | integer |  |  |
+| `records[].forges_evidence[].quote` | string |  |  |
+| `records[].forges_evidence[].model` | string |  |  |
 | `records[].region` | string |  |  |
+| `records[].reuse_portals` | array |  |  |
+| `records[].reuse_portals[].url` | string |  | URL |
+| `records[].reuse_portals[].method` | string |  |  |
+| `records[].reuse_portals[].evidence_url` | string |  |  |
+| `records[].reuse_portals[].quote` | string |  |  |
+| `records[].reuse_portals[].date` | string |  |  |
+| `records[].reuse_portals[].model` | string |  |  |
 | `records[].software` | object |  |  |
 | `records[].software.count` | integer |  |  |
 | `records[].software.matched_by` | object |  |  |
@@ -793,7 +999,6 @@ File: `_site/api/cost-sharing.json` (JSON).
 | `records[].software.matched_by.homepage domain` | integer |  |  |
 | `records[].software.matched_by.repository owner = name` | integer |  |  |
 | `records[].software.sw_ids` | array |  |  |
-| `records[].forges` | array |  |  |
 | `records[].successor_or_merged_into` | string |  |  |
 | `records[].name_registered` | string |  |  |
 | `records[].tax_code` | string |  |  |
@@ -1435,8 +1640,8 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `software_status.flags.frozen` | string |  |  |
 | `software_status.eu_url` | string |  |  |
 | `software_status.missing_by_reason` | object |  |  |
-| `software_status.missing_by_reason.selection` | integer |  |  |
 | `software_status.missing_by_reason.nofed` | integer |  |  |
+| `software_status.missing_by_reason.selection` | integer |  |  |
 | `software_status.missing_by_reason.nopc_scan` | integer |  |  |
 | `software_status.missing_by_reason.nopc` | integer |  |  |
 | `software_status.missing_by_reason.invalid` | integer |  |  |
@@ -1490,16 +1695,16 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `catalogues[].reached_via.Avoinkoodi.fi` | integer |  |  |
 | `catalogues[].reached_via.Dept. of IT Services` | integer |  |  |
 | `catalogues[].status_counts` | object |  |  |
+| `catalogues[].status_counts.covered` | integer |  |  |
 | `catalogues[].status_counts.missing` | integer |  |  |
 | `catalogues[].status_counts.indirect` | integer |  |  |
-| `catalogues[].status_counts.covered` | integer |  |  |
 | `countries` | array |  |  |
 | `countries[].country` | string |  | ISO 3166 alpha-2 country code, or EU |
 | `countries[].software` | integer |  |  |
 | `countries[].in_eu_oss` | integer |  |  |
 | `countries[].share_pct` | number |  |  |
 | `countries[].software_active` | integer |  |  |
-| `countries[].share_active_pct` | null or number |  |  |
+| `countries[].share_active_pct` | number |  |  |
 | `countries[].software_in_curated_catalogues` | integer |  |  |
 | `countries[].share_curated_pct` | null or number |  |  |
 | `countries[].our_catalogues` | array |  |  |
@@ -1538,7 +1743,7 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `missing_important.top` | array |  |  |
 | `missing_important.top[].sw_id` | string |  |  |
 | `missing_important.top[].name` | string |  | Name |
-| `missing_important.top[].repo` | null or string |  |  |
+| `missing_important.top[].repo` | string |  |  |
 | `missing_important.top[].countries` | array |  |  |
 | `missing_important.top[].curated_catalogues` | array |  |  |
 | `missing_important.top[].n_catalogues` | integer |  |  |
@@ -1558,6 +1763,7 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `missing_important.top_with_publiccode[].inactive_in_source` | boolean |  |  |
 | `missing_important.top_with_publiccode[].host` | string |  |  |
 | `missing_important.by_country` | object |  |  |
+| `missing_important.by_country.CH` | integer |  |  |
 | `missing_important.by_country.FR` | integer |  |  |
 | `missing_important.by_country.NL` | integer |  |  |
 | `missing_important.by_country.?` | integer |  |  |

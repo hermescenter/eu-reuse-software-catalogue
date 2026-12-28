@@ -42,7 +42,7 @@ These stages read web pages or pairs of records with a model. Each answer is che
 |---|---|---|---|---|
 | `url-review` (#21) | What each proposed URL shows: software, publishers, reusers, with quotes | 1,786 URLs | $180 (about $0.10 per URL) | 79% of exported items |
 | `classify` (#25) | Functional categories on the shared taxonomy | 17,447+ records | subscription | 72% of categories |
-| `match-adjudicate` (#24) | Same, fork, mirror or different, for candidate pairs | 4,351 pairs (1,635 decided in code, 2,716 by the model) | subscription | sample check pending |
+| `match-adjudicate` (#24) | Same, fork, mirror or different, for candidate pairs | 4,351 pairs (1,635 decided in code, 2,716 by the model) | subscription | 77% of 360 pairs; 94% where both models decide (281 pairs). Most differences are pairs the first model left `unclear` |
 | `cost-sharing-review` (#30) | Whether a body is an in-house IT company or a cost-sharing body | 597 leads, 318 accepted | $43 | 92.5% of acceptances |
 | discovery agent (#36) | New leads, then verified by `url-review` | 20 leads per run | about $4 per run | through `url-review` |
 

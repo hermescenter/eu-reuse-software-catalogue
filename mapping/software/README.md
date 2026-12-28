@@ -1,9 +1,9 @@
 # Track S: software identity across catalogues
 
 Data model: [`../SOFTWARE-IDENTITY.md`](../SOFTWARE-IDENTITY.md) (followed as written; fields added here are listed below).
-Generated 2026-12-13 by `build_software.py` from the catalogue harvests in this folder. Machine-readable stats: `build-stats.json`.
+Generated 2026-12-28 by `build_software.py` from the catalogue harvests in this folder. Machine-readable stats: `build-stats.json`.
 
-**51,820 listings** from **58 catalogues/forges** → **45,369 canonical software records**.
+**57,686 listings** from **71 catalogues/forges** → **50,360 canonical software records**.
 Categories describe what the software does; they are not a ranking or a recommendation. No vendor endorsement. "Not listed" is a research gap, not proof of absence.
 
 ## Files
@@ -28,17 +28,19 @@ Re-run: `python3 harvest/run_all.py` (add `--refresh` to re-fetch) → `python3 
 | Catalogue | Listings | Retrieved |
 |---|---:|---|
 | `fr-code-gouv` | 17,851 | 2026-12-13 |
-| `url-review-orgs` | 9,160 | 2026-12-16 |
+| `url-review-orgs` | 12,803 | 2026-12-28 |
 | `de-opencode` | 3,542 | 2026-12-13 |
 | `nl-oss-register` | 3,238 | 2026-12-13 |
+| `url-review` | 2,454 | 2026-12-28 |
 | `ch-opencode-swiss` | 2,438 | 2026-12-13 |
-| `url-review` | 2,427 | 2026-12-24 |
 | `code-europa-eu` | 2,305 | 2026-12-13 |
 | `nl-opencatalogi` | 1,611 | 2026-12-13 |
 | `eu-oss-catalogue` | 1,286 | 2026-12-13 |
+| `eu-floss-pso-ospos` | 1,198 | 2026-12-27 |
 | `fr-comptoir` | 816 | 2026-12-13 |
 | `fr-sill` | 672 | 2026-12-13 |
 | `it-developers-italia` | 648 | 2026-12-13 |
+| `in-house-gitlab` | 611 | 2026-12-28 |
 | `ee-koodivaramu` | 561 | 2026-12-13 |
 | `it-italia-github` | 442 | 2026-12-13 |
 | `be-imio` | 394 | 2026-12-13 |
@@ -56,18 +58,22 @@ Re-run: `python3 harvest/run_all.py` (add `--refresh` to re-fetch) → `python3 
 | `gr-grnet-gitlab` | 139 | 2026-12-13 |
 | `pt-fccn` | 125 | 2026-12-13 |
 | `fi-dvv` | 117 | 2026-12-13 |
+| `bg-dev-portal` | 100 | 2026-12-27 |
 | `se-digg` | 95 | 2026-12-13 |
 | `pt-ama` | 94 | 2026-12-13 |
 | `ee-egov` | 92 | 2026-12-13 |
 | `gr-ellak-ma` | 87 | 2026-12-13 |
 | `hr-codeforcroatia` | 87 | 2026-12-13 |
 | `uk-gchq` | 72 | 2026-12-13 |
+| `si-nio` | 68 | 2026-12-27 |
 | `nl-open-webconcept` | 60 | 2026-12-13 |
 | `ch-swiss` | 59 | 2026-12-13 |
+| `si-nib-github` | 57 | 2026-12-27 |
 | `fr-bordeaux-metropole-gitlab` | 56 | 2026-12-16 |
 | `nl-design-system` | 50 | 2026-12-13 |
 | `dk-digst-github` | 46 | 2026-12-13 |
 | `es-ctt-github` | 46 | 2026-12-13 |
+| `fr-openmairie` | 46 | 2026-12-27 |
 | `it-bz-fuss-gitlab` | 46 | 2026-12-13 |
 | `fr-lasuite` | 44 | 2026-12-13 |
 | `be-belgif` | 41 | 2026-12-13 |
@@ -76,12 +82,19 @@ Re-run: `python3 harvest/run_all.py` (add `--refresh` to re-fetch) → `python3 
 | `cy-gov-cy` | 31 | 2026-12-13 |
 | `cz-code-gov-cz` | 29 | 2026-12-13 |
 | `sk-slovak-egov` | 28 | 2026-12-13 |
+| `cz-msp-github` | 23 | 2026-12-27 |
 | `it-puglia-oros-git` | 23 | 2026-12-13 |
 | `pt-dgt` | 23 | 2026-12-13 |
+| `at-a-sit-plus` | 22 | 2026-12-27 |
+| `lu-lhc-code` | 20 | 2026-12-27 |
+| `si-um-lpm-github` | 19 | 2026-12-27 |
+| `es-aranda-de-duero` | 18 | 2026-12-27 |
 | `it-italia-software` | 13 | 2026-12-13 |
 | `pt-azores` | 12 | 2026-12-13 |
 | `pt-tml` | 10 | 2026-12-13 |
+| `si-fmf-gitlab` | 9 | 2026-12-27 |
 | `mt-govmt-mita` | 8 | 2026-12-13 |
+| `se-skr-dela` | 5 | 2026-12-27 |
 | `it-umbria-rcb` | 4 | 2026-12-13 |
 | `pl-mc-github` | 3 | 2026-12-13 |
 | `gr-govgr` | 1 | 2026-12-13 |
@@ -105,7 +118,7 @@ Model fields: `listing_id, catalogue_id, catalogue_entry_id, catalogue_entry_url
 Added: `repo_key` (normalised repo URL), `homepage`, `taxonomy_categories[]` / `taxonomy_domains[]` (unified taxonomy, track T, via the crosswalk in `mapping/taxonomy/taxonomy.json`), **`used_in_sectors[]`**, `status_as_listed`, `last_update_as_listed`, `release_date`, `maintenance_type`, `software_type`, `platforms`, `languages`, `used_by` (organisations), `is_based_on`, `depends_on`, `cross_ids` (e.g. SILL↔Comptoir), `wikidata`, `country`, `similar_external` (SILL), `extra{}` (catalogue-specific raw fields).
 Descriptions are truncated to 600 characters; e-mail addresses are masked everywhere.
 
-**Functional categories vs usage sectors.** `taxonomy_categories` holds only *what the software is*: publiccode.yml `categories` (Developers Italia, openCoDE, OpenCatalogi, EU OSS, forge topics using publiccode codes), SILL categories (+ the taxonomy's keyword rules), offentligkod keywords, the Comptoir *generic* (`generique/*`) and tooling (`outillage/*`) areas, and example names verified in the taxonomy. Lists that say *where* a software is used go to `used_in_sectors[]`: Comptoir `cartographie/metiers/*` (e.g. QGIS or Joomla! listed under "culture-patrimoine" or "famille-enfance-education-scolaire" because municipalities use them there), publiccode.yml `intendedAudience.scope`, DPG `sectors`. 26,106 software records have at least one functional category; 2,979 have usage sectors.
+**Functional categories vs usage sectors.** `taxonomy_categories` holds only *what the software is*: publiccode.yml `categories` (Developers Italia, openCoDE, OpenCatalogi, EU OSS, forge topics using publiccode codes), SILL categories (+ the taxonomy's keyword rules), offentligkod keywords, the Comptoir *generic* (`generique/*`) and tooling (`outillage/*`) areas, and example names verified in the taxonomy. Lists that say *where* a software is used go to `used_in_sectors[]`: Comptoir `cartographie/metiers/*` (e.g. QGIS or Joomla! listed under "culture-patrimoine" or "famille-enfance-education-scolaire" because municipalities use them there), publiccode.yml `intendedAudience.scope`, DPG `sectors`. 26,176 software records have at least one functional category; 2,984 have usage sectors.
 
 ## Canonical software
 
@@ -122,47 +135,48 @@ Software by number of catalogues listing it:
 
 | Catalogues | Software |
 |---|---:|
-| 1 | 40,349 |
-| 2 | 4,308 |
-| 3 | 524 |
-| 4 | 144 |
-| 5 | 38 |
-| 6 | 2 |
+| 1 | 44,593 |
+| 2 | 4,949 |
+| 3 | 612 |
+| 4 | 162 |
+| 5 | 37 |
+| 6 | 3 |
 | 7 | 4 |
 
-Status: maintained-by-community 242, unmaintained 21,065, active 19,790, archived 4,272.
+Status: maintained-by-community 242, unmaintained 22,865, active 22,164, archived 5,089.
 
-Top countries (software records): FR 19,971, NL 4,803, DE 4,205, EU 3,072, CH 2,438, FI 1,931, IT 1,592, SE 1,077, BE 1,001, DK 979, AT 877, EE 761, GR 657, LU 411, PT 272.
+Top countries (software records): FR 20,753, NL 5,105, DE 4,660, EU 3,078, FI 2,690, CH 2,438, IT 1,862, DK 1,728, SE 1,190, BE 1,062, EE 983, AT 959, GR 758, ES 527, LU 422.
 
 ## Matching
 
 Rules applied in order (spec §Matching rules); **never merged on name alone**.
 1. Normalised repo URL (host+path, lower-case, no `.git`, UI sub-paths cut; GitHub renames resolved through the GitHub API (247 renames); declared mirrors: Forgejo `mirror` original URL and GitHub `mirrorUrl` (111)).
-2. publiccode.yml `url` and Developers Italia aliases; catalogue cross-links SILL ↔ Comptoir (738 links read).
+2. publiccode.yml `url` and Developers Italia aliases; catalogue cross-links SILL ↔ Comptoir (744 links read).
 3. Wikidata QID.
 4. Name (+ licence) → **candidate** relations only (`status: candidate`): `same` (name+licence equal, confidence low; or licence unknown, very-low) and `same-name-different-software` (licences differ). A stop-list removes generic repo names (api, docs, frontend…). Same owner/name on two forges → candidate `mirror`.
 
-Listing → software relations by method: repo-url 51,608, publiccode url/alias 33, catalogue cross-link 120, repo-url (Forgejo mirror original_url) 59.
-Listings appearing twice in the same catalogue for one software (catalogue duplicates or monorepos): it-developers-italia 18, url-review 179, fr-sill 3, nl-opencatalogi 62, fr-comptoir 5, nl-oss-register 3, ch-opencode-swiss 1, ch-oss-catalog 2, fr-code-gouv 1.
+Listing → software relations by method: repo-url 57,474, publiccode url/alias 33, catalogue cross-link 120, repo-url (Forgejo mirror original_url) 59.
+Listings appearing twice in the same catalogue for one software (catalogue duplicates or monorepos): it-developers-italia 18, url-review 181, fr-sill 3, nl-opencatalogi 62, fr-comptoir 5, nl-oss-register 3, ch-opencode-swiss 1, ch-oss-catalog 2, fr-code-gouv 1, bg-dev-portal 1.
 
 ## Relation types
 
 | Software → software relation (status) | Count |
 |---|---:|
-| fork (confirmed) | 2,909 |
+| fork (confirmed) | 3,734 |
 | depends-on (confirmed) | 791 |
 | variant (confirmed) | 91 |
 | component-of (confirmed) | 101 |
 | deployment (confirmed) | 126 |
 | distribution (confirmed) | 12 |
 | successor-of (confirmed) | 1 |
-| same (confirmed) | 1,325 |
+| same (confirmed) | 1,307 |
 | mirror (confirmed) | 732 |
-| same-name-different-software (confirmed) | 891 |
-| same (candidate) | 555 |
-| same-name-different-software (candidate) | 4 |
+| mirror (candidate) | 1 |
+| same-name-different-software (candidate) | 36 |
+| same (candidate) | 948 |
+| same-name-different-software (confirmed) | 872 |
 
-Listing → software: same 51,761, mirror 59.
+Listing → software: same 57,627, mirror 59.
 
 Sources of software → software relations: `fork` (forge fork flag: GitHub parent/source, GitLab `forked_from_project`, Forgejo parent, OpenCatalogi `forked_from`), `variant` (publiccode.yml `isBasedOn`), `depends-on` (publiccode.yml `dependsOn`, target is `name:<dependency>`; `to_resolved` when the name matches exactly one SILL/Comptoir/Wikidata record), `component-of` (OpenCatalogi `applicationSuite`, target `suite:<name>`), `distribution` (openDesk component list), `deployment` (SILL `instances`: the body operating an instance, target `org:<name>`, `entity_id` when matched), `successor-of` (SILL dereferencing reason naming a replacement). External targets use prefixes `repo:`, `name:`, `suite:`, `org:`.
 
@@ -172,13 +186,13 @@ For every pair of listings of the same software (`same`/`mirror`), per field. Ty
 
 | Diff type | Count |
 |---|---:|
-| enrichment | 15,219 |
-| scope | 1,166 |
-| stale | 2,281 |
-| conflict | 2,935 |
+| enrichment | 15,905 |
+| scope | 1,237 |
+| stale | 2,561 |
+| conflict | 3,003 |
 | error | 499 |
 
-By field/type: `platforms/enrichment` 2,188, `licence/enrichment` 2,178, `metadata_format/enrichment` 2,113, `categories/enrichment` 2,058, `last_update/stale` 2,034, `languages/enrichment` 1,930, `description/enrichment` 1,922, `version/enrichment` 1,760, `repo_url/conflict` 1,235, `maintainer/enrichment` 1,031, `name/scope` 932, `languages/conflict` 558, `repo_url/error` 499, `licence/conflict` 440, `maintainer/conflict` 425, `repo_url/scope` 233, `version/stale` 125, `status/stale` 122, `categories/conflict` 116, `status/conflict` 80, `maintenance_type/conflict` 56, `repo_url/enrichment` 39, `platforms/conflict` 25, `maintainer/scope` 1.
+By field/type: `licence/enrichment` 2,376, `last_update/stale` 2,312, `platforms/enrichment` 2,263, `metadata_format/enrichment` 2,222, `categories/enrichment` 2,138, `description/enrichment` 2,060, `languages/enrichment` 1,969, `version/enrichment` 1,796, `repo_url/conflict` 1,235, `maintainer/enrichment` 1,042, `name/scope` 997, `languages/conflict` 558, `repo_url/error` 499, `maintainer/conflict` 480, `licence/conflict` 446, `repo_url/scope` 239, `version/stale` 125, `status/stale` 124, `categories/conflict` 120, `status/conflict` 82, `maintenance_type/conflict` 56, `repo_url/enrichment` 39, `platforms/conflict` 26, `maintainer/scope` 1.
 
 Licence comparison works on SPDX families (`GPL-3.0-only` ≈ `GPL-3.0-or-later` ≈ "GNU GPL"); it is coarse on purpose and a `conflict` is a review task, not a finding. Listing-vs-forge rows (`relation: listing-vs-forge`) compare the licence declared in a catalogue with the licence detected by the forge API (GitHub `licenseInfo`, GitLab `license`).
 
@@ -215,45 +229,45 @@ Software records per proprietary product (bases `sill-similar` + `taxonomy-categ
 
 | Product | Software records |
 |---|---:|
-| IBM InfoSphere DataStage | 2,127 |
-| Informatica | 2,127 |
+| IBM InfoSphere DataStage | 2,129 |
+| Informatica | 2,129 |
 | Sketch Engine | 1,673 |
 | WordSmith Tools | 1,673 |
-| Sencha Ext JS | 1,602 |
-| Dataiku | 1,528 |
-| GraphPad Prism | 1,528 |
-| LabVIEW | 1,528 |
-| MATLAB | 1,528 |
-| SAS | 1,528 |
-| Stata | 1,528 |
-| Tableau | 1,528 |
-| Contentful | 993 |
-| Squarespace | 993 |
-| Webflow | 993 |
-| Splunk | 724 |
+| Sencha Ext JS | 1,604 |
+| Dataiku | 1,531 |
+| GraphPad Prism | 1,531 |
+| LabVIEW | 1,531 |
+| MATLAB | 1,531 |
+| SAS | 1,531 |
+| Stata | 1,531 |
+| Tableau | 1,531 |
+| Contentful | 995 |
+| Squarespace | 995 |
+| Webflow | 995 |
+| Splunk | 726 |
 | Axiell | 608 |
 | Axiell Collections | 608 |
 | The Museum System | 608 |
-| Microsoft Teams | 563 |
+| Microsoft Teams | 564 |
 | Pronote | 510 |
-| Microsoft Hyper-V | 478 |
-| Nutanix | 478 |
-| VMware | 478 |
-| VMware ESXi | 478 |
+| Microsoft Hyper-V | 489 |
+| Nutanix | 489 |
+| VMware | 489 |
+| VMware ESXi | 489 |
 
 Directly declared by the SILL and category-checked (`sill-similar`): Microsoft Windows 5, Sublime Text 5, Apple macOS 4, JetBrains WebStorm 4, Microsoft Office 4, VMware 4, Microsoft Teams 3, GitHub 3, Microsoft Project 3, Microsoft Word 3, Atlassian Jira 3, MATLAB 3, Microsoft Excel 3, MobaXterm 3, Adobe Acrobat 3.
 
-Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): 1,445 software records by category, of which 18 declared directly in the SILL.
+Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote, Access, Project, …): 1,451 software records by category, of which 18 declared directly in the SILL.
 
 | Microsoft product | Software records (any basis) | declared in SILL |
 |---|---:|---:|
-| Microsoft Teams | 563 | 3 |
+| Microsoft Teams | 564 | 3 |
 | Microsoft Clipchamp | 322 | 2 |
-| Microsoft Access | 274 | 2 |
-| Microsoft Word | 245 | 3 |
-| Microsoft Excel | 245 | 3 |
+| Microsoft Access | 278 | 2 |
+| Microsoft Word | 249 | 3 |
+| Microsoft Excel | 249 | 3 |
 | Microsoft OneNote | 209 | 2 |
-| Microsoft Project | 190 | 3 |
+| Microsoft Project | 191 | 3 |
 | Microsoft SharePoint | 172 | 1 |
 | Microsoft 365 / Microsoft Office (kontorpakke) | 122 | 0 |
 | Microsoft Office | 122 | 4 |
@@ -271,4 +285,4 @@ Alternatives to **Microsoft 365** products (Office, Word, Excel, PowerPoint, Out
 - `last_update` semantics differ by catalogue (metadata modification vs last push); staleness diffs are indicative.
 - publiccode.yml `maintenance.contractors` and `usedBy` are copied as published (organisations; a contractor may be a sole trader).
 - Mirrors are detected only when declared (Forgejo, GitHub API); GitLab import mirrors are not visible anonymously → candidate `mirror` relations by identical owner/name.
-- Repository health is a snapshot of 2026-12-13; GitLab archived flags come from the forge listing or the per-project API (only for repos with a declared licence or a curated-catalogue listing).
+- Repository health is a snapshot of 2026-12-28; GitLab archived flags come from the forge listing or the per-project API (only for repos with a declared licence or a curated-catalogue listing).

@@ -671,17 +671,18 @@
    "country": "BG",
    "url": "https://dev.egov.bg/PDev/index.jsf",
    "access": [
-    "web"
+    "web",
+    "register of software developments https://dev.egov.bg/PDev/softwareDevelopmentsList.jsf?idDev=1 (JSF/PrimeFaces pages, no API or export)"
    ],
-   "lists": "Open-source software used by Bulgarian public administrations",
-   "count": "n/v",
-   "count_basis": "Not counted",
-   "metadata": "Own portal",
-   "catalogue_licence": "n/v",
+   "lists": "Register of software developments commissioned by Bulgarian public administrations (information systems, web services, interfaces), with licence and a link to the repository on git.egov.bg",
+   "count": "100",
+   "count_basis": "rowCount declared by the register on 2026-12-27, all 100 detail pages read (87 completed, 13 in development; 89 with a repository link; mapping/software/listings-bg-dev-portal-2026-12-27.jsonl)",
+   "metadata": "Own portal (HTML detail page per development: contracting body, licence, kind, environment, repository link)",
+   "catalogue_licence": "Per development (EUPL on 78 of 100)",
    "policy": "Electronic Governance Act (open-source clauses)",
    "status": "active",
-   "notes": "",
-   "consulted": "2026-12-10"
+   "notes": "Repository links point to git.egov.bg, whose project API answers HTTP 403 to this host (mapping/ACCESS-FAILURES.md): the join with bg-git-egov is not done. Contractor names are not recorded (track V).",
+   "consulted": "2026-12-27"
   },
   {
    "id": "pl-mc-github",
@@ -825,6 +826,233 @@
    "status": "active",
    "notes": "Non-EU extra (#38). Entries keyed on the upstream repository, not on the mirror.",
    "consulted": "2026-12-10"
+  },
+  {
+   "id": "at-a-sit-plus",
+   "name": "A-SIT Plus open-source projects",
+   "owner": "A-SIT Plus GmbH (wholly owned subsidiary of the non-profit A-SIT association)",
+   "level": "national",
+   "country": "AT",
+   "url": "https://plus.a-sit.at/open-source.html",
+   "access": [
+    "web",
+    "GitHub (organisation a-sit-plus)"
+   ],
+   "lists": "Curated list of open-source projects for Austrian and EU e-government: identity wallet, credential encodings, cryptography, Kotlin Multiplatform tooling",
+   "count": "22",
+   "count_basis": "22 project cards on the page on 2026-12-27 (19 repositories of the organisation a-sit-plus, 3 of other organisations; mapping/software/listings-at-a-sit-plus-2026-12-27.jsonl)",
+   "metadata": "Own HTML page (title, description, repository link); no licence stated on the page",
+   "catalogue_licence": "n/v",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "Operator classed as in-house company by the operator check of 2026-12-16 (not re-checked). The whole GitHub organisation (54 repositories) is also listed under url-review-orgs. Found by the URL review (#21).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "cz-msp-github",
+   "name": "Czech Ministry of Justice open-source repositories",
+   "owner": "Ministerstvo spravedlnosti ČR",
+   "level": "national",
+   "country": "CZ",
+   "url": "https://ministryofjusticecz.github.io/",
+   "access": [
+    "web",
+    "git forge"
+   ],
+   "lists": "Public repositories of the ministry's GitHub organisation github.com/MinistryOfJusticeCZ (the GitHub Pages site only renders the organisation's repository list from the GitHub API)",
+   "count": "23",
+   "count_basis": "public_repos from the GitHub API on 2026-12-27",
+   "metadata": "GitHub",
+   "catalogue_licence": "per repository (5 of 23 with a detected licence)",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "Dormant: last push to any repository 2023-03-09; 5 forks, 2 archived. Found by the URL review (#21, #26).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "es-aranda-de-duero",
+   "name": "Ayuntamiento de Aranda de Duero GitHub organisation",
+   "owner": "Ayuntamiento de Aranda de Duero",
+   "level": "local",
+   "country": "ES",
+   "url": "https://github.com/arandadeduero",
+   "access": [
+    "git forge"
+   ],
+   "lists": "Municipal software and city-data APIs published by the city council",
+   "count": "18",
+   "count_basis": "public_repos from the GitHub API on 2026-12-27",
+   "metadata": "GitHub",
+   "catalogue_licence": "per repository (EUPL-1.2 on 14 of 18)",
+   "policy": "City open-source work",
+   "status": "active",
+   "notes": "Municipal. Found by the URL review through the mirror git.mitgai.net/orgs/arandadeduero/repositories; harvested from github.com.",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "eu-floss-pso-ospos",
+   "name": "FLOSS-PSO Network directory of public-sector OSPOs",
+   "owner": "FLOSS-PSO Network (OSPO Alliance; community, not a public body)",
+   "level": "EU",
+   "country": "EU",
+   "url": "https://floss-pso.network/public-sector-ospos/",
+   "access": [
+    "web",
+    "YAML https://floss-pso.network/all_public_sector_ospos.yaml (sources: gitlab.eclipse.org/eclipse/plato/public-ospos)"
+   ],
+   "lists": "Directory of open-source programme offices of public bodies, each with links to its code (GitHub organisations, GitLab groups, single repositories, whole forges); a list of organisations, not of software",
+   "count": "19",
+   "count_basis": "19 OSPOs in the YAML file on 2026-12-27, 15 with code links (55 links). The 1,198 listings are the repositories behind those links, expanded by the harvester and not counted by the directory (mapping/software/listings-eu-floss-pso-ospos-2026-12-27.jsonl)",
+   "metadata": "Own YAML (name, country, creation date, policy URL, code links)",
+   "catalogue_licence": "n/v",
+   "policy": "n/a",
+   "status": "active",
+   "notes": "Seed list: 35 links expanded, 6 single repositories listed, 6 already covered by another catalogue id, 3 outside Europe and not expanded, 2 whole forges not expanded, 3 non-forge links. Found by the URL review (#21).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "fr-openmairie",
+   "name": "openMairie application catalogue",
+   "owner": "openMairie community (association; projects hosted on ADULLACT forge and gitlab.com/openmairie)",
+   "level": "national",
+   "country": "FR",
+   "url": "http://www.openmairie.org/catalogue",
+   "access": [
+    "web"
+   ],
+   "lists": "Free software for French local authorities built on the openMairie framework (elections, permits, cemeteries, mail registers...)",
+   "count": "37",
+   "count_basis": "37 rows of the catalogue table on 2026-12-27 (+9 applications named only on the home page; mapping/software/listings-fr-openmairie-2026-12-27.jsonl)",
+   "metadata": "Own HTML pages (keywords, status, pilot, governance); no publiccode.yml",
+   "catalogue_licence": "n/v",
+   "policy": "Local-authority mutualisation (ADULLACT context)",
+   "status": "active",
+   "notes": "www.openelec.org redirects here. Many pages date from 2010-2020 and still link the old ADULLACT FusionForge; only 6 applications link gitlab.com/openmairie. Local level.",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "lu-lhc-code",
+   "name": "Code @ LHC",
+   "owner": "Luxembourg House of Cybersecurity (centres CIRCL and NC3)",
+   "level": "national",
+   "country": "LU",
+   "url": "https://code.lhc.lu/projects/",
+   "access": [
+    "web",
+    "GitHub (site source github.com/NC3-LU/code.lhc.lu)"
+   ],
+   "lists": "Open-source cybersecurity projects developed, supported and promoted by the Luxembourg House of Cybersecurity",
+   "count": "20",
+   "count_basis": "20 project cards on the list page on 2026-12-27 (CIRCL 12, NC3 8; mapping/software/listings-lu-lhc-code-2026-12-27.jsonl)",
+   "metadata": "Own HTML pages (author, repository); no licence, version or category stated",
+   "catalogue_licence": "n/v",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "One listed repository (informed-governance-project/architecture) answers 404 on the GitHub API; 4 listed repository URLs are redirects to renamed repositories. Found by the URL review (#21).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "se-skr-dela",
+   "name": "DELA (shared solutions of Swedish municipalities and regions)",
+   "owner": "Sveriges Kommuner och Regioner (SKR)",
+   "level": "national",
+   "country": "SE",
+   "url": "https://dela.skr.se/losningar/",
+   "access": [
+    "web",
+    "WordPress REST API https://dela.skr.se/wp-json/wp/v2/losningar"
+   ],
+   "lists": "Solutions shared by Swedish municipalities and regions: mostly working methods, services and procured products, a few open-source software",
+   "count": "93",
+   "count_basis": "93 solutions returned by the REST API on 2026-12-27; 5 kept as open-source software by a keyword rule (no LLM), none with a repository link (mapping/software/listings-se-skr-dela-2026-12-27.jsonl)",
+   "metadata": "Own WordPress pages (initiator, reusability, complexity, taxonomies)",
+   "catalogue_licence": "n/v",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "Not a software catalogue: 49 of 93 entries say they can be reused without restriction, 36 need procurement or a licence. The software filter is rule-based and was not checked by a second model. Found by the URL review (#21).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "si-nio",
+   "name": "Portal NIO (Slovenian National Interoperability Portal) asset catalogue",
+   "owner": "Ministrstvo za digitalno preobrazbo (Ministry of Digital Transformation)",
+   "level": "national",
+   "country": "SI",
+   "url": "https://nio.gov.si/",
+   "access": [
+    "web",
+    "JSON API https://nio.gov.si/api/products/ (anonymous visitor token from /api/tokens/issue_unauthenticated/)"
+   ],
+   "lists": "Interoperability assets of the Slovenian public administration: applications, portals, building blocks, registers, standards, guidelines, code lists",
+   "count": "147",
+   "count_basis": "count field of GET /api/products/ on 2026-12-27 (147 published assets; 68 software-like by rule, 1 with a repository link; mapping/software/listings-si-nio-2026-12-27.jsonl)",
+   "metadata": "Own schema (ADMS-inspired: status, interoperability level, building blocks, licence, owner institution)",
+   "catalogue_licence": "Per asset: CC-BY-4.0 or CC-BY-SA-4.0 declared on the asset record",
+   "policy": "Slovenian National Interoperability Framework (NIO)",
+   "status": "active",
+   "notes": "Interoperability catalogue, not a software catalogue: no asset-type field; software-like assets selected by rule (extra.nio_kind). Most are services without published source code. The API is read with the anonymous visitor token every browser gets: maintainers to confirm this is within the no-login rule.",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "si-nib-github",
+   "name": "National Institute of Biology (NIB) on GitHub",
+   "owner": "National Institute of Biology (NIB), public research institute",
+   "level": "national",
+   "country": "SI",
+   "url": "https://github.com/NIB-SI",
+   "access": [
+    "git forge"
+   ],
+   "lists": "Research software of the institute (bioinformatics, systems biology, plant science)",
+   "count": "57",
+   "count_basis": "public_repos from the GitHub API on 2026-12-27",
+   "metadata": "GitHub",
+   "catalogue_licence": "per repository",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "Research institute organisation, not a government catalogue; found by the URL review (#21).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "si-um-lpm-github",
+   "name": "University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub",
+   "owner": "University of Maribor, Faculty of Electrical Engineering and Computer Science (public university)",
+   "level": "local",
+   "country": "SI",
+   "url": "https://github.com/UM-LPM",
+   "access": [
+    "git forge"
+   ],
+   "lists": "Research software of a public university laboratory (evolutionary-algorithm tools such as EARS), plus course and infrastructure repositories",
+   "count": "19",
+   "count_basis": "public_repos from the GitHub API on 2026-12-27",
+   "metadata": "GitHub",
+   "catalogue_licence": "per repository",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "University laboratory, not a government catalogue; found by the URL review (#21) and discovery run 2026-12-24 (SI).",
+   "consulted": "2026-12-27"
+  },
+  {
+   "id": "si-fmf-gitlab",
+   "name": "GitLab of the Faculty of Mathematics and Physics, University of Ljubljana",
+   "owner": "University of Ljubljana, Faculty of Mathematics and Physics",
+   "level": "local",
+   "country": "SI",
+   "url": "https://git.fmf.uni-lj.si/explore/projects",
+   "access": [
+    "git forge",
+    "GitLab API https://git.fmf.uni-lj.si/api/v4/projects"
+   ],
+   "lists": "Teaching and research repositories of the faculty (course templates, computing-centre tooling)",
+   "count": "15",
+   "count_basis": "x-total of public projects via anonymous GitLab API on 2026-12-27; 9 in group namespaces (listed), 6 in personal namespaces (excluded from listings)",
+   "metadata": "GitLab metadata",
+   "catalogue_licence": "per project",
+   "policy": "n/v",
+   "status": "active",
+   "notes": "University forge: course material rather than reusable public-sector software; low reuse relevance.",
+   "consulted": "2026-12-27"
   },
   {
    "id": "md-opencode",

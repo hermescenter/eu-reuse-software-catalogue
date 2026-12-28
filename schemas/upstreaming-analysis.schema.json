@@ -1,0 +1,100 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/upstreaming-analysis.schema.json",
+ "title": "Machine reading of the most divergent forks, with candidate changes (#39)",
+ "x-file": "mapping/upstreaming/analysis.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "fork": {
+    "type": "string"
+   },
+   "fork_url": {
+    "type": "string"
+   },
+   "upstream": {
+    "type": "string"
+   },
+   "upstream_url": {
+    "type": "string"
+   },
+   "software_id": {
+    "type": "string"
+   },
+   "ahead_by": {
+    "type": "integer"
+   },
+   "behind_by": {
+    "type": "integer"
+   },
+   "classes": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "summary_en": {
+    "type": "string"
+   },
+   "upstreamable": {
+    "type": "string"
+   },
+   "why": {
+    "type": "string"
+   },
+   "already_proposed_upstream": {
+    "type": "boolean"
+   },
+   "upstream_alive": {
+    "type": "boolean"
+   },
+   "model": {
+    "type": "string"
+   },
+   "date": {
+    "type": "string"
+   },
+   "method": {
+    "type": "string"
+   },
+   "candidate_changes": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "title": {
+       "type": "string"
+      },
+      "kind": {
+       "type": "string"
+      },
+      "why": {
+       "type": "string"
+      },
+      "commit_urls": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "effort": {
+       "type": "string"
+      }
+     }
+    }
+   },
+   "security_changes_withheld": {
+    "type": "integer"
+   },
+   "note": {
+    "type": "string",
+    "description": "Notes on scope and limits"
+   },
+   "upstream_owner_is_individual": {
+    "type": "boolean"
+   }
+  }
+ }
+}

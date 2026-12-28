@@ -18,13 +18,19 @@
    "type": "string",
    "description": "What the file contains"
   },
+  "listings": {
+   "type": "integer"
+  },
   "totals": {
    "type": "object",
    "properties": {
-    "assertion": {
+    "catalogue-record": {
      "type": "integer"
     },
     "basis:publisher": {
+     "type": "integer"
+    },
+    "assertion": {
      "type": "integer"
     },
     "observation": {
@@ -33,17 +39,189 @@
     "basis:forge": {
      "type": "integer"
     },
-    "unknown": {
-     "type": "integer"
-    },
     "basis:request": {
      "type": "integer"
     },
     "basis:unknown": {
      "type": "integer"
     },
+    "read_by_index": {
+     "type": "integer"
+    },
+    "unknown": {
+     "type": "integer"
+    },
+    "unresolved": {
+     "type": "integer"
+    },
     "basis:curated": {
      "type": "integer"
+    }
+   }
+  },
+  "by_method": {
+   "type": "object",
+   "properties": {
+    "forge mirror original_url": {
+     "type": "object",
+     "properties": {
+      "observation": {
+       "type": "integer"
+      }
+     }
+    },
+    "none": {
+     "type": "object",
+     "properties": {
+      "unknown": {
+       "type": "integer"
+      }
+     }
+    },
+    "publiccode.yml not read from the repository": {
+     "type": "object",
+     "properties": {
+      "unknown": {
+       "type": "integer"
+      }
+     }
+    },
+    "publiccode.yml read from the repository": {
+     "type": "object",
+     "properties": {
+      "assertion": {
+       "type": "integer"
+      },
+      "observation": {
+       "type": "integer"
+      },
+      "unresolved": {
+       "type": "integer"
+      }
+     }
+    },
+    "publiccode.yml url": {
+     "type": "object",
+     "properties": {
+      "assertion": {
+       "type": "integer"
+      },
+      "observation": {
+       "type": "integer"
+      }
+     }
+    },
+    "record read from the repository itself (forge metadata)": {
+     "type": "object",
+     "properties": {
+      "assertion": {
+       "type": "integer"
+      }
+     }
+    },
+    "record read from the repository itself (forge metadata), relayed by the code.gouv.fr open-data dump": {
+     "type": "object",
+     "properties": {
+      "assertion": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (Code @ LHC project page)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (Comptoir du Libre JSON, curated entry)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (DPG registry JSON, from the project's application)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (NIO portal JSON)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (OS2 product page)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (SILL JSON, curated entry)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (SKR DELA solution page)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (entry of the dev.egov.bg register)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (offentligkod.se JSON)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (openMairie application page)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by the catalogue (project card on the A-SIT Plus page)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
+    },
+    "record written by this index from a page read by url-review (not the repository itself)": {
+     "type": "object",
+     "properties": {
+      "catalogue-record": {
+       "type": "integer"
+      }
+     }
     }
    }
   },
@@ -56,6 +234,15 @@
   "notes": {
    "type": "object",
    "properties": {
+    "catalogue-record": {
+     "type": "string"
+    },
+    "fr-code-gouv": {
+     "type": "string"
+    },
+    "declared-urls": {
+     "type": "string"
+    },
     "eu-oss-catalogue": {
      "type": "string"
     },
@@ -67,6 +254,9 @@
     },
     "url-review-orgs": {
      "type": "string"
+    },
+    "in-house-gitlab": {
+     "type": "string"
     }
    }
   },
@@ -75,10 +265,13 @@
    "additionalProperties": {
     "type": "object",
     "properties": {
-     "assertion": {
+     "catalogue-record": {
       "type": "integer"
      },
      "basis:publisher": {
+      "type": "integer"
+     },
+     "assertion": {
       "type": "integer"
      },
      "observation": {
@@ -87,13 +280,19 @@
      "basis:forge": {
       "type": "integer"
      },
-     "unknown": {
-      "type": "integer"
-     },
      "basis:request": {
       "type": "integer"
      },
      "basis:unknown": {
+      "type": "integer"
+     },
+     "read_by_index": {
+      "type": "integer"
+     },
+     "unknown": {
+      "type": "integer"
+     },
+     "unresolved": {
       "type": "integer"
      },
      "basis:curated": {

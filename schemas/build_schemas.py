@@ -22,6 +22,9 @@ FILES = [
     ("origin", "mapping/software/origin.jsonl", "jsonl", "Origin of each listing: who wrote the record and why it is listed (#37, F14)"),
     ("copy-of", "mapping/software/copy-of.jsonl", "jsonl", "Records written by someone other than the project, linked to the project's repository (#37)"),
     ("origin-summary", "_site/api/origin-summary.json", "json", "Origin and admission basis per source (#37)"),
+    ("changes", "mapping/software/changefeed/changes-*.jsonl", "jsonl", "Changes between dated versions of the index (#42)"),
+    ("upstreaming-forks", "mapping/upstreaming/classified.jsonl", "jsonl", "Public-sector forks and the kinds of change they hold (#39)"),
+    ("upstreaming-analysis", "mapping/upstreaming/analysis.jsonl", "jsonl", "Machine reading of the most divergent forks, with candidate changes (#39)"),
     ("adjudications", "mapping/software/adjudications.jsonl", "jsonl", "Decisions on candidate matches (#24)"),
     ("listings", "mapping/software/listings-it-developers-italia-*.jsonl", "jsonl", "One catalogue entry as harvested (same shape for every listings-*.jsonl)"),
     ("catalogues", "_site/api/catalogues.json", "json", "Catalogues, forges and registries"),
@@ -55,7 +58,7 @@ def infer(vals, depth=0, path="", name=""):
             sch["additionalProperties"] = infer([x for v in keys.values() for x in v][:5000], depth + 1, f"{path}{{}}", name)
         else:
             sub = lambda k: f"{path}.{k}" if path else k
-            sch["properties"] = {k: infer(v[:5000], depth + 1, sub(k), name) for k, v in keys.items()}
+            sch["properties"] = {k: infer(v[:200000], depth + 1, sub(k), name) for k, v in keys.items()}
             req = sorted(k for k, v in keys.items() if len(v) == len(objs) and f"{name}:{sub(k)}" in DESC)
             if req: sch["required"] = req
     arrs = [x for v in vals if isinstance(v, list) for x in v]

@@ -1,0 +1,46 @@
+{
+ "sample": 360,
+ "seed": 20261227,
+ "drawn": "2026-12-27",
+ "population": {
+  "same_software": 1325,
+  "different_software": 928,
+  "unclear": 463
+ },
+ "quota": {
+  "same_software": 176,
+  "different_software": 123,
+  "unclear": 61
+ },
+ "agreement": 0.772,
+ "agreement_weighted_by_population": 0.772,
+ "agreement_per_first_decision": {
+  "same_software": 0.892,
+  "different_software": 0.862,
+  "unclear": 0.246
+ },
+ "agreement_when_both_decide": 0.936,
+ "pairs_where_both_decide": 281,
+ "confusion_first_then_second": {
+  "same_software": {
+   "same_software": 157,
+   "different_software": 5,
+   "unclear": 14
+  },
+  "different_software": {
+   "same_software": 13,
+   "different_software": 106,
+   "unclear": 4
+  },
+  "unclear": {
+   "same_software": 15,
+   "different_software": 31,
+   "unclear": 15
+  }
+ },
+ "first_model": "claude-sonnet-5-5",
+ "second_model": "claude-fable-5-2",
+ "second_check_date": "2026-12-27",
+ "method": "second model saw the same fields and instructions without the first decision, and could open the repository pages",
+ "note": "Disagreements are recorded in adjudication-disagreements.jsonl; adjudications.jsonl is unchanged."
+}

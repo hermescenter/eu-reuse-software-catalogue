@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "stage": "eu-oss-coverage",
  "script": "mapping/eu-oss/coverage.py",
  "inputs": {
@@ -14,16 +14,16 @@
  "summary": {
   "eu_oss_listings": 1286,
   "eu_oss_software": 1286,
-  "eu_oss_software_also_elsewhere": 1141,
-  "our_software_total": 45369,
-  "our_software_in_eu_oss_pct": 2.8,
-  "our_active_software": 20032,
-  "our_curated_active_software": 2130,
-  "curated_active_missing": 1713,
-  "curated_active_missing_with_publiccode": 62,
-  "catalogues_harvested": 57,
+  "eu_oss_software_also_elsewhere": 1143,
+  "our_software_total": 50360,
+  "our_software_in_eu_oss_pct": 2.6,
+  "our_active_software": 22406,
+  "our_curated_active_software": 4179,
+  "curated_active_missing": 3762,
+  "curated_active_missing_with_publiccode": 247,
+  "catalogues_harvested": 70,
   "catalogues_federated": 8,
-  "catalogues_indirect": 14,
+  "catalogues_indirect": 16,
   "providers": 13,
   "providers_matching_our_catalogues": 8
  },
@@ -34,9 +34,9 @@
    "missing": "not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply"
   },
   "by_status": {
-   "missing": 44083,
-   "covered": 1266,
-   "indirect": 20
+   "missing": 49074,
+   "covered": 1264,
+   "indirect": 22
   },
   "reasons": {
    "nofed": "not federated (no provider lists it)",
@@ -58,10 +58,10 @@
   },
   "eu_url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions/<eu>",
   "missing_by_reason": {
+   "nofed": 22295,
    "selection": 17941,
-   "nofed": 17305,
    "nopc_scan": 5508,
-   "nopc": 3048,
+   "nopc": 3049,
    "invalid": 143,
    "forge": 104,
    "gone": 22,
@@ -69,13 +69,13 @@
    "unexplained": 2
   },
   "curated_active": {
-   "missing": 1713,
+   "missing": 3762,
    "covered": 406,
    "indirect": 11
   },
   "curated_active_missing_by_reason": {
-   "nofed": 1419,
-   "selection": 144,
+   "nofed": 3467,
+   "selection": 145,
    "nopc": 97,
    "invalid": 40,
    "dropped": 6,
@@ -96,7 +96,7 @@
    "software": 17847,
    "in_eu_oss": 14,
    "share_pct": 0.1,
-   "software_active": 2117,
+   "software_active": 2120,
    "in_eu_oss_active": 14,
    "share_active_pct": 0.7,
    "federation": "federated (selection only)",
@@ -110,9 +110,9 @@
     "Other": 1
    },
    "status_counts": {
+    "covered": 13,
     "missing": 17833,
-    "indirect": 1,
-    "covered": 13
+    "indirect": 1
    }
   },
   {
@@ -120,29 +120,29 @@
    "name": "url-review-orgs",
    "country": "AT",
    "kind": null,
-   "listings": 9160,
-   "software": 9160,
-   "in_eu_oss": 179,
-   "share_pct": 2.0,
-   "software_active": 4568,
-   "in_eu_oss_active": 107,
-   "share_active_pct": 2.3,
+   "listings": 12803,
+   "software": 12803,
+   "in_eu_oss": 197,
+   "share_pct": 1.5,
+   "software_active": 5951,
+   "in_eu_oss_active": 110,
+   "share_active_pct": 1.8,
    "federation": "indirect (entries reach it through other providers)",
    "providers": [],
    "publiccode_software": null,
    "publiccode_in_eu_oss": null,
    "reached_via": {
-    "Developers Italia": 171,
+    "Developers Italia": 188,
     "Open Code Belgium": 3,
     "Developer Overheid": 2,
     "OGCIO Building Blocks": 2,
+    "Other": 2,
     "City of Ghent": 1,
-    "Code Europa EU": 1,
-    "Other": 1
+    "Code Europa EU": 1
    },
    "status_counts": {
-    "indirect": 179,
-    "missing": 8981
+    "indirect": 197,
+    "missing": 12606
    }
   },
   {
@@ -202,9 +202,9 @@
   },
   {
    "id": "ch-opencode-swiss",
-   "name": "ch-opencode-swiss",
+   "name": "opencode.swiss discovery mirror",
    "country": "CH",
-   "kind": null,
+   "kind": "aggregator",
    "listings": 2438,
    "software": 2437,
    "in_eu_oss": 0,
@@ -253,8 +253,8 @@
    "name": "url-review",
    "country": "IE",
    "kind": null,
-   "listings": 2427,
-   "software": 2092,
+   "listings": 2454,
+   "software": 2117,
    "in_eu_oss": 103,
    "share_pct": 4.9,
    "software_active": 1695,
@@ -281,7 +281,7 @@
    },
    "status_counts": {
     "indirect": 103,
-    "missing": 1989
+    "missing": 2014
    }
   },
   {
@@ -293,7 +293,7 @@
    "software": 1511,
    "in_eu_oss": 180,
    "share_pct": 11.9,
-   "software_active": 506,
+   "software_active": 504,
    "in_eu_oss_active": 101,
    "share_active_pct": 20.0,
    "federation": "indirect (entries reach it through other providers)",
@@ -308,6 +308,30 @@
    "status_counts": {
     "indirect": 180,
     "missing": 1331
+   }
+  },
+  {
+   "id": "eu-floss-pso-ospos",
+   "name": "eu-floss-pso-ospos",
+   "country": "DK",
+   "kind": null,
+   "listings": 1198,
+   "software": 1198,
+   "in_eu_oss": 2,
+   "share_pct": 0.2,
+   "software_active": 617,
+   "in_eu_oss_active": 2,
+   "share_active_pct": 0.3,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Awesome CodeGouvFr": 2
+   },
+   "status_counts": {
+    "indirect": 2,
+    "missing": 1196
    }
   },
   {
@@ -388,6 +412,30 @@
    "status_counts": {
     "covered": 586,
     "missing": 38
+   }
+  },
+  {
+   "id": "in-house-gitlab",
+   "name": "in-house-gitlab",
+   "country": "DE",
+   "kind": null,
+   "listings": 611,
+   "software": 611,
+   "in_eu_oss": 3,
+   "share_pct": 0.5,
+   "software_active": 441,
+   "in_eu_oss_active": 2,
+   "share_active_pct": 0.5,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developer Overheid": 3
+   },
+   "status_counts": {
+    "missing": 608,
+    "indirect": 3
    }
   },
   {
@@ -659,9 +707,9 @@
   },
   {
    "id": "ch-oss-catalog",
-   "name": "ch-oss-catalog",
+   "name": "OSS-Katalog (opensource.admin.ch)",
    "country": "CH",
-   "kind": null,
+   "kind": "catalogue",
    "listings": 187,
    "software": 185,
    "in_eu_oss": 0,
@@ -765,6 +813,27 @@
    "reached_via": {},
    "status_counts": {
     "missing": 117
+   }
+  },
+  {
+   "id": "bg-dev-portal",
+   "name": "bg-dev-portal",
+   "country": "BG",
+   "kind": null,
+   "listings": 100,
+   "software": 99,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 99,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 99
    }
   },
   {
@@ -902,6 +971,27 @@
    }
   },
   {
+   "id": "si-nio",
+   "name": "si-nio",
+   "country": "SI",
+   "kind": null,
+   "listings": 68,
+   "software": 68,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 68,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 68
+   }
+  },
+  {
    "id": "nl-open-webconcept",
    "name": "OpenWebconcept on GitHub",
    "country": "NL",
@@ -941,6 +1031,27 @@
    "reached_via": {},
    "status_counts": {
     "missing": 59
+   }
+  },
+  {
+   "id": "si-nib-github",
+   "name": "si-nib-github",
+   "country": "SI",
+   "kind": null,
+   "listings": 57,
+   "software": 57,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 33,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 57
    }
   },
   {
@@ -1028,6 +1139,27 @@
    }
   },
   {
+   "id": "fr-openmairie",
+   "name": "fr-openmairie",
+   "country": "FR",
+   "kind": null,
+   "listings": 46,
+   "software": 46,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 46,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 46
+   }
+  },
+  {
    "id": "it-bz-fuss-gitlab",
    "name": "FUSS GitLab (Provincia autonoma di Bolzano)",
    "country": "IT",
@@ -1102,7 +1234,7 @@
    "software": 36,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 34,
+   "software_active": 33,
    "in_eu_oss_active": 0,
    "share_active_pct": 0.0,
    "federation": "not federated",
@@ -1204,6 +1336,27 @@
    }
   },
   {
+   "id": "cz-msp-github",
+   "name": "cz-msp-github",
+   "country": "CZ",
+   "kind": null,
+   "listings": 23,
+   "software": 23,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 0,
+   "in_eu_oss_active": 0,
+   "share_active_pct": null,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 23
+   }
+  },
+  {
    "id": "it-puglia-oros-git",
    "name": "Regione Puglia GitLab (oros-git)",
    "country": "IT",
@@ -1246,6 +1399,90 @@
    "reached_via": {},
    "status_counts": {
     "missing": 23
+   }
+  },
+  {
+   "id": "at-a-sit-plus",
+   "name": "at-a-sit-plus",
+   "country": "AT",
+   "kind": null,
+   "listings": 22,
+   "software": 22,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 22,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 22
+   }
+  },
+  {
+   "id": "lu-lhc-code",
+   "name": "lu-lhc-code",
+   "country": "LU",
+   "kind": null,
+   "listings": 20,
+   "software": 20,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 20,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 20
+   }
+  },
+  {
+   "id": "si-um-lpm-github",
+   "name": "si-um-lpm-github",
+   "country": "SI",
+   "kind": null,
+   "listings": 19,
+   "software": 19,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 9,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 19
+   }
+  },
+  {
+   "id": "es-aranda-de-duero",
+   "name": "es-aranda-de-duero",
+   "country": "ES",
+   "kind": null,
+   "listings": 18,
+   "software": 18,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 18,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 18
    }
   },
   {
@@ -1315,6 +1552,27 @@
    }
   },
   {
+   "id": "si-fmf-gitlab",
+   "name": "si-fmf-gitlab",
+   "country": "SI",
+   "kind": null,
+   "listings": 9,
+   "software": 9,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 9,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 9
+   }
+  },
+  {
    "id": "mt-govmt-mita",
    "name": "GOVMT-MITA on GitHub",
    "country": "MT",
@@ -1333,6 +1591,27 @@
    "reached_via": {},
    "status_counts": {
     "missing": 8
+   }
+  },
+  {
+   "id": "se-skr-dela",
+   "name": "se-skr-dela",
+   "country": "SE",
+   "kind": null,
+   "listings": 5,
+   "software": 5,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 5,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 5
    }
   },
   {
@@ -1404,12 +1683,12 @@
  "countries": [
   {
    "country": "FR",
-   "software": 19971,
+   "software": 20753,
    "in_eu_oss": 32,
    "share_pct": 0.2,
-   "software_active": 3659,
+   "software_active": 4124,
    "share_active_pct": 0.8,
-   "software_in_curated_catalogues": 1090,
+   "software_in_curated_catalogues": 1098,
    "share_curated_pct": 2.3,
    "our_catalogues": [
     "fr-adullact-forge",
@@ -1417,6 +1696,7 @@
     "fr-code-gouv",
     "fr-comptoir",
     "fr-lasuite",
+    "fr-openmairie",
     "fr-openmairie-gitlab",
     "fr-sill"
    ],
@@ -1426,18 +1706,18 @@
    "status_counts": {
     "covered": 22,
     "indirect": 10,
-    "missing": 19939
+    "missing": 20721
    }
   },
   {
    "country": "NL",
-   "software": 4803,
+   "software": 5105,
    "in_eu_oss": 8,
    "share_pct": 0.2,
-   "software_active": 2678,
+   "software_active": 2771,
    "share_active_pct": 0.3,
-   "software_in_curated_catalogues": 1202,
-   "share_curated_pct": 0.2,
+   "software_in_curated_catalogues": 1164,
+   "share_curated_pct": 0.3,
    "our_catalogues": [
     "nl-code-overheid",
     "nl-design-system",
@@ -1449,38 +1729,39 @@
     "Developer Overheid"
    ],
    "status_counts": {
-    "covered": 7,
-    "missing": 4795,
-    "indirect": 1
+    "covered": 6,
+    "missing": 5097,
+    "indirect": 2
    }
   },
   {
    "country": "DE",
-   "software": 4205,
+   "software": 4660,
    "in_eu_oss": 572,
-   "share_pct": 13.6,
-   "software_active": 3607,
-   "share_active_pct": 15.1,
+   "share_pct": 12.3,
+   "software_active": 3954,
+   "share_active_pct": 13.8,
    "software_in_curated_catalogues": 9,
    "share_curated_pct": 0.0,
    "our_catalogues": [
     "de-muenchen-opensource",
-    "de-opencode"
+    "de-opencode",
+    "in-house-gitlab"
    ],
    "eu_oss_providers": [
     "Open Code"
    ],
    "status_counts": {
     "covered": 572,
-    "missing": 3633
+    "missing": 4088
    }
   },
   {
    "country": "EU",
-   "software": 3072,
-   "in_eu_oss": 69,
+   "software": 3078,
+   "in_eu_oss": 68,
    "share_pct": 2.2,
-   "software_active": 2714,
+   "software_active": 2720,
    "share_active_pct": 2.5,
    "software_in_curated_catalogues": 29,
    "share_curated_pct": 55.2,
@@ -1491,36 +1772,17 @@
     "Code Europa EU"
    ],
    "status_counts": {
+    "covered": 66,
     "indirect": 2,
-    "covered": 67,
-    "missing": 3003
-   }
-  },
-  {
-   "country": "CH",
-   "software": 2438,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 2053,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "ch-opencode-swiss",
-    "ch-oss-catalog",
-    "ch-swiss"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 2438
+    "missing": 3010
    }
   },
   {
    "country": "FI",
-   "software": 1931,
+   "software": 2690,
    "in_eu_oss": 1,
-   "share_pct": 0.1,
-   "software_active": 928,
+   "share_pct": 0.0,
+   "software_active": 1171,
    "share_active_pct": 0.1,
    "software_in_curated_catalogues": 1,
    "share_curated_pct": 100.0,
@@ -1532,18 +1794,37 @@
    ],
    "status_counts": {
     "indirect": 1,
-    "missing": 1930
+    "missing": 2689
+   }
+  },
+  {
+   "country": "CH",
+   "software": 2438,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 2053,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 2437,
+   "share_curated_pct": 0.0,
+   "our_catalogues": [
+    "ch-opencode-swiss",
+    "ch-oss-catalog",
+    "ch-swiss"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 2438
    }
   },
   {
    "country": "IT",
-   "software": 1592,
+   "software": 1862,
    "in_eu_oss": 588,
-   "share_pct": 36.9,
-   "software_active": 713,
-   "share_active_pct": 52.0,
-   "software_in_curated_catalogues": 722,
-   "share_curated_pct": 81.2,
+   "share_pct": 31.6,
+   "software_active": 772,
+   "share_active_pct": 48.1,
+   "software_in_curated_catalogues": 752,
+   "share_curated_pct": 77.9,
    "our_catalogues": [
     "it-bz-fuss-gitlab",
     "it-developers-italia",
@@ -1557,38 +1838,58 @@
    ],
    "status_counts": {
     "covered": 588,
-    "missing": 1004
+    "missing": 1274
+   }
+  },
+  {
+   "country": "DK",
+   "software": 1728,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 722,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 36,
+   "share_curated_pct": 0.0,
+   "our_catalogues": [
+    "dk-digst-github",
+    "dk-os2",
+    "eu-floss-pso-ospos"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 1728
    }
   },
   {
    "country": "SE",
-   "software": 1077,
+   "software": 1190,
    "in_eu_oss": 29,
-   "share_pct": 2.7,
-   "software_active": 658,
-   "share_active_pct": 4.4,
+   "share_pct": 2.4,
+   "software_active": 715,
+   "share_active_pct": 4.1,
    "software_in_curated_catalogues": 166,
    "share_curated_pct": 17.5,
    "our_catalogues": [
     "se-digg",
     "se-helsingborg",
-    "se-offentligkod"
+    "se-offentligkod",
+    "se-skr-dela"
    ],
    "eu_oss_providers": [
     "Offentligkod.se"
    ],
    "status_counts": {
     "covered": 29,
-    "missing": 1048
+    "missing": 1161
    }
   },
   {
    "country": "BE",
-   "software": 1001,
+   "software": 1062,
    "in_eu_oss": 9,
-   "share_pct": 0.9,
-   "software_active": 574,
-   "share_active_pct": 1.6,
+   "share_pct": 0.8,
+   "software_active": 599,
+   "share_active_pct": 1.5,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [
@@ -1602,53 +1903,17 @@
    ],
    "status_counts": {
     "indirect": 5,
-    "missing": 992,
+    "missing": 1053,
     "covered": 4
    }
   },
   {
-   "country": "DK",
-   "software": 979,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 512,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 36,
-   "share_curated_pct": 0.0,
-   "our_catalogues": [
-    "dk-digst-github",
-    "dk-os2"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 979
-   }
-  },
-  {
-   "country": "AT",
-   "software": 877,
-   "in_eu_oss": 1,
-   "share_pct": 0.1,
-   "software_active": 459,
-   "share_active_pct": 0.2,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "url-review-orgs"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "covered": 1,
-    "missing": 876
-   }
-  },
-  {
    "country": "EE",
-   "software": 761,
-   "in_eu_oss": 1,
-   "share_pct": 0.1,
-   "software_active": 505,
-   "share_active_pct": 0.2,
+   "software": 983,
+   "in_eu_oss": 2,
+   "share_pct": 0.2,
+   "software_active": 649,
+   "share_active_pct": 0.3,
    "software_in_curated_catalogues": 1,
    "share_curated_pct": 100.0,
    "our_catalogues": [
@@ -1657,16 +1922,35 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "indirect": 1,
-    "missing": 760
+    "indirect": 2,
+    "missing": 981
+   }
+  },
+  {
+   "country": "AT",
+   "software": 959,
+   "in_eu_oss": 1,
+   "share_pct": 0.1,
+   "software_active": 527,
+   "share_active_pct": 0.2,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "at-a-sit-plus",
+    "url-review-orgs"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 958,
+    "covered": 1
    }
   },
   {
    "country": "GR",
-   "software": 657,
+   "software": 758,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 84,
+   "software_active": 112,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
@@ -1679,31 +1963,105 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 657
+    "missing": 758
+   }
+  },
+  {
+   "country": "ES",
+   "software": 527,
+   "in_eu_oss": 1,
+   "share_pct": 0.2,
+   "software_active": 205,
+   "share_active_pct": 0.5,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
+   "our_catalogues": [
+    "es-aranda-de-duero",
+    "es-ctt-github"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "indirect": 1,
+    "missing": 526
    }
   },
   {
    "country": "LU",
-   "software": 411,
+   "software": 422,
    "in_eu_oss": 1,
    "share_pct": 0.2,
-   "software_active": 218,
-   "share_active_pct": 0.5,
+   "software_active": 229,
+   "share_active_pct": 0.4,
    "software_in_curated_catalogues": 1,
    "share_curated_pct": 100.0,
-   "our_catalogues": [],
+   "our_catalogues": [
+    "lu-lhc-code"
+   ],
    "eu_oss_providers": [],
    "status_counts": {
     "indirect": 1,
-    "missing": 410
+    "missing": 421
+   }
+  },
+  {
+   "country": "CZ",
+   "software": 400,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 228,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "cz-code-gov-cz",
+    "cz-msp-github"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 400
+   }
+  },
+  {
+   "country": "PL",
+   "software": 348,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 214,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "pl-mc-github"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 348
+   }
+  },
+  {
+   "country": "BG",
+   "software": 314,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 188,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "bg-dev-portal",
+    "bg-egov"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 314
    }
   },
   {
    "country": "PT",
-   "software": 272,
+   "software": 273,
    "in_eu_oss": 1,
    "share_pct": 0.4,
-   "software_active": 169,
+   "software_active": 170,
    "share_active_pct": 0.6,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
@@ -1719,59 +2077,7 @@
    ],
    "status_counts": {
     "covered": 1,
-    "missing": 271
-   }
-  },
-  {
-   "country": "ES",
-   "software": 221,
-   "in_eu_oss": 1,
-   "share_pct": 0.5,
-   "software_active": 120,
-   "share_active_pct": 0.8,
-   "software_in_curated_catalogues": 1,
-   "share_curated_pct": 100.0,
-   "our_catalogues": [
-    "es-ctt-github"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "indirect": 1,
-    "missing": 220
-   }
-  },
-  {
-   "country": "BG",
-   "software": 215,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 89,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "bg-egov"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 215
-   }
-  },
-  {
-   "country": "CZ",
-   "software": 214,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 120,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "cz-code-gov-cz"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 214
+    "missing": 272
    }
   },
   {
@@ -1792,6 +2098,26 @@
    "status_counts": {
     "covered": 1,
     "missing": 186
+   }
+  },
+  {
+   "country": "SI",
+   "software": 167,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 133,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "si-fmf-gitlab",
+    "si-nib-github",
+    "si-nio",
+    "si-um-lpm-github"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 167
    }
   },
   {
@@ -1832,7 +2158,7 @@
   },
   {
    "country": "HR",
-   "software": 124,
+   "software": 127,
    "in_eu_oss": 0,
    "share_pct": 0.0,
    "software_active": 18,
@@ -1844,7 +2170,7 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 124
+    "missing": 127
    }
   },
   {
@@ -1882,18 +2208,20 @@
    }
   },
   {
-   "country": "SI",
-   "software": 34,
+   "country": "MT",
+   "software": 39,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 34,
+   "software_active": 28,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
-   "our_catalogues": [],
+   "our_catalogues": [
+    "mt-govmt-mita"
+   ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 34
+    "missing": 39
    }
   },
   {
@@ -1913,23 +2241,6 @@
    }
   },
   {
-   "country": "PL",
-   "software": 30,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 17,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "pl-mc-github"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 30
-   }
-  },
-  {
    "country": "LV",
    "software": 22,
    "in_eu_oss": 0,
@@ -1946,34 +2257,17 @@
   },
   {
    "country": "RO",
-   "software": 14,
+   "software": 15,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 14,
+   "software_active": 15,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 14
-   }
-  },
-  {
-   "country": "MT",
-   "software": 8,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 0,
-   "share_active_pct": null,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "mt-govmt-mita"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 8
+    "missing": 15
    }
   }
  ],
@@ -2630,8 +2924,8 @@
  ],
  "missing_important": {
   "rule": "active software listed in at least one curated catalogue (kind catalogue/registry/aggregator) and not in the EU OSS Catalogue; ranked by number of curated catalogues, then all catalogues, then publiccode.yml evidence",
-  "total": 1713,
-  "with_publiccode_listing": 62,
+  "total": 3762,
+  "with_publiccode_listing": 247,
   "top": [
    {
     "sw_id": "sw-347aba440a5b",
@@ -2943,6 +3237,244 @@
     "host": "self-hosted GitLab"
    },
    {
+    "sw_id": "sw-ea3e49b4dd4c",
+    "name": "bootstrap-switzerland",
+    "repo": "https://github.com/swiss/bootstrap-switzerland",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b5ca46c0a906",
+    "name": "designsystem",
+    "repo": "https://github.com/swiss/designsystem",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-627dc210e29e",
+    "name": "doc.trustbroker.swiss",
+    "repo": "https://github.com/swiss/doc.trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-01b931127db5",
+    "name": "ejpd-status-aggregator",
+    "repo": "https://github.com/swiss/ejpd-status-aggregator",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-012a9e5aa478",
+    "name": "extra-parliamentary-bodies-management",
+    "repo": "https://github.com/swiss/extra-parliamentary-bodies-management",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-eb02fdaca5ad",
+    "name": "fch-cube",
+    "repo": "https://github.com/swiss/fch-cube",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ed8ca63c29a9",
+    "name": "fch-libraries",
+    "repo": "https://github.com/swiss/fch-libraries",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2212839a475f",
+    "name": "gitops.trustbroker.swiss",
+    "repo": "https://github.com/swiss/gitops.trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a60d393addb7",
+    "name": "opensource-guidelines",
+    "repo": "https://github.com/swiss/opensource-guidelines",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6440a9019b4e",
+    "name": "oss-catalog",
+    "repo": "https://github.com/swiss/oss-catalog",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f8c2578186ee",
+    "name": "publiccode-editor",
+    "repo": "https://github.com/swiss/publiccode-editor",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d0b3c59d6a24",
+    "name": "swiss-federal-writing-guidelines",
+    "repo": "https://github.com/swiss/swiss-federal-writing-guidelines",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bdd40eb7c6c9",
+    "name": "termdat",
+    "repo": "https://github.com/swiss/termdat",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-035b67ecd9be",
+    "name": "trustbroker.swiss",
+    "repo": "https://github.com/swiss/trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
     "sw_id": "sw-94a4bc2553f3",
     "name": "Agent OCS",
     "repo": "https://github.com/ocsinventory-ng/windowsagent",
@@ -3198,6 +3730,23 @@
     "host": "GitHub"
    },
    {
+    "sw_id": "sw-79c0c17f59d3",
+    "name": "I14Y",
+    "repo": "https://github.com/metadata-swiss/i14y",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
     "sw_id": "sw-c4f1b43a6c4c",
     "name": "INGV - HYP2000-WS",
     "repo": "https://github.com/ingv/hyp2000-ws",
@@ -3232,1130 +3781,1112 @@
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-32646e613e83",
-    "name": "7zip",
-    "repo": "https://github.com/ip7z/7zip",
+    "sw_id": "sw-407974e4bb2e",
+    "name": "RetroGemini",
+    "repo": "https://github.com/republique-et-canton-de-geneve/retrogemini",
     "countries": [
-     "FR"
+     "CH"
     ],
     "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-cc3d6982e52f",
-    "name": "ARX Data Anonymization Tool",
-    "repo": "https://github.com/arx-deidentifier/arx",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-827df82f0659",
-    "name": "Acceleo",
-    "repo": "https://github.com/eclipse-acceleo/acceleo",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-74031ea2b622",
-    "name": "Additional Alerts",
-    "repo": "https://github.com/infotelglpi/additionalalerts",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-70a61c19b55d",
-    "name": "AgentJ",
-    "repo": "https://github.com/probesys/agentj",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-9a0435f7bae1",
-    "name": "AlmaLinux",
-    "repo": null,
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
+    "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
-    "host": "no repository"
-   },
-   {
-    "sw_id": "sw-80599a4761f7",
-    "name": "Angular",
-    "repo": "https://github.com/angular/angular",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-587054e191df",
-    "name": "Apache Airflow",
-    "repo": "https://github.com/apache/airflow",
+    "sw_id": "sw-4e83743a0ad4",
+    "name": "agenda2030-output",
+    "repo": "https://github.com/eda-admin-ch/agenda2030-output",
     "countries": [
-     "FR"
+     "CH"
     ],
     "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-c255c31c95a8",
-    "name": "Apache Camel",
-    "repo": "https://github.com/apache/camel",
-    "countries": [
-     "FR",
-     "SE"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "se-offentligkod"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-bbfbf18d748c",
-    "name": "Apache Guacamole",
-    "repo": "https://github.com/apache/guacamole-server",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-7abbc248cb49",
-    "name": "Apache Jmeter",
-    "repo": "https://github.com/apache/jmeter",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-df561b2e4bb3",
-    "name": "Apache Maven",
-    "repo": "https://github.com/apache/maven",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-48922556234d",
-    "name": "Apache SolR",
-    "repo": "https://github.com/apache/lucene-solr",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-ae4de32240e4",
-    "name": "Apache Superset",
-    "repo": "https://github.com/apache/superset",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-9c8d09a542a2",
-    "name": "Apache Tomcat",
-    "repo": "https://gitbox.apache.org/repos/asf/tomcat",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-b0d5549ab8d8",
-    "name": "Apereo CAS",
-    "repo": "https://github.com/apereo/cas",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-ba9294eb089f",
-    "name": "Arduino IDE",
-    "repo": "https://github.com/arduino/arduino",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-90c50f969bed",
-    "name": "Asqatasun",
-    "repo": "https://gitlab.com/asqatasun/asqatasun",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "gitlab.com"
-   },
-   {
-    "sw_id": "sw-d38027e36e64",
-    "name": "Assistant RGAA",
-    "repo": "https://github.com/boscop-fr/assistant-rgaa",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-00d117252cff",
-    "name": "AtoM - Access to Memory",
-    "repo": "https://github.com/artefactual/atom",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-f37ec484d959",
-    "name": "Avidemux",
-    "repo": "https://github.com/mean00/avidemux2",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-92065b450080",
-    "name": "BackupPC",
-    "repo": "https://github.com/backuppc/backuppc",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-05244df739ee",
-    "name": "Bareos",
-    "repo": "https://github.com/bareos/bareos",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-6d5fa2c92a4b",
-    "name": "Beekeeper Studio",
-    "repo": "https://github.com/beekeeper-studio/beekeeper-studio",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-c7cc82e1732c",
-    "name": "BigBlueButton",
-    "repo": "https://github.com/bigbluebutton/bigbluebutton",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-24ff65f16547",
-    "name": "Bitwarden",
-    "repo": "https://github.com/bitwarden/server",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-4ea56ed504b0",
-    "name": "Blender",
-    "repo": "https://blender.org/download",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-9bc04027da9f",
-    "name": "BlueMind",
-    "repo": "https://forge.bluemind.net/stash/projects/bm/repos/bluemind-public",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-ab12b6404497",
-    "name": "Bonita",
-    "repo": null,
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
+    "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
-    "host": "no repository"
-   },
-   {
-    "sw_id": "sw-92d4b3159ae0",
-    "name": "BookStack",
-    "repo": "https://github.com/bookstackapp/bookstack",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-1123a9a826c0",
-    "name": "CKAN",
-    "repo": "https://github.com/ckan/ckan",
+    "sw_id": "sw-8af4cf775e3c",
+    "name": "ai-chat",
+    "repo": "https://github.com/machinelearningzh/ai-chat",
     "countries": [
-     "FR"
+     "CH"
     ],
     "curated_catalogues": [
-     "dpga",
-     "fr-comptoir"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d75f009eec97",
-    "name": "Cachet",
-    "repo": "https://github.com/cachethq/cachet",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-98459b200a18",
-    "name": "Caddy",
-    "repo": "https://github.com/caddyserver/caddy",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-2560c00678ab",
-    "name": "Centreon",
-    "repo": "https://github.com/centreon/centreon",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-8c046e652dd2",
-    "name": "Ceph",
-    "repo": null,
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
+    "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
-    "host": "no repository"
-   },
-   {
-    "sw_id": "sw-099c6261ba78",
-    "name": "ChatMD",
-    "repo": "https://forge.apps.education.fr/chatmd/chatmd.forge.apps.education.fr",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-0c21eb51f59a",
-    "name": "Checkmk",
-    "repo": "https://github.com/checkmk/checkmk",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-71baff381913",
-    "name": "Cherrytree",
-    "repo": "https://github.com/giuspen/cherrytree",
+    "sw_id": "sw-4c44b7786673",
+    "name": "alt-text-generator",
+    "repo": "https://github.com/machinelearningzh/alt-text-generator",
     "countries": [
-     "FR"
+     "CH"
     ],
     "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-1ea0899fe5dd",
-    "name": "Chimithèque",
-    "repo": "https://github.com/tbellembois/gochimitheque",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3ef10e9b729b",
-    "name": "Chirpstack",
-    "repo": "https://github.com/chirpstack/chirpstack",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-439724e5c56d",
-    "name": "Chocolatey",
-    "repo": "https://github.com/chocolatey/choco",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d567e9bc23d3",
-    "name": "Chromium",
-    "repo": "https://chromium.googlesource.com/chromium/src",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-16129016070e",
-    "name": "CiviCRM",
-    "repo": "https://github.com/civicrm/civicrm-core",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-dad0b600467e",
-    "name": "ClamAV",
-    "repo": "https://github.com/cisco-talos/clamav",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-c08a3e78c251",
-    "name": "Clojure",
-    "repo": "https://github.com/clojure/clojure",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-76772eda6efc",
-    "name": "CodeceptJS",
-    "repo": "https://github.com/codeceptjs/codeceptjs",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-600ab1b458c1",
-    "name": "CollectiveAccess",
-    "repo": null,
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
+    "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
-    "host": "no repository"
-   },
-   {
-    "sw_id": "sw-9ec5fa57674d",
-    "name": "Colour Contrast Analyser",
-    "repo": "https://github.com/thepaciellogroup/ccae",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-003afcab3181",
-    "name": "Composer",
-    "repo": "https://github.com/composer/composer",
+    "sw_id": "sw-0cc7ad82ce38",
+    "name": "audio-transcription",
+    "repo": "https://github.com/machinelearningzh/audio-transcription",
     "countries": [
-     "FR"
+     "CH"
     ],
     "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d7d374897ef0",
-    "name": "Constellation (logiciel)",
-    "repo": "https://github.com/reseau-constellation/iug",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-06e090128923",
-    "name": "Consul",
-    "repo": "https://github.com/hashicorp/consul",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d9f73fc0186e",
-    "name": "Corosync",
-    "repo": "https://github.com/corosync/corosync",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-2b777487beea",
-    "name": "DBeaver",
-    "repo": "https://github.com/dbeaver/dbeaver",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-f9ec32337814",
-    "name": "Dash",
-    "repo": "https://github.com/plotly/dash",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-972b351d5ab8",
-    "name": "Data Injection",
-    "repo": "https://github.com/pluginsglpi/datainjection",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-b4f4634462c9",
-    "name": "DbFit",
-    "repo": "https://github.com/dbfit/dbfit",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-508ef3718115",
-    "name": "Debian",
-    "repo": "https://salsa.debian.org/public",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-8b3dae4c3216",
-    "name": "Deno",
-    "repo": "https://github.com/denoland/deno",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d931859e2ac0",
-    "name": "Dia Diagram Editor",
-    "repo": "https://git.code.sf.net/p/vsd2svg/code vsd2svg-code",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-859cb656c0ca",
-    "name": "DigiRisk",
-    "repo": "https://github.com/evarisk/digirisk",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-09e6d386ee65",
-    "name": "Discourse",
-    "repo": "https://github.com/discourse/discourse",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-4c17d55775e0",
-    "name": "Dovecot",
-    "repo": "https://github.com/dovecot/core",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-6dd609101dc1",
-    "name": "Draw.io Desktop",
-    "repo": "https://github.com/jgraph/drawio",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-2b95657dbcd4",
-    "name": "Drupal",
-    "repo": "https://git.drupalcode.org/project/drupal",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-d8dc35ab7f7d",
-    "name": "Duplicati",
-    "repo": "https://github.com/duplicati/duplicati",
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-12d6897dd93a",
-    "name": "DynFi",
-    "repo": null,
-    "countries": [
-     "FR"
-    ],
-    "curated_catalogues": [
-     "fr-comptoir",
-     "fr-sill"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": false,
+    "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
-    "host": "no repository"
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-245b82b8a78f",
+    "name": "backend",
+    "repo": "https://github.com/agridata-ch/backend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-84b1128b52c2",
+    "name": "bericht-backend",
+    "repo": "https://github.com/dcc-bs/bericht-backend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-9bb616f80d45",
+    "name": "bericht-frontend",
+    "repo": "https://github.com/dcc-bs/bericht-frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ef115448b757",
+    "name": "boschettissimo",
+    "repo": "https://github.com/blw-ofag-ufag/boschettissimo",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f2c313848c49",
+    "name": "bs-translator-backend",
+    "repo": "https://github.com/dcc-bs/bs-translator-backend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0a39611b1e55",
+    "name": "bs-translator-frontend",
+    "repo": "https://github.com/dcc-bs/bs-translator-frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-420ae49e725c",
+    "name": "ckan-frontend",
+    "repo": "https://github.com/opendatazurich/ckan-frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-9738f551d841",
+    "name": "ckanext-dcatapchharvest",
+    "repo": "https://github.com/opendata-swiss/ckanext-dcatapchharvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-fd00471591b9",
+    "name": "ckanext-geocat",
+    "repo": "https://github.com/opendata-swiss/ckanext-geocat",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3bce3aa8deb0",
+    "name": "ckanext-ogdchcommands",
+    "repo": "https://github.com/opendata-swiss/ckanext-ogdchcommands",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-94853857a45b",
+    "name": "ckanext-stadtzh-harvest",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh-harvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ec70679d001f",
+    "name": "ckanext-stadtzh-theme",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh-theme",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-05becb558cc8",
+    "name": "ckanext-stadtzh_losdharvest",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh_losdharvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-64ef7207984e",
+    "name": "ckanext-switzerland-ng",
+    "repo": "https://github.com/opendata-swiss/ckanext-switzerland-ng",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-dc956065dfb8",
+    "name": "ckanext-switzerland_users",
+    "repo": "https://github.com/opendata-swiss/ckanext-switzerland_users",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1c219c70440e",
+    "name": "deep-research",
+    "repo": "https://github.com/machinelearningzh/deep-research",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a2e4ae9065aa",
+    "name": "didresolver",
+    "repo": "https://github.com/swiyu-admin-ch/didresolver",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ec8912716ea4",
+    "name": "didtoolbox-java",
+    "repo": "https://github.com/swiyu-admin-ch/didtoolbox-java",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c6ab2891c41b",
+    "name": "digiRhythm",
+    "repo": "https://github.com/agroscope-ch/digirhythm",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-42062b1da9dd",
+    "name": "document-research-tool",
+    "repo": "https://github.com/machinelearningzh/document-research-tool",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bcacdbc12f59",
+    "name": "drill-frontend",
+    "repo": "https://github.com/sfoe/drill-frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-98c9db2d8982",
+    "name": "drillapi",
+    "repo": "https://github.com/sfoe/drillapi",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-687d490e7ebe",
+    "name": "eidch-android-wallet",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-android-wallet",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bc80b118719c",
+    "name": "eidch-ios-wallet",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-ios-wallet",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b01b838ec3df",
+    "name": "eidch-registry-trust-authoring",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-registry-trust-authoring",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1a10d86d5961",
+    "name": "frontend",
+    "repo": "https://github.com/agridata-ch/frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f74aa4c800a4",
+    "name": "ge-televerse-back",
+    "repo": "https://github.com/republique-et-canton-de-geneve/ge-televerse-back",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a0ec3747a8dd",
+    "name": "ge-televerse-front",
+    "repo": "https://github.com/republique-et-canton-de-geneve/ge-televerse-front",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-518cc83c9aaf",
+    "name": "graphoPy",
+    "repo": "https://github.com/agroscope-ch/graphopy",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-931baaa93180",
+    "name": "jeap-agent-marketplace",
+    "repo": "https://github.com/jeap-admin-ch/jeap-agent-marketplace",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-61a471a7cbd0",
+    "name": "jeap-agent-sandbox",
+    "repo": "https://github.com/jeap-admin-ch/jeap-agent-sandbox",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ff7887c35979",
+    "name": "jeap-archive-type-registry",
+    "repo": "https://github.com/jeap-admin-ch/jeap-archive-type-registry",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-48b1b7cff678",
+    "name": "jeap-archrepo-service",
+    "repo": "https://github.com/jeap-admin-ch/jeap-archrepo-service",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-328325b66801",
+    "name": "jeap-audit",
+    "repo": "https://github.com/jeap-admin-ch/jeap-audit",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-522026f5f82d",
+    "name": "jeap-bptest-orchestrator",
+    "repo": "https://github.com/jeap-admin-ch/jeap-bptest-orchestrator",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0a63eaa04137",
+    "name": "jeap-bptestagent-api",
+    "repo": "https://github.com/jeap-admin-ch/jeap-bptestagent-api",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-7db72d907bba",
+    "name": "jeap-central-publishing-maven-plugin",
+    "repo": "https://github.com/jeap-admin-ch/jeap-central-publishing-maven-plugin",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-267a768e2ccc",
+    "name": "jeap-cli",
+    "repo": "https://github.com/jeap-admin-ch/jeap-cli",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-4d28a4af2eb2",
+    "name": "jeap-context-service",
+    "repo": "https://github.com/jeap-admin-ch/jeap-context-service",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-460bfe443dfe",
+    "name": "jeap-crypto",
+    "repo": "https://github.com/jeap-admin-ch/jeap-crypto",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-61e9ef634272",
+    "name": "jeap-db-schema-publisher",
+    "repo": "https://github.com/jeap-admin-ch/jeap-db-schema-publisher",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c1a044e21c91",
+    "name": "jeap-deployed-files-maven-extension",
+    "repo": "https://github.com/jeap-admin-ch/jeap-deployed-files-maven-extension",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f8bc182c5ea2",
+    "name": "jeap-deploymentlog-service",
+    "repo": "https://github.com/jeap-admin-ch/jeap-deploymentlog-service",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-12197721e3ad",
+    "name": "jeap-devops-tools",
+    "repo": "https://github.com/jeap-admin-ch/jeap-devops-tools",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f8cc3249d1bd",
+    "name": "jeap-doc-service",
+    "repo": "https://github.com/jeap-admin-ch/jeap-doc-service",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-8e3988601ac4",
+    "name": "jeap-error-handling",
+    "repo": "https://github.com/jeap-admin-ch/jeap-error-handling",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
    }
   ],
   "top_with_publiccode": [
+   {
+    "sw_id": "sw-ea3e49b4dd4c",
+    "name": "bootstrap-switzerland",
+    "repo": "https://github.com/swiss/bootstrap-switzerland",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b5ca46c0a906",
+    "name": "designsystem",
+    "repo": "https://github.com/swiss/designsystem",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-627dc210e29e",
+    "name": "doc.trustbroker.swiss",
+    "repo": "https://github.com/swiss/doc.trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-01b931127db5",
+    "name": "ejpd-status-aggregator",
+    "repo": "https://github.com/swiss/ejpd-status-aggregator",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-012a9e5aa478",
+    "name": "extra-parliamentary-bodies-management",
+    "repo": "https://github.com/swiss/extra-parliamentary-bodies-management",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-eb02fdaca5ad",
+    "name": "fch-cube",
+    "repo": "https://github.com/swiss/fch-cube",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ed8ca63c29a9",
+    "name": "fch-libraries",
+    "repo": "https://github.com/swiss/fch-libraries",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-2212839a475f",
+    "name": "gitops.trustbroker.swiss",
+    "repo": "https://github.com/swiss/gitops.trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a60d393addb7",
+    "name": "opensource-guidelines",
+    "repo": "https://github.com/swiss/opensource-guidelines",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-6440a9019b4e",
+    "name": "oss-catalog",
+    "repo": "https://github.com/swiss/oss-catalog",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f8c2578186ee",
+    "name": "publiccode-editor",
+    "repo": "https://github.com/swiss/publiccode-editor",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-d0b3c59d6a24",
+    "name": "swiss-federal-writing-guidelines",
+    "repo": "https://github.com/swiss/swiss-federal-writing-guidelines",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bdd40eb7c6c9",
+    "name": "termdat",
+    "repo": "https://github.com/swiss/termdat",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-035b67ecd9be",
+    "name": "trustbroker.swiss",
+    "repo": "https://github.com/swiss/trustbroker.swiss",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 3,
+    "has_publiccode_listing": true,
+    "repo_health": "ok",
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
    {
     "sw_id": "sw-5fbbbbdfd6e7",
     "name": "GISA Campania",
@@ -4391,6 +4922,23 @@
     "host": "GitHub"
    },
    {
+    "sw_id": "sw-79c0c17f59d3",
+    "name": "I14Y",
+    "repo": "https://github.com/metadata-swiss/i14y",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
     "sw_id": "sw-c4f1b43a6c4c",
     "name": "INGV - HYP2000-WS",
     "repo": "https://github.com/ingv/hyp2000-ws",
@@ -4425,910 +4973,712 @@
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-725c09385720",
-    "name": "open-government-publications",
-    "repo": "https://github.com/openwebconcept/open-government-publications",
+    "sw_id": "sw-407974e4bb2e",
+    "name": "RetroGemini",
+    "repo": "https://github.com/republique-et-canton-de-geneve/retrogemini",
     "countries": [
-     "NL"
+     "CH"
     ],
     "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-c5b9ca35f188",
-    "name": "plugin-datainmap",
-    "repo": "https://github.com/openwebconcept/plugin-datainmap",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-17ee9d508588",
-    "name": "plugin-openconvenanten",
-    "repo": "https://github.com/openwebconcept/plugin-openconvenanten",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-0c01225aa6cb",
-    "name": "plugin-openwoo",
-    "repo": "https://github.com/openwebconcept/plugin-openwoo",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-66661340fcdb",
-    "name": "plugin-pdc-base",
-    "repo": "https://github.com/openwebconcept/plugin-pdc-base",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-8a1e29393249",
-    "name": "plugin-pdc-locations",
-    "repo": "https://github.com/openwebconcept/plugin-pdc-locations",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-0d3ffc98dcbd",
-    "name": "plugin-prefill-gravity-forms",
-    "repo": "https://github.com/openwebconcept/plugin-prefill-gravity-forms",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-44925db6dd01",
-    "name": "plugin-samenwerkende-catalogi",
-    "repo": "https://github.com/openwebconcept/plugin-samenwerkende-catalogi",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-fc72a2699307",
-    "name": "plugin/owc-gravityforms-zaaksysteem",
-    "repo": "https://github.com/openwebconcept/plugin-owc-gravityforms-zaaksysteem",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3f64bb395e42",
-    "name": "themes",
-    "repo": "https://github.com/nl-design-system/themes",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 3,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3e3330f45176",
-    "name": "MijnZaakNotificaties",
-    "repo": "https://github.com/sudwest-fryslan/mijnzaaknotificaties",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
     "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-19bbd55b35ea",
-    "name": "NL Wallet",
-    "repo": "https://github.com/minbzk/nl-wallet",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-a99bbc6cd96e",
-    "name": "Open Forms Builder and API",
-    "repo": "https://github.com/open-formulieren/open-forms",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-10f26aaa2083",
-    "name": "Open Forms SDK",
-    "repo": "https://github.com/open-formulieren/open-forms-sdk",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-053b39bb6ca3",
-    "name": "Open Notificaties",
-    "repo": "https://github.com/open-zaak/open-notificaties",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3ca1b55f6648",
-    "name": "Open Zaak",
-    "repo": "https://github.com/open-zaak/open-zaak",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-7c9f33e1e924",
-    "name": "Open Zaakbrug",
-    "repo": "https://github.com/sudwest-fryslan/openzaakbrug",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-ea9ca7eb4c62",
-    "name": "RM_DCIM",
-    "repo": "https://github.com/regione-marche/dcimrm",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-519eb4c9d9df",
-    "name": "Temporeale Backend",
-    "repo": "https://github.com/regione-marche/temporeale-backend",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-305fdcd06161",
-    "name": "Temporeale Frontend",
-    "repo": "https://github.com/regione-marche/temporeale-frontend",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-4431abceb399",
-    "name": "Utilità per Ambiente e Territorio",
-    "repo": "https://oros-git.regione.puglia.it/regione-puglia/aet/dipendenze",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": true,
-    "host": "other host"
-   },
-   {
-    "sw_id": "sw-a83bd7f2384e",
-    "name": "WebformulierenVerwerker",
-    "repo": "https://github.com/sudwest-fryslan/webformulierenverwerker",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-166d66e2d92a",
-    "name": "redmine password packer",
-    "repo": "https://github.com/regione-marche/redmine-password-packer",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 2,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-32c01c5d0b32",
-    "name": "ANNCSU-PostgreSQL-PDND-sync",
-    "repo": "https://github.com/comunemontelupofiorentino/anncsu-postgresql-pdnd-sync",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-908caa4edf41",
-    "name": "EMMA",
-    "repo": "https://github.com/5tsrl/emma-backend",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-e6daef25dd4d",
-    "name": "GTE-Abruzzo",
-    "repo": "https://github.com/provincia-di-pescara/gte-abruzzo",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-632c36b630e1",
-    "name": "Geleiding",
-    "repo": "https://github.com/geleiding/.github",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-760219015a20",
-    "name": "IRIS",
-    "repo": "https://bitbucket.org/comune_venezia/iris",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "Bitbucket"
-   },
-   {
-    "sw_id": "sw-b2fe1d7d1142",
-    "name": "Objects API",
-    "repo": "https://github.com/maykinmedia/open-object",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
     "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-f7c5afb3ec47",
-    "name": "Objecttypes API",
-    "repo": "https://github.com/maykinmedia/objecttypes-api",
+    "sw_id": "sw-4e83743a0ad4",
+    "name": "agenda2030-output",
+    "repo": "https://github.com/eda-admin-ch/agenda2030-output",
     "countries": [
-     "NL"
+     "CH"
     ],
     "curated_catalogues": [
-     "nl-opencatalogi"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-c027a36b2b63",
-    "name": "Open Inwoner Platform",
-    "repo": "https://github.com/maykinmedia/open-inwoner",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-cda3a95b1f82",
-    "name": "Open Personen",
-    "repo": "https://github.com/maykinmedia/open-personen",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3cfe2997f713",
-    "name": "Open Woo Service",
-    "repo": "https://github.com/commongateway/woobundle",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-e944910ad8be",
-    "name": "OpenCity Italia - OpenSegnalazioni",
-    "repo": "https://gitlab.com/opencity-labs/opensegnalazioni",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "gitlab.com"
-   },
-   {
-    "sw_id": "sw-b7d2e85b974a",
-    "name": "PAIAA",
-    "repo": "https://github.com/regionebasilicata/paiaa",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-1ec0e5f17df9",
-    "name": "PDND Java Client",
-    "repo": "https://github.com/isprambiente/pdnd-java-client",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-3598c428b92c",
-    "name": "PDND Open Notebooks",
-    "repo": "https://github.com/pagopa-archive/nteract-on-ckan",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": null,
-    "inactive_in_source": true,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-6709568123a6",
-    "name": "PDND nteract",
-    "repo": "https://github.com/pagopa-archive/daf-nteract",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
     "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-1b963f63a2a3",
-    "name": "Pitre SOAP Proxy",
-    "repo": "https://gitlab.com/opencity-labs/area-personale/pitre-soap-proxy",
+    "sw_id": "sw-8af4cf775e3c",
+    "name": "ai-chat",
+    "repo": "https://github.com/machinelearningzh/ai-chat",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "gitlab.com"
-   },
-   {
-    "sw_id": "sw-a1cf4298d6f4",
-    "name": "SISA CAGLIARI",
-    "repo": "https://gitlab.com/comunedicagliari/componenti_icare",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "auth-required",
-    "inactive_in_source": false,
-    "host": "gitlab.com"
-   },
-   {
-    "sw_id": "sw-c37c5dc81618",
-    "name": "ShowVoc",
-    "repo": "https://bitbucket.org/art-uniroma2/showvoc",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": false,
-    "host": "Bitbucket"
-   },
-   {
-    "sw_id": "sw-1abee4e53443",
-    "name": "Slackbot",
-    "repo": "https://github.com/geleiding/slackbot",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-c6b398fe8bc5",
-    "name": "ZdsToZGWBundle",
-    "repo": "https://github.com/commongateway/zdstozgwbundle",
+    "sw_id": "sw-4c44b7786673",
+    "name": "alt-text-generator",
+    "repo": "https://github.com/machinelearningzh/alt-text-generator",
     "countries": [
-     "NL"
+     "CH"
     ],
     "curated_catalogues": [
-     "nl-opencatalogi"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-c6f527ed206c",
-    "name": "clonezilla-fuss",
-    "repo": "https://gitlab.fuss.bz.it/fuss/clonezilla-fuss",
+    "sw_id": "sw-0cc7ad82ce38",
+    "name": "audio-transcription",
+    "repo": "https://github.com/machinelearningzh/audio-transcription",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "auth-required",
-    "inactive_in_source": true,
-    "host": "self-hosted GitLab"
-   },
-   {
-    "sw_id": "sw-c9250c06f1a0",
-    "name": "conduction-theme",
-    "repo": "https://github.com/conductionnl/conduction-theme",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-adced3bb8cd3",
-    "name": "it-fse-gtw-indexer",
-    "repo": "https://github.com/ministero-salute/it-fse-gtw-indexer",
+    "sw_id": "sw-245b82b8a78f",
+    "name": "backend",
+    "repo": "https://github.com/agridata-ch/backend",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": true,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-d04f55766b6b",
-    "name": "it-fse-gtw-log-collector",
-    "repo": "https://github.com/ministero-salute/it-fse-gtw-log-collector",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": true,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-b204c0a54e72",
-    "name": "it-fse-gtw-publisher",
-    "repo": "https://github.com/ministero-salute/it-fse-gtw-publisher",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "ok",
-    "inactive_in_source": true,
-    "host": "GitHub"
-   },
-   {
-    "sw_id": "sw-5547d695d7d9",
-    "name": "octofuss",
-    "repo": "https://gitlab.fuss.bz.it/fuss/octofuss",
-    "countries": [
-     "IT"
-    ],
-    "curated_catalogues": [
-     "it-developers-italia"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "auth-required",
-    "inactive_in_source": true,
-    "host": "self-hosted GitLab"
-   },
-   {
-    "sw_id": "sw-03df2beef04a",
-    "name": "opencatalog-action-test",
-    "repo": "https://github.com/remko48/opencatalog-action-test",
-    "countries": [
-     "NL"
-    ],
-    "curated_catalogues": [
-     "nl-opencatalogi"
-    ],
-    "n_catalogues": 1,
-    "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-0b03b56075dc",
-    "name": "opencatalogi.nl",
-    "repo": "https://github.com/opencatalogi/opencatalogi.nl",
+    "sw_id": "sw-84b1128b52c2",
+    "name": "bericht-backend",
+    "repo": "https://github.com/dcc-bs/bericht-backend",
     "countries": [
-     "NL"
+     "CH"
     ],
     "curated_catalogues": [
-     "nl-opencatalogi"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-8a571d0b58b6",
-    "name": "scan-app",
-    "repo": "https://github.com/remko48/scan-app",
+    "sw_id": "sw-9bb616f80d45",
+    "name": "bericht-frontend",
+    "repo": "https://github.com/dcc-bs/bericht-frontend",
     "countries": [
-     "NL"
+     "CH"
     ],
     "curated_catalogues": [
-     "nl-opencatalogi"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "blocked_everywhere",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-52fd183584b3",
-    "name": "sdk-lib-componnets",
-    "repo": "https://github.com/ministero-salute/sdk-lib-components",
+    "sw_id": "sw-ef115448b757",
+    "name": "boschettissimo",
+    "repo": "https://github.com/blw-ofag-ufag/boschettissimo",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-2fa81bb9417d",
-    "name": "sdk-lib-connettoremds-java",
-    "repo": "https://github.com/ministero-salute/sdk-lib-connettoremds-java",
+    "sw_id": "sw-f2c313848c49",
+    "name": "bs-translator-backend",
+    "repo": "https://github.com/dcc-bs/bs-translator-backend",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-60ca1cc6cf64",
-    "name": "sdk-lib-downloader-anagrafiche-client",
-    "repo": "https://github.com/ministero-salute/sdk-lib-downloader-anagrafiche-client",
+    "sw_id": "sw-0a39611b1e55",
+    "name": "bs-translator-frontend",
+    "repo": "https://github.com/dcc-bs/bs-translator-frontend",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    },
    {
-    "sw_id": "sw-4e93fc667550",
-    "name": "sdk-lib-gestoreanagrafiche-java",
-    "repo": "https://github.com/ministero-salute/sdk-lib-gestoreanagrafiche-java",
+    "sw_id": "sw-420ae49e725c",
+    "name": "ckan-frontend",
+    "repo": "https://github.com/opendatazurich/ckan-frontend",
     "countries": [
-     "IT"
+     "CH"
     ],
     "curated_catalogues": [
-     "it-developers-italia"
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
     ],
-    "n_catalogues": 1,
+    "n_catalogues": 2,
     "has_publiccode_listing": true,
-    "repo_health": "ok",
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-9738f551d841",
+    "name": "ckanext-dcatapchharvest",
+    "repo": "https://github.com/opendata-swiss/ckanext-dcatapchharvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-fd00471591b9",
+    "name": "ckanext-geocat",
+    "repo": "https://github.com/opendata-swiss/ckanext-geocat",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-3bce3aa8deb0",
+    "name": "ckanext-ogdchcommands",
+    "repo": "https://github.com/opendata-swiss/ckanext-ogdchcommands",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-94853857a45b",
+    "name": "ckanext-stadtzh-harvest",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh-harvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ec70679d001f",
+    "name": "ckanext-stadtzh-theme",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh-theme",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-05becb558cc8",
+    "name": "ckanext-stadtzh_losdharvest",
+    "repo": "https://github.com/opendatazurich/ckanext-stadtzh_losdharvest",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-64ef7207984e",
+    "name": "ckanext-switzerland-ng",
+    "repo": "https://github.com/opendata-swiss/ckanext-switzerland-ng",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-dc956065dfb8",
+    "name": "ckanext-switzerland_users",
+    "repo": "https://github.com/opendata-swiss/ckanext-switzerland_users",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1c219c70440e",
+    "name": "deep-research",
+    "repo": "https://github.com/machinelearningzh/deep-research",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a2e4ae9065aa",
+    "name": "didresolver",
+    "repo": "https://github.com/swiyu-admin-ch/didresolver",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ec8912716ea4",
+    "name": "didtoolbox-java",
+    "repo": "https://github.com/swiyu-admin-ch/didtoolbox-java",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-c6ab2891c41b",
+    "name": "digiRhythm",
+    "repo": "https://github.com/agroscope-ch/digirhythm",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-42062b1da9dd",
+    "name": "document-research-tool",
+    "repo": "https://github.com/machinelearningzh/document-research-tool",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bcacdbc12f59",
+    "name": "drill-frontend",
+    "repo": "https://github.com/sfoe/drill-frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-98c9db2d8982",
+    "name": "drillapi",
+    "repo": "https://github.com/sfoe/drillapi",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-687d490e7ebe",
+    "name": "eidch-android-wallet",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-android-wallet",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-bc80b118719c",
+    "name": "eidch-ios-wallet",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-ios-wallet",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-b01b838ec3df",
+    "name": "eidch-registry-trust-authoring",
+    "repo": "https://github.com/swiyu-admin-ch/eidch-registry-trust-authoring",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-1a10d86d5961",
+    "name": "frontend",
+    "repo": "https://github.com/agridata-ch/frontend",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-f74aa4c800a4",
+    "name": "ge-televerse-back",
+    "repo": "https://github.com/republique-et-canton-de-geneve/ge-televerse-back",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-a0ec3747a8dd",
+    "name": "ge-televerse-front",
+    "repo": "https://github.com/republique-et-canton-de-geneve/ge-televerse-front",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-518cc83c9aaf",
+    "name": "graphoPy",
+    "repo": "https://github.com/agroscope-ch/graphopy",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-931baaa93180",
+    "name": "jeap-agent-marketplace",
+    "repo": "https://github.com/jeap-admin-ch/jeap-agent-marketplace",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-61a471a7cbd0",
+    "name": "jeap-agent-sandbox",
+    "repo": "https://github.com/jeap-admin-ch/jeap-agent-sandbox",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-ff7887c35979",
+    "name": "jeap-archive-type-registry",
+    "repo": "https://github.com/jeap-admin-ch/jeap-archive-type-registry",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-48b1b7cff678",
+    "name": "jeap-archrepo-service",
+    "repo": "https://github.com/jeap-admin-ch/jeap-archrepo-service",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-328325b66801",
+    "name": "jeap-audit",
+    "repo": "https://github.com/jeap-admin-ch/jeap-audit",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-522026f5f82d",
+    "name": "jeap-bptest-orchestrator",
+    "repo": "https://github.com/jeap-admin-ch/jeap-bptest-orchestrator",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
+    "inactive_in_source": false,
+    "host": "GitHub"
+   },
+   {
+    "sw_id": "sw-0a63eaa04137",
+    "name": "jeap-bptestagent-api",
+    "repo": "https://github.com/jeap-admin-ch/jeap-bptestagent-api",
+    "countries": [
+     "CH"
+    ],
+    "curated_catalogues": [
+     "ch-opencode-swiss",
+     "ch-oss-catalog"
+    ],
+    "n_catalogues": 2,
+    "has_publiccode_listing": true,
+    "repo_health": null,
     "inactive_in_source": false,
     "host": "GitHub"
    }
   ],
   "by_country": {
-   "FR": 921,
-   "NL": 373,
+   "CH": 2052,
+   "FR": 925,
+   "NL": 366,
    "?": 206,
    "SE": 132,
-   "IT": 47,
-   "DK": 34,
-   "EU": 8,
+   "IT": 48,
+   "DK": 33,
+   "EU": 9,
    "DE": 7
   }
  },
@@ -5699,10 +6049,10 @@
    }
   ],
   "latest_release_age": {
-   "< 1 year": 501,
-   "> 5 years": 203,
-   "1-3 years": 287,
-   "3-5 years": 211,
+   "< 1 year": 500,
+   "> 5 years": 208,
+   "1-3 years": 288,
+   "3-5 years": 206,
    "no release date": 84
   }
  },

@@ -67,8 +67,10 @@ def origin_score(c, summ):
     per = (summ.get("per_source") or {}).get(c["id"])
     part1 = False
     if per:
-        n = sum(per.get(k, 0) for k in ("assertion", "observation", "unresolved", "unknown"))
-        part1 = n > 0 and (n - per.get("unknown", 0)) / n >= 0.9
+        n = sum(per.get(k, 0) for k in ("assertion", "observation", "unresolved", "unknown", "catalogue-record"))
+        # what we found out by reading the repository ourselves is not something the source exposes
+        hidden = per.get("unknown", 0) + per.get("catalogue-record", 0) + per.get("read_by_index", 0)
+        part1 = n > 0 and (n - hidden) / n >= 0.9
     return 1 if part1 else 0
 
 def main():

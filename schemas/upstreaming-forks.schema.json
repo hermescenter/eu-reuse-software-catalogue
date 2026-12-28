@@ -1,0 +1,187 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://eureuse.eu/schemas/upstreaming-forks.schema.json",
+ "title": "Public-sector forks and the kinds of change they hold (#39)",
+ "x-file": "mapping/upstreaming/classified.jsonl",
+ "x-format": "jsonl",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "fork": {
+    "type": "string"
+   },
+   "fork_url": {
+    "type": "string"
+   },
+   "software_id": {
+    "type": "string"
+   },
+   "upstream": {
+    "type": "string"
+   },
+   "upstream_url": {
+    "type": "string"
+   },
+   "upstream_relation_to": {
+    "type": "string"
+   },
+   "status": {
+    "type": "string"
+   },
+   "ahead_by": {
+    "type": "integer"
+   },
+   "behind_by": {
+    "type": "integer"
+   },
+   "classes": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "primary_class": {
+    "type": "string"
+   },
+   "class_files": {
+    "type": "object",
+    "properties": {
+     "code": {
+      "type": "integer"
+     },
+     "dependencies": {
+      "type": "integer"
+     },
+     "translations": {
+      "type": "integer"
+     },
+     "tests": {
+      "type": "integer"
+     },
+     "config-deploy": {
+      "type": "integer"
+     },
+     "branding-theme": {
+      "type": "integer"
+     },
+     "docs": {
+      "type": "integer"
+     },
+     "other": {
+      "type": "integer"
+     },
+     "data": {
+      "type": "integer"
+     }
+    }
+   },
+   "class_lines": {
+    "type": "object",
+    "properties": {
+     "code": {
+      "type": "integer"
+     },
+     "dependencies": {
+      "type": "integer"
+     },
+     "translations": {
+      "type": "integer"
+     },
+     "tests": {
+      "type": "integer"
+     },
+     "config-deploy": {
+      "type": "integer"
+     },
+     "branding-theme": {
+      "type": "integer"
+     },
+     "docs": {
+      "type": "integer"
+     },
+     "other": {
+      "type": "integer"
+     },
+     "data": {
+      "type": "integer"
+     }
+    }
+   },
+   "files_changed": {
+    "type": "integer"
+   },
+   "files_truncated": {
+    "type": "boolean"
+   },
+   "lines_added": {
+    "type": "integer"
+   },
+   "lines_deleted": {
+    "type": "integer"
+   },
+   "size": {
+    "type": "string"
+   },
+   "code_files": {
+    "type": "integer"
+   },
+   "code_lines": {
+    "type": "integer"
+   },
+   "code_share": {
+    "type": "number"
+   },
+   "last_ahead_commit": {
+    "type": "string"
+   },
+   "last_ahead_is_lower_bound": {
+    "type": "boolean"
+   },
+   "days_since_last_ahead": {
+    "type": "integer"
+   },
+   "upstream_archived": {
+    "type": "boolean"
+   },
+   "fork_archived": {
+    "type": "boolean"
+   },
+   "upstream_interest": {
+    "type": "integer"
+   },
+   "upstream_interest_parts": {
+    "type": "object",
+    "properties": {
+     "content": {
+      "type": "integer"
+     },
+     "code_size_points": {
+      "type": "integer"
+     },
+     "recency": {
+      "type": "number"
+     },
+     "upstream_open": {
+      "type": "number"
+     },
+     "distance": {
+      "type": "number"
+     }
+    }
+   },
+   "divergence_checked": {
+    "type": "string"
+   },
+   "classified": {
+    "type": "string"
+   },
+   "method": {
+    "type": "string"
+   },
+   "rules_version": {
+    "type": "string"
+   }
+  }
+ }
+}

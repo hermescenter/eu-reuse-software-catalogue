@@ -51,6 +51,11 @@ Every run appends to `pipeline/runs.jsonl` (stage, time, duration, exit code, co
 | catalogue-audit-probe | yes | network, light (minutes): robots.txt, sitemap, API headers, contact pages, publiccode.yml per GitHub organisation; see `mapping/catalogue-audit/README.md` |
 | catalogues-build, opencode-inventory, repo-health, llm-verify, access-probe | yes | network; slow ones checkpoint |
 | software-harvest, software-match, repo-health | yes | `mapping/software/`: harvest/run_all.py, build_software.py, repo_health.py (resumable) |
+| declared-url, software-origin | manual / yes | `declared_url.py` (network, resumable) reads the `url` in publiccode.yml where a source does not expose it; `origin.py` (offline) says who wrote each record and why it is listed (#37) |
+| software-changefeed | manual | offline, after the commit of a new harvest: `mapping/software/changefeed/` (events, summary, Atom), published at `/en/changes/` and `/api/changes/` (#42) |
+| fork-divergence, fork-classify | manual / yes | `mapping/upstreaming/`: commits ahead and behind upstream for declared GitHub forks, then kinds of change in code; the LLM reading is merged by `merge_analysis.py`, which withholds security-related changes (#39) |
+| deep-analysis-pilot | manual | `mapping/deep-analysis/`, on the secondary server: licences in files, SBOM, practice; vulnerabilities only as totals (#35) |
+| cost-sharing-forges | manual | network: forges of the in-house bodies with none recorded, then `merge_forges.py` (#41) |
 | taxonomy-build, taxonomy-offers | partly | scripts still contain working-dir paths: queue task P-taxonomy-paths |
 | url-review | manual | network + LLM, hours, resumable: reads every reachable sweep URL (robots.txt, ≥5 s/host, headless Chrome for JavaScript pages, forge APIs) and lets an LLM say what is there, which open-source software, what it does, who publishes and who reuses it; quotes and repository URLs are checked in code against the fetched material. **Replaces the human review of sweep leads** (maintainers' decision, 14/12/2026, #21); see `mapping/url-review/README.md` |
 | match-adjudicate | manual | network + LLM, resumable: decides every candidate match (same / mirror / homonym) from shared commits and forge fork data, else an LLM judgement with reason; `unclear` stays candidate (#24) |

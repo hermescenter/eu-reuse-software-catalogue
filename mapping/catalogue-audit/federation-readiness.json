@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-28",
  "license": "CC-BY-4.0",
  "about": "Federation readiness per source against the minimum federation profile (docs/FEDERATION-PROFILE.md, #27). Derived from audit.json.",
  "profile": [
@@ -5063,7 +5063,7 @@
     {
      "id": "F14",
      "level": "must",
-     "status": "missing",
+     "status": "partial",
      "change": "For each entry, expose the repository the record was read from next to the url the project declares (publiccode.yml url), and the admission basis (publisher, forge, dependency, request, curated)"
     },
     {

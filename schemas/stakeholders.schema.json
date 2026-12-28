@@ -574,6 +574,21 @@
           "integer",
           "null"
          ]
+        },
+        "method": {
+         "type": "string"
+        },
+        "evidence": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "model": {
+         "type": "string"
         }
        }
       }

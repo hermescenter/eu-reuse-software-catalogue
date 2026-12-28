@@ -2,7 +2,7 @@
 
 Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catalogues.json`, `catalogues.csv` (CC BY 4.0). Counts are the numbers returned by the cited API or page on the consulted date; `n/v` = not verified. Regenerate with `python3 catalogues/build_catalogues.py`.
 
-**42 catalogues, forges and registries** mapped: EU 8, Global 2, local 1, national 28, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **32,895** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
+**53 catalogues, forges and registries** mapped: EU 9, Global 2, local 4, national 35, regional 3. Sum of the verified entry counts of the national/regional/EU entries: **33,465** (repositories and software entries are different units: see the *count basis* column in the JSON; do not read the sum as a number of distinct programs).
 
 ## Summary table
 
@@ -40,7 +40,7 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 | iMio | BE | regional | n/v | no | no | active | https://www.imio.be |
 | Helsingborg City repositories | SE | local | 381 | no | no | active | https://github.com/helsingborg-stad |
 | Catalogue of open-source software in the public sector (community wiki) | SE | national | n/v | no | no | active | https://gitlab.com/open-data-knowledge-sharing/wiki/-/wikis/Katalog-%C3%B6ver-%C3%B6ppen-programvara-inom-offentlig-sektor |
-| Developers portal of the State e-Government Agency | BG | national | n/v | no | no | active | https://dev.egov.bg/PDev/index.jsf |
+| Developers portal of the State e-Government Agency | BG | national | 100 | yes | no | active | https://dev.egov.bg/PDev/index.jsf |
 | Ministry of Digital Affairs on GitHub | PL | national | 3 | no | no | partial | https://github.com/Ministerstwo-Cyfryzacji |
 | Awesome Free Software | EU | EU | n/v | no | no | active | https://afs.one |
 | OW2 Open Source Projects | EU | EU | 50+ | no | no | active | https://projects.ow2.org/view/wiki/ |
@@ -48,6 +48,17 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 | Swiss Federal Chancellery open-source repository | CH | national | 59 | no | no | active | https://github.com/swiss |
 | OSS-Katalog (opensource.admin.ch) | CH | national | n/v | yes | yes | active | https://www.opensource.admin.ch |
 | opencode.swiss discovery mirror | CH | national | 2441 | yes | no | active | https://git.opencode.swiss |
+| A-SIT Plus open-source projects | AT | national | 22 | no | no | active | https://plus.a-sit.at/open-source.html |
+| Czech Ministry of Justice open-source repositories | CZ | national | 23 | no | no | active | https://ministryofjusticecz.github.io/ |
+| Ayuntamiento de Aranda de Duero GitHub organisation | ES | local | 18 | no | no | active | https://github.com/arandadeduero |
+| FLOSS-PSO Network directory of public-sector OSPOs | EU | EU | 19 | no | no | active | https://floss-pso.network/public-sector-ospos/ |
+| openMairie application catalogue | FR | national | 37 | no | no | active | http://www.openmairie.org/catalogue |
+| Code @ LHC | LU | national | 20 | no | no | active | https://code.lhc.lu/projects/ |
+| DELA (shared solutions of Swedish municipalities and regions) | SE | national | 93 | yes | no | active | https://dela.skr.se/losningar/ |
+| Portal NIO (Slovenian National Interoperability Portal) asset catalogue | SI | national | 147 | yes | no | active | https://nio.gov.si/ |
+| National Institute of Biology (NIB) on GitHub | SI | national | 57 | no | no | active | https://github.com/NIB-SI |
+| University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub | SI | local | 19 | no | no | active | https://github.com/UM-LPM |
+| GitLab of the Faculty of Mathematics and Physics, University of Ljubljana | SI | local | 15 | yes | no | active | https://git.fmf.uni-lj.si/explore/projects |
 | Open Code Moldova | MD | national | n/v | no | no | active | https://opencode.md |
 | GCHQ repository | GB | national | n/v | no | no | active | https://github.com/gchq |
 
@@ -55,16 +66,16 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 
 | Country | Catalogues found |
 |---|---|
-| AT | **none verified** |
+| AT | 1 |
 | BE | 4 |
 | BG | 2 |
 | HR | **none verified** |
 | CY | **none verified** |
-| CZ | **none verified** |
+| CZ | 1 |
 | DK | 1 |
 | EE | 2 |
 | FI | 2 |
-| FR | 3 |
+| FR | 4 |
 | DE | 1 |
 | GR | **none verified** |
 | HU | **none verified** |
@@ -72,16 +83,16 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 | IT | 2 |
 | LV | **none verified** |
 | LT | **none verified** |
-| LU | **none verified** |
+| LU | 1 |
 | MT | **none verified** |
 | NL | 2 |
 | PL | 1 |
 | PT | 1 |
 | RO | **none verified** |
 | SK | **none verified** |
-| SI | **none verified** |
-| ES | 3 |
-| SE | 3 |
+| SI | 4 |
+| ES | 4 |
+| SE | 4 |
 
 ## Per catalogue
 
@@ -426,11 +437,12 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 
 - **Owner:** State Agency for Electronic Government · **Level:** national · **Country:** BG · **Status:** active
 - **URL:** https://dev.egov.bg/PDev/index.jsf
-- **Access points:** web
-- **Lists:** Open-source software used by Bulgarian public administrations
-- **Entries:** n/v (Not counted)
-- **Metadata:** Own portal · **Catalogue licence:** n/v
+- **Access points:** web; register of software developments https://dev.egov.bg/PDev/softwareDevelopmentsList.jsf?idDev=1 (JSF/PrimeFaces pages, no API or export)
+- **Lists:** Register of software developments commissioned by Bulgarian public administrations (information systems, web services, interfaces), with licence and a link to the repository on git.egov.bg
+- **Entries:** 100 (rowCount declared by the register on 2026-12-27, all 100 detail pages read (87 completed, 13 in development; 89 with a repository link; mapping/software/listings-bg-dev-portal-2026-12-27.jsonl))
+- **Metadata:** Own portal (HTML detail page per development: contracting body, licence, kind, environment, repository link) · **Catalogue licence:** Per development (EUPL on 78 of 100)
 - **Legal basis / policy:** Electronic Governance Act (open-source clauses)
+- **Notes:** Repository links point to git.egov.bg, whose project API answers HTTP 403 to this host (mapping/ACCESS-FAILURES.md): the join with bg-git-egov is not done. Contractor names are not recorded (track V).
 
 ### Ministry of Digital Affairs on GitHub
 
@@ -509,6 +521,127 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 - **Legal basis / policy:** EMBAG Art. 9
 - **Notes:** Non-EU extra (#38). Entries keyed on the upstream repository, not on the mirror.
 
+### A-SIT Plus open-source projects
+
+- **Owner:** A-SIT Plus GmbH (wholly owned subsidiary of the non-profit A-SIT association) · **Level:** national · **Country:** AT · **Status:** active
+- **URL:** https://plus.a-sit.at/open-source.html
+- **Access points:** web; GitHub (organisation a-sit-plus)
+- **Lists:** Curated list of open-source projects for Austrian and EU e-government: identity wallet, credential encodings, cryptography, Kotlin Multiplatform tooling
+- **Entries:** 22 (22 project cards on the page on 2026-12-27 (19 repositories of the organisation a-sit-plus, 3 of other organisations; mapping/software/listings-at-a-sit-plus-2026-12-27.jsonl))
+- **Metadata:** Own HTML page (title, description, repository link); no licence stated on the page · **Catalogue licence:** n/v
+- **Legal basis / policy:** n/v
+- **Notes:** Operator classed as in-house company by the operator check of 2026-12-16 (not re-checked). The whole GitHub organisation (54 repositories) is also listed under url-review-orgs. Found by the URL review (#21).
+
+### Czech Ministry of Justice open-source repositories
+
+- **Owner:** Ministerstvo spravedlnosti ČR · **Level:** national · **Country:** CZ · **Status:** active
+- **URL:** https://ministryofjusticecz.github.io/
+- **Access points:** web; git forge
+- **Lists:** Public repositories of the ministry's GitHub organisation github.com/MinistryOfJusticeCZ (the GitHub Pages site only renders the organisation's repository list from the GitHub API)
+- **Entries:** 23 (public_repos from the GitHub API on 2026-12-27)
+- **Metadata:** GitHub · **Catalogue licence:** per repository (5 of 23 with a detected licence)
+- **Legal basis / policy:** n/v
+- **Notes:** Dormant: last push to any repository 2023-03-09; 5 forks, 2 archived. Found by the URL review (#21, #26).
+
+### Ayuntamiento de Aranda de Duero GitHub organisation
+
+- **Owner:** Ayuntamiento de Aranda de Duero · **Level:** local · **Country:** ES · **Status:** active
+- **URL:** https://github.com/arandadeduero
+- **Access points:** git forge
+- **Lists:** Municipal software and city-data APIs published by the city council
+- **Entries:** 18 (public_repos from the GitHub API on 2026-12-27)
+- **Metadata:** GitHub · **Catalogue licence:** per repository (EUPL-1.2 on 14 of 18)
+- **Legal basis / policy:** City open-source work
+- **Notes:** Municipal. Found by the URL review through the mirror git.mitgai.net/orgs/arandadeduero/repositories; harvested from github.com.
+
+### FLOSS-PSO Network directory of public-sector OSPOs
+
+- **Owner:** FLOSS-PSO Network (OSPO Alliance; community, not a public body) · **Level:** EU · **Country:** EU · **Status:** active
+- **URL:** https://floss-pso.network/public-sector-ospos/
+- **Access points:** web; YAML https://floss-pso.network/all_public_sector_ospos.yaml (sources: gitlab.eclipse.org/eclipse/plato/public-ospos)
+- **Lists:** Directory of open-source programme offices of public bodies, each with links to its code (GitHub organisations, GitLab groups, single repositories, whole forges); a list of organisations, not of software
+- **Entries:** 19 (19 OSPOs in the YAML file on 2026-12-27, 15 with code links (55 links). The 1,198 listings are the repositories behind those links, expanded by the harvester and not counted by the directory (mapping/software/listings-eu-floss-pso-ospos-2026-12-27.jsonl))
+- **Metadata:** Own YAML (name, country, creation date, policy URL, code links) · **Catalogue licence:** n/v
+- **Legal basis / policy:** n/a
+- **Notes:** Seed list: 35 links expanded, 6 single repositories listed, 6 already covered by another catalogue id, 3 outside Europe and not expanded, 2 whole forges not expanded, 3 non-forge links. Found by the URL review (#21).
+
+### openMairie application catalogue
+
+- **Owner:** openMairie community (association; projects hosted on ADULLACT forge and gitlab.com/openmairie) · **Level:** national · **Country:** FR · **Status:** active
+- **URL:** http://www.openmairie.org/catalogue
+- **Access points:** web
+- **Lists:** Free software for French local authorities built on the openMairie framework (elections, permits, cemeteries, mail registers...)
+- **Entries:** 37 (37 rows of the catalogue table on 2026-12-27 (+9 applications named only on the home page; mapping/software/listings-fr-openmairie-2026-12-27.jsonl))
+- **Metadata:** Own HTML pages (keywords, status, pilot, governance); no publiccode.yml · **Catalogue licence:** n/v
+- **Legal basis / policy:** Local-authority mutualisation (ADULLACT context)
+- **Notes:** www.openelec.org redirects here. Many pages date from 2010-2020 and still link the old ADULLACT FusionForge; only 6 applications link gitlab.com/openmairie. Local level.
+
+### Code @ LHC
+
+- **Owner:** Luxembourg House of Cybersecurity (centres CIRCL and NC3) · **Level:** national · **Country:** LU · **Status:** active
+- **URL:** https://code.lhc.lu/projects/
+- **Access points:** web; GitHub (site source github.com/NC3-LU/code.lhc.lu)
+- **Lists:** Open-source cybersecurity projects developed, supported and promoted by the Luxembourg House of Cybersecurity
+- **Entries:** 20 (20 project cards on the list page on 2026-12-27 (CIRCL 12, NC3 8; mapping/software/listings-lu-lhc-code-2026-12-27.jsonl))
+- **Metadata:** Own HTML pages (author, repository); no licence, version or category stated · **Catalogue licence:** n/v
+- **Legal basis / policy:** n/v
+- **Notes:** One listed repository (informed-governance-project/architecture) answers 404 on the GitHub API; 4 listed repository URLs are redirects to renamed repositories. Found by the URL review (#21).
+
+### DELA (shared solutions of Swedish municipalities and regions)
+
+- **Owner:** Sveriges Kommuner och Regioner (SKR) · **Level:** national · **Country:** SE · **Status:** active
+- **URL:** https://dela.skr.se/losningar/
+- **Access points:** web; WordPress REST API https://dela.skr.se/wp-json/wp/v2/losningar
+- **Lists:** Solutions shared by Swedish municipalities and regions: mostly working methods, services and procured products, a few open-source software
+- **Entries:** 93 (93 solutions returned by the REST API on 2026-12-27; 5 kept as open-source software by a keyword rule (no LLM), none with a repository link (mapping/software/listings-se-skr-dela-2026-12-27.jsonl))
+- **Metadata:** Own WordPress pages (initiator, reusability, complexity, taxonomies) · **Catalogue licence:** n/v
+- **Legal basis / policy:** n/v
+- **Notes:** Not a software catalogue: 49 of 93 entries say they can be reused without restriction, 36 need procurement or a licence. The software filter is rule-based and was not checked by a second model. Found by the URL review (#21).
+
+### Portal NIO (Slovenian National Interoperability Portal) asset catalogue
+
+- **Owner:** Ministrstvo za digitalno preobrazbo (Ministry of Digital Transformation) · **Level:** national · **Country:** SI · **Status:** active
+- **URL:** https://nio.gov.si/
+- **Access points:** web; JSON API https://nio.gov.si/api/products/ (anonymous visitor token from /api/tokens/issue_unauthenticated/)
+- **Lists:** Interoperability assets of the Slovenian public administration: applications, portals, building blocks, registers, standards, guidelines, code lists
+- **Entries:** 147 (count field of GET /api/products/ on 2026-12-27 (147 published assets; 68 software-like by rule, 1 with a repository link; mapping/software/listings-si-nio-2026-12-27.jsonl))
+- **Metadata:** Own schema (ADMS-inspired: status, interoperability level, building blocks, licence, owner institution) · **Catalogue licence:** Per asset: CC-BY-4.0 or CC-BY-SA-4.0 declared on the asset record
+- **Legal basis / policy:** Slovenian National Interoperability Framework (NIO)
+- **Notes:** Interoperability catalogue, not a software catalogue: no asset-type field; software-like assets selected by rule (extra.nio_kind). Most are services without published source code. The API is read with the anonymous visitor token every browser gets: maintainers to confirm this is within the no-login rule.
+
+### National Institute of Biology (NIB) on GitHub
+
+- **Owner:** National Institute of Biology (NIB), public research institute · **Level:** national · **Country:** SI · **Status:** active
+- **URL:** https://github.com/NIB-SI
+- **Access points:** git forge
+- **Lists:** Research software of the institute (bioinformatics, systems biology, plant science)
+- **Entries:** 57 (public_repos from the GitHub API on 2026-12-27)
+- **Metadata:** GitHub · **Catalogue licence:** per repository
+- **Legal basis / policy:** n/v
+- **Notes:** Research institute organisation, not a government catalogue; found by the URL review (#21).
+
+### University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub
+
+- **Owner:** University of Maribor, Faculty of Electrical Engineering and Computer Science (public university) · **Level:** local · **Country:** SI · **Status:** active
+- **URL:** https://github.com/UM-LPM
+- **Access points:** git forge
+- **Lists:** Research software of a public university laboratory (evolutionary-algorithm tools such as EARS), plus course and infrastructure repositories
+- **Entries:** 19 (public_repos from the GitHub API on 2026-12-27)
+- **Metadata:** GitHub · **Catalogue licence:** per repository
+- **Legal basis / policy:** n/v
+- **Notes:** University laboratory, not a government catalogue; found by the URL review (#21) and discovery run 2026-12-24 (SI).
+
+### GitLab of the Faculty of Mathematics and Physics, University of Ljubljana
+
+- **Owner:** University of Ljubljana, Faculty of Mathematics and Physics · **Level:** local · **Country:** SI · **Status:** active
+- **URL:** https://git.fmf.uni-lj.si/explore/projects
+- **Access points:** git forge; GitLab API https://git.fmf.uni-lj.si/api/v4/projects
+- **Lists:** Teaching and research repositories of the faculty (course templates, computing-centre tooling)
+- **Entries:** 15 (x-total of public projects via anonymous GitLab API on 2026-12-27; 9 in group namespaces (listed), 6 in personal namespaces (excluded from listings))
+- **Metadata:** GitLab metadata · **Catalogue licence:** per project
+- **Legal basis / policy:** n/v
+- **Notes:** University forge: course material rather than reusable public-sector software; low reuse relevance.
+
 ### Open Code Moldova
 
 - **Owner:** Diginet Pro / UNDP · **Level:** national · **Country:** MD · **Status:** active
@@ -533,7 +666,7 @@ Consulted 2026-12-10. Status: agent-compiled, pending human review. Data: `catal
 
 ## Gaps and open questions
 
-- No catalogue was verified for: AT (federal; the City of Vienna runs an *Open Source Hub*, not examined), CY, CZ, GR (opensource.ellak.gr is a community list, not verified as public catalogue), HR, HU, IE, LT, LV, LU, MT, RO, SK, SI. Absence is a research gap, not proof that none exists.
+- No catalogue was verified for: AT (federal: only the project list of A-SIT Plus is mapped; the City of Vienna runs an *Open Source Hub*, not examined), CY, CZ (only a ministry GitHub organisation), GR (opensource.ellak.gr is a community list, not verified as public catalogue), HR, HU, IE, LT, LV, MT, RO, SK. Since 2026-12-27 LU (Code @ LHC) and SI (Portal NIO, an interoperability catalogue) have an entry. Absence is a research gap, not proof that none exists.
 - Poland: a national code repository was announced in 2026 consultations; not found live.
 - Portugal: OSOR describes an AMA list of OSS alternatives; its URL was not verified (only the `amagovpt` GitHub organisation was counted).
 - Regional and municipal catalogues are largely invisible in national lists: Spain (Euskadi, Galicia/AMTEGA, Castilla y León, Valencia, Catalonia), Italy beyond Developers Italia publishers, German Länder and cities (Vienna, Munich, Schleswig-Holstein) are candidates to verify.
