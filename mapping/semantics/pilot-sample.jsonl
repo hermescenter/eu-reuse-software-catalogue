@@ -1,0 +1,480 @@
+{"sw_id": "sw-9b11489764d1", "batch": 0, "source": "be-imio", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-990301068f42", "batch": 0, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-f83a2e186fe5", "batch": 0, "source": "code-europa-eu", "countries": ["AT", "EU", "HU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fb0bc61d2bc7", "batch": 0, "source": "cy-gov-cy", "countries": ["CY"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-97c4550e32bf", "batch": 0, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c264b8d2c6f1", "batch": 0, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-b984978cb50d", "batch": 0, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-0a10af15cff1", "batch": 0, "source": "eu-oss-catalogue", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-b78615557bc6", "batch": 0, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-537ae684dbf8", "batch": 0, "source": "fr-code-gouv", "countries": ["EU", "FR"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b020770e68b1", "batch": 0, "source": "fr-comptoir", "countries": ["ES", "FR"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue", "fr-comptoir"]}
+{"sw_id": "sw-32dcfd70a37f", "batch": 0, "source": "fr-sill", "countries": ["EU", "FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-sill", "nl-opencatalogi"]}
+{"sw_id": "sw-3050d5b7c2bb", "batch": 1, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-f8a44e3d667e", "batch": 1, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-4431abceb399", "batch": 1, "source": "it-puglia-oros-git", "countries": ["IT"], "has_publiccode": true, "curated_in": ["it-developers-italia"]}
+{"sw_id": "sw-9bb58eb99168", "batch": 1, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-895d0f757644", "batch": 1, "source": "nl-design-system", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-c8de3106e022", "batch": 1, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-755b833cdeb3", "batch": 1, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-f85a34997686", "batch": 1, "source": "pt-ama", "countries": ["PT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-77d49542d021", "batch": 1, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-7aa029132531", "batch": 1, "source": "url-review", "countries": ["EE", "EU", "FI"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue"]}
+{"sw_id": "sw-f9b5773fc149", "batch": 1, "source": "url-review-orgs", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-2212839a475f", "batch": 1, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-d0c52ccb0cf3", "batch": 2, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-289bb2abfa69", "batch": 2, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-6cdd7e91c2fe", "batch": 2, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-a51d1cec71ab", "batch": 2, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-cc3ce8c5cca9", "batch": 2, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-96871d4a1393", "batch": 2, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-97e8c41db9c2", "batch": 2, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-da3e9f988542", "batch": 2, "source": "fr-comptoir", "countries": ["EU", "FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-5fb2ac8ce49d", "batch": 2, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-29cb20539b54", "batch": 2, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia", "it-italia-software", "nl-opencatalogi"]}
+{"sw_id": "sw-c87acf01d6c8", "batch": 2, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-aa902e00e4cb", "batch": 2, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-c7de0dd3b08b", "batch": 3, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-eb269dc25a57", "batch": 3, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-747424f841c7", "batch": 3, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-3db231a17765", "batch": 3, "source": "url-review", "countries": ["EU", "FR"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-95dc133c7ca7", "batch": 3, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-f8c2578186ee", "batch": 3, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-84c91027e643", "batch": 3, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-f5809d9aaae6", "batch": 3, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-f7daf162f804", "batch": 3, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-729383029d74", "batch": 3, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-3e693acc3bc8", "batch": 3, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-36fccd26c05b", "batch": 3, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-f954550818dd", "batch": 4, "source": "fr-code-gouv", "countries": ["EU", "FR"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-58fda0b5c685", "batch": 4, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-b71a66d1c46f", "batch": 4, "source": "fr-sill", "countries": ["EU", "FR", "LU"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue", "fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-b0e84573cd47", "batch": 4, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-750453252c99", "batch": 4, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-2a0820f7fc40", "batch": 4, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-3c271804fbb8", "batch": 4, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-4b71c8691843", "batch": 4, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-977b8c29ac18", "batch": 4, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-dcfdf9c191f7", "batch": 4, "source": "url-review-orgs", "countries": ["IE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-cec3efcf7b99", "batch": 4, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-349e0f16e91d", "batch": 4, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-24e00b49c48c", "batch": 5, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-7e94a75b7810", "batch": 5, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-261a198f8bcb", "batch": 5, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-0734aad3d782", "batch": 5, "source": "eu-oss-catalogue", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a86090cdbb97", "batch": 5, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-57a1592c8101", "batch": 5, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-708a09e3a96b", "batch": 5, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-6be7519c62e4", "batch": 5, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-ad0f9ae1644d", "batch": 5, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-f4055b63534d", "batch": 5, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-7dddc1dfa50c", "batch": 5, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-d82f69b340f1", "batch": 5, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-300b564d2559", "batch": 6, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-324763b1ad69", "batch": 6, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-140aca8e5361", "batch": 6, "source": "url-review-orgs", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-6e62acca7aa4", "batch": 6, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-adb9bce0cec4", "batch": 6, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-f898ebc106b4", "batch": 6, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-86dfecaa9106", "batch": 6, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-8eed30fe139c", "batch": 6, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-f2c705ffab01", "batch": 6, "source": "eu-oss-catalogue", "countries": ["NL"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-b28f5e9c83c7", "batch": 6, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-5177f365373a", "batch": 6, "source": "fr-code-gouv", "countries": ["EU", "FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-5d10d3c53f9e", "batch": 6, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-6575b5c796b7", "batch": 7, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-c1ca8ab6ae54", "batch": 7, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue", "fr-comptoir", "it-developers-italia"]}
+{"sw_id": "sw-dba30cb83adf", "batch": 7, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-e03ba81a96ea", "batch": 7, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-5d200ca47345", "batch": 7, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b10f65ab0345", "batch": 7, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-19bf8be5650a", "batch": 7, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-adba86c57bfd", "batch": 7, "source": "url-review-orgs", "countries": ["LT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a9a6c9d3f051", "batch": 7, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-c7782865f781", "batch": 7, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-1ab5e2a0a224", "batch": 7, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-54a4933ac8d1", "batch": 7, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-5668c81fd38a", "batch": 8, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-cbeeb63c34c9", "batch": 8, "source": "eu-oss-catalogue", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-2132a1dc4be9", "batch": 8, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-09e8a2a3b48f", "batch": 8, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-1017a63536a6", "batch": 8, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-3912925dd5c2", "batch": 8, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-47d5e5fa4aef", "batch": 8, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-8134f5590d92", "batch": 8, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-e4fd7550345a", "batch": 8, "source": "nl-code-overheid", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-5700cbfe64a2", "batch": 8, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ea720add0ea7", "batch": 8, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-04471fc389ab", "batch": 8, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-0195c65e12d5", "batch": 9, "source": "url-review-orgs", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-4d2e10008b4a", "batch": 9, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-52c8ef29a372", "batch": 9, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-49e9b14d2b1e", "batch": 9, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-80b4bbc7c607", "batch": 9, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-86e3e2ffc406", "batch": 9, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-b34375ecaa34", "batch": 9, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-1b8e4e3282cd", "batch": 9, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-f5a1821c8110", "batch": 9, "source": "fr-code-gouv", "countries": ["EU", "FR"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-463d819d8def", "batch": 9, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-9552087bbd6c", "batch": 9, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-34e1e72571e9", "batch": 9, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-1e04a571873d", "batch": 10, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ffb1e7145f15", "batch": 10, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-996abe813cf6", "batch": 10, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-dbffed898e8a", "batch": 10, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-0b34077cf5f7", "batch": 10, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b6930444c3a6", "batch": 10, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-affa3ca0e29f", "batch": 10, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-44cf8e54526f", "batch": 10, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-99123811fdff", "batch": 10, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-b52ec21853ff", "batch": 10, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-91576aff04d9", "batch": 10, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a9d7bae26429", "batch": 10, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-1896adaca809", "batch": 11, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-0ad3eedaaaab", "batch": 11, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-599d49def12f", "batch": 11, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-1fb382fcb35b", "batch": 11, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia"]}
+{"sw_id": "sw-ab34301b7e03", "batch": 11, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-9e841436c91a", "batch": 11, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-10f26aaa2083", "batch": 11, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-a3a8a64929e3", "batch": 11, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-6161d339fe86", "batch": 11, "source": "url-review-orgs", "countries": ["IE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-006d821cfbe2", "batch": 11, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-03b2aeecb001", "batch": 11, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d34407d9cb34", "batch": 11, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-954fa1f116c3", "batch": 12, "source": "dk-os2", "countries": ["DK"], "has_publiccode": false, "curated_in": ["dk-os2"]}
+{"sw_id": "sw-31f1399dec05", "batch": 12, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-597d44169a71", "batch": 12, "source": "eu-oss-catalogue", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-66ef657771d1", "batch": 12, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-305c73f429e9", "batch": 12, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-86545a421baf", "batch": 12, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-6bfe9dab6e94", "batch": 12, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-695e386bccac", "batch": 12, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-ee1e24ff241e", "batch": 12, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-a9eb7c740082", "batch": 12, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-0926b1390b37", "batch": 12, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-3874cd7f2005", "batch": 12, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-f463ed54e9dd", "batch": 13, "source": "url-review-orgs", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-d3227ee086ec", "batch": 13, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-6994b15d5a17", "batch": 13, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-869eadf55f50", "batch": 13, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-82ce9c8587df", "batch": 13, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-e36a93a39545", "batch": 13, "source": "eu-oss-catalogue", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-500c59c54d44", "batch": 13, "source": "fr-adullact-forge", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-af8191c260f4", "batch": 13, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-cbdec0d74238", "batch": 13, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-7815d9c54fcd", "batch": 13, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-6e75d3535364", "batch": 13, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-bf9728d2c745", "batch": 13, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-f82bd529bbe1", "batch": 14, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-c5c2ec8417d6", "batch": 14, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-a01b5314c25b", "batch": 14, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-9e22f6d851ea", "batch": 14, "source": "url-review-orgs", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-bcacdbc12f59", "batch": 14, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-4c17d31f692f", "batch": 14, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-66352a69ad63", "batch": 14, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a6f812fb05e2", "batch": 14, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-35d5f7a06350", "batch": 14, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-21684241aedf", "batch": 14, "source": "fr-code-gouv", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c5bc2fba14b4", "batch": 14, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-05154e6ce169", "batch": 14, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-5158b1df7bcf", "batch": 15, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia", "it-italia-software", "nl-opencatalogi"]}
+{"sw_id": "sw-8b0ca1d08485", "batch": 15, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-db42e8655ce4", "batch": 15, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-053b39bb6ca3", "batch": 15, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-4ebd4cb652d1", "batch": 15, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-3d5d9c4e7699", "batch": 15, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-0a63eaa04137", "batch": 15, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-bb24e873de31", "batch": 15, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-661517f1e34f", "batch": 15, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-b5d6b55330ed", "batch": 15, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-f58d22c2e82e", "batch": 15, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-217cf3188a7c", "batch": 15, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-10e83af87ddb", "batch": 16, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-6ddb1d55512c", "batch": 16, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-e89727717c1b", "batch": 16, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-45a6c65f9996", "batch": 16, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-95bb2fca84c4", "batch": 16, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-135204724eac", "batch": 16, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-7b3f9718444a", "batch": 16, "source": "url-review-orgs", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ec70679d001f", "batch": 16, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-4da2eb8426be", "batch": 16, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d265a4f76dfd", "batch": 16, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-38fa6211f5d0", "batch": 16, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-8708545c0cf3", "batch": 16, "source": "eu-oss-catalogue", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-4fa075c38e47", "batch": 17, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-a9c5f4b773d6", "batch": 17, "source": "fr-sill", "countries": ["FR"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-sill"]}
+{"sw_id": "sw-f868cadef206", "batch": 17, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-1a759cfd0b23", "batch": 17, "source": "it-italia-github", "countries": ["IT"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-e10c66582bcb", "batch": 17, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-7b0eebe14049", "batch": 17, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-190dc3adf3c5", "batch": 17, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-69875af112d0", "batch": 17, "source": "url-review-orgs", "countries": ["BE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a2119de74a82", "batch": 17, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-55b08580fe73", "batch": 17, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-873014d54d2f", "batch": 17, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c3d44b2b609f", "batch": 17, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-06a2ba166bf2", "batch": 18, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-aab04fe1b482", "batch": 18, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-4e60303b61d4", "batch": 18, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-00abf73a0605", "batch": 18, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-comptoir", "it-developers-italia", "it-italia-software", "nl-opencatalogi"]}
+{"sw_id": "sw-81b1a5d42780", "batch": 18, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-6f66e9998d44", "batch": 18, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-2c139c5e8f8f", "batch": 18, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-ac886975e0cb", "batch": 18, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-1a2aafe6b81f", "batch": 18, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-beb033640654", "batch": 18, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-2b6e9caa243f", "batch": 18, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-9fa7ee806b66", "batch": 18, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-37232b7d19fb", "batch": 19, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-f0a6de2b736a", "batch": 19, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-b4f4634462c9", "batch": 19, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-bab5c2473056", "batch": 19, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-ababc3f1df79", "batch": 19, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-c05f3123d00f", "batch": 19, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-8ec81cde5700", "batch": 19, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-9890d3f34805", "batch": 19, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-56f6e98d7d85", "batch": 19, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-d68aa578a31d", "batch": 19, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-49cacebf6c6c", "batch": 19, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a879b2537b78", "batch": 19, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-6dc449eabc48", "batch": 20, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-53f244cb7a9f", "batch": 20, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-88b9b19952ea", "batch": 20, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-27b77b300ba8", "batch": 20, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-8131674dc542", "batch": 20, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-56911489bd91", "batch": 20, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-3b83cbfa04b3", "batch": 20, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-61c30f41f5d7", "batch": 20, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-420ae49e725c", "batch": 20, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-43d9292b3055", "batch": 20, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-1e1112ae6a20", "batch": 20, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-9217c195d573", "batch": 20, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-c97b903f99ec", "batch": 21, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-9c99faa9c88a", "batch": 21, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-eed591189353", "batch": 21, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-675236b3e062", "batch": 21, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia", "it-italia-software", "nl-opencatalogi"]}
+{"sw_id": "sw-7fe8e633d8f6", "batch": 21, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-5c06a46aa492", "batch": 21, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-cdeca573e1bd", "batch": 21, "source": "se-offentligkod", "countries": ["EU", "SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-4b51f10300ab", "batch": 21, "source": "url-review-orgs", "countries": ["DE"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-7f2326d6042e", "batch": 21, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-326be0d0e895", "batch": 21, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d5e6dc34e785", "batch": 21, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c91dce1506f9", "batch": 21, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-b19572d42c11", "batch": 22, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-7fcc394e0139", "batch": 22, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-e207c680b688", "batch": 22, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-21a73f3b061e", "batch": 22, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-611dac7e1855", "batch": 22, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-369dac844430", "batch": 22, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-ffb7c8f46ad9", "batch": 22, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-6505a0ce0064", "batch": 22, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-dd8bdc31ff80", "batch": 22, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-647c2a3df517", "batch": 22, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-8780305cd829", "batch": 22, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-8b53996d94df", "batch": 22, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c07489806635", "batch": 23, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-6fb8b01ecd8c", "batch": 23, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-2ba527488577", "batch": 23, "source": "it-developers-italia", "countries": ["EU", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-768348f9a1fa", "batch": 23, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-66661340fcdb", "batch": 23, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-102bdab2d326", "batch": 23, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-ff7887c35979", "batch": 23, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-73359860ef79", "batch": 23, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-1acfda1444ce", "batch": 23, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fdf45217e220", "batch": 23, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-738e742ecdc4", "batch": 23, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c76ee98c6cd4", "batch": 23, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-dfc38301756c", "batch": 24, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-f90f1ec848fc", "batch": 24, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia"]}
+{"sw_id": "sw-40efe70c44e6", "batch": 24, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-d48c1f10242d", "batch": 24, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-cb88948b91a4", "batch": 24, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-56446f692995", "batch": 24, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-8f294cf3dcd3", "batch": 24, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-939a553d914b", "batch": 24, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-448a171a67a7", "batch": 24, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-33fd9c872e93", "batch": 24, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fd8aee215995", "batch": 24, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-0881eef82b1f", "batch": 24, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-88e40d35ecc4", "batch": 25, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-31a488ad4e20", "batch": 25, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ebaf4d634ffa", "batch": 25, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-c8accabb915d", "batch": 25, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-d223fe7dea51", "batch": 25, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-6cd7c1b71b9a", "batch": 25, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-689755fae541", "batch": 25, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-3c03ac237d0c", "batch": 25, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-d5e7aeaa3d8c", "batch": 25, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-03c907f2271d", "batch": 25, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-71baff381913", "batch": 25, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-febb51e80478", "batch": 25, "source": "it-developers-italia", "countries": ["FR", "IT"], "has_publiccode": true, "curated_in": ["dpga", "eu-oss-catalogue", "fr-comptoir", "fr-sill", "it-developers-italia", "it-italia-software", "nl-opencatalogi"]}
+{"sw_id": "sw-8401825977a5", "batch": 26, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-97b81c8ad30b", "batch": 26, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-d0986cfe9093", "batch": 26, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-e49bc8f21ef0", "batch": 26, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-4e93b4fb1501", "batch": 26, "source": "code-europa-eu", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d47340287db3", "batch": 26, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-e8aab0952b30", "batch": 26, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-a443fda79dfe", "batch": 26, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-51a15e88cdf5", "batch": 26, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-7e0e4adfa31c", "batch": 26, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-0dcd3714d9b9", "batch": 26, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-6b650f47f641", "batch": 26, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-13554d404606", "batch": 27, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-1717cc416b9b", "batch": 27, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-5ed68c3c099c", "batch": 27, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-ad7019b57f02", "batch": 27, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-8faf73becfae", "batch": 27, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-a1bcd01249d4", "batch": 27, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-66bc346d262f", "batch": 27, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-64cd085c5b22", "batch": 27, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-f22d4391c496", "batch": 27, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-8949ab7861f5", "batch": 27, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-16188406f2bf", "batch": 27, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-396f776ff488", "batch": 27, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-3147d9fbf0be", "batch": 28, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-efc283a10141", "batch": 28, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fd7bf367027c", "batch": 28, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-46810dc31e73", "batch": 28, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-8410474f699c", "batch": 28, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-2df0ab096392", "batch": 28, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-085ebcb50d9a", "batch": 28, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-4315916d77d8", "batch": 28, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b8b5c879e80b", "batch": 28, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-c46d1b00d47b", "batch": 28, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-bc80b118719c", "batch": 28, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-f35a54e34365", "batch": 28, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fa662f7fbffd", "batch": 29, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-0aa8989d5988", "batch": 29, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d65819e9290e", "batch": 29, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["dpga", "fr-comptoir"]}
+{"sw_id": "sw-3427d17a08c7", "batch": 29, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-5d6fe40af9f2", "batch": 29, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-e96d8a9caed8", "batch": 29, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b119be2f9335", "batch": 29, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-f02b9cb4cfd4", "batch": 29, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-a2e4ae9065aa", "batch": 29, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-4d340f35c924", "batch": 29, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-3236e0522c66", "batch": 29, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-52a9e7d562f3", "batch": 29, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-471f6d0568aa", "batch": 30, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-61054488f4c0", "batch": 30, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-f44c8c451cfb", "batch": 30, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-c9250c06f1a0", "batch": 30, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": true, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-741a23241db2", "batch": 30, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-09b0b0d77fd2", "batch": 30, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-2648e085602c", "batch": 30, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-d8f964cdaab6", "batch": 30, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a35d9178526d", "batch": 30, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-da5957e41b4f", "batch": 30, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-ec5e8c6e6c7f", "batch": 30, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-2b777487beea", "batch": 30, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-dad0153c13f5", "batch": 31, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-1aa3cbf072fe", "batch": 31, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-873b5029617a", "batch": 31, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-2eb8846a18b3", "batch": 31, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-595efb6b40ce", "batch": 31, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-4bc5ec830967", "batch": 31, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-929d0d439705", "batch": 31, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-ca386af5dddd", "batch": 31, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-de1919e3e37b", "batch": 31, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-5ae96ec3cec9", "batch": 31, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-a25f6704cd4f", "batch": 31, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-ef3e49494f8a", "batch": 31, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-145a178cd183", "batch": 32, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-9b297b2e85b5", "batch": 32, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-2e7a72579097", "batch": 32, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-e3a49b10c91c", "batch": 32, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-4d24d288f0b2", "batch": 32, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-324ab3a7b1d2", "batch": 32, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-d8d1ab4f3ee4", "batch": 32, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-64f0bddd50fd", "batch": 32, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-6709568123a6", "batch": 32, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["it-developers-italia"]}
+{"sw_id": "sw-19c61c992ab9", "batch": 32, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ab5fac675f23", "batch": 32, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-2b2eb2dd203a", "batch": 32, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-372912936e15", "batch": 33, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-d7a4f424059a", "batch": 33, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-4b62ad78a0d3", "batch": 33, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-0e769d54c4ce", "batch": 33, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-eba70985653b", "batch": 33, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-b50014726751", "batch": 33, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-d04f55766b6b", "batch": 33, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["it-developers-italia"]}
+{"sw_id": "sw-1bd6e18b2729", "batch": 33, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-a59bdbad2f4c", "batch": 33, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-244e8d9b615d", "batch": 33, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-deb834ba6652", "batch": 33, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-669e3aa37bfc", "batch": 33, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-a6508d4154c6", "batch": 34, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-fe9c434ee06a", "batch": 34, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-8dfb7f8cad17", "batch": 34, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-d9f73fc0186e", "batch": 34, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-2f1faa5542f3", "batch": 34, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-b469d73af21b", "batch": 34, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-9c8a212226e8", "batch": 34, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-fca8adf046b2", "batch": 34, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-82e328c165f0", "batch": 34, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-903dc2256c1a", "batch": 34, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-5eb67782ea24", "batch": 34, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-fc296ef62961", "batch": 34, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-6fc40f9b0633", "batch": 35, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-d386b7c832d7", "batch": 35, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-9f0796156c7b", "batch": 35, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-03149ff28874", "batch": 35, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-7e98175e753a", "batch": 35, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-12798e974dd6", "batch": 35, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-5c82fadbe32c", "batch": 35, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-988c8e8d8171", "batch": 35, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-4a5fefd0f193", "batch": 35, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-3ae34515f026", "batch": 35, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-c3f55619575f", "batch": 35, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-972b351d5ab8", "batch": 35, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-24ad8ffbdebe", "batch": 36, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-fb7d167503ec", "batch": 36, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-7a041071008a", "batch": 36, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-1dcfc7b76468", "batch": 36, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-c107682d0c6f", "batch": 36, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-f1144049f331", "batch": 36, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-78bd38577b17", "batch": 36, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-985d70fcc2ad", "batch": 36, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-dd03ef6f7b80", "batch": 36, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-2992b98fda3f", "batch": 36, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-5b14491d74a9", "batch": 36, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia"]}
+{"sw_id": "sw-a7171c3cae9a", "batch": 36, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-3ca1b55f6648", "batch": 37, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-3f58b11ee433", "batch": 37, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": false, "curated_in": ["se-offentligkod"]}
+{"sw_id": "sw-d71d3b06ad5d", "batch": 37, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-0cb50b052858", "batch": 37, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-ba13498734b6", "batch": 37, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-49b37684efc9", "batch": 37, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-cb9f5292a306", "batch": 37, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-10e2a49252ab", "batch": 37, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-a591121b1276", "batch": 37, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-4f77a6dc5358", "batch": 37, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-0c6971b62d78", "batch": 37, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-abca2362a34c", "batch": 37, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-8e3988601ac4", "batch": 38, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-0080f0fe95bd", "batch": 38, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-b257d7380666", "batch": 38, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-5a6a3e67397b", "batch": 38, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-33fe0f83421d", "batch": 38, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir"]}
+{"sw_id": "sw-f35dbc40be1b", "batch": 38, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-sill"]}
+{"sw_id": "sw-9e5e0d89f1a7", "batch": 38, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-57a78e4187a4", "batch": 38, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-6903bb9a9c0d", "batch": 38, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-ebdab8b2ef1b", "batch": 38, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-62d7a53cada5", "batch": 38, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-95fbc8005ab9", "batch": 38, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-480827d81d47", "batch": 39, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-5e7f14155a27", "batch": 39, "source": "eu-oss-catalogue", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-9d62597cbf69", "batch": 39, "source": "fr-comptoir", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-ff2fa3899132", "batch": 39, "source": "fr-sill", "countries": ["FR"], "has_publiccode": false, "curated_in": ["fr-comptoir", "fr-sill"]}
+{"sw_id": "sw-cd1966466cb7", "batch": 39, "source": "it-developers-italia", "countries": ["IT"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "it-developers-italia", "nl-opencatalogi"]}
+{"sw_id": "sw-dd0d63e08f12", "batch": 39, "source": "nl-opencatalogi", "countries": ["NL"], "has_publiccode": false, "curated_in": ["nl-opencatalogi"]}
+{"sw_id": "sw-b3713011d60b", "batch": 39, "source": "nl-oss-register", "countries": ["NL"], "has_publiccode": true, "curated_in": []}
+{"sw_id": "sw-cb66b5e66a9d", "batch": 39, "source": "se-offentligkod", "countries": ["SE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue", "se-offentligkod"]}
+{"sw_id": "sw-77dd93961612", "batch": 39, "source": "ch-opencode-swiss", "countries": ["CH"], "has_publiccode": true, "curated_in": ["ch-oss-catalog"]}
+{"sw_id": "sw-57996ac77234", "batch": 39, "source": "de-opencode", "countries": ["DE"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}
+{"sw_id": "sw-fb9ce8533784", "batch": 39, "source": "dpga", "countries": [], "has_publiccode": false, "curated_in": ["dpga"]}
+{"sw_id": "sw-647e1f9b0f6c", "batch": 39, "source": "eu-oss-catalogue", "countries": ["EU"], "has_publiccode": true, "curated_in": ["eu-oss-catalogue"]}

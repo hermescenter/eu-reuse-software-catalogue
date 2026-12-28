@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eureuse.eu/schemas/semantics-profile.schema.json",
+  "title": "Functional profile of a software record (#34, phase 1 pilot)",
+  "description": "What the software does, in its source language and in English. Every statement carries a verbatim quote and the URL the quote was read from; check_profiles.py keeps a statement only if the quote occurs in the saved source text. Organisation-level data only: no personal names, e-mail addresses or phone numbers.",
+  "x-file": "mapping/semantics/profiles-pilot.jsonl",
+  "x-format": "jsonl",
+  "type": "object",
+  "required": ["sw_id", "source_language", "sources", "one_line", "functions", "model", "date", "method"],
+  "additionalProperties": false,
+  "properties": {
+    "sw_id": {"type": "string", "pattern": "^sw-[0-9a-f]{12}$", "description": "Software record (mapping/software/software.jsonl)"},
+    "name": {"type": "string", "maxLength": 200, "description": "Name as the project writes it"},
+    "source_language": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$", "description": "Language of the texts the profile was read from (BCP 47); the `text` values are in this language"},
+    "tier": {"type": "integer", "enum": [1, 2, 3, 4], "description": "Tier of docs/MULTILINGUAL-PLAN.md"},
+    "thin": {"type": "boolean", "description": "Set by the checker: fewer than 3 functions survived the quote check"},
+    "sources": {
+      "type": "array", "minItems": 1, "maxItems": 6,
+      "description": "The documents read, in the order they appear in raw/sources/<sw_id>.txt",
+      "items": {
+        "type": "object", "required": ["kind", "url"], "additionalProperties": false,
+        "properties": {
+          "kind": {"enum": ["readme", "publiccode", "catalogue", "homepage", "docs"]},
+          "url": {"type": "string", "pattern": "^https?://"},
+          "retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
+        }
+      }
+    },
+    "one_line": {"$ref": "#/$defs/statement", "description": "What it does, in one sentence (at most 150 characters per language)"},
+    "description": {"$ref": "#/$defs/statement", "description": "Longer description, 60 to 120 words per language (optional in the pilot)"},
+    "functions": {"type": "array", "maxItems": 8, "items": {"$ref": "#/$defs/statement"}, "description": "Main functions, 3 to 8; fewer marks the profile thin"},
+    "intended_users": {"type": "array", "maxItems": 6, "items": {"$ref": "#/$defs/statement"}, "description": "Who uses it: kind of public body, office or role (never a named person)"},
+    "public_service_domain": {
+      "type": "array", "maxItems": 4,
+      "description": "The public service or policy area it serves",
+      "items": {
+        "allOf": [{"$ref": "#/$defs/statement"}],
+        "properties": {"taxonomy_category": {"type": "string", "pattern": "^[a-z]+\\.[a-z0-9-]+$", "description": "Category id of mapping/taxonomy/taxonomy.json, validated in code"}}
+      }
+    },
+    "deployment": {
+      "allOf": [{"$ref": "#/$defs/statement"}],
+      "required": ["type"],
+      "properties": {"type": {"enum": ["web-self-hosted", "saas", "desktop", "mobile", "library", "cli", "container", "embedded", "other"], "description": "How it is deployed"}},
+      "description": "Deployment type"
+    },
+    "integrations_standards": {"type": "array", "maxItems": 10, "items": {"$ref": "#/$defs/statement"}, "description": "Standards, interfaces and systems it supports or integrates with"},
+    "model": {"type": "string", "description": "Model that wrote the profile (rule 13)"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "method": {"type": "string", "description": "e.g. llm-profile-v1: scraper text + one model, quotes checked in code"},
+    "source_hash": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "sha256 of raw/sources/<sw_id>.txt; computed by the checker, not by the model"},
+    "check": {"type": "object", "description": "Written by the checker: fields kept and dropped, with reasons"}
+  },
+  "$defs": {
+    "statement": {
+      "type": "object",
+      "required": ["text", "quote", "url"],
+      "properties": {
+        "text": {"type": "string", "minLength": 3, "maxLength": 1200, "description": "The statement in the source language"},
+        "text_en": {"type": "string", "minLength": 3, "maxLength": 1200, "description": "The same statement in English (equal to text when the source is English)"},
+        "quote": {"type": "string", "minLength": 12, "maxLength": 400, "description": "Verbatim passage of the source that supports the statement"},
+        "url": {"type": "string", "pattern": "^https?://", "description": "The URL the quote was read from; must be one of sources[].url"}
+      }
+    }
+  }
+}
