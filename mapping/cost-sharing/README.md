@@ -18,7 +18,8 @@
 | `members` | `count` and `count_source`. For Italy: the holding administrations in the MEF census, with `bodies[]` (name, category, direct share), `kinds`, `public_direct_share_pct`, `control_types`, `source_url`, `source_file` and `date`. Otherwise: the count and named member bodies stated on the site (`count_on_site`, `named_on_site`). Organisations only. |
 | `scope` | `development` · `maintenance` · `hosting-infrastructure` · `network-connectivity` · `procurement` · `consulting-training` · `data-services`. Each comes from a quote. |
 | `country`, `region` | ISO country (or `EU`); region from the site, or from the MEF census for Italy |
-| `website`, `forges` | official site (read); forge accounts linked from it |
+| `website`, `forges`, `reuse_portals` | official site (read); forge accounts linked from it or found by #41 (`forge_discovery.py`, then LLM research confirmed by a second LLM; `forges-found.jsonl`, unioned by `merge_forges.py`) |
+| `forges_evidence` | where each forge of #41 was found: page, quote, method, date |
 | `software` | software records in `mapping/software/software.jsonl` linked to the body: maintainer entity id, repository owner = the body's forge, maintainer name, or homepage on the body's domain (`matched_by` gives the counts) |
 | `evidence[]` | `field`, verbatim `quote`, `url_any_of` (pages read), `date`, `method` |
 | `provenance` | lead id, who proposed it, how the site was found and matched, reader model, date |

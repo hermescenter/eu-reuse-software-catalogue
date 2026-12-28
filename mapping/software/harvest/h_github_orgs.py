@@ -18,6 +18,9 @@ ORGS = [  # catalogue_id, org, country
     ("sk-slovak-egov", "slovak-egov", "SK"), ("hr-codeforcroatia", "codeforcroatia", "HR"),
     ("fr-lasuite", "suitenumerique", "FR"), ("be-imio", "IMIO", "BE"), ("de-muenchen-opensource", "it-at-m", "DE"),
     ("nl-open-webconcept", "OpenWebconcept", "NL"), ("nl-design-system", "nl-design-system", "NL"),
+    # 2026-12-27: organisations found by the URL review / discovery run SI, each with its own catalogue id
+    ("si-nib-github", "NIB-SI", "SI"), ("si-um-lpm-github", "UM-LPM", "SI"),
+    ("cz-msp-github", "MinistryOfJusticeCZ", "CZ"), ("es-aranda-de-duero", "arandadeduero", "ES"),
 ]
 
 def org_rows(cid, org, country, refresh=False):
@@ -98,6 +101,19 @@ def url_review_orgs(refresh=False):
         r = org_rows("url-review-orgs", org, c["country"], refresh)
         for x in r or []:
             x["extra"] = {"found_by": "url-review", "source_url": c["url"]}
+        rows += r or []
+    # organisations of public in-house IT companies (#41): ownership shown by the declared site/e-mail domain or by a checked quote
+    ff = os.path.join(SW, "..", "cost-sharing", "forges-found.jsonl")
+    for line in open(ff, encoding="utf-8") if os.path.exists(ff) else []:
+        c = json.loads(line)
+        m = re.match(r"https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/?$", c["url"])
+        if c["what"] != "forge" or not m or c.get("repos") == 0: continue
+        org = m.group(1)
+        if org.lower() in known or org.lower() in seen: continue
+        seen.add(org.lower())
+        r = org_rows("url-review-orgs", org, c["id"].split("-")[1].upper(), refresh)
+        for x in r or []:
+            x["extra"] = {"found_by": "in-house forge search (#41)", "source_url": c["evidence_url"], "body_id": c["id"]}
         rows += r or []
     print("url-review-orgs:", len(seen), "organisations,", len(rows), "repositories; skipped (operator not shown public):",
           ", ".join(f"{o} ({t})" for o, t in skipped), flush=True)

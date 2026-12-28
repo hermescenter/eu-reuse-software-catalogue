@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export the reviewed cost-sharing bodies and public in-house IT companies (#30). Offline, seconds.
 
-Input: mapping/cost-sharing/review.jsonl (bodies.py), leads-*.jsonl, mapping/software/software.jsonl.
+Input: mapping/cost-sharing/review.jsonl (bodies.py), forges-found.jsonl (merge_forges.py, #41), leads-*.jsonl, mapping/software/software.jsonl.
 Output:
   mapping/data/cost-sharing-bodies.jsonl   one record per accepted body (schema in README.md)
   mapping/cost-sharing/summary.json        counts per country, type, subtype, status
@@ -105,6 +105,9 @@ def main():
     for r in jl(os.path.join(HERE, "review.jsonl")):
         rows[r["lead_id"]] = r           # last row per lead wins (retries)
     by_ent, by_name, by_forge, by_host = software_index()
+    found = collections.defaultdict(list)      # forges found after the site reading (#41, merge_forges.py)
+    if os.path.exists(os.path.join(HERE, "forges-found.jsonl")):
+        for x in jl(os.path.join(HERE, "forges-found.jsonl")): found[x["id"]].append(x)
     out, gaps, stat = [], [], collections.Counter()
     ids = set()
     for lid, lead in leads.items():
@@ -175,6 +178,10 @@ def main():
         bid = f"csb-{cc.lower()}-{slug(name)}"
         while bid in ids: bid += "-2"
         ids.add(bid)
+        fev = [{k: v for k, v in x.items() if k not in ("id", "what")} for x in found.get(bid, []) if x["what"] == "forge"]
+        forges += [x["url"] for x in fev if x.get("repos") != 0 and x["url"].rstrip("/").lower() not in {f.rstrip("/").lower() for f in forges}]
+        fev = [x for x in fev if x.get("repos") != 0]      # a forge with no public project stays in forges-found.jsonl only
+        portals = [{k: v for k, v in x.items() if k not in ("id", "what")} for x in found.get(bid, []) if x["what"] == "reuse-portal"]
         related = sorted(set(lead.get("related_ids") or []))
         sw = set()
         how = collections.Counter()
@@ -210,7 +217,7 @@ def main():
                "tax_code": lead.get("tax_code"), "legal_form": legal, "legal_form_declared": lead.get("legal_form_declared"),
                "ateco_division": lead.get("ateco_division"), "staff_declared": lead.get("staff"),
                "shared_by_several_public_bodies": shared, "public_basis": public_basis, "members": members or None, "scope": scope,
-               "website": url, "forges": forges, "summary_en": a.get("summary_en"),
+               "website": url, "forges": forges, "forges_evidence": fev, "reuse_portals": portals, "summary_en": a.get("summary_en"),
                "successor_or_merged_into": a.get("successor_or_merged_into"),
                "software": {"count": len(sw), "matched_by": dict(how), "sw_ids": sorted(sw)[:500]} if sw else None,
                "related_ids": related, "evidence": ev,
@@ -244,6 +251,7 @@ def main():
                "bodies": len(out), "by_type": dict(collections.Counter(x["type"] for x in out)),
                "by_subtype": dict(collections.Counter(x["subtype"] for x in out)),
                "by_country": {cc: {"leads": leads_cc.get(cc, 0), **per.get(cc, {}), "total": sum(per.get(cc, {}).values())} for cc in EU + ["EU"]},
+               "with_forge": sum(1 for x in out if x.get("forges")),
                "with_software": sum(1 for x in out if x.get("software")), "cost_usd_all_runs": round(sum(r.get("cost_usd") or 0 for r in jl(os.path.join(HERE, "review.jsonl"))), 2)}
     json.dump(summary, open(os.path.join(HERE, "summary.json"), "w"), indent=1, ensure_ascii=False)
     with open(os.path.join(HERE, "GAPS.md"), "w", encoding="utf-8") as f:

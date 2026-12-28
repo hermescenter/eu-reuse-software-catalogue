@@ -18,6 +18,7 @@ FORGES = [  # catalogue_id, base URL, country
     ("it-salerno-riuso", "https://riuso.comune.salerno.it", "IT"),
     ("it-consiglio-puglia-gitlab", "https://gitlab.consiglio.puglia.it", "IT"),
     ("gr-grnet-gitlab", "https://gitlab.grnet.gr", "GR"),
+    ("si-fmf-gitlab", "https://git.fmf.uni-lj.si", "SI"),   # university forge, mostly teaching material (2026-12-27)
 ]
 OPENCODE = ("de-opencode", "https://gitlab.opencode.de", "DE")
 
@@ -126,6 +127,45 @@ def harvest_opencode(refresh=False):
         rows.append(r)
     write_listings(cid, rows)
 
+IN_HOUSE = "in-house-gitlab"   # one catalogue id for every GitLab of an in-house IT body found by #41
+
+def harvest_in_house(refresh=False):
+    """GitLab hosts and gitlab.com groups in mapping/cost-sharing/forges-found.jsonl that no other harvester covers."""
+    covered = {urllib.parse.urlparse(b).hostname for _, b, _ in FORGES} | {"gitlab.opencode.de"}
+    done_groups = {g for _, _, g, _ in GROUPS}
+    todo = {}
+    for l in open(os.path.join(REPO, "mapping/cost-sharing/forges-found.jsonl")):
+        r = json.loads(l); body = r.get("body_id") or r.get("id")
+        for f in [r] if r.get("what") == "forge" else []:
+            u = urllib.parse.urlparse(f.get("url") or ""); parts = [x for x in u.path.split("/") if x and x != "groups"]
+            if u.hostname == "gitlab.com" and parts and parts[0] not in done_groups: todo.setdefault(("https://gitlab.com", parts[0]), body)
+            elif (f.get("kind") or "").startswith("gitlab") and u.hostname not in covered | {"gitlab.com"} and not parts: todo.setdefault(("https://" + u.hostname, None), body)
+    rows = []
+    for (base, group), body in sorted(todo.items(), key=str):
+        country = body.split("-")[1].upper()
+        cp = cache_path("gitlab", "in-house-%s.json" % re.sub(r"[^a-z0-9]+", "-", (base[8:] + "-" + (group or "")).lower()).strip("-"))
+        if refresh or not os.path.exists(cp):
+            path = "/api/v4/groups/%s/projects?include_subgroups=true&with_shared=false&" % urllib.parse.quote(group, safe="") if group else "/api/v4/projects?visibility=public&"
+            out, page, err = [], 1, None
+            while True:
+                st, b = fetch("%s%sper_page=100&page=%d" % (base, path, page), pace=5, timeout=60, retries=3)
+                if st != 200: err = "HTTP %s" % st; break
+                items = json.loads(b); out.extend(items)
+                if len(items) < 100: break
+                page += 1
+            if err:
+                print(IN_HOUSE, base, group or "", "FAILED", err, flush=True)
+                add_unreadable(base + path.split("?")[0], err, "public projects of an in-house IT body (#41)", country); continue
+            save_json(cp, {"projects": out})
+        ps = [p for p in load_json(cp)["projects"] if (p.get("namespace") or {}).get("kind") != "user"]
+        for p in ps:
+            x = row(IN_HOUSE, country, p, {}, p.get("archived"))
+            x["catalogue_entry_id"] = "%s:%s" % (base[8:], p["id"])
+            x["extra"] = {"found_by": "in-house forge search (#41)", "source_url": base + ("/" + group if group else ""), "body_id": body}
+            rows.append(x)
+        print(IN_HOUSE, base, group or "", len(ps), flush=True)
+    write_listings(IN_HOUSE, rows)
+
 if __name__ == "__main__":
     only = [a for a in sys.argv[1:] if not a.startswith("--")]
     for cid, base, c in FORGES:
@@ -133,3 +173,4 @@ if __name__ == "__main__":
     if not only or "de-opencode" in only: harvest_opencode("--refresh" in sys.argv)
     for cid, base, g, c in GROUPS:
         if not only or cid in only: harvest_group(cid, base, g, c, "--refresh" in sys.argv)
+    if not only or IN_HOUSE in only: harvest_in_house("--refresh" in sys.argv)
