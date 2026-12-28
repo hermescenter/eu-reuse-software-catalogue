@@ -1,0 +1,30 @@
+{
+ "settimana": "2026-W52",
+ "dal": "2026-12-21",
+ "al": "2026-12-27",
+ "fonte": "bc6d446c3cafd1fa",
+ "titolo": {
+  "it": "Coppie esaminate, primo censimento degli enti in-house, profilo di federazione e fonti svizzere",
+  "en": "Pairs reviewed, first census of in-house bodies, federation profile and Swiss sources"
+ },
+ "sintesi": {
+  "it": "Questa settimana è stato concluso l'esame di tutte le 4.351 coppie di voci che potevano indicare lo stesso software. È stato pubblicato anche un primo censimento di 318 enti che condividono i costi dell'informatica o sono società in-house, in 26 Stati membri e a livello UE. Il sito ha pubblicato il profilo minimo di federazione, con la prontezza di ogni fonte, il dizionario dei dati con 16 schemi e la guida alla riproduzione dei risultati. Con i due cataloghi svizzeri l'indice è passato da 42.958 a 45.369 record software e da 40 a 42 cataloghi.",
+  "en": "This week the review of all 4,351 pairs of entries that could refer to the same software was completed. A first census of 318 cost-sharing bodies and in-house IT companies, covering 26 Member States and the EU level, was also published. The site published the minimum federation profile, showing how ready each source is, the data dictionary with 16 schemas and the guide to reproducing the results. With the two Swiss catalogues, the index grew from 42,958 to 45,369 software records and from 40 to 42 catalogues."
+ },
+ "punti": [
+  {
+   "contesto": "eu-reuse",
+   "testo": {
+    "it": "L'esame delle 4.351 coppie candidate ha trovato 1.325 casi dello stesso software, 928 software diversi, 903 fork, 732 mirror e 463 casi incerti. Il primo censimento degli enti di condivisione dei costi e delle società in-house ha accettato 318 enti su 597 segnalazioni, di cui 70 collegati a software del catalogo. Sono stati pubblicati il profilo di federazione (8 requisiti obbligatori e 5 raccomandati; 0 fonti pronte, 5 da verificare, 41 vicine e 10 lontane), sono entrati nell'indice opencode.swiss e l'OSS-Katalog federale ed è stata avviata la registrazione dell'origine di ogni scheda.",
+    "en": "The review of the 4,351 candidate pairs found 1,325 cases of the same software, 928 different software, 903 forks, 732 mirrors and 463 uncertain cases. The first census of cost-sharing bodies and in-house companies accepted 318 bodies out of 597 reports, 70 of them linked to software in the catalogue. The federation profile was published (8 mandatory and 5 recommended requirements; 0 sources ready, 5 to be verified, 41 close and 10 far), opencode.swiss and the federal OSS-Katalog joined the index, and recording the origin of each entry got under way."
+   },
+   "voci": [
+    "2026-12-21-eu-reuse-1",
+    "2026-12-21-eu-reuse-2",
+    "2026-12-24-eu-reuse-1",
+    "2026-12-25-eu-reuse-1"
+   ]
+  }
+ ],
+ "n_voci": 17
+}
