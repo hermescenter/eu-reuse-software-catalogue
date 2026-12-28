@@ -69,12 +69,12 @@
   {
    "country": "ES",
    "records": 221,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "PT",
    "records": 272,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "LU",
@@ -89,7 +89,7 @@
   {
    "country": "EE",
    "records": 761,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "AT",
@@ -99,47 +99,47 @@
   {
    "country": "DK",
    "records": 979,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "BE",
    "records": 1001,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "SE",
    "records": 1077,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "IT",
    "records": 1592,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "FI",
    "records": 1931,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "DE",
    "records": 4205,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "NL",
    "records": 4803,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "FR",
    "records": 19971,
-   "last_run": null
+   "last_run": "2026-12-28"
   },
   {
    "country": "EU",
    "records": null,
-   "last_run": null
+   "last_run": "2026-12-28"
   }
  ],
  "themes": [

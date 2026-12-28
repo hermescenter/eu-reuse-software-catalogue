@@ -27,7 +27,7 @@ def write(p, rr):
 def main(src):
     rejected, runs = rows(os.path.join(HERE, "rejected.jsonl")), rows(os.path.join(HERE, "runs.jsonl"))
     rotation = json.load(open(os.path.join(HERE, "rotation.json")))
-    for p in sorted(glob.glob(os.path.join(src, "??.json")) + glob.glob(os.path.join(src, "EU*.json"))):
+    for p in sorted(glob.glob(os.path.join(src, "??.json"))):
         d = json.load(open(p)); cc, day = d["country"], d["checked"]
         out = os.path.join(HERE, "leads-%s-%s.jsonl" % (day, cc))
         seen = {norm(x["url"]) for f in glob.glob(os.path.join(HERE, "leads-*.jsonl")) if f != out for x in rows(f)}
