@@ -1,14 +1,120 @@
 {
  "data": "2026-12-29",
  "settimana": "2026-W53",
- "fonte": {},
- "voci": [],
+ "fonte": {
+  "eu-reuse": "18e6a0063216e4c3"
+ },
+ "voci": [
+  {
+   "id": "2026-12-29-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Indice a 62.758 schede con il loro editore, repository letti direttamente alla fonte",
+    "en": "Index at 62,758 records with their publisher, repositories read directly at the source"
+   },
+   "sintesi": {
+    "it": "Sono stati raccolti i repository delle forge individuate nella fase di ricerca: 11.783 in più su GitHub e 1.348 su server GitLab. Di ogni repository vengono letti i file principali, e la licenza viene controllata una seconda volta alla fonte prima di segnalarla come mancante. Indice, feed delle modifiche, audit e dati del sito sono stati ricostruiti.",
+    "en": "The repositories of the forges found during the discovery phase have been harvested: 11,783 more on GitHub and 1,348 on GitLab hosts. The top-level files of each repository are read, and the licence is checked a second time at the source before it is reported as missing. Index, change feed, audit and site data have been rebuilt."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@8774130ace",
+    "hermescenter/eu-reuse-software-catalogue@046a73a426",
+    "hermescenter/eu-reuse-software-catalogue@94d62b9b0f"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36",
+    "hermescenter/eu-reuse-software-catalogue#41",
+    "hermescenter/eu-reuse-software-catalogue#45"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/software/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/catalogue-health/"
+   ]
+  },
+  {
+   "id": "2026-12-29-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Chi pubblica che cosa: nuove pagine per paese, editore ed ente in-house",
+    "en": "Who publishes what: new pages per country, publisher and in-house body"
+   },
+   "sintesi": {
+    "it": "L'attribuzione del software agli enti è ora accompagnata dalle prove, e i nomi ufficiali degli editori sono presi da ROR e Wikidata. Un ente risulta titolare di un account solo se lo rivendica per intero: per questo, ad esempio, dieci città bulgare non condividono più lo stesso identificativo. Sono online pagine dedicate a ogni paese, editore ed ente in-house.",
+    "en": "The attribution of software to bodies now comes with its evidence, and the official names of publishers are taken from ROR and Wikidata. A body is shown as owner of an account only if it claims the whole account: for this reason, for example, ten Bulgarian cities no longer share the same identifier. Dedicated pages for each country, publisher and in-house body are now online."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@8c97c872d6",
+    "hermescenter/eu-reuse-software-catalogue@d24d3ca2f7"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#43",
+    "hermescenter/eu-reuse-software-catalogue#45"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/en/mapping/",
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-29-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ricerca di nuove fonti: piste verificate per i paesi mancanti e le istituzioni UE",
+    "en": "Discovery of new sources: verified leads for the remaining countries and EU institutions"
+   },
+   "sintesi": {
+    "it": "La ricerca di forge e cataloghi pubblici non ancora inclusi ha prodotto piste verificate per Austria, Cipro, Grecia, Croazia, Lussemburgo, Polonia e Slovacchia, oltre che per gli altri paesi mancanti e per le istituzioni dell'UE. Serviranno ad ampliare le prossime raccolte.",
+    "en": "The search for public forges and catalogues not yet included has produced verified leads for Austria, Cyprus, Greece, Croatia, Luxembourg, Poland and Slovakia, as well as for the other remaining countries and the EU institutions. They will be used to widen the next harvests."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@27e0abad9b",
+    "hermescenter/eu-reuse-software-catalogue@508058ecf2"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-29-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Bozze di comunicazione per enti in-house e ricercatori, nulla ancora inviato",
+    "en": "Outreach drafts for in-house bodies and researchers, nothing sent yet"
+   },
+   "sintesi": {
+    "it": "Sono stati preparati testi in bozza sul tema «denaro pubblico, codice pubblico», un messaggio rivolto ai ricercatori e una comunicazione per le società informatiche in-house, con uno strumento per raccogliere i loro recapiti. Per ora nessun messaggio è stato inviato.",
+    "en": "Draft texts have been prepared on the theme \"public money, public code\", a message addressed to researchers and a communication for in-house IT companies, together with a tool to collect their contact addresses. No message has been sent so far."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@0df2b68d97",
+    "hermescenter/eu-reuse-software-catalogue@b6887bb853"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#43",
+    "hermescenter/eu-reuse-software-catalogue#44"
+   ],
+   "link": []
+  }
+ ],
  "kpi": {
-  "software": 50360,
+  "software": 62758,
   "cataloghi": 53,
   "enti": 1017,
   "delta": {
-   "software": 0,
+   "software": 12398,
    "cataloghi": 0,
    "enti": 0
   }
