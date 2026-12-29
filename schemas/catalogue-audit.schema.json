@@ -672,10 +672,10 @@
          "ok": {
           "type": "integer"
          },
-         "blocked_everywhere": {
+         "auth-required": {
           "type": "integer"
          },
-         "auth-required": {
+         "blocked_everywhere": {
           "type": "integer"
          },
          "gone": {

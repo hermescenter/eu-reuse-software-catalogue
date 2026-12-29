@@ -202,9 +202,9 @@ File: `_site/api/software.json` (JSON).
 | `items[].m` | array |  | Maintainers or publishers as listed |
 | `items[].s` | array |  | Proprietary products it can substitute (by taxonomy category) |
 | `items[].t` | string | yes | Status: active, maintained-by-community, archived, unmaintained, unknown… |
+| `items[].v` | integer |  | Has forks, variants or distributions |
 | `items[].r` | string |  | Repository URL |
 | `items[].x` | integer |  | Number of listings matched into this record |
-| `items[].v` | integer |  | Has forks, variants or distributions |
 
 ## software-records
 
@@ -396,6 +396,7 @@ File: `_site/api/origin-summary.json` (JSON).
 | `notes.url-review` | string |  |  |
 | `notes.url-review-orgs` | string |  |  |
 | `notes.in-house-gitlab` | string |  |  |
+| `notes.discovered-gitlab` | string |  |  |
 | `per_source` | object |  |  |
 | `per_source{key}` | object |  | map keyed by code |
 | `per_source{key}.catalogue-record` | integer |  |  |
@@ -429,14 +430,12 @@ File: `mapping/software/changefeed/changes-*.jsonl` (JSONL).
 | `before.from` | string |  |  |
 | `before.to` | string |  |  |
 | `before.status` | string |  |  |
-| `before.type` | string |  |  |
 | `before.listing_id` | string |  |  |
 | `after` | array or integer or null or object or string |  |  |
 | `after.from` | string |  |  |
 | `after.to` | string |  |  |
 | `after.status` | string |  |  |
 | `after.listing_id` | string |  |  |
-| `after.type` | string |  |  |
 | `evidence_url` | null or string |  |  |
 | `page_url` | null or string |  |  |
 
@@ -1306,8 +1305,8 @@ File: `_site/api/catalogue-audit.json` (JSON).
 | `catalogues[].metrics.repos_checked` | integer |  |  |
 | `catalogues[].metrics.repo_scope` | object |  |  |
 | `catalogues[].metrics.repo_scope.ok` | integer |  |  |
-| `catalogues[].metrics.repo_scope.blocked_everywhere` | integer |  |  |
 | `catalogues[].metrics.repo_scope.auth-required` | integer |  |  |
+| `catalogues[].metrics.repo_scope.blocked_everywhere` | integer |  |  |
 | `catalogues[].metrics.repo_scope.gone` | integer |  |  |
 | `catalogues[].metrics.repo_scope.datacenter_blocked` | integer |  |  |
 | `catalogues[].metrics.repo_scope.unknown` | integer |  |  |
@@ -1681,11 +1680,11 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `catalogues[].publiccode_software` | integer or null |  |  |
 | `catalogues[].publiccode_in_eu_oss` | integer or null |  |  |
 | `catalogues[].reached_via` | object |  |  |
-| `catalogues[].reached_via.Awesome CodeGouvFr` | integer |  |  |
-| `catalogues[].reached_via.Other` | integer |  |  |
 | `catalogues[].reached_via.Developers Italia` | integer |  |  |
 | `catalogues[].reached_via.Open Code Belgium` | integer |  |  |
+| `catalogues[].reached_via.Awesome CodeGouvFr` | integer |  |  |
 | `catalogues[].reached_via.Developer Overheid` | integer |  |  |
+| `catalogues[].reached_via.Other` | integer |  |  |
 | `catalogues[].reached_via.OGCIO Building Blocks` | integer |  |  |
 | `catalogues[].reached_via.City of Ghent` | integer |  |  |
 | `catalogues[].reached_via.Code Europa EU` | integer |  |  |
@@ -1695,9 +1694,9 @@ File: `_site/api/eu-oss-coverage.json` (JSON).
 | `catalogues[].reached_via.Avoinkoodi.fi` | integer |  |  |
 | `catalogues[].reached_via.Dept. of IT Services` | integer |  |  |
 | `catalogues[].status_counts` | object |  |  |
-| `catalogues[].status_counts.covered` | integer |  |  |
-| `catalogues[].status_counts.missing` | integer |  |  |
 | `catalogues[].status_counts.indirect` | integer |  |  |
+| `catalogues[].status_counts.missing` | integer |  |  |
+| `catalogues[].status_counts.covered` | integer |  |  |
 | `countries` | array |  |  |
 | `countries[].country` | string |  | ISO 3166 alpha-2 country code, or EU |
 | `countries[].software` | integer |  |  |

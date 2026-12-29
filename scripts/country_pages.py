@@ -137,7 +137,7 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
         if pct(st["active"], n) >= 50: good.append(f'{show(pct(st["active"], n))} was updated in the last two years')
         if st["metadata"]: good.append(f'{st["metadata"]:,} software {"record has" if st["metadata"] == 1 else "records have"} a <code>publiccode.yml</code> or equivalent description file')
         if st["listed"]: good.append(f'{st["listed"]:,} of {n:,} can already be found through a public catalogue or forge directory')
-        if nolic: todo.append(f'<b>Add a licence to {nolic:,} repositories.</b> We found no licence in their top level, README or package files. Without a licence, others cannot legally reuse the code.')
+        if nolic: todo.append(f'<b>Check the licence of {nolic:,} {"repository" if nolic == 1 else "repositories"}.</b> We found none in the top level, README or package files. Without a licence, others cannot legally reuse the code.')
         if nometa: todo.append(f'<b>Add a <code>publiccode.yml</code></b> to the software meant for reuse ({nometa:,} of the repositories we checked have none), so that every catalogue can describe it in the same way.')
         if unlisted: todo.append(f'<b>List {unlisted:,} software records in a catalogue.</b> We found them only by reading the forge directly.')
         if quiet: todo.append(f'<b>State whether {quiet:,} repositories are still maintained.</b> They show no activity in the last two years and are not marked as archived.')
@@ -186,7 +186,7 @@ def country_views(en: dict, avail: list[str], modified: str) -> list[dict]:
         src = sorted((a for a in aud if a["country"] == cc), key=lambda a: -a["metrics"]["listings"])
         rank = next((i for i, x in enumerate(order, 1) if x is c), None)
         todo = []
-        if c["checked"] > c["licence"]: todo.append(f'<b>Licences.</b> {c["checked"] - c["licence"]:,} repositories have no licence in their top level, README or package files, of {c["checked"]:,} checked. Without a licence, others cannot legally reuse the code.')
+        if c["checked"] > c["licence"]: todo.append(f'<b>Licences.</b> We found no licence in {c["checked"] - c["licence"]:,} of the {c["checked"]:,} repositories checked (top level, README, package files and usual folders). Without a licence, others cannot legally reuse the code.')
         if (c["metadata_pct"] if c["metadata_pct"] is not None else 100) < 50: todo.append(f'<b>Description files.</b> Only {show(c["metadata_pct"])} of the repositories checked have a <code>publiccode.yml</code> or equivalent.')
         if c["in_house"] - c["in_house_with_forge"]: todo.append(f'<b>In-house companies.</b> For {c["in_house"] - c["in_house_with_forge"]} of {c["in_house"]} we have not found a public forge: tell us if there is one.')
         if n and c["publisher_known_pct"] < 80: todo.append(f'<b>Publishers.</b> We can name the responsible body for {show(c["publisher_known_pct"])} of the records; the rest need identifying.')

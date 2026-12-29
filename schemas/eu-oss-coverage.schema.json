@@ -330,19 +330,19 @@
      "reached_via": {
       "type": "object",
       "properties": {
-       "Awesome CodeGouvFr": {
-        "type": "integer"
-       },
-       "Other": {
-        "type": "integer"
-       },
        "Developers Italia": {
         "type": "integer"
        },
        "Open Code Belgium": {
         "type": "integer"
        },
+       "Awesome CodeGouvFr": {
+        "type": "integer"
+       },
        "Developer Overheid": {
+        "type": "integer"
+       },
+       "Other": {
         "type": "integer"
        },
        "OGCIO Building Blocks": {
@@ -374,13 +374,13 @@
      "status_counts": {
       "type": "object",
       "properties": {
-       "covered": {
+       "indirect": {
         "type": "integer"
        },
        "missing": {
         "type": "integer"
        },
-       "indirect": {
+       "covered": {
         "type": "integer"
        }
       }

@@ -6,402 +6,340 @@
   <link rel="alternate" type="application/json" href="https://eureuse.eu/api/changes/latest.json"/>
   <link rel="alternate" type="text/html" href="https://eureuse.eu/en/software/"/>
   <id>https://eureuse.eu/api/changes/feed.xml</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>EU Reuse Software Catalogue</name></author>
   <entry>
-    <title>at-a-sit-plus: 44 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/at-a-sit-plus</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="at-a-sit-plus"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 18 name-changed, 2 relation-new, 22 source-added</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 18 name-changed, 2 relation-new, 22 source-added&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://plus.a-sit.at/open-source.html"&gt;A-SIT Plus open-source projects&lt;/a&gt;: catalogue-new: – → A-SIT Plus open-source projects&lt;/li&gt;&lt;li&gt;&lt;a href="https://plus.a-sit.at/open-source.html"&gt;A-SIT Plus open-source projects&lt;/a&gt;: source-first-harvested: 0 → 22&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-078c91a7c523"&gt;multi²_base&lt;/a&gt;: name-changed: multibase → multi²_base&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-272eae0e10a7"&gt;KMM DGC Library&lt;/a&gt;: name-changed: KMM DGC Library (hcert-kotlin) → KMM DGC Library&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-29225a3930a1"&gt;KMM Result&lt;/a&gt;: name-changed: KmmResult → KMM Result&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2b75447c8b83"&gt;Warden Supreme&lt;/a&gt;: name-changed: warden-supreme → Warden Supreme&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3586def74701"&gt;Wallet Provider&lt;/a&gt;: name-changed: wallet-provider → Wallet Provider&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 44 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <title>discovered-gitlab: 1476 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/discovered-gitlab</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="discovered-gitlab"/>
+    <summary>1 source-first-harvested, 127 relation-new, 1348 software-new</summary>
+    <content type="html">&lt;p&gt;1 source-first-harvested, 127 relation-new, 1348 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;discovered-gitlab: source-first-harvested: 0 → 1348&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00f9efbd6af8"&gt;Tutorials&lt;/a&gt;: relation-new (same): – → sw-00f9efbd6af8 → sw-1f950889c71b&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00f9efbd6af8"&gt;Tutorials&lt;/a&gt;: relation-new (same): – → sw-00f9efbd6af8 → sw-3056272f4ac6&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00f9efbd6af8"&gt;Tutorials&lt;/a&gt;: relation-new (same): – → sw-00f9efbd6af8 → sw-f6edacacb435&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-016083113ef5"&gt;builder&lt;/a&gt;: relation-new (same): – → sw-016083113ef5 → sw-79a45019c3c0&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-016083113ef5"&gt;builder&lt;/a&gt;: relation-new (same): – → sw-016083113ef5 → sw-cc1284af5476&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-016083113ef5"&gt;builder&lt;/a&gt;: relation-new (same): – → sw-016083113ef5 → sw-eb99f3b04605&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-03a9d74e9ad7"&gt;Quantum&lt;/a&gt;: relation-new (same): – → sw-03a9d74e9ad7 → sw-a682f3f2c374&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-047033f5b53d"&gt;liner2&lt;/a&gt;: relation-new (same): – → sw-047033f5b53d → sw-8528e30202cd&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 9 of 1476 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>cz-msp-github: 45 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/cz-msp-github</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="cz-msp-github"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 1 licence-changed, 13 status-changed, 1 homepage-changed, 5 relation-new, 13 source-added, 10 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 1 licence-changed, 13 status-changed, 1 homepage-changed, 5 relation-new, 13 source-added, 10 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://ministryofjusticecz.github.io/"&gt;Czech Ministry of Justice open-source repositories&lt;/a&gt;: catalogue-new: – → Czech Ministry of Justice open-source repositories&lt;/li&gt;&lt;li&gt;&lt;a href="https://ministryofjusticecz.github.io/"&gt;Czech Ministry of Justice open-source repositories&lt;/a&gt;: source-first-harvested: 0 → 23&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9af0aa3e2cc7"&gt;egov_utils&lt;/a&gt;: licence-changed: [] → ["MIT"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0dce081567e3"&gt;social_insurance&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3277825d6154"&gt;generator-prototype-backend&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-36c39cfae6e3"&gt;frontend&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3e7a6c5a3bf1"&gt;livecycle_library&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 45 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>es-aranda-de-duero: 34 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/es-aranda-de-duero</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="es-aranda-de-duero"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 10 homepage-changed, 4 relation-new, 15 source-added, 3 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 10 homepage-changed, 4 relation-new, 15 source-added, 3 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://github.com/arandadeduero"&gt;Ayuntamiento de Aranda de Duero GitHub organisation&lt;/a&gt;: catalogue-new: – → Ayuntamiento de Aranda de Duero GitHub organisation&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/arandadeduero"&gt;Ayuntamiento de Aranda de Duero GitHub organisation&lt;/a&gt;: source-first-harvested: 0 → 18&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-190bcbf1afa4"&gt;gtfs-busurbano&lt;/a&gt;: homepage-changed: – → https://arandadeduero.github.io/gtfs-busurbano/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-211fc9b5efca"&gt;chd-api&lt;/a&gt;: homepage-changed: – → https://chd-api.arandadeduero.dev&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-34cee6a19f77"&gt;firmas-correo&lt;/a&gt;: homepage-changed: – → https://arandadeduero.github.io/firmas-correo/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4fb16c3b74b0"&gt;visorpresupuesto&lt;/a&gt;: homepage-changed: – → https://presupuestos.arandadeduero.es/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9ffabc9e2190"&gt;fiestas&lt;/a&gt;: homepage-changed: – → https://fiestas.arandadeduero.es/&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 34 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>eu-floss-pso-ospos: 1402 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/eu-floss-pso-ospos</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="eu-floss-pso-ospos"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 7 status-changed, 5 name-changed, 11 homepage-changed, 179 relation-new, 401 source-added, 797 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 7 status-changed, 5 name-changed, 11 homepage-changed, 179 relation-new, 401 source-added, 797 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://floss-pso.network/public-sector-ospos/"&gt;FLOSS-PSO Network directory of public-sector OSPOs&lt;/a&gt;: catalogue-new: – → FLOSS-PSO Network directory of public-sector OSPOs&lt;/li&gt;&lt;li&gt;&lt;a href="https://floss-pso.network/public-sector-ospos/"&gt;FLOSS-PSO Network directory of public-sector OSPOs&lt;/a&gt;: source-first-harvested: 0 → 1198&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1b02b59d8f78"&gt;os2forms_forloeb&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3988273dfb55"&gt;rjsf-dsfr&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-40a06470baec"&gt;os2forms_egir&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-521b8de40c8d"&gt;sill-docs-archived&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-de0ce9ebebe4"&gt;sill-api-archived&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 1402 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>fr-openmairie: 61 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-openmairie</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fr-openmairie"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 13 relation-new, 7 source-added, 39 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 13 relation-new, 7 source-added, 39 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="http://www.openmairie.org/catalogue"&gt;openMairie application catalogue&lt;/a&gt;: catalogue-new: – → openMairie application catalogue&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.openmairie.org/catalogue"&gt;openMairie application catalogue&lt;/a&gt;: source-first-harvested: 0 → 46&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-18f0d39ac641"&gt;openAssainissement&lt;/a&gt;: relation-new (same): – → sw-18f0d39ac641 → sw-4dae33e30c6a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-38319da9e706"&gt;openAdresse&lt;/a&gt;: relation-new (same): – → sw-38319da9e706 → sw-86bf3a84e8d8&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4167f48bdfc3"&gt;openCadastre&lt;/a&gt;: relation-new (same): – → sw-4167f48bdfc3 → sw-c4e42fcc692a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4167f48bdfc3"&gt;openCadastre&lt;/a&gt;: relation-new (same): – → sw-4167f48bdfc3 → sw-f6890cff32d4&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-41a3886e50bb"&gt;openMarchéForain&lt;/a&gt;: relation-new (same): – → sw-41a3886e50bb → sw-042145892ad0&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 61 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>lu-lhc-code: 32 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/lu-lhc-code</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="lu-lhc-code"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 3 name-changed, 7 relation-new, 9 source-added, 11 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 3 name-changed, 7 relation-new, 9 source-added, 11 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://code.lhc.lu/projects/"&gt;Code @ LHC&lt;/a&gt;: catalogue-new: – → Code @ LHC&lt;/li&gt;&lt;li&gt;&lt;a href="https://code.lhc.lu/projects/"&gt;Code @ LHC&lt;/a&gt;: source-first-harvested: 0 → 20&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6dd67f71a640"&gt;Testing platform&lt;/a&gt;: name-changed: TestingPlatform → Testing platform&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c445b6c44b69"&gt;AIL&lt;/a&gt;: name-changed: AIL framework (Analysis Information Leak) → AIL&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-cfe87504f02e"&gt;URL Abuse&lt;/a&gt;: name-changed: url-abuse → URL Abuse&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-24036fee6876"&gt;OpenXeco&lt;/a&gt;: relation-new (same): – → sw-24036fee6876 → sw-61476d45b783&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-72183d7ba8d0"&gt;Cerebrate&lt;/a&gt;: relation-new (same): – → sw-72183d7ba8d0 → sw-6a1b4deff7a5&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 7 of 32 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>se-skr-dela: 7 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/se-skr-dela</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="se-skr-dela"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 5 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 5 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://dela.skr.se/losningar/"&gt;DELA (shared solutions of Swedish municipalities and regions)&lt;/a&gt;: catalogue-new: – → DELA (shared solutions of Swedish municipalities and regions)&lt;/li&gt;&lt;li&gt;&lt;a href="https://dela.skr.se/losningar/"&gt;DELA (shared solutions of Swedish municipalities and regions)&lt;/a&gt;: source-first-harvested: 0 → 5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0618b6ffc5c4"&gt;Närvaro i klassrum på distans med VR&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-06c9bed56146"&gt;Virtuell lärmiljö stärker lärande och delaktighet&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1527685e0886"&gt;Transparenta transporter – Digital plattform för samlastning av last mile-leveranser&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a5091fa945e7"&gt;Municipio – en öppen webbplattform&lt;/a&gt;: software-new&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 7 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>si-fmf-gitlab: 11 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/si-fmf-gitlab</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="si-fmf-gitlab"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 9 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 9 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://git.fmf.uni-lj.si/explore/projects"&gt;GitLab of the Faculty of Mathematics and Physics, University of Ljubljana&lt;/a&gt;: catalogue-new: – → GitLab of the Faculty of Mathematics and Physics, University of Ljubljana&lt;/li&gt;&lt;li&gt;&lt;a href="https://git.fmf.uni-lj.si/explore/projects"&gt;GitLab of the Faculty of Mathematics and Physics, University of Ljubljana&lt;/a&gt;: source-first-harvested: 0 → 9&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0f75598a24e0"&gt;OR&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-180c98927862"&gt;Primer spletne aplikacije s Shiny&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-25b279c99549"&gt;APPR 2019-20&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-38250225b826"&gt;APPR 2020-21&lt;/a&gt;: software-new&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 11 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>si-nib-github: 77 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/si-nib-github</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="si-nib-github"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 2 status-changed, 5 homepage-changed, 11 relation-new, 15 source-added, 42 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 2 status-changed, 5 homepage-changed, 11 relation-new, 15 source-added, 42 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://github.com/NIB-SI"&gt;National Institute of Biology (NIB) on GitHub&lt;/a&gt;: catalogue-new: – → National Institute of Biology (NIB) on GitHub&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/NIB-SI"&gt;National Institute of Biology (NIB) on GitHub&lt;/a&gt;: source-first-harvested: 0 → 57&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0b366e4d9795"&gt;seekr&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3f2f7a3eeaab"&gt;DiNAR&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2cc62d5a7044"&gt;BoolDog&lt;/a&gt;: homepage-changed: – → https://nib-si.github.io/BoolDog/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-38ebdd690f1b"&gt;pISA-tree&lt;/a&gt;: homepage-changed: – → http://ablejec.nib.si/doc&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 77 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>si-nio: 71 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/si-nio</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="si-nio"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 1 relation-new, 68 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 1 relation-new, 68 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://nio.gov.si/"&gt;Portal NIO (Slovenian National Interoperability Portal) asset catalogue&lt;/a&gt;: catalogue-new: – → Portal NIO (Slovenian National Interoperability Portal) asset catalogue&lt;/li&gt;&lt;li&gt;&lt;a href="https://nio.gov.si/"&gt;Portal NIO (Slovenian National Interoperability Portal) asset catalogue&lt;/a&gt;: source-first-harvested: 0 → 68&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-169635ee5e50"&gt;Open Science Slovenia&lt;/a&gt;: relation-new (same): – → sw-169635ee5e50 → sw-792b04b7f36e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-043ab7de8001"&gt;Common application building block Asynchronous module&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-05497ba54f78"&gt;eCustoms&lt;/a&gt;: software-new&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-06fbc7ec0de8"&gt;Central authentication system SI-CAS&lt;/a&gt;: software-new&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 71 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>si-um-lpm-github: 27 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/si-um-lpm-github</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="si-um-lpm-github"/>
-    <summary>1 catalogue-new, 1 source-first-harvested, 2 status-changed, 1 homepage-changed, 3 relation-new, 5 source-added, 14 software-new</summary>
-    <content type="html">&lt;p&gt;1 catalogue-new, 1 source-first-harvested, 2 status-changed, 1 homepage-changed, 3 relation-new, 5 source-added, 14 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://github.com/UM-LPM"&gt;University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub&lt;/a&gt;: catalogue-new: – → University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/UM-LPM"&gt;University of Maribor FERI, Programming Methodologies Laboratory (UM-LPM) on GitHub&lt;/a&gt;: source-first-harvested: 0 → 19&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-636268a25347"&gt;EA_SOP_Visualization&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-aebda25b7fc1"&gt;saml-metadata&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-636268a25347"&gt;EA_SOP_Visualization&lt;/a&gt;: homepage-changed: – → http://UM-LPM.github.io/EA_SOP_Visualization&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-24d3830c550f"&gt;TalosVFX-primeri&lt;/a&gt;: relation-new (fork): – → sw-24d3830c550f → repo:github.com/theleofi/talosvfx-primeri&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 27 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>bg-dev-portal: 104 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/bg-dev-portal</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="bg-dev-portal"/>
-    <summary>1 source-first-harvested, 4 relation-new, 99 software-new</summary>
-    <content type="html">&lt;p&gt;1 source-first-harvested, 4 relation-new, 99 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://dev.egov.bg/PDev/index.jsf"&gt;Developers portal of the State e-Government Agency&lt;/a&gt;: source-first-harvested: 0 → 100&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0c53c04f5de1"&gt;Надграждане на Портала за работа jobs.government.bg&lt;/a&gt;: relation-new (same): – → sw-0c53c04f5de1 → sw-ab51bf997cc8&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0c53c04f5de1"&gt;Надграждане на Портала за работа jobs.government.bg&lt;/a&gt;: relation-new (same-name-different-software): – → sw-0c53c04f5de1 → sw-6991649ad071&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c736eb9b71db"&gt;„Надграждане на съществуваща система за промяна на адресна регистрация и доставка на мобилно приложение Digital Sofia с интегрирани квалифицирани удостоверителни услуги“ съгласно Закона за електронното управление“&lt;/a&gt;: relation-new (same-name-different-software): – → sw-c736eb9b71db → sw-22d5e197c45a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c736eb9b71db"&gt;„Надграждане на съществуваща система за промяна на адресна регистрация и доставка на мобилно приложение Digital Sofia с интегрирани квалифицирани удостоверителни услуги“ съгласно Закона за електронното управление“&lt;/a&gt;: relation-new (same-name-different-software): – → sw-c736eb9b71db → sw-bf3c6277ca94&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0306225ec824"&gt;Анализ, реинженеринг и автоматизация на работни процеси в общинската администрация, свързани с предоставянето на административни услуги. Разширяване на Каталога от услуги „е-администрация".&lt;/a&gt;: software-new&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 104 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>in-house-gitlab: 662 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/in-house-gitlab</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="in-house-gitlab"/>
-    <summary>1 source-first-harvested, 2 status-changed, 1 name-changed, 47 relation-new, 52 source-added, 559 software-new</summary>
-    <content type="html">&lt;p&gt;1 source-first-harvested, 2 status-changed, 1 name-changed, 47 relation-new, 52 source-added, 559 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;in-house-gitlab: source-first-harvested: 0 → 611&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7c4fdb7bc6b3"&gt;FSC NLX&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f2c705ffab01"&gt;Developer Overheid&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-158a0e45182b"&gt;Documentation&lt;/a&gt;: name-changed: Golemio Data Platform → Documentation&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-013adb2a4ecd"&gt;Signals frontend&lt;/a&gt;: relation-new (same): – → sw-013adb2a4ecd → sw-1edf7800832e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-079f26e51282"&gt;db-migrate&lt;/a&gt;: relation-new (same): – → sw-079f26e51282 → sw-a3e1fee8bdc2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 662 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>fr-code-gouv: 274 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-code-gouv</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>fr-code-gouv: 216 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-code-gouv</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="fr-code-gouv"/>
-    <summary>45 licence-changed, 9 status-changed, 137 homepage-changed, 60 relation-new, 23 relation-removed</summary>
-    <content type="html">&lt;p&gt;45 licence-changed, 9 status-changed, 137 homepage-changed, 60 relation-new, 23 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0b514b03cf26"&gt;anssi-demain-specialiste-cyber&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0e51f4d8f5a6"&gt;recia-uPortal-adds&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-15de8f01dbd7"&gt;ParamUserEtab&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1674841abaad"&gt;docker-redis-sentinel&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1d8192cad28e"&gt;vitrine-eidas&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2b0aafa1e21d"&gt;flash-info-portlet&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 274 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>8 licence-changed, 5 status-changed, 88 homepage-changed, 93 relation-new, 22 relation-removed</summary>
+    <content type="html">&lt;p&gt;8 licence-changed, 5 status-changed, 88 homepage-changed, 93 relation-new, 22 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-15cf844c7b35"&gt;ClasseA12&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1d864e0fd778"&gt;reva&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1f213e9b1173"&gt;dashlord-dotations-locales&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-323373b4c32f"&gt;mon-service-securise-journal&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-774e3f6d9488"&gt;e2esdk&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7aacb80b3635"&gt;anssi-nis2-journal&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c2110da2a3eb"&gt;Ressources-techniques&lt;/a&gt;: licence-changed: ["APACHE-2.0"] → ["APACHE-2.0", "Apache-2.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-cc6b8cab30f5"&gt;agir-mobile&lt;/a&gt;: licence-changed: [] → ["GPL-3.0"]&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 216 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>it-developers-italia: 9 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/it-developers-italia</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>it-developers-italia: 32 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/it-developers-italia</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="it-developers-italia"/>
-    <summary>7 licence-changed, 1 relation-new, 1 relation-removed</summary>
-    <content type="html">&lt;p&gt;7 licence-changed, 1 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0fe09d0e7ab8"&gt;Cosmo&lt;/a&gt;: licence-changed: ["GPL-3.0-or-later"] → ["GPL-3.0", "GPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6d90cd2df4fc"&gt;LOGICAR&lt;/a&gt;: licence-changed: ["AGPL-3.0-or-later"] → ["AGPL-3.0-or-later", "MIT"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-73f8841e1a8a"&gt;IO Messaging&lt;/a&gt;: licence-changed: ["GPL-3.0-or-later"] → ["GPL-3.0", "GPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-74289d33b6c2"&gt;EPOLL&lt;/a&gt;: licence-changed: ["AFL-1.1"] → ["AFL-1.1", "EUPL-1.2"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-8950493135f8"&gt;Protocollo e Documentale&lt;/a&gt;: licence-changed: ["EUPL-1.2"] → ["Apache-2.0", "EUPL-1.2"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9797fe904e88"&gt;VIDE&lt;/a&gt;: licence-changed: ["GPL-3.0-or-later"] → ["GPL-3.0", "GPL-3.0-or-later"]&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 9 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>26 licence-changed, 1 status-changed, 2 homepage-changed, 3 relation-new</summary>
+    <content type="html">&lt;p&gt;26 licence-changed, 1 status-changed, 2 homepage-changed, 3 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-08a6e5936dc4"&gt;GISA Campania - Sicurezza alimentare e veterinaria&lt;/a&gt;: licence-changed: ["AGPL-3.0-only"] → ["AGPL-3.0", "AGPL-3.0-only"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-20d255160595"&gt;Sistema Informativo Territoriale Città metropolitana di Bari (E-GOV 2 Servizi
+interattivi)&lt;/a&gt;: licence-changed: ["AGPL-3.0-or-later"] → ["AGPL-3.0", "AGPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-22f936d6109f"&gt;Gestionale Passi Carrabili&lt;/a&gt;: licence-changed: ["AGPL-3.0-or-later"] → ["AGPL-3.0", "AGPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2f6fd030474f"&gt;La Mia Città&lt;/a&gt;: licence-changed: ["AGPL-3.0-or-later"] → ["AGPL-3.0", "AGPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3d7f5773e3f9"&gt;CSI Atlante&lt;/a&gt;: licence-changed: ["GPL-2.0-or-later"] → ["GPL-2.0-or-later", "GPL-3.0"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3d8bc88f9195"&gt;NOVA&lt;/a&gt;: licence-changed: ["GPL-3.0-or-later"] → ["GPL-3.0", "GPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-46badbdc2f2d"&gt;VIMP&lt;/a&gt;: licence-changed: ["GPL-3.0-or-later"] → ["GPL-3.0", "GPL-3.0-or-later"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-546db1fa19ba"&gt;GISA Campania - Ambiente&lt;/a&gt;: licence-changed: ["AGPL-3.0-only"] → ["AGPL-3.0", "AGPL-3.0-only"]&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 32 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>nl-oss-register: 65 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/nl-oss-register</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="nl-oss-register"/>
-    <summary>1 licence-changed, 22 homepage-changed, 37 relation-new, 5 relation-removed</summary>
-    <content type="html">&lt;p&gt;1 licence-changed, 22 homepage-changed, 37 relation-new, 5 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-e299adf0cd98"&gt;don-skills-register&lt;/a&gt;: licence-changed: [] → ["EUPL-1.2"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-066213f5daaf"&gt;GBO-Semantiek&lt;/a&gt;: homepage-changed: – → https://ictu.github.io/GBO-Semantiek/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-10aceeaafdbb"&gt;DON Checker&lt;/a&gt;: homepage-changed: – → https://developer-overheid-nl.github.io/don-checker/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-24ceb614ff7e"&gt;GBO Projectstartarchitectuur&lt;/a&gt;: homepage-changed: – → https://ictu.github.io/GBO-PSA/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-29240a55d1e5"&gt;GBO-TO&lt;/a&gt;: homepage-changed: – → https://ictu.github.io/GBO-TO/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-39be287dd2f8"&gt;DON Static&lt;/a&gt;: homepage-changed: – → https://static.developer.overheid.nl&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 65 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>dk-os2: 8 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/dk-os2</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="dk-os2"/>
-    <summary>1 status-changed, 2 homepage-changed, 4 relation-new, 1 relation-changed</summary>
-    <content type="html">&lt;p&gt;1 status-changed, 2 homepage-changed, 4 relation-new, 1 relation-changed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c264b8d2c6f1"&gt;OS2display&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-54a4933ac8d1"&gt;OS2compliance&lt;/a&gt;: homepage-changed: – → https://www.os2.eu/os2compliance&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-86dfecaa9106"&gt;OS2skoledata&lt;/a&gt;: homepage-changed: – → https://os2skoledata.github.io/OS2skoledata-docs/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-158b02b7b1a6"&gt;OS2korrespondance&lt;/a&gt;: relation-new (same): – → sw-158b02b7b1a6 → sw-1e0d22124bab&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5f0c71720e62"&gt;OS2mo&lt;/a&gt;: relation-new (same): – → sw-5f0c71720e62 → sw-71efce0d7554&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c264b8d2c6f1"&gt;OS2display&lt;/a&gt;: relation-new (same-name-different-software): – → sw-c264b8d2c6f1 → sw-bcd013868fc9&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 8 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>url-review-orgs: 4352 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/url-review-orgs</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>url-review-orgs: 13771 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/url-review-orgs</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="url-review-orgs"/>
-    <summary>3 status-changed, 7 name-changed, 11 homepage-changed, 792 relation-new, 16 relation-removed, 204 source-added, 3319 software-new</summary>
-    <content type="html">&lt;p&gt;3 status-changed, 7 name-changed, 11 homepage-changed, 792 relation-new, 16 relation-removed, 204 source-added, 3319 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1facc3feb0d9"&gt;CiudadesAbiertas-API&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-28e75b8091f1"&gt;federated-tls-auth&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3b04548c980f"&gt;api-oas-checker&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-12051e49fe74"&gt;Dimpact-OpenFormulieren-Configuraties&lt;/a&gt;: name-changed: Inschrijfformulier formulieren bouwen in de zandbak → Dimpact-OpenFormulieren-Configuraties&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-33fd9c872e93"&gt;Buerokratt-onboarding&lt;/a&gt;: name-changed: Bürokratt → Buerokratt-onboarding&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-641a3dd84b7f"&gt;diwise&lt;/a&gt;: name-changed: diwise (fork) → diwise&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 4352 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>1 licence-changed, 1 status-changed, 4 name-changed, 16 homepage-changed, 1939 relation-new, 28 relation-removed, 3 software-reidentified, 728 source-added, 1 listing-added, 11050 software-new</summary>
+    <content type="html">&lt;p&gt;1 licence-changed, 1 status-changed, 4 name-changed, 16 homepage-changed, 1939 relation-new, 28 relation-removed, 3 software-reidentified, 728 source-added, 1 listing-added, 11050 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b190e9ad04ef"&gt;verwerkingenlogging&lt;/a&gt;: licence-changed: ["eupl-1.2"] → ["EUPL-1.2", "eupl-1.2"]&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3426a376b640"&gt;od-cologne&lt;/a&gt;: status-changed: active → unmaintained&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3426a376b640"&gt;od-cologne&lt;/a&gt;: name-changed: od-cologne (Offene Daten Köln Portal) → od-cologne&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-43d6df7717a2"&gt;gmb.sk&lt;/a&gt;: name-changed: gmb.sk (Bratislava City Gallery website) → gmb.sk&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7b5e6d091892"&gt;ComparIA&lt;/a&gt;: name-changed: Compar:IA → ComparIA&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-cee7b3a62811"&gt;paas-mpa&lt;/a&gt;: name-changed: PAAS mobile parking application (paas-mpa) → paas-mpa&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-02fd1aa1214c"&gt;regcampania&lt;/a&gt;: homepage-changed: – → https://github.com/regcampania&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-07a67f7225fb"&gt;.github&lt;/a&gt;: homepage-changed: – → https://minbzk.github.io/.github/&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 13771 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>fr-openmairie-gitlab: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-openmairie-gitlab</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fr-openmairie-gitlab"/>
-    <summary>1 homepage-changed</summary>
-    <content type="html">&lt;p&gt;1 homepage-changed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4c4fba896b05"&gt;openaria&lt;/a&gt;: homepage-changed: – → http://www.openmairie.org/catalogue/openaria/openaria-analyse-du-risque-incendie-et-de-l-accessibilite-pour-les-erp&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <title>nl-oss-register: 86 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/nl-oss-register</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="nl-oss-register"/>
+    <summary>2 status-changed, 34 homepage-changed, 50 relation-new</summary>
+    <content type="html">&lt;p&gt;2 status-changed, 34 homepage-changed, 50 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57ef680b1338"&gt;MijnBureau deployment&lt;/a&gt;: status-changed: active → archived&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c171108f4f0a"&gt;Remoto-workshop-Scholengroep-Pontes&lt;/a&gt;: status-changed: unmaintained → active&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-03d1cd4eda93"&gt;opr-paas-webservice&lt;/a&gt;: homepage-changed: – → https://belastingdienst.github.io/opr-paas-webservice/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0f9723ec87a7"&gt;Open Forms Builder and API&lt;/a&gt;: homepage-changed: – → https://open-forms.readthedocs.io&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1401c16187bb"&gt;cpsv-ap-ronl&lt;/a&gt;: homepage-changed: – → https://minbzk.github.io/cpsv-ap-ronl/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-15617a0e59f9"&gt;aiverify&lt;/a&gt;: homepage-changed: – → https://imda-btg.github.io/aiverify/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-16188406f2bf"&gt;Paas Operator&lt;/a&gt;: homepage-changed: – → https://belastingdienst.github.io/opr-paas/&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1797d18392f0"&gt;task-registry&lt;/a&gt;: homepage-changed: – → https://task-registry.rijksapp.nl/&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 86 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>be-belgif: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/be-belgif</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>be-belgif: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/be-belgif</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="be-belgif"/>
     <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-538cabbc7351"&gt;workflows&lt;/a&gt;: relation-new (same): – → sw-538cabbc7351 → sw-4ae70038c395&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-538cabbc7351"&gt;workflows&lt;/a&gt;: relation-new (same): – → sw-538cabbc7351 → sw-5746175cd743&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>be-vlaanderen: 2 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/be-vlaanderen</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>be-imio: 8 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/be-imio</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="be-imio"/>
+    <summary>6 relation-new, 2 relation-removed</summary>
+    <content type="html">&lt;p&gt;6 relation-new, 2 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-212c1da11838"&gt;Products.CMFEditions&lt;/a&gt;: relation-new (same): – → sw-212c1da11838 → sw-8208fe18cc41&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4759933a2a60"&gt;eea.faceted.vocabularies&lt;/a&gt;: relation-new (fork): – → sw-4759933a2a60 → sw-46a648e86009&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5fd49ad5228d"&gt;eea.jquery&lt;/a&gt;: relation-new (fork): – → sw-5fd49ad5228d → sw-40b1a352f3fc&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6cab251d15a2"&gt;Products.LDAPUserFolder&lt;/a&gt;: relation-new (same): – → sw-6cab251d15a2 → sw-93d5e2f7a3ea&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-df14f26a5636"&gt;gha-workflows&lt;/a&gt;: relation-new (same): – → sw-df14f26a5636 → sw-c006beffc0a6&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-dfc351556805"&gt;plone.formwidget.geolocation&lt;/a&gt;: relation-new (same): – → sw-dfc351556805 → sw-ee13f18af5ae&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4759933a2a60"&gt;eea.faceted.vocabularies&lt;/a&gt;: relation-removed (fork): sw-4759933a2a60 → repo:github.com/eea/eea.faceted.vocabularies → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5fd49ad5228d"&gt;eea.jquery&lt;/a&gt;: relation-removed (fork): sw-5fd49ad5228d → repo:github.com/eea/eea.jquery → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 8 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>be-vlaanderen: 5 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/be-vlaanderen</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="be-vlaanderen"/>
-    <summary>2 relation-new</summary>
-    <content type="html">&lt;p&gt;2 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-12e2d7215c7b"&gt;wiremock&lt;/a&gt;: relation-new (same-name-different-software): – → sw-12e2d7215c7b → sw-c6a82c2ab514&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4497462e5385"&gt;templates&lt;/a&gt;: relation-new (same): – → sw-4497462e5385 → sw-e7e606b3044e&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>bg-egov: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/bg-egov</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="bg-egov"/>
-    <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-ce6bdf772880"&gt;mobile-app&lt;/a&gt;: relation-new (same): – → sw-ce6bdf772880 → sw-73030171864e&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ch-opencode-swiss: 12 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/ch-opencode-swiss</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="ch-opencode-swiss"/>
-    <summary>12 relation-new</summary>
-    <content type="html">&lt;p&gt;12 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-09b8ed645e74"&gt;eslint-config&lt;/a&gt;: relation-new (same): – → sw-09b8ed645e74 → sw-392923d3847c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-09b8ed645e74"&gt;eslint-config&lt;/a&gt;: relation-new (same): – → sw-09b8ed645e74 → sw-825df8635cc5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-199186098bb6"&gt;docker-geoserver&lt;/a&gt;: relation-new (same): – → sw-199186098bb6 → sw-7e284b42ab70&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2de28618e920"&gt;jenkins&lt;/a&gt;: relation-new (same): – → sw-2de28618e920 → sw-3d30cc028f7f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2de28618e920"&gt;jenkins&lt;/a&gt;: relation-new (same): – → sw-2de28618e920 → sw-e633bf823f56&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3063273713c1"&gt;continuous_integration&lt;/a&gt;: relation-new (same): – → sw-3063273713c1 → sw-a975f7f8ebe3&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 12 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>code-europa-eu: 11 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/code-europa-eu</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="code-europa-eu"/>
-    <summary>11 relation-new</summary>
-    <content type="html">&lt;p&gt;11 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-01305b07d9c6"&gt;OpenACC&lt;/a&gt;: relation-new (same): – → sw-01305b07d9c6 → sw-c7ecbae85b92&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-078f8c5125be"&gt;Connector&lt;/a&gt;: relation-new (same): – → sw-078f8c5125be → sw-b3ec12547631&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-11992b76efe3"&gt;PipelineImages&lt;/a&gt;: relation-new (same): – → sw-11992b76efe3 → sw-341c8929e113&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4144732328fb"&gt;Connector&lt;/a&gt;: relation-new (same): – → sw-4144732328fb → sw-b3ec12547631&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-748e2718d33b"&gt;TestProject&lt;/a&gt;: relation-new (same): – → sw-748e2718d33b → sw-4b8cb21f2ea0&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-8327a379f74f"&gt;PipelineImages&lt;/a&gt;: relation-new (same): – → sw-8327a379f74f → sw-341c8929e113&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 11 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>de-muenchen-opensource: 2 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/de-muenchen-opensource</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="de-muenchen-opensource"/>
-    <summary>2 relation-new</summary>
-    <content type="html">&lt;p&gt;2 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3cf614e8eead"&gt;planka&lt;/a&gt;: relation-new (same): – → sw-3cf614e8eead → sw-9b822f030a34&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-d212641d080e"&gt;openapi-generator&lt;/a&gt;: relation-new (same): – → sw-d212641d080e → sw-7b9451115ab8&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>de-opencode: 49 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/de-opencode</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="de-opencode"/>
-    <summary>37 relation-new, 12 relation-removed</summary>
-    <content type="html">&lt;p&gt;37 relation-new, 12 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00cbfccd8124"&gt;mocks&lt;/a&gt;: relation-new (same): – → sw-00cbfccd8124 → sw-79b28b235fb4&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-089a7b135bdc"&gt;mocks&lt;/a&gt;: relation-new (same): – → sw-089a7b135bdc → sw-79b28b235fb4&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0a9791d081f4"&gt;Identity Manager&lt;/a&gt;: relation-new (same): – → sw-0a9791d081f4 → sw-35a5aaec99d7&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-23e120182ff7"&gt;connector&lt;/a&gt;: relation-new (same): – → sw-23e120182ff7 → sw-b3ec12547631&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-294218d6dfed"&gt;Updater&lt;/a&gt;: relation-new (same): – → sw-294218d6dfed → sw-4c6b10452c5a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-33f5d179cfeb"&gt;Open WebUI&lt;/a&gt;: relation-new (same): – → sw-33f5d179cfeb → sw-8b869ab584c5&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 49 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>dpga: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/dpga</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="dpga"/>
-    <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9975e6b73d2d"&gt;OpenStreetMap&lt;/a&gt;: relation-new (same-name-different-software): – → sw-9975e6b73d2d → sw-98e63c900bb2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ee-koodivaramu: 11 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/ee-koodivaramu</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="ee-koodivaramu"/>
-    <summary>11 relation-new</summary>
-    <content type="html">&lt;p&gt;11 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-01fb95e5c5ba"&gt;java.commons&lt;/a&gt;: relation-new (same): – → sw-01fb95e5c5ba → sw-beff7805aec4&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1b0a9db03352"&gt;Ruuter&lt;/a&gt;: relation-new (same): – → sw-1b0a9db03352 → sw-5cd8523b993d&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1cb1743f4f3d"&gt;ReSQL&lt;/a&gt;: relation-new (same): – → sw-1cb1743f4f3d → sw-ce20c828bb9e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-29c952b2f5a3"&gt;chat-widget&lt;/a&gt;: relation-new (same): – → sw-29c952b2f5a3 → sw-bf78a8bc2c1f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4f94f54f81f2"&gt;java.commons&lt;/a&gt;: relation-new (same): – → sw-4f94f54f81f2 → sw-beff7805aec4&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-562076a55156"&gt;Ruuter&lt;/a&gt;: relation-new (same): – → sw-562076a55156 → sw-5cd8523b993d&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 11 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>eu-oss-catalogue: 227 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/eu-oss-catalogue</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="eu-oss-catalogue"/>
-    <summary>226 relation-new, 1 relation-removed</summary>
-    <content type="html">&lt;p&gt;226 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-009166858fb0"&gt;Gesundheits- und Pflegeplattform&lt;/a&gt;: relation-new (copy-of): – → sw-009166858fb0 → repo:gitlab.opencode.de/oc00003136130/gesundheits-und-pflegeplattform&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-02da03eb58d6"&gt;Smart Village App&lt;/a&gt;: relation-new (copy-of): – → sw-02da03eb58d6 → repo:github.com/ikuseigmbh/smart-village-app-app&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-03a4a284c35a"&gt;Referenzprojekt-Component1&lt;/a&gt;: relation-new (copy-of): – → sw-03a4a284c35a → repo:gitlab.opencode.de/schauder/referenzprojekt-component-1&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-048ec3fa0158"&gt;SPARK Workflow&lt;/a&gt;: relation-new (copy-of): – → sw-048ec3fa0158 → sw-03eb779ca053&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-051fe48a5b30"&gt;GovStack&lt;/a&gt;: relation-new (copy-of): – → sw-051fe48a5b30 → repo:gitlab.opencode.de/govstack/govstack-specifications&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-059b5672e5e3"&gt;PILOS&lt;/a&gt;: relation-new (copy-of): – → sw-059b5672e5e3 → repo:github.com/thm-health/pilos&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 227 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>fi-dvv: 5 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fi-dvv</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fi-dvv"/>
     <summary>4 relation-new, 1 relation-removed</summary>
-    <content type="html">&lt;p&gt;4 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-002a6579242b"&gt;ckanext-datarequests&lt;/a&gt;: relation-new (same): – → sw-002a6579242b → sw-fa5ed0efb465&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-541515db53f8"&gt;ckanext-showcase&lt;/a&gt;: relation-new (same): – → sw-541515db53f8 → sw-16cc34e14b97&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9ed7060a79e1"&gt;xmldom&lt;/a&gt;: relation-new (same): – → sw-9ed7060a79e1 → sw-d684bddeaa88&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9efc45778dfa"&gt;e-identification-mobile-idp-plugin&lt;/a&gt;: relation-new (fork): – → sw-9efc45778dfa → sw-46935dd479f0&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9efc45778dfa"&gt;e-identification-mobile-idp-plugin&lt;/a&gt;: relation-removed (fork): sw-9efc45778dfa → repo:github.com/cscfi/shibboleth-idp-mobile-auth → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 5 of 5 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;4 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4497462e5385"&gt;templates&lt;/a&gt;: relation-new (same): – → sw-4497462e5385 → sw-27fad3f0c13e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-98732d141eb4"&gt;search&lt;/a&gt;: relation-new (same): – → sw-98732d141eb4 → sw-b1d127ea8b0c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-98732d141eb4"&gt;search&lt;/a&gt;: relation-new (same): – → sw-98732d141eb4 → sw-d479e6ac263a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c391b4e6517d"&gt;atramhasis&lt;/a&gt;: relation-new (fork): – → sw-c391b4e6517d → sw-0044841e3d7e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c391b4e6517d"&gt;atramhasis&lt;/a&gt;: relation-removed (fork): sw-c391b4e6517d → repo:github.com/onroerenderfgoed/atramhasis → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 5 of 5 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>fr-comptoir: 3 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-comptoir</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fr-comptoir"/>
-    <summary>3 relation-new</summary>
-    <content type="html">&lt;p&gt;3 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-003e6f768245"&gt;OpenRecensement&lt;/a&gt;: relation-new (same): – → sw-003e6f768245 → sw-a0ea55fee500&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-162eb3057258"&gt;OpenReglement&lt;/a&gt;: relation-new (same): – → sw-162eb3057258 → sw-8d41ea261a03&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a5c2b5de77ac"&gt;Fail2ban&lt;/a&gt;: relation-new (same): – → sw-a5c2b5de77ac → sw-7d57e9434dc8&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 3 of 3 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <title>ch-opencode-swiss: 40 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/ch-opencode-swiss</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="ch-opencode-swiss"/>
+    <summary>23 relation-new, 17 relation-removed</summary>
+    <content type="html">&lt;p&gt;23 relation-new, 17 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0b2f9e545e70"&gt;snippets&lt;/a&gt;: relation-new (same): – → sw-0b2f9e545e70 → sw-a6fdba2ac825&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1a8e92d7d67a"&gt;events&lt;/a&gt;: relation-new (same): – → sw-1a8e92d7d67a → sw-b3f2b159feee&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1e4c9debae61"&gt;dataset_tools&lt;/a&gt;: relation-new (same): – → sw-1e4c9debae61 → sw-03d5aa39f57e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1f4aecf209b7"&gt;index&lt;/a&gt;: relation-new (same): – → sw-1f4aecf209b7 → sw-cff3b08468ea&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-20e9d3b8f7a4"&gt;numerical_methods&lt;/a&gt;: relation-new (same): – → sw-20e9d3b8f7a4 → sw-1d5d3c880bed&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-352939d47aeb"&gt;templates&lt;/a&gt;: relation-new (same): – → sw-352939d47aeb → sw-27fad3f0c13e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3fcb577b0b94"&gt;tutorials&lt;/a&gt;: relation-new (same): – → sw-3fcb577b0b94 → sw-00f9efbd6af8&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3fcb577b0b94"&gt;tutorials&lt;/a&gt;: relation-new (same): – → sw-3fcb577b0b94 → sw-3056272f4ac6&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 40 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>fr-sill: 10 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-sill</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fr-sill"/>
-    <summary>8 relation-new, 2 relation-removed</summary>
-    <content type="html">&lt;p&gt;8 relation-new, 2 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-06cbcf4e561c"&gt;Mercator&lt;/a&gt;: relation-new (same-name-different-software): – → sw-06cbcf4e561c → sw-f2443510ff31&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-27b949efa279"&gt;Packer&lt;/a&gt;: relation-new (same): – → sw-27b949efa279 → sw-268be9e906fc&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-53b1bfd3d1a3"&gt;OpenSearch&lt;/a&gt;: relation-new (same-name-different-software): – → sw-53b1bfd3d1a3 → sw-8a64500ce854&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-659ab127e738"&gt;Jenkins&lt;/a&gt;: relation-new (same): – → sw-659ab127e738 → sw-3d30cc028f7f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6c1159192eff"&gt;JupyterHub&lt;/a&gt;: relation-new (same): – → sw-6c1159192eff → sw-dabfb407d93a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-98459b200a18"&gt;Caddy&lt;/a&gt;: relation-new (same): – → sw-98459b200a18 → sw-4beea177f47b&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 10 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <title>code-europa-eu: 46 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/code-europa-eu</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="code-europa-eu"/>
+    <summary>31 relation-new, 15 relation-removed</summary>
+    <content type="html">&lt;p&gt;31 relation-new, 15 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00df75ba2042"&gt;Humaint annotator&lt;/a&gt;: relation-new (same): – → sw-00df75ba2042 → sw-ed5a374f4ed1&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-18bf366253ab"&gt;jeolib-jiplib&lt;/a&gt;: relation-new (same): – → sw-18bf366253ab → sw-458b73293a6b&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2885c84c1cb6"&gt;jeolib-pyjeo&lt;/a&gt;: relation-new (same): – → sw-2885c84c1cb6 → sw-953d9f130661&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2dc21b8100b2"&gt;Toolkit&lt;/a&gt;: relation-new (same): – → sw-2dc21b8100b2 → sw-3ad01954674b&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-30b8ed4da946"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-30b8ed4da946 → sw-4da431dd0703&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-30b8ed4da946"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-30b8ed4da946 → sw-78903cf056ee&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-30b8ed4da946"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-30b8ed4da946 → sw-d9fa65d0e75b&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-33cc674fa8c3"&gt;vscode&lt;/a&gt;: relation-new (same): – → sw-33cc674fa8c3 → sw-0915d5f767ed&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 46 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>gr-grnet: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/gr-grnet</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="gr-grnet"/>
+    <title>de-muenchen-opensource: 8 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/de-muenchen-opensource</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="de-muenchen-opensource"/>
+    <summary>3 relation-new, 5 relation-removed</summary>
+    <content type="html">&lt;p&gt;3 relation-new, 5 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-862187215727"&gt;providence&lt;/a&gt;: relation-new (same): – → sw-862187215727 → sw-ceec60de01b9&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9aa98254b19c"&gt;archivematica&lt;/a&gt;: relation-new (same): – → sw-9aa98254b19c → sw-9a45f9d43f68&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-eb790ef338b8"&gt;litellm&lt;/a&gt;: relation-new (same): – → sw-eb790ef338b8 → sw-10f2f4ecda59&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a7781272fb99"&gt;government.github.com&lt;/a&gt;: relation-removed (same): sw-a7781272fb99 → sw-481016d8794e → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a7781272fb99"&gt;government.github.com&lt;/a&gt;: relation-removed (same): sw-a7781272fb99 → sw-8c6462df86b2 → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a7781272fb99"&gt;government.github.com&lt;/a&gt;: relation-removed (same): sw-a7781272fb99 → sw-b0d29d3ffed1 → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a7781272fb99"&gt;government.github.com&lt;/a&gt;: relation-removed (same): sw-a7781272fb99 → sw-b0ec4822f4b2 → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a7781272fb99"&gt;government.github.com&lt;/a&gt;: relation-removed (same): sw-a7781272fb99 → sw-fa7150df082b → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 8 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>de-opencode: 77 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/de-opencode</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="de-opencode"/>
+    <summary>60 relation-new, 17 relation-removed</summary>
+    <content type="html">&lt;p&gt;60 relation-new, 17 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-00d41829fa42"&gt;agent-vm&lt;/a&gt;: relation-new (same): – → sw-00d41829fa42 → sw-d8e1d1440bde&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-082206717fa9"&gt;mariadb&lt;/a&gt;: relation-new (same): – → sw-082206717fa9 → sw-8cf05977ec69&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-19eecc6f0b8f"&gt;keycloak-extension-oid4vp&lt;/a&gt;: relation-new (same): – → sw-19eecc6f0b8f → sw-35bc5f5fddd2&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-20ba74859b08"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-20ba74859b08 → sw-4da431dd0703&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-20ba74859b08"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-20ba74859b08 → sw-78903cf056ee&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-20ba74859b08"&gt;Orchestrator&lt;/a&gt;: relation-new (same): – → sw-20ba74859b08 → sw-d9fa65d0e75b&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2b6aa52dd7d5"&gt;pgbouncer&lt;/a&gt;: relation-new (same): – → sw-2b6aa52dd7d5 → sw-3990cc9848b8&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2b6aa52dd7d5"&gt;pgbouncer&lt;/a&gt;: relation-new (same): – → sw-2b6aa52dd7d5 → sw-720425b682e4&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 77 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>dk-digst-github: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/dk-digst-github</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="dk-digst-github"/>
     <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7d8221ecfe7f"&gt;simplesamlphp&lt;/a&gt;: relation-new (same): – → sw-7d8221ecfe7f → sw-52ea8ce751c5&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c5a84228286e"&gt;ckanext-harvest&lt;/a&gt;: relation-new (same): – → sw-c5a84228286e → sw-11840c484360&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>hr-codeforcroatia: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/hr-codeforcroatia</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>ee-koodivaramu: 3 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/ee-koodivaramu</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="ee-koodivaramu"/>
+    <summary>3 relation-new</summary>
+    <content type="html">&lt;p&gt;3 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6f34e06e447c"&gt;Disain&lt;/a&gt;: relation-new (same): – → sw-6f34e06e447c → sw-0543719c89ed&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-dcf004a72378"&gt;api-gateway&lt;/a&gt;: relation-new (same): – → sw-dcf004a72378 → sw-f7afb7a7aa5c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f5c737d0600c"&gt;api-gateway&lt;/a&gt;: relation-new (same): – → sw-f5c737d0600c → sw-f7afb7a7aa5c&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 3 of 3 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>es-aranda-de-duero: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/es-aranda-de-duero</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="es-aranda-de-duero"/>
+    <summary>1 relation-new</summary>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-177b745f1544"&gt;easyappointments&lt;/a&gt;: relation-new (same): – → sw-177b745f1544 → sw-07e0b48d03c5&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>eu-floss-pso-ospos: 12 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/eu-floss-pso-ospos</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="eu-floss-pso-ospos"/>
+    <summary>12 relation-new</summary>
+    <content type="html">&lt;p&gt;12 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-074bec83bd73"&gt;ansible-collection-oots&lt;/a&gt;: relation-new (same): – → sw-074bec83bd73 → sw-f2353c153413&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2a05277abb07"&gt;secretariat&lt;/a&gt;: relation-new (same): – → sw-2a05277abb07 → sw-c27563122303&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3603fa8d3152"&gt;cal.com&lt;/a&gt;: relation-new (same): – → sw-3603fa8d3152 → sw-de85dc4976bd&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-388b5e743c68"&gt;grist-cw-intra-form&lt;/a&gt;: relation-new (fork): – → sw-388b5e743c68 → repo:github.com/maluhialoha/grist-cw-intra-form&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-61534311c0c8"&gt;dockerfiles&lt;/a&gt;: relation-new (same): – → sw-61534311c0c8 → sw-ce9947201782&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-647d8490614d"&gt;styleguide&lt;/a&gt;: relation-new (same): – → sw-647d8490614d → sw-befc8961daee&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-73da2ea5d59e"&gt;outline&lt;/a&gt;: relation-new (same): – → sw-73da2ea5d59e → sw-4196829bba8a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-82065913e68a"&gt;messages&lt;/a&gt;: relation-new (same): – → sw-82065913e68a → sw-0cbe602b089e&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 12 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>eu-oss-catalogue: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/eu-oss-catalogue</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="eu-oss-catalogue"/>
+    <summary>1 relation-new</summary>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5ed6b2caacf4"&gt;cBioPortal&lt;/a&gt;: relation-new (same-name-different-software): – → sw-5ed6b2caacf4 → sw-f69a6e0bbbe7&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>fi-dvv: 3 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fi-dvv</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fi-dvv"/>
+    <summary>3 relation-new</summary>
+    <content type="html">&lt;p&gt;3 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-75f291030d55"&gt;drupal-project&lt;/a&gt;: relation-new (same): – → sw-75f291030d55 → sw-3e293f80b801&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-90213b4fee73"&gt;ckanext-harvest&lt;/a&gt;: relation-new (same): – → sw-90213b4fee73 → sw-11840c484360&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f143d48cc0fe"&gt;swagger-ui&lt;/a&gt;: relation-new (same): – → sw-f143d48cc0fe → sw-f44fd646a7b6&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 3 of 3 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>fr-adullact-forge: 12 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-adullact-forge</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fr-adullact-forge"/>
+    <summary>5 relation-new, 7 relation-removed</summary>
+    <content type="html">&lt;p&gt;5 relation-new, 7 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-034624dd69c6"&gt;API Particulier&lt;/a&gt;: relation-new (same): – → sw-034624dd69c6 → sw-71cb6f164495&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4ce29c831f31"&gt;Crypto&lt;/a&gt;: relation-new (same): – → sw-4ce29c831f31 → sw-21563365efe5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6b373aa34e30"&gt;Rocket-Chat&lt;/a&gt;: relation-new (same): – → sw-6b373aa34e30 → sw-97d07fc1df29&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-baad9d5f4d1d"&gt;translations&lt;/a&gt;: relation-new (same): – → sw-baad9d5f4d1d → sw-2ef0b0743392&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-ca45f6742b0a"&gt;models&lt;/a&gt;: relation-new (same): – → sw-ca45f6742b0a → sw-10b345f1eb19&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5cf6cec7a712"&gt;ontology&lt;/a&gt;: relation-removed (fork): sw-5cf6cec7a712 → sw-7adf8a9f5f8c → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5cf6cec7a712"&gt;ontology&lt;/a&gt;: relation-removed (same-name-different-software): sw-5cf6cec7a712 → sw-639b791ff05b → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5cf6cec7a712"&gt;ontology&lt;/a&gt;: relation-removed (same-name-different-software): sw-5cf6cec7a712 → sw-994879e64ece → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 12 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>fr-bordeaux-metropole-gitlab: 2 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-bordeaux-metropole-gitlab</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fr-bordeaux-metropole-gitlab"/>
+    <summary>2 relation-new</summary>
+    <content type="html">&lt;p&gt;2 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7a1769060703"&gt;sitemap&lt;/a&gt;: relation-new (same): – → sw-7a1769060703 → sw-a892d975607f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-84c82b515f48"&gt;Vardumper&lt;/a&gt;: relation-new (same): – → sw-84c82b515f48 → sw-9dbde3f336c2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>fr-comptoir: 4 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-comptoir</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fr-comptoir"/>
+    <summary>4 relation-new</summary>
+    <content type="html">&lt;p&gt;4 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-bd4b90cfd5c6"&gt;URL shortener&lt;/a&gt;: relation-new (same): – → sw-bd4b90cfd5c6 → sw-9af8f347974f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f950fa074c85"&gt;samba&lt;/a&gt;: relation-new (same-name-different-software): – → sw-f950fa074c85 → sw-852075131b26&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-fb1c022db060"&gt;Scratch&lt;/a&gt;: relation-new (same): – → sw-fb1c022db060 → sw-dbc1ce101f6a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-fb1c022db060"&gt;Scratch&lt;/a&gt;: relation-new (same-name-different-software): – → sw-fb1c022db060 → sw-c94ad175f17c&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 4 of 4 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>fr-sill: 24 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-sill</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fr-sill"/>
+    <summary>20 relation-new, 4 relation-removed</summary>
+    <content type="html">&lt;p&gt;20 relation-new, 4 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-099749dc95f1"&gt;CodiMD&lt;/a&gt;: relation-new (same): – → sw-099749dc95f1 → sw-be1c273bf1ae&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-099749dc95f1"&gt;CodiMD&lt;/a&gt;: relation-new (same): – → sw-099749dc95f1 → sw-c7eb96e7db1f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-174905fb96d4"&gt;PlantUML&lt;/a&gt;: relation-new (same): – → sw-174905fb96d4 → sw-8fa287e831f5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-174905fb96d4"&gt;PlantUML&lt;/a&gt;: relation-new (same-name-different-software): – → sw-174905fb96d4 → sw-0139dec0b421&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3b79e14c28a5"&gt;Grist&lt;/a&gt;: relation-new (same-name-different-software): – → sw-3b79e14c28a5 → sw-26415f1abd2c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-50313f45da71"&gt;MariaDB&lt;/a&gt;: relation-new (same): – → sw-50313f45da71 → sw-8cf05977ec69&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-600ab1b458c1"&gt;CollectiveAccess&lt;/a&gt;: relation-new (same): – → sw-600ab1b458c1 → sw-93c34232f800&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-605c49e8938b"&gt;geOrchestra&lt;/a&gt;: relation-new (same): – → sw-605c49e8938b → sw-d55f09068270&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 24 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gr-eellak: 4 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/gr-eellak</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="gr-eellak"/>
+    <summary>4 relation-new</summary>
+    <content type="html">&lt;p&gt;4 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-17de92fdc5fc"&gt;ToolKit-Repositories&lt;/a&gt;: relation-new (same): – → sw-17de92fdc5fc → sw-d3bbcd62c431&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-73fb1e87ab2e"&gt;toolkit-metabasi&lt;/a&gt;: relation-new (same): – → sw-73fb1e87ab2e → sw-9722d0fe6953&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c5bd04633021"&gt;ToolKit-Mature-OpenSource&lt;/a&gt;: relation-new (same): – → sw-c5bd04633021 → sw-62063db7c816&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f585cdcc9b98"&gt;easyappointments&lt;/a&gt;: relation-new (same): – → sw-f585cdcc9b98 → sw-07e0b48d03c5&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 4 of 4 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gr-ellak-ma: 2 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/gr-ellak-ma</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="gr-ellak-ma"/>
+    <summary>2 relation-new</summary>
+    <content type="html">&lt;p&gt;2 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-35fbb2955958"&gt;DigitalSIgnatureCheckGR&lt;/a&gt;: relation-new (same): – → sw-35fbb2955958 → sw-af3cd4eae8d3&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-dc244e7032bc"&gt;Edu-PreSchool&lt;/a&gt;: relation-new (same): – → sw-dc244e7032bc → sw-64704af9fae0&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gr-grnet: 35 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/gr-grnet</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="gr-grnet"/>
+    <summary>34 relation-new, 1 relation-removed</summary>
+    <content type="html">&lt;p&gt;34 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-068ecffa54fd"&gt;snf-ganeti&lt;/a&gt;: relation-new (same): – → sw-068ecffa54fd → sw-5fa1f6504b82&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-07a9ed355c4e"&gt;snf-nfdhcpd&lt;/a&gt;: relation-new (same): – → sw-07a9ed355c4e → sw-103d0f4e877f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0d2e6c9b3d2e"&gt;okeanos-LoD&lt;/a&gt;: relation-new (same): – → sw-0d2e6c9b3d2e → sw-934b9d67b46f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-109ea054590b"&gt;academic-id-inspector-ios&lt;/a&gt;: relation-new (same): – → sw-109ea054590b → sw-f9fa4906bda3&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-22705ec73d58"&gt;icaas-agent&lt;/a&gt;: relation-new (same): – → sw-22705ec73d58 → sw-e9015d91ae73&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2fd90006599f"&gt;grnet-media-pack&lt;/a&gt;: relation-new (same): – → sw-2fd90006599f → sw-7fd121497c56&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3413da671c82"&gt;mon_map&lt;/a&gt;: relation-new (same): – → sw-3413da671c82 → sw-65e48abbc028&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-396452c4ea42"&gt;flowspy&lt;/a&gt;: relation-new (same): – → sw-396452c4ea42 → sw-80a9d9f495f3&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 35 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>hr-codeforcroatia: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/hr-codeforcroatia</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="hr-codeforcroatia"/>
     <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f85da1118fe7"&gt;storage&lt;/a&gt;: relation-new (same): – → sw-f85da1118fe7 → sw-44b5a7cb764d&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-f85da1118fe7"&gt;storage&lt;/a&gt;: relation-new (same): – → sw-f85da1118fe7 → sw-d4676f3d7b27&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>it-italia-github: 3 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/it-italia-github</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>in-house-gitlab: 12 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/in-house-gitlab</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="in-house-gitlab"/>
+    <summary>7 relation-new, 5 relation-removed</summary>
+    <content type="html">&lt;p&gt;7 relation-new, 5 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-012d5a24ea29"&gt;API Gateway&lt;/a&gt;: relation-new (same): – → sw-012d5a24ea29 → sw-f7afb7a7aa5c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0e988ee7893c"&gt;pipelines&lt;/a&gt;: relation-new (same): – → sw-0e988ee7893c → sw-def5378caf84&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-11425fba0551"&gt;Content&lt;/a&gt;: relation-new (same): – → sw-11425fba0551 → sw-04eb57171289&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-44b5a7cb764d"&gt;Storage&lt;/a&gt;: relation-new (same): – → sw-44b5a7cb764d → sw-d4676f3d7b27&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5df9ece82d6f"&gt;Matomo&lt;/a&gt;: relation-new (same): – → sw-5df9ece82d6f → sw-a314746dae3a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7075f0f8cd36"&gt;guppy&lt;/a&gt;: relation-new (same): – → sw-7075f0f8cd36 → sw-6e0e4a8a2f38&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-e7e606b3044e"&gt;Templates&lt;/a&gt;: relation-new (same): – → sw-e7e606b3044e → sw-27fad3f0c13e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-392923d3847c"&gt;ESLint config&lt;/a&gt;: relation-removed (same): sw-392923d3847c → sw-591dade33f6a → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 12 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>it-italia-github: 13 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/it-italia-github</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="it-italia-github"/>
-    <summary>2 relation-new, 1 relation-removed</summary>
-    <content type="html">&lt;p&gt;2 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-8b1e17ed05fb"&gt;dati.gov.it&lt;/a&gt;: relation-new (same-name-different-software): – → sw-8b1e17ed05fb → sw-972e79099b3c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b13371c160d8"&gt;w3id.org&lt;/a&gt;: relation-new (same): – → sw-b13371c160d8 → sw-22ff5da10852&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7ee740323c27"&gt;publiccode.yml&lt;/a&gt;: relation-removed (same): sw-7ee740323c27 → sw-455fc841dfb3 → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 3 of 3 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>4 relation-new, 9 relation-removed</summary>
+    <content type="html">&lt;p&gt;4 relation-new, 9 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4cf3d6f9a170"&gt;domain-scan&lt;/a&gt;: relation-new (same): – → sw-4cf3d6f9a170 → sw-0b7d3218fb03&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-60eb41204646"&gt;swagger-ui&lt;/a&gt;: relation-new (same): – → sw-60eb41204646 → sw-f44fd646a7b6&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9a0eb7074a0d"&gt;spid-express&lt;/a&gt;: relation-new (fork): – → sw-9a0eb7074a0d → sw-04f3d8d51e4e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b661e06bd12c"&gt;ckanext-harvest&lt;/a&gt;: relation-new (same): – → sw-b661e06bd12c → sw-11840c484360&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9a0eb7074a0d"&gt;spid-express&lt;/a&gt;: relation-removed (fork): sw-9a0eb7074a0d → repo:github.com/pagopa/io-spid-commons → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b13371c160d8"&gt;w3id.org&lt;/a&gt;: relation-removed (same): sw-b13371c160d8 → sw-22ff5da10852 → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b13371c160d8"&gt;w3id.org&lt;/a&gt;: relation-removed (same): sw-b13371c160d8 → sw-2cbbef505843 → –&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-b13371c160d8"&gt;w3id.org&lt;/a&gt;: relation-removed (same): sw-b13371c160d8 → sw-4beec0a6f9a1 → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 13 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>nl-code-overheid: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/nl-code-overheid</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>nl-code-overheid: 10 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/nl-code-overheid</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="nl-code-overheid"/>
-    <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-be3fd861cd63"&gt;fhir-ig-template&lt;/a&gt;: relation-new (same): – → sw-be3fd861cd63 → sw-1ff4cea53385&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>7 relation-new, 3 relation-removed</summary>
+    <content type="html">&lt;p&gt;7 relation-new, 3 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-137b3d684c65"&gt;mijn-bureau-loadtest&lt;/a&gt;: relation-new (copy-of): – → nl-code-overheid:170 → sw-137b3d684c65&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-137b3d684c65"&gt;mijn-bureau-loadtest&lt;/a&gt;: relation-new (mirror): – → nl-code-overheid:170 → sw-137b3d684c65&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2ccbfc434809"&gt;matrix-archive-module&lt;/a&gt;: relation-new (copy-of): – → nl-code-overheid:169 → sw-2ccbfc434809&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2ccbfc434809"&gt;matrix-archive-module&lt;/a&gt;: relation-new (mirror): – → nl-code-overheid:169 → sw-2ccbfc434809&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a5eadc4f8137"&gt;woo-besluit-broncode-digid&lt;/a&gt;: relation-new (copy-of): – → nl-code-overheid:10 → sw-a5eadc4f8137&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a5eadc4f8137"&gt;woo-besluit-broncode-digid&lt;/a&gt;: relation-new (mirror): – → nl-code-overheid:10 → sw-a5eadc4f8137&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-be3fd861cd63"&gt;fhir-ig-template&lt;/a&gt;: relation-new (same): – → sw-be3fd861cd63 → sw-57bf20655345&lt;/li&gt;&lt;li&gt;&lt;a href="https://code.overheid.nl/MinBZK/woo-besluit-broncode-digid"&gt;woo-besluit-broncode-digid&lt;/a&gt;: relation-removed (copy-of): sw-9b26d29f7bb8 → repo:github.com/minbzk/woo-besluit-broncode-digid → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 10 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>nl-opencatalogi: 24 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/nl-opencatalogi</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>nl-design-system: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/nl-design-system</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="nl-design-system"/>
+    <summary>1 relation-new</summary>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a3620be66419"&gt;matomo&lt;/a&gt;: relation-new (same-name-different-software): – → sw-a3620be66419 → sw-a314746dae3a&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>nl-opencatalogi: 18 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/nl-opencatalogi</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="nl-opencatalogi"/>
-    <summary>19 relation-new, 5 relation-removed</summary>
-    <content type="html">&lt;p&gt;19 relation-new, 5 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-15d7b425fd87"&gt;swagger-codegen-generators&lt;/a&gt;: relation-new (same): – → sw-15d7b425fd87 → sw-107e0a786828&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2cbbef505843"&gt;w3id.org&lt;/a&gt;: relation-new (same): – → sw-2cbbef505843 → sw-22ff5da10852&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3b053f4bd256"&gt;swagger-codegen&lt;/a&gt;: relation-new (same): – → sw-3b053f4bd256 → sw-41781ebf2c28&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3b053f4bd256"&gt;swagger-codegen&lt;/a&gt;: relation-new (same): – → sw-3b053f4bd256 → sw-e05c5f913910&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-44aa72d9d576"&gt;pyqgis&lt;/a&gt;: relation-new (same): – → sw-44aa72d9d576 → sw-2502bccec818&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6d1c77f7891f"&gt;KissBundle&lt;/a&gt;: relation-new (fork): – → sw-6d1c77f7891f → sw-3da642f0ff45&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 24 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>10 relation-new, 8 relation-removed</summary>
+    <content type="html">&lt;p&gt;10 relation-new, 8 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-219f8e7aeae7"&gt;androidapp&lt;/a&gt;: relation-new (same): – → sw-219f8e7aeae7 → sw-d0ebce0e110f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3218311baded"&gt;leiden&lt;/a&gt;: relation-new (same): – → sw-3218311baded → sw-55820a1be3a3&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3b053f4bd256"&gt;swagger-codegen&lt;/a&gt;: relation-new (same): – → sw-3b053f4bd256 → sw-bb98487a128e&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-66bbb0981996"&gt;actions&lt;/a&gt;: relation-new (same): – → sw-66bbb0981996 → sw-5e42f29f4143&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7a195afc9d10"&gt;plotly.js&lt;/a&gt;: relation-new (same): – → sw-7a195afc9d10 → sw-44ad52868cc6&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-80fecf5aab7a"&gt;open-zaak&lt;/a&gt;: relation-new (same): – → sw-80fecf5aab7a → sw-418e2fa08119&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-88757bb4c7d1"&gt;maintenance-page&lt;/a&gt;: relation-new (same): – → sw-88757bb4c7d1 → sw-51529014b2fb&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-93400655c8d1"&gt;themes&lt;/a&gt;: relation-new (same): – → sw-93400655c8d1 → sw-dbe20ecaf349&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 18 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>pt-azores: 2 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/pt-azores</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>pt-azores: 5 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/pt-azores</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="pt-azores"/>
-    <summary>2 relation-new</summary>
-    <content type="html">&lt;p&gt;2 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57dc38e30768"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-57dc38e30768 → sw-2b4eed8987f5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57dc38e30768"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-57dc38e30768 → sw-681f6252d68d&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>5 relation-new</summary>
+    <content type="html">&lt;p&gt;5 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1c16215f5011"&gt;providence&lt;/a&gt;: relation-new (same): – → sw-1c16215f5011 → sw-ceec60de01b9&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57dc38e30768"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-57dc38e30768 → sw-e8563450207f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57dc38e30768"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-57dc38e30768 → sw-f83c7b398b4d&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6c3861c43cac"&gt;collectiveaccess&lt;/a&gt;: relation-new (same): – → sw-6c3861c43cac → sw-93c34232f800&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-e9f0e63b0afc"&gt;dspace-xmlui-lang&lt;/a&gt;: relation-new (same): – → sw-e9f0e63b0afc → sw-249191e7a8ab&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 5 of 5 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>pt-fccn: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/pt-fccn</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>pt-fccn: 3 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/pt-fccn</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="pt-fccn"/>
-    <summary>1 relation-new</summary>
-    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-598c80e8d952"&gt;maintenance&lt;/a&gt;: relation-new (same): – → sw-598c80e8d952 → sw-035192c1f910&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>3 relation-new</summary>
+    <content type="html">&lt;p&gt;3 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0b13e6bf614a"&gt;superset&lt;/a&gt;: relation-new (same): – → sw-0b13e6bf614a → sw-4236b9928b64&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-358376c009eb"&gt;ansible-firewall&lt;/a&gt;: relation-new (same): – → sw-358376c009eb → sw-497c26256a0d&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-598c80e8d952"&gt;maintenance&lt;/a&gt;: relation-new (same): – → sw-598c80e8d952 → sw-679efb7290bf&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 3 of 3 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>se-digg: 2 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/se-digg</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="se-digg"/>
-    <summary>1 relation-new, 1 relation-removed</summary>
-    <content type="html">&lt;p&gt;1 relation-new, 1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3222967ace9e"&gt;wallet-ecosystem&lt;/a&gt;: relation-new (same): – → sw-3222967ace9e → sw-94e1a26a57b8&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2297a107cc26"&gt;wallet-provider&lt;/a&gt;: relation-removed (same-name-different-software): sw-2297a107cc26 → sw-3586def74701 → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 2 of 2 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>se-helsingborg: 4 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/se-helsingborg</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>se-helsingborg: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/se-helsingborg</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="se-helsingborg"/>
-    <summary>4 relation-new</summary>
-    <content type="html">&lt;p&gt;4 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0a13d2805679"&gt;schema&lt;/a&gt;: relation-new (same): – → sw-0a13d2805679 → sw-8000cabcfc6a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-50ebd1b96724"&gt;kiosk&lt;/a&gt;: relation-new (same): – → sw-50ebd1b96724 → sw-9395956fabb9&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a15d1862abf5"&gt;OpenStreetMap&lt;/a&gt;: relation-new (same): – → sw-a15d1862abf5 → sw-98e63c900bb2&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-a261de0e6116"&gt;upload-artifact&lt;/a&gt;: relation-new (same): – → sw-a261de0e6116 → sw-84b916bc8f37&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 4 of 4 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>1 relation-new</summary>
+    <content type="html">&lt;p&gt;1 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2d23e477386b"&gt;styleguide&lt;/a&gt;: relation-new (same-name-different-software): – → sw-2d23e477386b → sw-befc8961daee&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>se-offentligkod: 6 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/se-offentligkod</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>se-offentligkod: 14 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/se-offentligkod</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="se-offentligkod"/>
-    <summary>6 relation-new</summary>
-    <content type="html">&lt;p&gt;6 relation-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-454424ff806b"&gt;Jenkins&lt;/a&gt;: relation-new (same): – → sw-454424ff806b → sw-3d30cc028f7f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5f52f95f21bb"&gt;Diwise&lt;/a&gt;: relation-new (same): – → sw-5f52f95f21bb → sw-641a3dd84b7f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6333e97e6c6e"&gt;Langchain&lt;/a&gt;: relation-new (same): – → sw-6333e97e6c6e → sw-75172256ddd5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6a3d5be4d293"&gt;OpenStreetMap&lt;/a&gt;: relation-new (same): – → sw-6a3d5be4d293 → sw-98e63c900bb2&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-734ba47b1d4c"&gt;OpenWebui&lt;/a&gt;: relation-new (same): – → sw-734ba47b1d4c → sw-8b869ab584c5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-98bda10565b7"&gt;Caddy&lt;/a&gt;: relation-new (same): – → sw-98bda10565b7 → sw-4beea177f47b&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 6 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>11 relation-new, 3 relation-removed</summary>
+    <content type="html">&lt;p&gt;11 relation-new, 3 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-0e61d9d9d029"&gt;Smartakartan&lt;/a&gt;: relation-new (same): – → sw-0e61d9d9d029 → sw-25e85fe87a5c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-10f549dfaf8d"&gt;Django&lt;/a&gt;: relation-new (same): – → sw-10f549dfaf8d → sw-8fca169bc8aa&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-27e167eac0df"&gt;Archivematica&lt;/a&gt;: relation-new (same): – → sw-27e167eac0df → sw-9a45f9d43f68&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-28bf69428eb2"&gt;Rocket Chat&lt;/a&gt;: relation-new (same): – → sw-28bf69428eb2 → sw-97d07fc1df29&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-5daee85f2c74"&gt;MariaDB&lt;/a&gt;: relation-new (same): – → sw-5daee85f2c74 → sw-8cf05977ec69&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6a3cb883aaab"&gt;Jupyter&lt;/a&gt;: relation-new (same): – → sw-6a3cb883aaab → sw-f4be67e6f29f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-734ba47b1d4c"&gt;OpenWebui&lt;/a&gt;: relation-new (same): – → sw-734ba47b1d4c → sw-4ec17bcb69ae&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-837dbbc54b90"&gt;Moodle&lt;/a&gt;: relation-new (same): – → sw-837dbbc54b90 → sw-1f0cdb7c6eec&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 14 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>url-review: 27 changes on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/url-review</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
+    <title>url-review: 22 changes on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/url-review</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
     <category term="url-review"/>
-    <summary>7 relation-new, 4 relation-removed, 16 software-new</summary>
-    <content type="html">&lt;p&gt;7 relation-new, 4 relation-removed, 16 software-new&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1271f5a32de5"&gt;Fix my street&lt;/a&gt;: relation-new (same): – → sw-1271f5a32de5 → sw-a955f4c5fe6c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-1e7affe897b9"&gt;Sentilo&lt;/a&gt;: relation-new (same): – → sw-1e7affe897b9 → sw-063130c4e09c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3cdc91d96ca4"&gt;OpenTripPlanner&lt;/a&gt;: relation-new (same): – → sw-3cdc91d96ca4 → sw-7027cd63fd80&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-621a68c14683"&gt;Diwise&lt;/a&gt;: relation-new (same): – → sw-621a68c14683 → sw-641a3dd84b7f&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7db2b9169968"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-7db2b9169968 → sw-2b4eed8987f5&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-7db2b9169968"&gt;DSpace&lt;/a&gt;: relation-new (same): – → sw-7db2b9169968 → sw-681f6252d68d&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 6 of 27 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>20 relation-new, 2 relation-removed</summary>
+    <content type="html">&lt;p&gt;20 relation-new, 2 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-24f16dbe935b"&gt;Grist&lt;/a&gt;: relation-new (same): – → sw-24f16dbe935b → sw-26415f1abd2c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2bb7b3f0a827"&gt;OpenWrt&lt;/a&gt;: relation-new (same): – → sw-2bb7b3f0a827 → sw-1ead9222d43a&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-2e8b1c1769e7"&gt;Grist&lt;/a&gt;: relation-new (same): – → sw-2e8b1c1769e7 → sw-26415f1abd2c&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-3cdc91d96ca4"&gt;OpenTripPlanner&lt;/a&gt;: relation-new (same): – → sw-3cdc91d96ca4 → sw-0df55e587688&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-4d4b8689c92c"&gt;Moodle&lt;/a&gt;: relation-new (same): – → sw-4d4b8689c92c → sw-1f0cdb7c6eec&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-56161f468b82"&gt;Samba&lt;/a&gt;: relation-new (same): – → sw-56161f468b82 → sw-852075131b26&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-57f955456c7a"&gt;PHAIDRA&lt;/a&gt;: relation-new (same): – → sw-57f955456c7a → sw-dfd50d156490&lt;/li&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-6a1b4deff7a5"&gt;Cerebrate&lt;/a&gt;: relation-new (same): – → sw-6a1b4deff7a5 → sw-04ed1f0c8629&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 8 of 22 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>fr-adullact-forge: 1 change on 2026-12-28</title>
-    <id>https://eureuse.eu/api/changes/2026-12-28/fr-adullact-forge</id>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"/>
-    <category term="fr-adullact-forge"/>
+    <title>fr-lasuite: 1 change on 2026-12-29</title>
+    <id>https://eureuse.eu/api/changes/2026-12-29/fr-lasuite</id>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" type="application/x-ndjson" href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"/>
+    <category term="fr-lasuite"/>
     <summary>1 relation-removed</summary>
-    <content type="html">&lt;p&gt;1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-c96357fa42cb"&gt;Postgres&lt;/a&gt;: relation-removed (same-name-different-software): sw-c96357fa42cb → sw-a6cc1b1e762e → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-28.jsonl"&gt;changes-2026-12-28.jsonl&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;1 relation-removed&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://eureuse.eu/en/software/#sw=sw-9918ab6465c3"&gt;containers&lt;/a&gt;: relation-removed (same-name-different-software): sw-9918ab6465c3 → sw-c2305752170e → –&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Showing 1 of 1 events. All events: &lt;a href="https://eureuse.eu/api/changes/changes-2026-12-29.jsonl"&gt;changes-2026-12-29.jsonl&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "method": "git-diff of dated index versions (changefeed.py, no LLM)",
  "note": "Events compare two dated versions of the index. 'removed' means not in this version of the index, not proof that the source deleted it. software-merged/-split/-reidentified are changes of our matching, not of the sources.",
  "kinds": [
@@ -27,89 +27,297 @@
   "listing-added",
   "software-new"
  ],
- "events": 31511,
+ "events": 47482,
  "by_kind": {
   "catalogue-new": 13,
-  "source-first-harvested": 20,
-  "licence-changed": 651,
-  "status-changed": 162,
+  "source-first-harvested": 21,
+  "licence-changed": 686,
+  "status-changed": 171,
   "archived-changed": 1,
-  "name-changed": 44,
-  "homepage-changed": 770,
-  "relation-new": 5881,
+  "name-changed": 48,
+  "homepage-changed": 910,
+  "relation-new": 8383,
   "relation-changed": 3872,
-  "relation-removed": 210,
-  "software-reidentified": 6,
-  "source-added": 4189,
-  "software-new": 15692
+  "relation-removed": 360,
+  "software-reidentified": 9,
+  "source-added": 4917,
+  "listing-added": 1,
+  "software-new": 28090
  },
  "by_source": {
-  "url-review-orgs": 14581,
-  "ch-opencode-swiss": 5043,
-  "fr-code-gouv": 1974,
-  "eu-oss-catalogue": 1648,
-  "eu-floss-pso-ospos": 1402,
-  "code-europa-eu": 1356,
-  "url-review": 1342,
-  "de-opencode": 1254,
-  "in-house-gitlab": 662,
-  "nl-oss-register": 364,
-  "it-developers-italia": 182,
-  "fr-sill": 153,
-  "nl-code-overheid": 120,
-  "ee-koodivaramu": 118,
+  "url-review-orgs": 28352,
+  "ch-opencode-swiss": 5083,
+  "fr-code-gouv": 2190,
+  "eu-oss-catalogue": 1649,
+  "discovered-gitlab": 1476,
+  "eu-floss-pso-ospos": 1414,
+  "code-europa-eu": 1402,
+  "url-review": 1364,
+  "de-opencode": 1331,
+  "in-house-gitlab": 674,
+  "nl-oss-register": 450,
+  "it-developers-italia": 214,
+  "fr-sill": 177,
+  "nl-code-overheid": 130,
+  "ee-koodivaramu": 121,
   "bg-dev-portal": 104,
-  "fr-comptoir": 99,
-  "se-offentligkod": 88,
-  "nl-opencatalogi": 85,
-  "fr-adullact-forge": 82,
+  "fr-comptoir": 103,
+  "nl-opencatalogi": 103,
+  "se-offentligkod": 102,
+  "fr-adullact-forge": 94,
   "si-nib-github": 77,
+  "fi-dvv": 73,
   "si-nio": 71,
-  "fi-dvv": 70,
-  "fr-bordeaux-metropole-gitlab": 65,
+  "fr-bordeaux-metropole-gitlab": 67,
   "fr-openmairie": 61,
+  "gr-grnet": 57,
   "cz-msp-github": 45,
   "at-a-sit-plus": 44,
+  "it-italia-github": 42,
   "fr-openmairie-gitlab": 40,
-  "es-aranda-de-duero": 34,
+  "de-muenchen-opensource": 39,
+  "es-aranda-de-duero": 35,
   "lu-lhc-code": 32,
-  "de-muenchen-opensource": 31,
-  "it-italia-github": 29,
   "si-um-lpm-github": 27,
   "dpga": 24,
   "bg-egov": 22,
-  "gr-grnet": 22,
   "ch-oss-catalog": 20,
-  "se-helsingborg": 18,
+  "se-helsingborg": 19,
   "dk-os2": 15,
+  "be-imio": 11,
+  "be-vlaanderen": 11,
   "si-fmf-gitlab": 11,
+  "dk-digst-github": 10,
   "ch-swiss": 9,
-  "dk-digst-github": 9,
+  "pt-azores": 9,
   "se-digg": 9,
+  "gr-eellak": 7,
+  "hr-codeforcroatia": 7,
   "se-skr-dela": 7,
-  "be-vlaanderen": 6,
   "cz-code-gov-cz": 6,
-  "hr-codeforcroatia": 6,
   "mt-govmt-mita": 6,
   "pt-ama": 6,
-  "pt-azores": 4,
-  "be-belgif": 3,
-  "be-imio": 3,
-  "gr-eellak": 3,
+  "pt-fccn": 6,
+  "be-belgif": 4,
+  "gr-ellak-ma": 3,
   "gr-grnet-gitlab": 3,
-  "pt-fccn": 3,
   "ee-egov": 2,
+  "fr-lasuite": 2,
+  "nl-design-system": 2,
   "pt-tml": 2,
   "uk-gchq": 2,
   "cy-gov-cy": 1,
   "es-ctt-github": 1,
-  "fr-lasuite": 1,
-  "gr-ellak-ma": 1,
   "gr-govgr": 1,
-  "it-italia-software": 1,
-  "nl-design-system": 1
+  "it-italia-software": 1
  },
  "dates": [
+  {
+   "date": "2026-12-29",
+   "since": "2026-12-28",
+   "events": 15971,
+   "file": "changes-2026-12-29.jsonl",
+   "by_kind": {
+    "source-first-harvested": 1,
+    "licence-changed": 35,
+    "status-changed": 9,
+    "name-changed": 4,
+    "homepage-changed": 140,
+    "relation-new": 2502,
+    "relation-removed": 150,
+    "software-reidentified": 3,
+    "source-added": 728,
+    "listing-added": 1,
+    "software-new": 12398
+   },
+   "by_source": {
+    "url-review-orgs": 13771,
+    "discovered-gitlab": 1476,
+    "fr-code-gouv": 216,
+    "nl-oss-register": 86,
+    "de-opencode": 77,
+    "code-europa-eu": 46,
+    "ch-opencode-swiss": 40,
+    "gr-grnet": 35,
+    "it-developers-italia": 32,
+    "fr-sill": 24,
+    "url-review": 22,
+    "nl-opencatalogi": 18,
+    "se-offentligkod": 14,
+    "it-italia-github": 13,
+    "eu-floss-pso-ospos": 12,
+    "fr-adullact-forge": 12,
+    "in-house-gitlab": 12,
+    "nl-code-overheid": 10,
+    "be-imio": 8,
+    "de-muenchen-opensource": 8,
+    "be-vlaanderen": 5,
+    "pt-azores": 5,
+    "fr-comptoir": 4,
+    "gr-eellak": 4,
+    "ee-koodivaramu": 3,
+    "fi-dvv": 3,
+    "pt-fccn": 3,
+    "fr-bordeaux-metropole-gitlab": 2,
+    "gr-ellak-ma": 2,
+    "be-belgif": 1,
+    "dk-digst-github": 1,
+    "es-aranda-de-duero": 1,
+    "eu-oss-catalogue": 1,
+    "fr-lasuite": 1,
+    "hr-codeforcroatia": 1,
+    "nl-design-system": 1,
+    "se-helsingborg": 1
+   },
+   "by_source_kind": {
+    "be-belgif": {
+     "relation-new": 1
+    },
+    "be-imio": {
+     "relation-new": 6,
+     "relation-removed": 2
+    },
+    "be-vlaanderen": {
+     "relation-new": 4,
+     "relation-removed": 1
+    },
+    "ch-opencode-swiss": {
+     "relation-new": 23,
+     "relation-removed": 17
+    },
+    "code-europa-eu": {
+     "relation-new": 31,
+     "relation-removed": 15
+    },
+    "de-muenchen-opensource": {
+     "relation-new": 3,
+     "relation-removed": 5
+    },
+    "de-opencode": {
+     "relation-new": 60,
+     "relation-removed": 17
+    },
+    "discovered-gitlab": {
+     "source-first-harvested": 1,
+     "relation-new": 127,
+     "software-new": 1348
+    },
+    "dk-digst-github": {
+     "relation-new": 1
+    },
+    "ee-koodivaramu": {
+     "relation-new": 3
+    },
+    "es-aranda-de-duero": {
+     "relation-new": 1
+    },
+    "eu-floss-pso-ospos": {
+     "relation-new": 12
+    },
+    "eu-oss-catalogue": {
+     "relation-new": 1
+    },
+    "fi-dvv": {
+     "relation-new": 3
+    },
+    "fr-adullact-forge": {
+     "relation-new": 5,
+     "relation-removed": 7
+    },
+    "fr-bordeaux-metropole-gitlab": {
+     "relation-new": 2
+    },
+    "fr-code-gouv": {
+     "licence-changed": 8,
+     "status-changed": 5,
+     "homepage-changed": 88,
+     "relation-new": 93,
+     "relation-removed": 22
+    },
+    "fr-comptoir": {
+     "relation-new": 4
+    },
+    "fr-lasuite": {
+     "relation-removed": 1
+    },
+    "fr-sill": {
+     "relation-new": 20,
+     "relation-removed": 4
+    },
+    "gr-eellak": {
+     "relation-new": 4
+    },
+    "gr-ellak-ma": {
+     "relation-new": 2
+    },
+    "gr-grnet": {
+     "relation-new": 34,
+     "relation-removed": 1
+    },
+    "hr-codeforcroatia": {
+     "relation-new": 1
+    },
+    "in-house-gitlab": {
+     "relation-new": 7,
+     "relation-removed": 5
+    },
+    "it-developers-italia": {
+     "licence-changed": 26,
+     "status-changed": 1,
+     "homepage-changed": 2,
+     "relation-new": 3
+    },
+    "it-italia-github": {
+     "relation-new": 4,
+     "relation-removed": 9
+    },
+    "nl-code-overheid": {
+     "relation-new": 7,
+     "relation-removed": 3
+    },
+    "nl-design-system": {
+     "relation-new": 1
+    },
+    "nl-opencatalogi": {
+     "relation-new": 10,
+     "relation-removed": 8
+    },
+    "nl-oss-register": {
+     "status-changed": 2,
+     "homepage-changed": 34,
+     "relation-new": 50
+    },
+    "pt-azores": {
+     "relation-new": 5
+    },
+    "pt-fccn": {
+     "relation-new": 3
+    },
+    "se-helsingborg": {
+     "relation-new": 1
+    },
+    "se-offentligkod": {
+     "relation-new": 11,
+     "relation-removed": 3
+    },
+    "url-review": {
+     "relation-new": 20,
+     "relation-removed": 2
+    },
+    "url-review-orgs": {
+     "licence-changed": 1,
+     "status-changed": 1,
+     "name-changed": 4,
+     "homepage-changed": 16,
+     "relation-new": 1939,
+     "relation-removed": 28,
+     "software-reidentified": 3,
+     "source-added": 728,
+     "listing-added": 1,
+     "software-new": 11050
+    }
+   }
+  },
   {
    "date": "2026-12-28",
    "since": "2026-12-25",
@@ -1032,12 +1240,11 @@
   },
   {
    "date": "2026-12-14",
-   "since": "2026-12-13",
+   "since": null,
    "commit": "bb91b09cbe7d",
-   "commit_url": "https://github.com/hermescenter/eu-reuse-software-catalogue/commit/bb91b09cbe7df427a8cec39ee470d41d26ed0def",
    "software": 34820,
    "listings": 37520,
-   "events": 2255
+   "role": "baseline"
   },
   {
    "date": "2026-12-15",
@@ -1069,11 +1276,20 @@
   {
    "date": "2026-12-28",
    "since": "2026-12-25",
-   "commit": "worktree",
-   "commit_url": null,
+   "commit": "fd9b5919c975",
+   "commit_url": "https://github.com/hermescenter/eu-reuse-software-catalogue/commit/fd9b5919c97572c7ebfdc46c50aa485e1f01049b",
    "software": 50360,
    "listings": 57686,
    "events": 7694
+  },
+  {
+   "date": "2026-12-29",
+   "since": "2026-12-28",
+   "commit": "worktree",
+   "commit_url": null,
+   "software": 62758,
+   "listings": 70817,
+   "events": 15971
   }
  ],
  "feed": "https://eureuse.eu/api/changes/feed.xml"

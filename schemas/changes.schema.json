@@ -54,9 +54,6 @@
      "status": {
       "type": "string"
      },
-     "type": {
-      "type": "string"
-     },
      "listing_id": {
       "type": "string"
      }
@@ -84,9 +81,6 @@
       "type": "string"
      },
      "listing_id": {
-      "type": "string"
-     },
-     "type": {
       "type": "string"
      }
     },

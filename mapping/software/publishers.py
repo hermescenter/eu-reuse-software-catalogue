@@ -59,9 +59,13 @@ def slug(s):
 def registry():
     B, by_forge, dom, by_name = {}, {}, collections.defaultdict(set), collections.defaultdict(set)
     def add(b, forges, kind):
+        if b["id"] in B and B[b["id"]]["name"].casefold() != b["name"].casefold() and norm_name(B[b["id"]]["name"]) != norm_name(b["name"]):
+            sys.exit("two bodies share the id %s: %s / %s" % (b["id"], B[b["id"]]["name"], b["name"]))
         B[b["id"]] = {"id": b["id"], "name": b["name"], "country": b.get("country"), "kind": kind, "website": b.get("website")}
         for f in forges or []:
             k = owner(f)
+            # a single repository or subgroup says nothing about who owns the whole account (a city may cite the software it reuses)
+            if len([x for x in urllib.parse.urlparse(f if "//" in f else "https://" + f).path.split("/") if x and x not in ("groups", "orgs", "-", "explore", "projects", "public", "repositories", "gitlab", "users", "sign_in")]) > 1: continue
             # a whole host only if it is not a forge shared by several bodies
             if k and ("/" in k or k not in SHARED): by_forge.setdefault(k, b["id"])
         d = regdom(host(b.get("website")))

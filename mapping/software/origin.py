@@ -49,6 +49,7 @@ NOTES = {
     "url-review": "publisher: listed because a page read by url-review shows a public body publishes it",
     "url-review-orgs": "publisher: forge organisation of a public body verified by url-review",
     "in-house-gitlab": "publisher: GitLab host or group of an in-house IT body, verified (#41)",
+    "discovered-gitlab": "publisher: GitLab host or group of a public body, verified (#36)",
 }
 UNKNOWN_BASIS = {"eu-oss-catalogue"}
 

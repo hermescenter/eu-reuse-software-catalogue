@@ -1,7 +1,7 @@
 """Public-sector GitHub organisations listed as catalogues in catalogues/catalogues.json and
 mapping/data/deep-catalogues-*.json (url = github.com/<org>), plus forge orgs named in their access field.
 Read with the authenticated gh CLI (read-only REST). For forks, the parent repository is read (fork relation)."""
-import sys, os, json
+import glob, sys, os, json
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
 
@@ -79,6 +79,12 @@ def main(refresh=False, only=None):
 PUBLIC_OPS = {"public_body", "inhouse_company", "association_of_public_bodies", "eu_institution", "university_or_research_public"}
 
 
+# EU institutions and agencies named with their GitHub organisation in mapping/data/deep-NORDIC-BALTIC-CEE-IE.jsonl
+EU_BODIES = ["ec-europa", "ec-jrc", "eea", "enisaeu", "EU-OSHA", "eurofound", "europarl", "eurostat", "OP-TED"]
+# recorded next to a public body, but run by an association or a foundation
+NOT_PUBLIC = {"slovensko-digital", "technologiestiftung"}
+
+
 def url_review_orgs(refresh=False):
     """GitHub organisations found by the automated URL review (#21, #26): one catalogue id for all of them,
     skipping organisations already harvested above and those whose operator the review could not show to be public."""
@@ -114,6 +120,27 @@ def url_review_orgs(refresh=False):
         r = org_rows("url-review-orgs", org, c["id"].split("-")[1].upper(), refresh)
         for x in r or []:
             x["extra"] = {"found_by": "in-house forge search (#41)", "source_url": c["evidence_url"], "body_id": c["id"]}
+        rows += r or []
+    # organisations found by the discovery agent and confirmed by a second pass (#36), then forges recorded for public bodies
+    more = []
+    for f in sorted(glob.glob(os.path.join(SW, "..", "discovery", "leads-*.jsonl"))):
+        for line in open(f, encoding="utf-8"):
+            c = json.loads(line)
+            if c["theme"] == "forges" and c.get("verified"): more.append((c["url"], c["country"], {"found_by": "discovery (#36)", "source_url": c.get("verifier_evidence_url") or c["url"]}))
+    for f in sorted(glob.glob(os.path.join(SW, "..", "data", "entities-*.jsonl"))):
+        for line in open(f, encoding="utf-8"):
+            c = json.loads(line)
+            for u in c.get("forge_urls") or []: more.append((u, c["country"], {"found_by": "forge of a recorded public body", "source_url": c.get("website") or u, "body_id": c["id"]}))
+    more += [("https://github.com/" + o, "EU", {"found_by": "forge of a recorded public body", "source_url": "https://github.com/" + o}) for o in EU_BODIES]
+    for url, country, extra in more:
+        m = re.match(r"https?://(?:www\.)?github\.com/(?:orgs/)?([A-Za-z0-9_.-]+)/?$", url)
+        org = m.group(1) if m else None
+        if not org or org.lower() in known or org.lower() in seen: continue
+        if org.lower() in NOT_PUBLIC: skipped.append((org, "not a public body")); continue
+        if checked.get(org.lower(), "public_body") not in PUBLIC_OPS: skipped.append((org, checked[org.lower()])); continue
+        seen.add(org.lower())
+        r = org_rows("url-review-orgs", org, country, refresh)
+        for x in r or []: x["extra"] = dict(extra)
         rows += r or []
     print("url-review-orgs:", len(seen), "organisations,", len(rows), "repositories; skipped (operator not shown public):",
           ", ".join(f"{o} ({t})" for o, t in skipped), flush=True)

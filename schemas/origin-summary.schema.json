@@ -257,6 +257,9 @@
     },
     "in-house-gitlab": {
      "type": "string"
+    },
+    "discovered-gitlab": {
+     "type": "string"
     }
    }
   },

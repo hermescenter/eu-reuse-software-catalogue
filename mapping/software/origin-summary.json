@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "license": "CC-BY-4.0",
  "about": "Origin of every listing (#37, F14): who wrote the record (assertion/observation/catalogue-record/unresolved/unknown) and why it is listed (admission basis). Nothing merged or removed; observations linked by copy-of relations.",
- "listings": 57686,
+ "listings": 70817,
  "totals": {
   "catalogue-record": 3708,
-  "basis:publisher": 45966,
-  "assertion": 46399,
+  "basis:publisher": 59097,
+  "assertion": 59530,
   "observation": 2843,
   "basis:forge": 7046,
   "basis:request": 259,
@@ -36,7 +36,7 @@
    "observation": 46
   },
   "record read from the repository itself (forge metadata)": {
-   "assertion": 26607
+   "assertion": 39738
   },
   "record read from the repository itself (forge metadata), relayed by the code.gouv.fr open-data dump": {
    "assertion": 17851
@@ -79,7 +79,7 @@
   }
  },
  "copy_of_relations": 2843,
- "copies_of_software_in_index": 2638,
+ "copies_of_software_in_index": 2641,
  "notes": {
   "catalogue-record": "the catalogue wrote the record about a project (fr-sill, fr-comptoir, dpga, se-offentligkod, dk-os2, and url-review entries read from a page that is not the repository): attributed to the catalogue, not an assertion by the project",
   "fr-code-gouv": "assertion by forge metadata: the code.gouv.fr dump relays the forge's own fields for each repository and adds no record of its own",
@@ -88,7 +88,8 @@
   "it-developers-italia": "publisher for entries matched to an onboarded publisher; curated for copies the catalogue keeps itself (publisher '_', e.g. italia-software)",
   "url-review": "publisher: listed because a page read by url-review shows a public body publishes it",
   "url-review-orgs": "publisher: forge organisation of a public body verified by url-review",
-  "in-house-gitlab": "publisher: GitLab host or group of an in-house IT body, verified (#41)"
+  "in-house-gitlab": "publisher: GitLab host or group of an in-house IT body, verified (#41)",
+  "discovered-gitlab": "publisher: GitLab host or group of a public body, verified (#36)"
  },
  "per_source": {
   "at-a-sit-plus": {
@@ -151,6 +152,10 @@
   "de-opencode": {
    "assertion": 3542,
    "basis:forge": 3542
+  },
+  "discovered-gitlab": {
+   "assertion": 1348,
+   "basis:publisher": 1348
   },
   "dk-digst-github": {
    "assertion": 46,
@@ -393,8 +398,8 @@
    "assertion": 956
   },
   "url-review-orgs": {
-   "assertion": 12803,
-   "basis:publisher": 12803
+   "assertion": 24586,
+   "basis:publisher": 24586
   }
  }
 }

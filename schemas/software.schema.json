@@ -557,6 +557,10 @@
       "type": "string",
       "description": "Status: active, maintained-by-community, archived, unmaintained, unknown…"
      },
+     "v": {
+      "type": "integer",
+      "description": "Has forks, variants or distributions"
+     },
      "r": {
       "type": "string",
       "description": "Repository URL"
@@ -564,10 +568,6 @@
      "x": {
       "type": "integer",
       "description": "Number of listings matched into this record"
-     },
-     "v": {
-      "type": "integer",
-      "description": "Has forks, variants or distributions"
      }
     },
     "required": [

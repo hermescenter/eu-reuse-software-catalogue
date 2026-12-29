@@ -14,14 +14,14 @@
  "summary": {
   "eu_oss_listings": 1286,
   "eu_oss_software": 1286,
-  "eu_oss_software_also_elsewhere": 1143,
-  "our_software_total": 50360,
-  "our_software_in_eu_oss_pct": 2.6,
-  "our_active_software": 22406,
-  "our_curated_active_software": 4179,
+  "eu_oss_software_also_elsewhere": 1144,
+  "our_software_total": 62758,
+  "our_software_in_eu_oss_pct": 2.0,
+  "our_active_software": 29218,
+  "our_curated_active_software": 4180,
   "curated_active_missing": 3762,
   "curated_active_missing_with_publiccode": 247,
-  "catalogues_harvested": 70,
+  "catalogues_harvested": 71,
   "catalogues_federated": 8,
   "catalogues_indirect": 16,
   "providers": 13,
@@ -34,9 +34,9 @@
    "missing": "not in the EU OSS Catalogue; 'reason' is the first blocker on the path provider list -> supported forge -> publiccode.yml -> validation -> catalogue, 'blockers' lists all that apply"
   },
   "by_status": {
-   "missing": 49074,
-   "covered": 1264,
-   "indirect": 22
+   "missing": 61472,
+   "covered": 1263,
+   "indirect": 23
   },
   "reasons": {
    "nofed": "not federated (no provider lists it)",
@@ -58,19 +58,19 @@
   },
   "eu_url": "https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/solutions/<eu>",
   "missing_by_reason": {
-   "nofed": 22295,
+   "nofed": 34691,
    "selection": 17941,
    "nopc_scan": 5508,
-   "nopc": 3049,
-   "invalid": 143,
-   "forge": 104,
+   "nopc": 3051,
+   "invalid": 144,
+   "forge": 103,
    "gone": 22,
    "dropped": 10,
    "unexplained": 2
   },
   "curated_active": {
    "missing": 3762,
-   "covered": 406,
+   "covered": 407,
    "indirect": 11
   },
   "curated_active_missing_by_reason": {
@@ -88,6 +88,37 @@
  },
  "catalogues": [
   {
+   "id": "url-review-orgs",
+   "name": "url-review-orgs",
+   "country": "AT",
+   "kind": null,
+   "listings": 24586,
+   "software": 24584,
+   "in_eu_oss": 249,
+   "share_pct": 1.0,
+   "software_active": 11775,
+   "in_eu_oss_active": 139,
+   "share_active_pct": 1.2,
+   "federation": "indirect (entries reach it through other providers)",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {
+    "Developers Italia": 234,
+    "Open Code Belgium": 4,
+    "Awesome CodeGouvFr": 3,
+    "Developer Overheid": 3,
+    "Other": 3,
+    "OGCIO Building Blocks": 2,
+    "City of Ghent": 1,
+    "Code Europa EU": 1
+   },
+   "status_counts": {
+    "indirect": 249,
+    "missing": 24335
+   }
+  },
+  {
    "id": "fr-code-gouv",
    "name": "code.gouv.fr - public-sector source code repositories",
    "country": "FR",
@@ -96,7 +127,7 @@
    "software": 17847,
    "in_eu_oss": 14,
    "share_pct": 0.1,
-   "software_active": 2120,
+   "software_active": 2125,
    "in_eu_oss_active": 14,
    "share_active_pct": 0.7,
    "federation": "federated (selection only)",
@@ -113,36 +144,6 @@
     "covered": 13,
     "missing": 17833,
     "indirect": 1
-   }
-  },
-  {
-   "id": "url-review-orgs",
-   "name": "url-review-orgs",
-   "country": "AT",
-   "kind": null,
-   "listings": 12803,
-   "software": 12803,
-   "in_eu_oss": 197,
-   "share_pct": 1.5,
-   "software_active": 5951,
-   "in_eu_oss_active": 110,
-   "share_active_pct": 1.8,
-   "federation": "indirect (entries reach it through other providers)",
-   "providers": [],
-   "publiccode_software": null,
-   "publiccode_in_eu_oss": null,
-   "reached_via": {
-    "Developers Italia": 188,
-    "Open Code Belgium": 3,
-    "Developer Overheid": 2,
-    "OGCIO Building Blocks": 2,
-    "Other": 2,
-    "City of Ghent": 1,
-    "Code Europa EU": 1
-   },
-   "status_counts": {
-    "indirect": 197,
-    "missing": 12606
    }
   },
   {
@@ -180,7 +181,7 @@
    "software": 3235,
    "in_eu_oss": 7,
    "share_pct": 0.2,
-   "software_active": 2290,
+   "software_active": 2289,
    "in_eu_oss_active": 7,
    "share_active_pct": 0.3,
    "federation": "federated (whole source)",
@@ -257,7 +258,7 @@
    "software": 2117,
    "in_eu_oss": 103,
    "share_pct": 4.9,
-   "software_active": 1695,
+   "software_active": 1694,
    "in_eu_oss_active": 78,
    "share_active_pct": 4.6,
    "federation": "indirect (entries reach it through other providers)",
@@ -293,9 +294,9 @@
    "software": 1511,
    "in_eu_oss": 180,
    "share_pct": 11.9,
-   "software_active": 504,
-   "in_eu_oss_active": 101,
-   "share_active_pct": 20.0,
+   "software_active": 505,
+   "in_eu_oss_active": 102,
+   "share_active_pct": 20.2,
    "federation": "indirect (entries reach it through other providers)",
    "providers": [],
    "publiccode_software": 56,
@@ -308,6 +309,27 @@
    "status_counts": {
     "indirect": 180,
     "missing": 1331
+   }
+  },
+  {
+   "id": "discovered-gitlab",
+   "name": "discovered-gitlab",
+   "country": "EU",
+   "kind": null,
+   "listings": 1348,
+   "software": 1348,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 1333,
+   "in_eu_oss_active": 0,
+   "share_active_pct": 0.0,
+   "federation": "not federated",
+   "providers": [],
+   "publiccode_software": null,
+   "publiccode_in_eu_oss": null,
+   "reached_via": {},
+   "status_counts": {
+    "missing": 1348
    }
   },
   {
@@ -395,9 +417,9 @@
    "software": 624,
    "in_eu_oss": 586,
    "share_pct": 93.9,
-   "software_active": 400,
-   "in_eu_oss_active": 369,
-   "share_active_pct": 92.2,
+   "software_active": 401,
+   "in_eu_oss_active": 370,
+   "share_active_pct": 92.3,
    "federation": "federated (whole source)",
    "providers": [
     "Developers Italia"
@@ -605,7 +627,7 @@
    "software": 248,
    "in_eu_oss": 1,
    "share_pct": 0.4,
-   "software_active": 238,
+   "software_active": 236,
    "in_eu_oss_active": 1,
    "share_active_pct": 0.4,
    "federation": "indirect (entries reach it through other providers)",
@@ -1683,12 +1705,12 @@
  "countries": [
   {
    "country": "FR",
-   "software": 20753,
+   "software": 21688,
    "in_eu_oss": 32,
-   "share_pct": 0.2,
-   "software_active": 4124,
-   "share_active_pct": 0.8,
-   "software_in_curated_catalogues": 1098,
+   "share_pct": 0.1,
+   "software_active": 4741,
+   "share_active_pct": 0.7,
+   "software_in_curated_catalogues": 1099,
    "share_curated_pct": 2.3,
    "our_catalogues": [
     "fr-adullact-forge",
@@ -1706,17 +1728,17 @@
    "status_counts": {
     "covered": 22,
     "indirect": 10,
-    "missing": 20721
+    "missing": 21656
    }
   },
   {
    "country": "NL",
-   "software": 5105,
+   "software": 5763,
    "in_eu_oss": 8,
-   "share_pct": 0.2,
-   "software_active": 2771,
-   "share_active_pct": 0.3,
-   "software_in_curated_catalogues": 1164,
+   "share_pct": 0.1,
+   "software_active": 3070,
+   "share_active_pct": 0.2,
+   "software_in_curated_catalogues": 1161,
    "share_curated_pct": 0.3,
    "our_catalogues": [
     "nl-code-overheid",
@@ -1730,17 +1752,17 @@
    ],
    "status_counts": {
     "covered": 6,
-    "missing": 5097,
+    "missing": 5755,
     "indirect": 2
    }
   },
   {
    "country": "DE",
-   "software": 4660,
+   "software": 5695,
    "in_eu_oss": 572,
-   "share_pct": 12.3,
-   "software_active": 3954,
-   "share_active_pct": 13.8,
+   "share_pct": 10.0,
+   "software_active": 4649,
+   "share_active_pct": 11.7,
    "software_in_curated_catalogues": 9,
    "share_curated_pct": 0.0,
    "our_catalogues": [
@@ -1753,20 +1775,21 @@
    ],
    "status_counts": {
     "covered": 572,
-    "missing": 4088
+    "missing": 5123
    }
   },
   {
    "country": "EU",
-   "software": 3078,
+   "software": 5288,
    "in_eu_oss": 68,
-   "share_pct": 2.2,
-   "software_active": 2720,
-   "share_active_pct": 2.5,
+   "share_pct": 1.3,
+   "software_active": 3762,
+   "share_active_pct": 1.8,
    "software_in_curated_catalogues": 29,
    "share_curated_pct": 55.2,
    "our_catalogues": [
-    "code-europa-eu"
+    "code-europa-eu",
+    "discovered-gitlab"
    ],
    "eu_oss_providers": [
     "Code Europa EU"
@@ -1774,15 +1797,40 @@
    "status_counts": {
     "covered": 66,
     "indirect": 2,
-    "missing": 3010
+    "missing": 5220
+   }
+  },
+  {
+   "country": "IT",
+   "software": 3119,
+   "in_eu_oss": 588,
+   "share_pct": 18.9,
+   "software_active": 1830,
+   "share_active_pct": 20.3,
+   "software_in_curated_catalogues": 755,
+   "share_curated_pct": 77.6,
+   "our_catalogues": [
+    "it-bz-fuss-gitlab",
+    "it-developers-italia",
+    "it-italia-github",
+    "it-italia-software",
+    "it-puglia-oros-git",
+    "it-umbria-rcb"
+   ],
+   "eu_oss_providers": [
+    "Developers Italia"
+   ],
+   "status_counts": {
+    "covered": 588,
+    "missing": 2531
    }
   },
   {
    "country": "FI",
-   "software": 2690,
+   "software": 3040,
    "in_eu_oss": 1,
    "share_pct": 0.0,
-   "software_active": 1171,
+   "software_active": 1341,
    "share_active_pct": 0.1,
    "software_in_curated_catalogues": 1,
    "share_curated_pct": 100.0,
@@ -1794,7 +1842,31 @@
    ],
    "status_counts": {
     "indirect": 1,
-    "missing": 2689
+    "missing": 3039
+   }
+  },
+  {
+   "country": "BE",
+   "software": 2561,
+   "in_eu_oss": 9,
+   "share_pct": 0.4,
+   "software_active": 1317,
+   "share_active_pct": 0.7,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "be-belgif",
+    "be-imio",
+    "be-vlaanderen"
+   ],
+   "eu_oss_providers": [
+    "City of Ghent",
+    "Open Code Belgium"
+   ],
+   "status_counts": {
+    "indirect": 6,
+    "missing": 2552,
+    "covered": 3
    }
   },
   {
@@ -1817,36 +1889,11 @@
    }
   },
   {
-   "country": "IT",
-   "software": 1862,
-   "in_eu_oss": 588,
-   "share_pct": 31.6,
-   "software_active": 772,
-   "share_active_pct": 48.1,
-   "software_in_curated_catalogues": 752,
-   "share_curated_pct": 77.9,
-   "our_catalogues": [
-    "it-bz-fuss-gitlab",
-    "it-developers-italia",
-    "it-italia-github",
-    "it-italia-software",
-    "it-puglia-oros-git",
-    "it-umbria-rcb"
-   ],
-   "eu_oss_providers": [
-    "Developers Italia"
-   ],
-   "status_counts": {
-    "covered": 588,
-    "missing": 1274
-   }
-  },
-  {
    "country": "DK",
-   "software": 1728,
+   "software": 1949,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 722,
+   "software_active": 796,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 36,
    "share_curated_pct": 0.0,
@@ -1857,16 +1904,16 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 1728
+    "missing": 1949
    }
   },
   {
    "country": "SE",
-   "software": 1190,
+   "software": 1622,
    "in_eu_oss": 29,
-   "share_pct": 2.4,
-   "software_active": 715,
-   "share_active_pct": 4.1,
+   "share_pct": 1.8,
+   "software_active": 878,
+   "share_active_pct": 3.3,
    "software_in_curated_catalogues": 166,
    "share_curated_pct": 17.5,
    "our_catalogues": [
@@ -1880,59 +1927,16 @@
    ],
    "status_counts": {
     "covered": 29,
-    "missing": 1161
-   }
-  },
-  {
-   "country": "BE",
-   "software": 1062,
-   "in_eu_oss": 9,
-   "share_pct": 0.8,
-   "software_active": 599,
-   "share_active_pct": 1.5,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "be-belgif",
-    "be-imio",
-    "be-vlaanderen"
-   ],
-   "eu_oss_providers": [
-    "City of Ghent",
-    "Open Code Belgium"
-   ],
-   "status_counts": {
-    "indirect": 5,
-    "missing": 1053,
-    "covered": 4
-   }
-  },
-  {
-   "country": "EE",
-   "software": 983,
-   "in_eu_oss": 2,
-   "share_pct": 0.2,
-   "software_active": 649,
-   "share_active_pct": 0.3,
-   "software_in_curated_catalogues": 1,
-   "share_curated_pct": 100.0,
-   "our_catalogues": [
-    "ee-egov",
-    "ee-koodivaramu"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "indirect": 2,
-    "missing": 981
+    "missing": 1593
    }
   },
   {
    "country": "AT",
-   "software": 959,
+   "software": 1291,
    "in_eu_oss": 1,
    "share_pct": 0.1,
-   "software_active": 527,
-   "share_active_pct": 0.2,
+   "software_active": 688,
+   "share_active_pct": 0.1,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [
@@ -1941,16 +1945,16 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 958,
+    "missing": 1290,
     "covered": 1
    }
   },
   {
    "country": "GR",
-   "software": 758,
+   "software": 1173,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 112,
+   "software_active": 262,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
@@ -1963,52 +1967,15 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 758
-   }
-  },
-  {
-   "country": "ES",
-   "software": 527,
-   "in_eu_oss": 1,
-   "share_pct": 0.2,
-   "software_active": 205,
-   "share_active_pct": 0.5,
-   "software_in_curated_catalogues": 1,
-   "share_curated_pct": 100.0,
-   "our_catalogues": [
-    "es-aranda-de-duero",
-    "es-ctt-github"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "indirect": 1,
-    "missing": 526
-   }
-  },
-  {
-   "country": "LU",
-   "software": 422,
-   "in_eu_oss": 1,
-   "share_pct": 0.2,
-   "software_active": 229,
-   "share_active_pct": 0.4,
-   "software_in_curated_catalogues": 1,
-   "share_curated_pct": 100.0,
-   "our_catalogues": [
-    "lu-lhc-code"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "indirect": 1,
-    "missing": 421
+    "missing": 1173
    }
   },
   {
    "country": "CZ",
-   "software": 400,
+   "software": 1106,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 228,
+   "software_active": 490,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
@@ -2018,15 +1985,53 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 400
+    "missing": 1106
+   }
+  },
+  {
+   "country": "EE",
+   "software": 1064,
+   "in_eu_oss": 2,
+   "share_pct": 0.2,
+   "software_active": 703,
+   "share_active_pct": 0.3,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
+   "our_catalogues": [
+    "ee-egov",
+    "ee-koodivaramu"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "indirect": 2,
+    "missing": 1062
+   }
+  },
+  {
+   "country": "ES",
+   "software": 834,
+   "in_eu_oss": 1,
+   "share_pct": 0.1,
+   "software_active": 369,
+   "share_active_pct": 0.3,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
+   "our_catalogues": [
+    "es-aranda-de-duero",
+    "es-ctt-github"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "indirect": 1,
+    "missing": 833
    }
   },
   {
    "country": "PL",
-   "software": 348,
+   "software": 579,
    "in_eu_oss": 0,
    "share_pct": 0.0,
-   "software_active": 214,
+   "software_active": 386,
    "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
@@ -2035,34 +2040,34 @@
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 348
+    "missing": 579
    }
   },
   {
-   "country": "BG",
-   "software": 314,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 188,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
+   "country": "LU",
+   "software": 567,
+   "in_eu_oss": 1,
+   "share_pct": 0.2,
+   "software_active": 317,
+   "share_active_pct": 0.3,
+   "software_in_curated_catalogues": 1,
+   "share_curated_pct": 100.0,
    "our_catalogues": [
-    "bg-dev-portal",
-    "bg-egov"
+    "lu-lhc-code"
    ],
    "eu_oss_providers": [],
    "status_counts": {
-    "missing": 314
+    "indirect": 1,
+    "missing": 566
    }
   },
   {
    "country": "PT",
-   "software": 273,
+   "software": 476,
    "in_eu_oss": 1,
-   "share_pct": 0.4,
-   "software_active": 170,
-   "share_active_pct": 0.6,
+   "share_pct": 0.2,
+   "software_active": 235,
+   "share_active_pct": 0.4,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [
@@ -2077,16 +2082,50 @@
    ],
    "status_counts": {
     "covered": 1,
-    "missing": 272
+    "missing": 475
+   }
+  },
+  {
+   "country": "BG",
+   "software": 440,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 301,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "bg-dev-portal",
+    "bg-egov"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 440
+   }
+  },
+  {
+   "country": "HU",
+   "software": 344,
+   "in_eu_oss": 1,
+   "share_pct": 0.3,
+   "software_active": 301,
+   "share_active_pct": 0.3,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "covered": 1,
+    "missing": 343
    }
   },
   {
    "country": "CY",
-   "software": 187,
+   "software": 334,
    "in_eu_oss": 1,
-   "share_pct": 0.5,
-   "software_active": 90,
-   "share_active_pct": 1.1,
+   "share_pct": 0.3,
+   "software_active": 145,
+   "share_active_pct": 0.7,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [
@@ -2097,7 +2136,75 @@
    ],
    "status_counts": {
     "covered": 1,
-    "missing": 186
+    "missing": 333
+   }
+  },
+  {
+   "country": "HR",
+   "software": 292,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 113,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "hr-codeforcroatia"
+   ],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 292
+   }
+  },
+  {
+   "country": "IE",
+   "software": 280,
+   "in_eu_oss": 2,
+   "share_pct": 0.7,
+   "software_active": 99,
+   "share_active_pct": 2.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [
+    "url-review"
+   ],
+   "eu_oss_providers": [
+    "OGCIO Building Blocks"
+   ],
+   "status_counts": {
+    "indirect": 2,
+    "missing": 278
+   }
+  },
+  {
+   "country": "LT",
+   "software": 233,
+   "in_eu_oss": 1,
+   "share_pct": 0.4,
+   "software_active": 114,
+   "share_active_pct": 0.9,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "indirect": 1,
+    "missing": 232
+   }
+  },
+  {
+   "country": "RO",
+   "software": 222,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 126,
+   "share_active_pct": 0.0,
+   "software_in_curated_catalogues": 0,
+   "share_curated_pct": null,
+   "our_catalogues": [],
+   "eu_oss_providers": [],
+   "status_counts": {
+    "missing": 222
    }
   },
   {
@@ -2121,56 +2228,35 @@
    }
   },
   {
-   "country": "IE",
-   "software": 162,
-   "in_eu_oss": 2,
-   "share_pct": 1.2,
-   "software_active": 53,
-   "share_active_pct": 3.8,
+   "country": "SK",
+   "software": 161,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 84,
+   "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [
-    "url-review"
+    "sk-slovak-egov"
    ],
-   "eu_oss_providers": [
-    "OGCIO Building Blocks"
-   ],
+   "eu_oss_providers": [],
    "status_counts": {
-    "indirect": 2,
-    "missing": 160
+    "missing": 161
    }
   },
   {
-   "country": "LT",
-   "software": 132,
-   "in_eu_oss": 1,
-   "share_pct": 0.8,
-   "software_active": 45,
-   "share_active_pct": 2.2,
+   "country": "LV",
+   "software": 115,
+   "in_eu_oss": 0,
+   "share_pct": 0.0,
+   "software_active": 64,
+   "share_active_pct": 0.0,
    "software_in_curated_catalogues": 0,
    "share_curated_pct": null,
    "our_catalogues": [],
    "eu_oss_providers": [],
    "status_counts": {
-    "indirect": 1,
-    "missing": 131
-   }
-  },
-  {
-   "country": "HR",
-   "software": 127,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 18,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "hr-codeforcroatia"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 127
+    "missing": 115
    }
   },
   {
@@ -2191,23 +2277,6 @@
    }
   },
   {
-   "country": "SK",
-   "software": 50,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 33,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [
-    "sk-slovak-egov"
-   ],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 50
-   }
-  },
-  {
    "country": "MT",
    "software": 39,
    "in_eu_oss": 0,
@@ -2222,52 +2291,6 @@
    "eu_oss_providers": [],
    "status_counts": {
     "missing": 39
-   }
-  },
-  {
-   "country": "HU",
-   "software": 30,
-   "in_eu_oss": 1,
-   "share_pct": 3.3,
-   "software_active": 22,
-   "share_active_pct": 4.5,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "covered": 1,
-    "missing": 29
-   }
-  },
-  {
-   "country": "LV",
-   "software": 22,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 22,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 22
-   }
-  },
-  {
-   "country": "RO",
-   "software": 15,
-   "in_eu_oss": 0,
-   "share_pct": 0.0,
-   "software_active": 15,
-   "share_active_pct": 0.0,
-   "software_in_curated_catalogues": 0,
-   "share_curated_pct": null,
-   "our_catalogues": [],
-   "eu_oss_providers": [],
-   "status_counts": {
-    "missing": 15
    }
   }
  ],
@@ -5672,9 +5695,9 @@
   ],
   "by_country": {
    "CH": 2052,
-   "FR": 925,
+   "FR": 926,
    "NL": 366,
-   "?": 206,
+   "?": 205,
    "SE": 132,
    "IT": 48,
    "DK": 33,

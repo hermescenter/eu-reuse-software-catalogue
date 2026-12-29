@@ -22,5 +22,29 @@
   "wanted": "machine-readable export of the EU OSS Solutions Catalogue (ADMS-AP / publiccode.yml)",
   "checked": "2026-12-13",
   "record": "mapping/software (track S harvest)"
+ },
+ {
+  "url": "https://gitlab.bsc.es/api/v4/projects",
+  "country": "ES",
+  "reason": "not JSON (a web page instead of the API)",
+  "wanted": "public projects of a public body (track S listing)",
+  "checked": "2026-12-28",
+  "record": "mapping/software (track S harvest)"
+ },
+ {
+  "url": "https://gitlab.hpc.cineca.it/api/v4/projects",
+  "country": "IT",
+  "reason": "HTTP 403",
+  "wanted": "public projects of a public body (track S listing)",
+  "checked": "2026-12-28",
+  "record": "mapping/software (track S harvest)"
+ },
+ {
+  "url": "https://git.nlp.ipipan.waw.pl/api/v4/projects",
+  "country": "PL",
+  "reason": "HTTP 401",
+  "wanted": "public projects of a public body (track S listing)",
+  "checked": "2026-12-28",
+  "record": "mapping/software (track S harvest)"
  }
 ]
