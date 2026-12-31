@@ -1,0 +1,16 @@
+{
+ "data": "2027-01-01",
+ "settimana": "2026-W53",
+ "fonte": {},
+ "voci": [],
+ "kpi": {
+  "software": 62758,
+  "cataloghi": 53,
+  "enti": 1017,
+  "delta": {
+   "software": 0,
+   "cataloghi": 0,
+   "enti": 0
+  }
+ }
+}
